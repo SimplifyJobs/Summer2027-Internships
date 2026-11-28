@@ -256166,7 +256166,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414788,5 +414788,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Water for Good",
+        "id": "3e7d83ee-5381-4ad9-85cf-b2a3250d9452",
+        "title": "Impact Assessment and Reporting Intern",
+        "active": true,
+        "terms": [
+            "Spring 2026"
+        ],
+        "date_updated": 1795907702,
+        "date_posted": 1795907620,
+        "url": "https://waterforgood.bamboohr.com/careers/175/",
+        "locations": [
+            "Bentonville, AR"
+        ],
+        "company_url": "https://simplify.jobs/c/Water-For-Good",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
