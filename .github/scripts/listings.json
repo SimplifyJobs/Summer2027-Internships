@@ -387771,7 +387771,7 @@
         "company_name": "Trane Technologies",
         "id": "de5725f8-73f9-4e2d-aaef-780c14e2bb0a",
         "title": "Product Management Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -398128,7 +398128,7 @@
         "company_name": "MDA Space",
         "id": "d466dadc-081f-464e-8b67-6c243491f5f1",
         "title": "Engineering Student Intern - FPGA Verification",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
