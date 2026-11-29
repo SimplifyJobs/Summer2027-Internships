@@ -2,30 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Zscaler",
-        "id": "e8640409-5d58-42d8-85dc-c690bee4195f",
-        "title": "Marketing Analytics Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775197441,
-        "date_posted": 1775197049,
-        "url": "https://job-boards.greenhouse.io/zscaler/jobs/5098819007",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Zscaler",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "Leidos",
         "id": "cff66d97-15ea-4059-ad7d-2e44518b8595",
         "title": "Data Integration Development Intern",
@@ -409111,7 +409087,7 @@
         "company_name": "T-Mobile",
         "id": "609fde11-6095-45a4-902f-79ecf7cee43f",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414112,7 +414088,7 @@
         "company_name": "Philips",
         "id": "7e8f0983-907b-4479-bc81-0ca013d30bcd",
         "title": "Marketing Operations Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
