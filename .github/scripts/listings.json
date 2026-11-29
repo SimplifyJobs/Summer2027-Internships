@@ -350700,7 +350700,7 @@
         "company_name": "GM financial",
         "id": "cb472a4d-abf7-424b-8a9b-bb782e1f01c8",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
