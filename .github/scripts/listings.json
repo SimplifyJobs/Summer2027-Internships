@@ -257562,7 +257562,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -407361,7 +407361,7 @@
         "company_name": "Zebra Technologies",
         "id": "043e1238-ba2a-410a-8bcb-baa0657e8cf4",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
