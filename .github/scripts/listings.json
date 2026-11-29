@@ -398061,7 +398061,7 @@
         "company_name": "MDA Space",
         "id": "82abb644-c4fa-43ef-b105-70755067d781",
         "title": "Engineering Student Intern - Digital Electronics Test Station Design",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -398151,7 +398151,7 @@
         "company_name": "MDA Space",
         "id": "df93e0b7-e4cd-4c32-95f0-5a2b51470459",
         "title": "Engineering Student Intern - FPGA",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
