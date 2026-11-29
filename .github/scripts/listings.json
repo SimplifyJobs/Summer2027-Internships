@@ -340485,7 +340485,7 @@
         "company_name": "EQT Corporation",
         "id": "018f57c0-2519-4072-80fe-679c055ee4d6",
         "title": "AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
