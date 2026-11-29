@@ -414277,7 +414277,7 @@
         "company_name": "Bank of Montreal",
         "id": "7fe913ae-a03d-465d-bb0d-53351103d575",
         "title": "Software Engineer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
