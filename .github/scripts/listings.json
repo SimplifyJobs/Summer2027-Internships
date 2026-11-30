@@ -213937,7 +213937,7 @@
         "company_name": "Tesla",
         "id": "50162e18-1bb9-44c1-94a0-0922daf6f38b",
         "title": "Software Engineer Intern - IT Apps",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -407118,7 +407118,7 @@
         "company_name": "T-Mobile",
         "id": "7d6f686a-2a53-4b3c-a6a4-4f72dbf4775e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408699,7 +408699,7 @@
         "company_name": "ASML",
         "id": "3b8d7c69-35f2-4174-aefc-dd76be24ebe3",
         "title": "Artificial Intelligence Intern - Integrate GUI and LLM",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
