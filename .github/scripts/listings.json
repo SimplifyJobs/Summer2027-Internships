@@ -106785,7 +106785,7 @@
         "company_name": "Capital One",
         "id": "39789fe8-b64d-4aff-bb17-79a513e6a2e7",
         "title": "Master's Data Science Internship",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -106858,7 +106858,7 @@
         "company_name": "Capital One",
         "id": "c630373c-97e1-47cf-a4b8-5348a77da451",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -218358,7 +218358,7 @@
         "company_name": "SCOR",
         "id": "08f1e49a-46a6-497b-886c-20ec77b565b4",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2026"
         ],
@@ -253870,7 +253870,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -254370,7 +254370,7 @@
         "company_name": "RTX",
         "id": "4259e95a-563f-417d-8577-c3ab43c04d1e",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -320206,7 +320206,7 @@
         "company_name": "DriveWealth",
         "id": "f53a894a-ab47-4376-99ff-d2e440e9c33d",
         "title": "AI Consulting Associate Program Brokerage Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -320230,7 +320230,7 @@
         "company_name": "DriveWealth",
         "id": "ea672c45-89c1-45e5-afb3-0a7061e3ea16",
         "title": "AI Consulting Associate Program Product Owner Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -330097,7 +330097,7 @@
         "company_name": "Panasonic Holdings",
         "id": "77d3a898-3115-43a0-a5c8-6bc7f55d1cae",
         "title": "Panasonic Transformation Group Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -356615,7 +356615,7 @@
         "company_name": "LexisNexis Risk Solutions",
         "id": "5e330896-c4d5-49b9-815e-79ff21bc19c7",
         "title": "Product Management Intern - Insurance",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -360535,7 +360535,7 @@
         "company_name": "Sun Life",
         "id": "fb7af37d-726a-4276-9e06-b684a50edd38",
         "title": "Business Operations Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -365628,7 +365628,7 @@
         "company_name": "Intercontinental Exchange",
         "id": "bf8068f6-2266-41e3-a2e7-a16e3f7bc6dc",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -399013,7 +399013,7 @@
         "company_name": "Koch Industries",
         "id": "f9d36ef7-8b25-4124-a93e-859b264cd811",
         "title": "Data and Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412987,6 +412987,189 @@
             "Bachelor's",
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "8e926a21-4df9-4b2d-b36c-eb60640b6d11",
+        "title": "Regulatory Data Analyst Co-op Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796054077,
+        "date_posted": 1795996800,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Bank of Montreal",
+        "id": "20121440-8762-49f1-90f5-e7338ce8e83f",
+        "title": "Valuation Product Controls Analyst Co-op Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796054094,
+        "date_posted": 1795996800,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "S&T Bank",
+        "id": "e2fdc0a7-8838-42cf-98a0-f9ae2b5ba71f",
+        "title": "Analytics Intern - Commercial Banking",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796053534,
+        "date_posted": 1795996800,
+        "url": "https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/ST-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "S&T Bank",
+        "id": "20f66c28-bb15-4f14-ad1a-05720f70d54a",
+        "title": "Analytics Intern - Consumer Banking",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796053534,
+        "date_posted": 1795996800,
+        "url": "https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/ST-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "RTX",
+        "id": "df49dd9f-acb2-4bb4-9e85-d547b3605d9e",
+        "title": "Software Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796053341,
+        "date_posted": 1795996800,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Software-Development-Intern--Summer-2027-_01890492",
+        "locations": [
+            "Tewksbury, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Robert Bosch Venture Capital",
+        "id": "24d524be-bf1d-44de-b60f-6ed39a4ecb68",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796053214,
+        "date_posted": 1796036364,
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164273439",
+        "locations": [
+            "Worcester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Bosch",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kearney and Co.",
+        "id": "1e650965-a8ba-4644-8739-9b8420ebe22c",
+        "title": "Technology Group Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1796053215,
+        "date_posted": 1796050200,
+        "url": "https://careers.kearneyco.com/jobs/5214?icims=1&lang=en-us",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Kearney-And-Co",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Conning",
+        "id": "6c0656e4-ce67-4ad8-9b24-53bb78fbe95e",
+        "title": "Investment Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796052785,
+        "date_posted": 1795996800,
+        "url": "https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136",
+        "locations": [
+            "Hartford, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/Conning",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
