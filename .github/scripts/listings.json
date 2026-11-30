@@ -1,27 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "RTX",
-        "id": "86ac54ba-e408-483b-9198-286ba5650195",
-        "title": "Industrial Intern - Rapid Prototyping",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1775341706,
-        "date_posted": 1775340461,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/GB-PLY-PLYMOUTH-C--Clittaford-Rd-Southway--BLDG-C/Industrial-Placement---Rapid-Prototyping_01834532",
-        "locations": [
-            "Exeter, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Sigma Computing",
         "id": "f0c09f25-6461-4b5e-8bce-950aa917c086",
@@ -225906,7 +225885,7 @@
         "company_name": "Constellation Energy",
         "id": "6f0ac1d2-020c-4403-bbe7-85b5e31d912d",
         "title": "Information Technology Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -265987,7 +265966,7 @@
         "company_name": "Hewlett Packard",
         "id": "6da8e888-868d-4ec0-99c0-6faa054cd79e",
         "title": "Electrical/Hardware Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -266034,7 +266013,7 @@
         "company_name": "Hewlett Packard",
         "id": "501328bb-0f33-407c-bbf6-feae377c8ad6",
         "title": "Electrical/Hardware Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -273068,7 +273047,7 @@
         "company_name": "First Bank & Trust",
         "id": "5d002235-1d81-4824-b9cd-31305b3f86a8",
         "title": "Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -284634,7 +284613,7 @@
         "company_name": "Astera Labs",
         "id": "54af179b-4f58-495b-b497-d69518df8c27",
         "title": "Platform Applications Engineer Intern Co-op - Tools Development Engineer - COSMOS Platform Software",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -371217,7 +371196,7 @@
         "company_name": "Invesco",
         "id": "6090cee5-4298-4248-b6a0-246ffc8c6b0c",
         "title": "Data Science Intern - Real Estate",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -387533,7 +387512,7 @@
         "company_name": "Fanatics",
         "id": "6f68ae24-002f-4c1a-9481-237226b8224a",
         "title": "Product Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -394493,7 +394472,7 @@
         "company_name": "Formlabs",
         "id": "6088d4cc-1e5f-4495-8f41-33af9ea62bde",
         "title": "API & Automation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -400786,7 +400765,7 @@
         "company_name": "Red Bull",
         "id": "c8721b3d-1bb7-4fc0-9c22-09f70904d771",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -404720,7 +404699,7 @@
         "company_name": "Digital Control",
         "id": "5d0f591d-97a3-4f94-9a73-6234290841b7",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409899,7 +409878,7 @@
         "company_name": "Zebra Technologies",
         "id": "5f372509-0eb0-4cc8-a50e-e159982b3259",
         "title": "Electrical Engineer Intern - Advanced Data Capture",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
