@@ -185898,7 +185898,7 @@
         "company_name": "National Information Solutions Cooperative",
         "id": "d31af359-a2f6-4a81-bf00-bf6e7bc1b133",
         "title": "Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -268145,7 +268145,7 @@
         "company_name": "Epic Games",
         "id": "d31f3a4e-421a-4972-a2ef-2b849b218777",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -309894,7 +309894,7 @@
         "company_name": "Ardian",
         "id": "d37bfc1d-586d-41c9-afb1-81c8929e4d7e",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -338091,7 +338091,7 @@
         "company_name": "Zillow",
         "id": "f51fcb61-d19e-4ed3-81ec-258f5931b9db",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -360107,7 +360107,7 @@
         "company_name": "Bose",
         "id": "e1fd8476-68b5-4c6d-97f1-1e5346ab525e",
         "title": "Electrical Engineering Co-op - FPGA and Audio Research Platforms",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -369267,7 +369267,7 @@
         "company_name": "Uhaul",
         "id": "db41e13a-6afd-4f24-add1-1583b303b9dc",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -406417,7 +406417,7 @@
         "company_name": "Thales",
         "id": "df52d679-5497-493e-a4b4-9a603a413d9e",
         "title": "Hardware Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -406505,7 +406505,7 @@
         "company_name": "OneMain Financial",
         "id": "d44d36e2-301d-4ff1-88f7-61fd90b26554",
         "title": "Data Science Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -409549,7 +409549,7 @@
         "company_name": "Centene",
         "id": "ec56c1c8-92dc-4c7c-8bf3-6132e2761430",
         "title": "Pharmacy Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
