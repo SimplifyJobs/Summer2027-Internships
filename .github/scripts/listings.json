@@ -353506,7 +353506,7 @@
         "company_name": "ASML",
         "id": "e6c43401-ebb5-456a-a86a-953146274922",
         "title": "Product Engineer Computational Model Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -412214,7 +412214,7 @@
         "company_name": "Philips",
         "id": "d70972b0-ea56-4fb6-a644-d96a9ed13666",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
