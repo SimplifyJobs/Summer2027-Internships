@@ -1,29 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Rogers Behavioral Health",
-        "id": "6ee7b98c-ff40-48fa-9739-71119f369879",
-        "title": "Therapist \u2013 PHP/Iop",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1775296284,
-        "date_posted": 1775295357,
-        "url": "https://rogersbh.wd1.myworkdayjobs.com/rbhcareer/job/Brown-Deer-Area/Therapist---PHP-IOP---PRN_R6262",
-        "locations": [
-            "Brown Deer, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/b92a810e-00da-4d83-9a36-b7d609699d59",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "Applied Materials",
         "id": "2c554e43-09c8-4009-b2d5-8f7ab7483a4c",
@@ -187,54 +164,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Rogers Behavioral Health",
-        "id": "67284dc7-b91d-4c8e-a900-c4146a2c65ae",
-        "title": "Therapist \u2013 PHP/Iop",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1775296286,
-        "date_posted": 1775295357,
-        "url": "https://rogersbh.wd1.myworkdayjobs.com/rbhcareer/job/Lincoln-Center-Clinic-West-Allis-WI/Therapist---PHP-IOP---PRN_R6264",
-        "locations": [
-            "Wauwatosa, WI",
-            "Wisconsin"
-        ],
-        "company_url": "https://simplify.jobs/c/b92a810e-00da-4d83-9a36-b7d609699d59",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Rockwell Automation",
-        "id": "376c80b1-b9f4-4e5d-978a-3f771d45dcf3",
-        "title": "Business Operation - Motion Control",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775297043,
-        "date_posted": 1775295631,
-        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Cambridge-Ontario-Canada/Co-op--Business-Operation--Motion-Control-_R26-522-1",
-        "locations": [
-            "Cambridge, ON, Canada",
-            "Kitchener, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Rockwell-Automation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "RTX",
         "id": "c4e24730-a914-4a01-833d-7eb1d40c2174",
@@ -276,29 +205,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "LivaNova",
-        "id": "e2d6d929-2607-404b-9236-5d8d27a6c02e",
-        "title": "Product Development Intern",
-        "active": false,
-        "terms": [
-            "Summer 2024"
-        ],
-        "date_updated": 1775296802,
-        "date_posted": 1775295352,
-        "url": "https://livanova.wd5.myworkdayjobs.com/search/job/Houston-Texas-United-States/Product-Development-Intern_JR-14216",
-        "locations": [
-            "Houston, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/LivaNova",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
         ]
     },
     {
@@ -1021,33 +927,6 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "GE Healthcare",
-        "id": "686e276d-49c6-45d3-8197-15cf65299b77",
-        "title": "Field Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775470811,
-        "date_posted": 1775295205,
-        "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Field-Engineer-Apprentice--Louisville--KY--Columbus--OH-_R4035200-2",
-        "locations": [
-            "Louisville, KY",
-            "Columbus, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Healthcare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "Associate's",
-            "Certificate"
-        ]
     },
     {
         "source": "Simplify",
@@ -256145,7 +256024,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -306295,7 +306174,7 @@
         "company_name": "Aon",
         "id": "6af5e7e9-0fa2-4fbf-a037-ce3ebedd3daf",
         "title": "Actuarial Consulting Industrial Placement Intern - Actuarial Consulting - Pensions",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -319501,7 +319380,7 @@
         "company_name": "Graphcore",
         "id": "5d44526a-f8fc-4069-b5c4-3c14ef37ef6d",
         "title": "Silicon Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -319573,7 +319452,7 @@
         "company_name": "Graphcore",
         "id": "4a82d709-fc63-4a27-be84-b20df8cf3359",
         "title": "Manufacturing Operations Intern - Product Test",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -346389,7 +346268,7 @@
         "company_name": "Graphcore",
         "id": "79e28c97-b2e0-4e96-8c31-e5d7d09e8bed",
         "title": "Manufacturing Operations Intern - Product Test",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -346462,7 +346341,7 @@
         "company_name": "Graphcore",
         "id": "42a95ff5-5f92-41eb-adfe-953c89780b72",
         "title": "Software Engineer Intern - Drivers and Utilities",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -390887,7 +390766,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
