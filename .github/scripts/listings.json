@@ -186042,7 +186042,7 @@
         "company_name": "National Information Solutions Cooperative",
         "id": "85280965-7125-463a-a884-99a9b4d568fb",
         "title": "Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -342042,7 +342042,7 @@
         "company_name": "DriveWealth",
         "id": "eba86e55-1480-473d-814f-7d863ebba833",
         "title": "AI Consulting Associate Program \u2013 AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -345413,7 +345413,7 @@
         "company_name": "Flow Traders",
         "id": "b0aba685-a7c6-4847-9cd5-b12767e5e669",
         "title": "Trading Operations Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -354693,7 +354693,7 @@
         "company_name": "Intercontinental Exchange",
         "id": "b4e0a3a3-103b-4d99-a55c-4456842414c8",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -386365,7 +386365,7 @@
         "company_name": "NextEra Energy",
         "id": "d02a74dd-8183-4a37-8203-b66654240269",
         "title": "Software Engineering Intern - Technical",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -398766,7 +398766,7 @@
         "company_name": "Acuity Insurance",
         "id": "c7a7d18b-2854-4ff1-895e-d8615d3b70b6",
         "title": "Strategic Information Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411088,7 +411088,7 @@
         "company_name": "Leidos",
         "id": "edae1007-fbff-4ab1-9e78-0aeb7fc82066",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412941,5 +412941,52 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Rochester Regional Health",
+        "id": "3c7a8890-4a68-4d74-aea1-3cf42ad70826",
+        "title": "Web Applications Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796051565,
+        "date_posted": 1795996800,
+        "url": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
+        "locations": [
+            "Rochester, NY",
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rochester-Regional-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "id": "764212be-a252-443d-b401-fdf308e980ce",
+        "title": "Engineer/Analyst Intern - ISRT and BMC2 Applications",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796051433,
+        "date_posted": 1796049660,
+        "url": "https://careers.jhuapl.edu/jobs/60678?icims=1&lang=en-us",
+        "locations": [
+            "Laurel, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
     }
 ]
