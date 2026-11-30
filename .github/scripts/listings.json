@@ -214314,7 +214314,7 @@
         "company_name": "Interplay",
         "id": "ace4bb91-a641-435f-b523-586e54bc0c9f",
         "title": "AI Intern - AI Labs",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -225885,7 +225885,7 @@
         "company_name": "Constellation Energy",
         "id": "6f0ac1d2-020c-4403-bbe7-85b5e31d912d",
         "title": "Information Technology Software Development Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -258290,7 +258290,7 @@
         "company_name": "Waymo",
         "id": "9f31b43a-95ad-41c8-aef4-c59287ea5477",
         "title": "Software Engineer Intern - MS/PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -266228,7 +266228,7 @@
         "company_name": "Garmin",
         "id": "9d7fba42-9b7a-428c-8e74-6c7727783d75",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -320234,7 +320234,7 @@
         "company_name": "Stand Together",
         "id": "9fe85b14-ce91-4fe3-8f6b-a7ece6195cd0",
         "title": "Policy Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -322321,7 +322321,7 @@
         "company_name": "Trace3",
         "id": "bf1f43e3-d62e-4bdd-954f-a48e648fa7ba",
         "title": "Data and Analytics Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -342174,7 +342174,7 @@
         "company_name": "Samsung",
         "id": "8463f3ca-a1af-4b4a-93b8-145006e74a83",
         "title": "Power-Thermal Simulation Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -370661,7 +370661,7 @@
         "company_name": "Salesforce",
         "id": "bb4d63c9-3314-4a0d-a295-e15f62bd7a87",
         "title": "Product Management Intern - Product Management",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -374242,7 +374242,7 @@
         "company_name": "Highmark Health",
         "id": "8fc66732-6368-4077-ac51-1a98504da240",
         "title": "Reporting and Analytics Undergraduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -395935,7 +395935,7 @@
         "company_name": "Symbotic",
         "id": "aebb523a-9619-4c64-9e37-32778713a349",
         "title": "Software Engineer Intern - Front-End",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -398766,7 +398766,7 @@
         "company_name": "Acuity Insurance",
         "id": "b8549479-150a-4767-bd86-93084fdfb960",
         "title": "Data Analytics Intern - Data Science",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -406914,7 +406914,7 @@
         "company_name": "KLA",
         "id": "8fc4d076-9ba1-4609-ad0f-a2f843fcda6a",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -409716,7 +409716,7 @@
         "company_name": "Signet Jewelers",
         "id": "8609e4f1-e274-4b9c-9dc2-bec25213f987",
         "title": "Software Engineer Intern - Digital Commerce",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
