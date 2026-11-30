@@ -135329,7 +135329,7 @@
         "company_name": "Heidelberg Materials",
         "id": "fd834b51-eaca-403e-9f81-222731055fd4",
         "title": "Master Data Intern - Service & Support",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -142093,7 +142093,7 @@
         "company_name": "DV Trading",
         "id": "b5a51123-5f95-4578-b058-795e2b7e4ecb",
         "title": "Trading Intern - Summer 2027 - DV Commodities",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -240083,7 +240083,7 @@
         "company_name": "KBR",
         "id": "f95d545d-29da-4c64-bed3-f979beb5bd61",
         "title": "Image Processing Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -357511,7 +357511,7 @@
         "company_name": "Meta",
         "id": "afab4458-ec50-4376-b4ce-cfaef466fc4f",
         "title": "Research Scientist Intern - FAIR - World Model Foundations",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -391453,7 +391453,7 @@
         "company_name": "Smarty",
         "id": "fa2cd117-f8f4-4f40-bb10-fb0561ef0154",
         "title": "Data Acquisition & Quality Specialist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
