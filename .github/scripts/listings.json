@@ -2,27 +2,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "Hitachi",
-        "id": "20db2bc7-8d7c-4d5c-94ff-27efcdac3c3c",
-        "title": "Engineering Apprentice",
-        "active": false,
-        "terms": [
-            "Spring 2026"
-        ],
-        "date_updated": 1775299321,
-        "date_posted": 1775298843,
-        "url": "https://gtsgbu.wd3.myworkdayjobs.com/Careers/job/Cheadle/Engineering-Apprentice---Cheadle_R1011715-1",
-        "locations": [
-            "Trafford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Hitachi",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "RTX",
         "id": "c4e24730-a914-4a01-833d-7eb1d40c2174",
         "title": "Industrial Placement Intern - Sustainment Engineering",
@@ -63,107 +42,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Hewlett Packard (HP)",
-        "id": "62b7336b-ede6-4401-9114-3446ab8691df",
-        "title": "NPI Process and Tooling Engineer",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1775301301,
-        "date_posted": 1775299763,
-        "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States-of-America/NPI-Process-and-Tooling-Engineer_3158575",
-        "locations": [
-            "Corvallis, OR"
-        ],
-        "company_url": "https://simplify.jobs/c/Hewlett-Packard",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "GE Appliances",
-        "id": "a4d76612-8c17-43cd-ae7e-d0bcebd21928",
-        "title": "Engineering Intern/Co-op",
-        "active": false,
-        "terms": [
-            "Winter 2027",
-            "Spring 2027"
-        ],
-        "date_updated": 1775303474,
-        "date_posted": 1775299204,
-        "url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-LaFayette-GA/Engineering-Co-op-Spring-2027_REQ-24836",
-        "locations": [
-            "Calhoun, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/GE-Appliances",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "MBA",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Viavi Solutions",
-        "id": "87038396-7c1b-4246-9ad9-8b94a90b878c",
-        "title": "Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775302741,
-        "date_posted": 1775300473,
-        "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Chandler-AZ-USA/Engineering-Intern_260004229-1",
-        "locations": [
-            "Germantown, MD",
-            "Chandler, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/Viavi-Solutions",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Lowe's ",
-        "id": "3d78503d-c126-4019-84f7-1c588ed78516",
-        "title": "Associate AI Engineer",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1775302277,
-        "date_posted": 1775299338,
-        "url": "https://lowes.wd5.myworkdayjobs.com/en-US/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Associate-AI-Engineer---Launchpad_JR-02449005",
-        "locations": [
-            "Charlotte, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/Lowes",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD",
-            "Bootcamp",
-            "Certificate"
         ]
     },
     {
@@ -254037,7 +253915,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -345935,7 +345813,7 @@
         "company_name": "Graphcore",
         "id": "e3ac883d-bf7a-4e8c-afce-e0dd95429888",
         "title": "Hardware Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -345958,7 +345836,7 @@
         "company_name": "Graphcore",
         "id": "eaced971-3daa-4f00-9bfe-d701c2d6ce7e",
         "title": "Silicon Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -387524,7 +387402,7 @@
         "company_name": "Oregon State University",
         "id": "7cb846f0-4e40-4dae-a481-dbc9848337d9",
         "title": "Student Developer Intern - CASS Software Development Group",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -389362,7 +389240,7 @@
         "company_name": "Forterra",
         "id": "9b07113a-678a-41b9-bb98-fd8e35931087",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -407407,7 +407285,7 @@
         "company_name": "T-Mobile",
         "id": "95c5c80d-1abf-459b-ac62-1feae3f9070b",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
