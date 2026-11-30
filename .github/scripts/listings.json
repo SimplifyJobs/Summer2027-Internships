@@ -130255,7 +130255,7 @@
         "company_name": "The Nuclear Company",
         "id": "46feb1be-8c27-4695-b879-9eaddca4b9ea",
         "title": "AI/ML Engineer Intern - Platform Integration & AI/Data",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -297179,7 +297179,7 @@
         "company_name": "Papa John's",
         "id": "21f70fe2-fdef-49f7-a4f9-b5dd331e3acd",
         "title": "Digital Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -298321,7 +298321,7 @@
         "company_name": "Arcesium",
         "id": "3fee6412-b96e-41cf-a210-558b2b32773d",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -362499,7 +362499,7 @@
         "company_name": "Logiqal",
         "id": "2ac4a850-b42d-4b30-baaf-8e802e302af1",
         "title": "Quantum Hardware Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -382568,7 +382568,7 @@
         "company_name": "Capital Power",
         "id": "4b6595b0-8640-4fa9-a6e9-3bac5d43b1ad",
         "title": "Summer Student Intern - Data Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -391668,7 +391668,7 @@
         "company_name": "The Aerospace Corporation",
         "id": "2c35406a-a454-4de2-a3de-763af7d27d5d",
         "title": "Lidar Undergraduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -403466,7 +403466,7 @@
         "company_name": "Kimley-Horn",
         "id": "423cda84-329b-4121-b2ca-e7f6f637cda7",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -405952,7 +405952,7 @@
         "company_name": "CARFAX Canada",
         "id": "4688b446-b700-4f20-9cba-45bdf936ba90",
         "title": "Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -407953,7 +407953,7 @@
         "company_name": "Micron Technology",
         "id": "2b0db63e-0733-4a50-aeb4-0225c7c47b66",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
