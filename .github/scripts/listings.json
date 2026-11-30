@@ -161148,7 +161148,7 @@
         "company_name": "Capital One",
         "id": "49811d2d-c4c5-4b12-a63a-f0be4842a2d5",
         "title": "Technology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -215100,7 +215100,7 @@
         "company_name": "Grass Valley",
         "id": "21f9c4dc-c7c2-4e98-bff4-c5632ecddd7f",
         "title": "Software Development Intern - Core Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -302492,7 +302492,7 @@
         "company_name": "Manulife Financial",
         "id": "39dba016-ac2a-4b66-bdf1-5b7797e3756c",
         "title": "Software Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -307316,7 +307316,7 @@
         "company_name": "Certara",
         "id": "36db5d55-cdde-43f9-8c81-220ccaceb029",
         "title": "Junior Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -390213,7 +390213,7 @@
         "company_name": "IQT",
         "id": "2e2c2c90-9468-4d9b-9ef0-1f63fc6e8032",
         "title": "Engineering Intern - Rapid Prototyping Group",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2026"
         ],
