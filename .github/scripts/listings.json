@@ -289966,7 +289966,7 @@
         "company_name": "ABB",
         "id": "f8e5913f-abf8-4eed-838d-d784c5b7907b",
         "title": "AI Engineering ERP Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -290358,7 +290358,7 @@
         "company_name": "ABB",
         "id": "fc5e6607-4ac0-4e9c-9d0d-429cb1076eee",
         "title": "AI Engineering Intern - Business Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -296216,7 +296216,7 @@
         "company_name": "Modernizing Medicine",
         "id": "fd295519-9a15-422a-a9c7-36067c9a404a",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -309211,7 +309211,7 @@
         "company_name": "Manulife Financial",
         "id": "f07c4188-7f6d-47ee-b9ab-5a380934c27d",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -380637,7 +380637,7 @@
         "company_name": "Exelon",
         "id": "88f39a62-41a2-461e-af8d-da1fdce26b4e",
         "title": "Forestry/Vegetation Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -387078,7 +387078,7 @@
         "company_name": "NextEra Energy",
         "id": "d02a74dd-8183-4a37-8203-b66654240269",
         "title": "Software Engineering Intern - Technical",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -413557,6 +413557,79 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nucor",
+        "id": "432e60f0-f4e4-4063-bb04-172b596b03a8",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796025428,
+        "date_posted": 1796025313,
+        "url": "https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?ats=successfactors",
+        "locations": [
+            "Rock Hill, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/Nucor",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Dymon Asia Capital",
+        "id": "e9b7ba96-1fa9-4822-a207-495549d58286",
+        "title": "Quantitative Research Intern - Systematic Futures",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796024726,
+        "date_posted": 1796009332,
+        "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201",
+        "locations": [
+            "London, UK",
+            "Singapore"
+        ],
+        "company_url": "https://simplify.jobs/c/Dymon-Asia-Capital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Dymon Asia Capital",
+        "id": "e84c9944-c428-4580-a943-cb580209929f",
+        "title": "Quantitative Engineering & Data Internship - Systematic Futures",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796024705,
+        "date_posted": 1796009578,
+        "url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010071201",
+        "locations": [
+            "London, UK",
+            "Singapore"
+        ],
+        "company_url": "https://simplify.jobs/c/Dymon-Asia-Capital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
             "Master's",
             "PhD"
         ]
