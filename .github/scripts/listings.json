@@ -210775,7 +210775,7 @@
         "company_name": "Applied Materials",
         "id": "ea33eef8-2837-4a9b-a3b7-a1c32bc77e06",
         "title": "Software Engineering Intern - Masters",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -262309,7 +262309,7 @@
         "company_name": "iRhythm Technologies",
         "id": "33fee74b-b1b5-410a-8477-e050b2b8614c",
         "title": "Lifecycle Engineering Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -264718,7 +264718,7 @@
         "company_name": "Intel",
         "id": "ef2297ca-14a3-41d1-b09c-4297b662e9f6",
         "title": "Software Research Intern - PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
