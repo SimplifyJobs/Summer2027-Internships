@@ -186017,7 +186017,7 @@
         "company_name": "National Information Solutions Cooperative",
         "id": "13bbc7c4-2a80-4fd9-a89b-51601d50188c",
         "title": "Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -283590,7 +283590,7 @@
         "company_name": "Rivian",
         "id": "0867f4c7-93df-4147-964b-980fbc6f31fb",
         "title": "Electronics Design Engineer Co-op Intern - Electronics Design",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -319235,7 +319235,7 @@
         "company_name": "Zillow",
         "id": "00e04eac-1e56-4e4d-ad08-1472c68a0683",
         "title": "Applied Scientist Intern - Economics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -362478,7 +362478,7 @@
         "company_name": "Logiqal",
         "id": "18a5b607-afda-4651-8127-866b02920c87",
         "title": "Quantum Error Correction and Architecture Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -379203,7 +379203,7 @@
         "company_name": "McDonald's",
         "id": "1982a165-a74a-476f-8ebb-5136a38d056d",
         "title": "Global Tech Infrastructure & Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -392386,7 +392386,7 @@
         "company_name": "Western Digital",
         "id": "0590c67b-538d-436a-97a1-2344effdb7cb",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -409664,7 +409664,7 @@
         "company_name": "Generac",
         "id": "04c78092-3f94-4e7e-a5f8-754e0bfa3a4b",
         "title": "Consumer Experience Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027",
