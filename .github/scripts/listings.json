@@ -207248,7 +207248,7 @@
         "company_name": "Nokia",
         "id": "cd7ae22b-dab5-44c6-9ac4-b2f3b7a9b123",
         "title": "Optical Test Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -223432,7 +223432,7 @@
         "company_name": "Garmin",
         "id": "bf22cd89-a904-4f4e-b8a2-3c1fd4559b6d",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -318833,7 +318833,7 @@
         "company_name": "Allstate",
         "id": "ba0364a9-1ac6-476c-bce0-118895d7a5ed",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -331683,7 +331683,7 @@
         "company_name": "Epic Games",
         "id": "c4dc3458-525a-41e5-a1cc-5508b08f1c45",
         "title": "Tools Programmer Intern - Graphics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -337373,7 +337373,7 @@
         "company_name": "SOTI",
         "id": "6c04df75-8087-4664-add0-7b57b5836154",
         "title": "Software Developer Intern - Android",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409761,7 +409761,7 @@
         "company_name": "Signify",
         "id": "b56fb2f5-961e-47b2-85df-063c902709fd",
         "title": "Firmware Development Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
