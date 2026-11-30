@@ -179089,7 +179089,7 @@
         "company_name": "Vermeer",
         "id": "bb2f8b27-d8ac-4010-844d-cd271e47879e",
         "title": "Software Engineer Intern - IT",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -185055,7 +185055,7 @@
         "company_name": "Northrop Grumman",
         "id": "68f77e24-7325-4a04-9e6f-048e16a551a1",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -290715,7 +290715,7 @@
         "company_name": "RTX",
         "id": "9f1c1a85-4cae-4368-9581-1d11c5fa2ed0",
         "title": "FPGA Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -329625,7 +329625,7 @@
         "company_name": "CSX",
         "id": "937873c5-2449-4915-8de1-10fd40d285df",
         "title": "Mechanical Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408434,7 +408434,7 @@
         "company_name": "Amentum",
         "id": "8c8d24f5-8690-4c77-8e7a-3a800b5eb6f3",
         "title": "Immersive Imagery Software/Hardware Lab Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
