@@ -413612,5 +413612,26 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Meta",
+        "id": "b71d0248-c58c-4ea6-ac3f-a086a68eec41",
+        "title": "Research Scientist Intern - PyTorch On-Device - PhD",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1795996099,
+        "date_posted": 1795996014,
+        "url": "https://www.metacareers.com/jobs/1446699654285629",
+        "locations": [
+            "Menlo Park, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Meta",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
