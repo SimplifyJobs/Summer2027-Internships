@@ -2,81 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "Securitas",
-        "id": "fb68609e-4629-46a5-bb48-28b682c697a7",
-        "title": "Intern AI & Automation",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775284165,
-        "date_posted": 1775282690,
-        "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/169188",
-        "locations": [
-            "Parsippany-Troy Hills, NJ"
-        ],
-        "company_url": "https://simplify.jobs/c/Securitas",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Vertex Pharmaceuticals",
-        "id": "26619ab2-a3c0-4877-8bb8-f17dcdf6e529",
-        "title": "Vertex Co-op - Instrumentation Engineer",
-        "active": false,
-        "terms": [
-            "Summer 2026",
-            "Fall 2026",
-            "Winter 2026"
-        ],
-        "date_updated": 1775284381,
-        "date_posted": 1775282785,
-        "url": "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/San-Diego-CA/Vertex-Fall-Co-op-2026--Instrumentation-Engineer_REQ-28216-1",
-        "locations": [
-            "San Diego, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Vertex-Pharmaceuticals",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Securitas",
-        "id": "962af3e4-5872-4870-bab4-71fdbb3b61d1",
-        "title": "Intern Data & Insights Analysis",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775284234,
-        "date_posted": 1775282689,
-        "url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/169186",
-        "locations": [
-            "Westlake Village, CA",
-            "Charlotte, NC",
-            "Parsippany-Troy Hills, NJ"
-        ],
-        "company_url": "https://simplify.jobs/c/Securitas",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Rogers Behavioral Health",
         "id": "6ee7b98c-ff40-48fa-9739-71119f369879",
         "title": "Therapist \u2013 PHP/Iop",
@@ -163598,7 +163523,7 @@
         "company_name": "CSX",
         "id": "7446a6fa-1e34-44e8-8b3a-46688131ec9f",
         "title": "Intermodal Intern - Summer 2027 - Paid",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -179236,7 +179161,7 @@
         "company_name": "Rockwell Automation",
         "id": "6dd8231b-af5b-412e-bbe4-d94af163d8f7",
         "title": "Content Software Development Intern - Lifecycle Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -197780,7 +197705,7 @@
         "company_name": "GE Vernova",
         "id": "6a8f1faa-5850-48ba-a7e1-9d5ab8c3fe4f",
         "title": "Hardware Engineer Intern - Critical Infrastructure Communications",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -262732,7 +262657,7 @@
         "company_name": "Notion",
         "id": "4ebbeec3-7c6e-4921-bd4a-0131e3cc0c04",
         "title": "Mobile Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -302370,7 +302295,7 @@
         "company_name": "Manulife Financial",
         "id": "544ce77e-7c9e-4a5b-906c-328f44f3e43c",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -334311,7 +334236,7 @@
         "company_name": "Nike",
         "id": "68798195-c0ff-48d5-9008-b0518e01e992",
         "title": "Merchandising Graduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
