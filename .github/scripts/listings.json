@@ -325729,7 +325729,7 @@
         "company_name": "ABB",
         "id": "39c401c3-d14a-4997-a485-e8e68788de4f",
         "title": "Sales Excellence Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408529,7 +408529,7 @@
         "company_name": "ASML",
         "id": "b336f458-112d-4226-afc5-c2534ea09dd5",
         "title": "Generative AI Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -408603,7 +408603,7 @@
         "company_name": "ASML",
         "id": "7d2f6385-123b-4b7b-9451-e2b7191112ec",
         "title": "AI Research and Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
