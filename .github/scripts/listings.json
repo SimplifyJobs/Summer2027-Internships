@@ -132181,7 +132181,7 @@
         "company_name": "Tesla",
         "id": "155f6df6-7cca-471e-8fb1-e8318faa6845",
         "title": "Software Engineer Intern - Engineering Automation - Vehicle Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -185232,7 +185232,7 @@
         "company_name": "Tesla",
         "id": "4866cbcf-d67b-4afa-b4df-3d028fbae980",
         "title": "Embedded Software Engineer Intern - Steering - Chassis Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -208556,7 +208556,7 @@
         "company_name": "AArete",
         "id": "0ce18659-d44b-4bc1-8341-275eda5c3c69",
         "title": "Data Architecture & Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -245253,7 +245253,7 @@
         "company_name": "Qualcomm",
         "id": "1a06ffe6-c658-4376-9126-92f68023b3b9",
         "title": "Low Power AI Software Development Intern - Interim Engineering Intern - Software",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -305251,7 +305251,7 @@
         "company_name": "Astera Labs",
         "id": "1bb9e4a7-7e17-4cad-b483-234e4cbc1101",
         "title": "Firmware Engineer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -334481,7 +334481,7 @@
         "company_name": "Man Group",
         "id": "17b4c94a-fd86-4085-b17d-66856ae2da10",
         "title": "Systematic Fast Trading Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -350421,7 +350421,7 @@
         "company_name": "Genius AI",
         "id": "0e1ea591-5cd9-421a-8dda-6c282f9025c0",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -365672,7 +365672,7 @@
         "company_name": "Intercontinental Exchange",
         "id": "379d14c1-45c0-457b-8346-c24ef16b6d2e",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -397312,7 +397312,7 @@
         "company_name": "Gusto",
         "id": "0e3c923c-bece-473a-bc86-752ab836e558",
         "title": "Economics Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -406109,7 +406109,7 @@
         "company_name": "Johnson Controls",
         "id": "03f2c072-c3b0-4343-a322-bdc69925d36b",
         "title": "Electronics Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
