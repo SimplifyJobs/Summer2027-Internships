@@ -3,51 +3,6 @@
         "source": "Simplify",
         "category": "Hardware",
         "company_name": "RTX",
-        "id": "c4e24730-a914-4a01-833d-7eb1d40c2174",
-        "title": "Industrial Placement Intern - Sustainment Engineering",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1775312698,
-        "date_posted": 1775311674,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/GB-PLY-PLYMOUTH-C--Clittaford-Rd-Southway--BLDG-C/Industrial-Placement---Sustainment-Engineering_01834899",
-        "locations": [
-            "Exeter, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Motorola",
-        "id": "905c17f5-b0a8-40ec-bcd1-c70ae19f5560",
-        "title": "Software Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775312461,
-        "date_posted": 1775311576,
-        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Software-Engineering-Intern---Summer-2026_R63617",
-        "locations": [
-            "Allen, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "RTX",
         "id": "86ac54ba-e408-483b-9198-286ba5650195",
         "title": "Industrial Intern - Rapid Prototyping",
         "active": false,
@@ -297203,7 +297158,7 @@
         "company_name": "Papa John's",
         "id": "8b95518e-7880-4858-a78a-07273d000e53",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -299889,7 +299844,7 @@
         "company_name": "Parsons",
         "id": "5ce92528-85a6-48e7-9cc5-4cd1222d3250",
         "title": "Engineering Internship/Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -320321,7 +320276,7 @@
         "company_name": "DriveWealth",
         "id": "7f0b6226-d723-4097-a060-879f717c121d",
         "title": "AI Consulting Associate Program \u2013 AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -323369,7 +323324,7 @@
         "company_name": "Allstate",
         "id": "5e2455ca-73c8-4bfd-9d70-6b4448df0653",
         "title": "Product Management Advertising Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -326232,7 +326187,7 @@
         "company_name": "Allstate",
         "id": "d0db8f05-2c60-4b81-919a-f0aa54b9cb8c",
         "title": "Data Analytics Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -326255,7 +326210,7 @@
         "company_name": "Allstate",
         "id": "90978c18-c431-416a-9e39-834cb497bc76",
         "title": "Data Science Intern - Core Telematics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -342132,7 +342087,7 @@
         "company_name": "DriveWealth",
         "id": "80919054-b40e-4ff9-9a11-e6e21dcf9d98",
         "title": "AI Consulting Associate Program Product Owner Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -371729,7 +371684,7 @@
         "company_name": "DriveWealth",
         "id": "90ce8440-7b7f-4a23-9faf-98290634d956",
         "title": "AI Consulting Associate Program Brokerage Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
