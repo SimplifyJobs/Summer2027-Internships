@@ -3130,7 +3130,7 @@
         "company_name": "TikTok",
         "id": "262de8fa-292e-4d47-9bd2-bbf3befe8b30",
         "title": "Data Analyst Project Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -21979,7 +21979,7 @@
         "company_name": "TikTok",
         "id": "8e3d641a-8bc6-43f8-9fc3-16e49711a6d9",
         "title": "Software Engineer Project Intern - Recommendation Infrastructure",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -68002,7 +68002,7 @@
         "company_name": "TikTok",
         "id": "52ee1de2-11b1-4e37-a1a0-6903f7dd9b9b",
         "title": "Data Science Intern - Tiktok Shop-Supply Chain & Logistics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -72148,7 +72148,7 @@
         "company_name": "ByteDance",
         "id": "8ec30018-f2c6-45b8-ba34-9afbf20eee7f",
         "title": "Research Intern - SDN Traffic Intelligence & Control",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -72312,7 +72312,7 @@
         "company_name": "ByteDance",
         "id": "0686730f-5d35-438b-9745-60e0e744adff",
         "title": "Student Researcher Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -78021,7 +78021,7 @@
         "company_name": "TikTok",
         "id": "47768da2-8643-4881-8249-a78543064605",
         "title": "AI Software Engineer Intern - Transaction Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -83255,7 +83255,7 @@
         "company_name": "TikTok",
         "id": "f5c86f4d-394f-4270-9bb3-1a362fbddbcb",
         "title": "Data Scientist Intern - TikTok Shop User Product DS",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -88985,7 +88985,7 @@
         "company_name": "TikTok",
         "id": "779f212c-f34e-4260-b5af-2e54a8c159fb",
         "title": "Software Engineer Project Intern - Platform efficiency",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -94559,7 +94559,7 @@
         "company_name": "TikTok",
         "id": "bdac1050-d452-49f0-95e7-93ed2722fd24",
         "title": "Product Solutions and Operations Project Intern - Commerce Ads",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -129179,7 +129179,7 @@
         "company_name": "TikTok",
         "id": "470d8405-efc2-46a4-984e-477fa5e3d31e",
         "title": "Software Engineer Intern - Global E-Commerce Search Infrastructure",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -143435,7 +143435,7 @@
         "company_name": "TikTok",
         "id": "5b89096d-a6c7-439f-9d03-ebdd62e2588a",
         "title": "Data Science Project Intern - Advertisement Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -144700,7 +144700,7 @@
         "company_name": "Five Rings Capital",
         "id": "51a49e4a-6863-481c-807d-570b0a1db7fa",
         "title": "Software Development Intensive Program - LINK",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -171892,7 +171892,7 @@
         "company_name": "Edison International",
         "id": "7a58365b-0d72-4b0c-8094-fa29ec18b560",
         "title": "Data Analytics Intern - Data Science - Applied Math",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -171945,7 +171945,7 @@
         "company_name": "Edison International",
         "id": "23a5a6a6-47fc-41cf-8936-946b702be2cd",
         "title": "Software/Data Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -171968,7 +171968,7 @@
         "company_name": "Edison International",
         "id": "eac0d398-9f96-4736-880f-8b8bd6a17886",
         "title": "Summer Internship - Data Analytics/Science/Applied Math",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -171994,7 +171994,7 @@
         "company_name": "Edison International",
         "id": "cf498cbc-375c-45ec-8f68-334ce9a2d7d0",
         "title": "Data Analytics Intern - Data Science/Applied Math",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -180604,7 +180604,7 @@
         "company_name": "Anduril",
         "id": "fa9fe56f-b359-4990-84d8-bf75393d78e5",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -182053,7 +182053,7 @@
         "company_name": "Microsoft",
         "id": "549cf0cc-9150-4b08-9120-b87fc4510590",
         "title": "Applied Science Intern - PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -192148,7 +192148,7 @@
         "company_name": "TikTok",
         "id": "62159d15-bab7-4d5c-87ff-dbfd99f3c357",
         "title": "Product Solutions and Operations Intern - Ads Interface and Platform Product",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026",
             "Fall 2026"
@@ -192570,7 +192570,7 @@
         "company_name": "TikTok",
         "id": "e34e7cea-b5c8-41ba-9958-74adca386738",
         "title": "Product Management Project Intern - TikTok Shop-Operations",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -192913,7 +192913,7 @@
         "company_name": "TikTok",
         "id": "9055776b-b5f1-4d7b-823a-444ffdb1ca17",
         "title": "Product Manager Shop Ads Creative Project Intern - Ads Interface and Platform - 2026 Start - BS/MS",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -193048,7 +193048,7 @@
         "company_name": "TikTok",
         "id": "649ce601-1cf3-41a7-bc57-2ff4727b54be",
         "title": "Product Manager Vertical Search Ads Mandarin Speaking Project intern - Content and Service Ads - 2026 Start - BS/MS",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -193328,7 +193328,7 @@
         "company_name": "TikTok",
         "id": "8956fcef-9bc0-4e93-bbc2-2f9165ddc136",
         "title": "Product Solutions and Operations Project Intern - Ads Interface and Platform Product",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026",
             "Fall 2026"
@@ -211265,7 +211265,7 @@
         "company_name": "TikTok",
         "id": "a07827a9-ad39-4bc7-ac54-89535faf28db",
         "title": "Product Manager Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -226140,7 +226140,7 @@
         "company_name": "TikTok",
         "id": "89f594f1-36b8-4da1-a6b7-4c345fc51e0b",
         "title": "Frontend Engineer Project Intern - Tiktok Multimedia Arch - 2026 - BS/MS",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -253849,7 +253849,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -258140,7 +258140,7 @@
         "company_name": "Advanced Energy",
         "id": "720a793e-c47a-4855-ba94-f7a3b6ca695f",
         "title": "Firmware Engineer Intern - Undergraduate",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -263018,7 +263018,7 @@
         "company_name": "ByteDance",
         "id": "97e6ece1-7a71-4d9d-a1b3-255d28e56d89",
         "title": "Software Engineer Project Intern - Security Data",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -265849,7 +265849,7 @@
         "company_name": "TikTok",
         "id": "6eff6a24-903f-4e0d-9c37-9391aca12788",
         "title": "Cross-border E-commerce Product Operations Intern - TikTok Shop - User & Promotion Growth Product",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -271552,7 +271552,7 @@
         "company_name": "Electronic Arts",
         "id": "bc6412bd-7dbe-456e-8c67-d2002acadeaa",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -279576,7 +279576,7 @@
         "company_name": "TikTok",
         "id": "3a8d7164-301d-464b-8200-3af8df791822",
         "title": "Leave of Absence Analyst Project Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -279693,7 +279693,7 @@
         "company_name": "TikTok",
         "id": "2099d098-5fb8-4ea6-9d76-093eded3455b",
         "title": "Open Platform Product Project Intern - Open Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -283880,7 +283880,7 @@
         "company_name": "National Laboratory of the Rockies",
         "id": "423e3f73-e0d9-47d9-be9e-94bff6e4c579",
         "title": "Undergraduate / Graduate Cyber Security Research Intern - 5G",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -289648,7 +289648,7 @@
         "company_name": "TikTok",
         "id": "5d0c9263-2620-4d8a-beae-eb0e22ef635b",
         "title": "Product Strategy and Operations Project Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -289839,7 +289839,7 @@
         "company_name": "Moog",
         "id": "2aca0513-4399-42cb-9896-91871273e679",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -312103,7 +312103,7 @@
         "company_name": "TikTok",
         "id": "4dca8ec3-a694-4ec1-ad25-04452779f5c5",
         "title": "Data Analysis & Insights Project Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -314050,7 +314050,7 @@
         "company_name": "TikTok",
         "id": "d8f8330d-c76c-4d26-8acf-c5fd027f5f25",
         "title": "Video Moderation & Platform Responsibility Product Manager Project Intern - Platform Responsibility - Feed Safety",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -316918,7 +316918,7 @@
         "company_name": "Electronic Arts",
         "id": "9c3549d6-12b9-488c-9b34-de7b9deb3d97",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -323722,7 +323722,7 @@
         "company_name": "TikTok",
         "id": "9cb6b50a-7e6d-4b91-8ef9-070a5fd9004f",
         "title": "Product-Led-Growth Product Manager Project Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -324119,7 +324119,7 @@
         "company_name": "Advanced Energy",
         "id": "5ad6a259-a2ca-4fcf-8e09-64f9e9311e90",
         "title": "Service Product Marketing Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -327160,7 +327160,7 @@
         "company_name": "TikTok",
         "id": "9e4636b4-4768-4f2d-9f37-957a86be35e0",
         "title": "Seller Content Project Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -327183,7 +327183,7 @@
         "company_name": "TikTok",
         "id": "281c0af5-17e1-496d-ad14-165ab03654b9",
         "title": "Seller Content Project Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -328321,7 +328321,7 @@
         "company_name": "TikTok",
         "id": "92e76873-4be9-4747-9986-1553c5e23906",
         "title": "Product Management Project Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -328345,7 +328345,7 @@
         "company_name": "TikTok",
         "id": "743af097-2c5f-4816-8d67-f3d1c2565278",
         "title": "Platform Campaign Project Intern - TikTok Shop - Operations",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -328436,7 +328436,7 @@
         "company_name": "TikTok",
         "id": "b49af921-2592-4429-807b-644549005c26",
         "title": "Researcher Intern - Vision and Graphics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -328483,7 +328483,7 @@
         "company_name": "TikTok",
         "id": "fd5ce344-8090-4978-9130-22580b2ba64d",
         "title": "Software Engineer Project Intern - Lead Ads",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -337649,7 +337649,7 @@
         "company_name": "Aflac",
         "id": "2c511c79-d71d-40de-a0c0-b9288abb49f9",
         "title": "Global Investments Legal Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -345963,7 +345963,7 @@
         "company_name": "Indie",
         "id": "07aad510-60aa-4f59-a810-1efbb9d74d6f",
         "title": "Applications Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -350309,7 +350309,7 @@
         "company_name": "Microsoft",
         "id": "1f1a4ec9-6b11-40b4-9bcd-f8fd1b305d61",
         "title": "Applied Science PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -350332,7 +350332,7 @@
         "company_name": "Microsoft",
         "id": "174d8f03-3985-4a53-9676-969637ea6ea3",
         "title": "Applied Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -352935,7 +352935,7 @@
         "company_name": "TikTok",
         "id": "742ca7bb-db0d-49b6-acf6-96f404388633",
         "title": "Product Manager Project Intern - Global Monetization Product and Technology",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -352981,7 +352981,7 @@
         "company_name": "TikTok",
         "id": "1cb17d04-00ff-475a-8d37-3a9a45606bf9",
         "title": "Product Manager Intern - Global Monetization Product and Technology",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -356522,7 +356522,7 @@
         "company_name": "LabCorp",
         "id": "9769870e-4b9e-4899-a798-7811da36ffe5",
         "title": "Agentic AI Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -356568,7 +356568,7 @@
         "company_name": "LabCorp",
         "id": "8c36b3e9-bb7e-465c-8e59-8add0c4ab3da",
         "title": "Full-Stack Life Sciences Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027"
@@ -361331,7 +361331,7 @@
         "company_name": "Microsoft",
         "id": "6ad57247-699c-41de-9362-2395f80865d4",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -371710,7 +371710,7 @@
         "company_name": "TikTok",
         "id": "df86468a-0723-4315-bf56-0803134d3889",
         "title": "Data Analyst Intern - FMCG",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -375435,7 +375435,7 @@
         "company_name": "Envoy Air",
         "id": "2e2e68c0-6a5c-4917-ba15-5c1200450b37",
         "title": "College Intern - Maintenance Programs",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -375498,7 +375498,7 @@
         "company_name": "Envoy Air",
         "id": "7cfda978-9561-4605-bdd4-1ee98b7066dd",
         "title": "College Intern - Airport Operations & Planning Analyst",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -375522,7 +375522,7 @@
         "company_name": "Envoy Air",
         "id": "33f7c7d5-475c-414a-a990-ea78ae5390c4",
         "title": "College Intern - Aircraft Maintenance",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -378403,7 +378403,7 @@
         "company_name": "TikTok",
         "id": "895887b9-4d2a-4f50-bc34-3b9a8b82d541",
         "title": "Platform Campaign Project Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -378631,7 +378631,7 @@
         "company_name": "Envoy Air",
         "id": "301f36f8-8f14-400b-8036-158cca0b8ed8",
         "title": "Airport Operations Administrative Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -381317,7 +381317,7 @@
         "company_name": "Nintendo",
         "id": "75014cf1-4d7c-4284-8672-b23816cee666",
         "title": "IT Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -381364,7 +381364,7 @@
         "company_name": "Nintendo",
         "id": "67dcd601-0896-4297-950a-3ec8b5d57109",
         "title": "Business Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -388177,7 +388177,7 @@
         "company_name": "Shopify",
         "id": "2308660d-6e87-4b5c-9008-376f4a467804",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -388224,7 +388224,7 @@
         "company_name": "Shopify",
         "id": "755894c6-bbb7-4372-812b-80685f05ca63",
         "title": "Applied Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -390567,7 +390567,7 @@
         "company_name": "BGE",
         "id": "77c4fdea-8816-4818-9130-dac8b35913f9",
         "title": "Business Analyst Intern - GIS",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -399037,7 +399037,7 @@
         "company_name": "TikTok",
         "id": "799037f7-5af0-47ab-9dc8-b77d7a0fa096",
         "title": "Software Engineer Project Intern - Content AI Infrastructure",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -403587,7 +403587,7 @@
         "company_name": "Charles Schwab",
         "id": "4e617c54-d8d6-419c-8227-7acd67ed01b7",
         "title": "Treasury Modeling Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411271,7 +411271,7 @@
         "company_name": "Semtech",
         "id": "ac99a008-6ff2-4ad0-ad3e-c99f955205c4",
         "title": "Product Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412716,7 +412716,7 @@
         "company_name": "TikTok",
         "id": "73b43840-d6dc-4026-acc9-485fffbb96dd",
         "title": "Software Engineer Project Intern - Model Infrastructure",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -415567,6 +415567,96 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Accenture",
+        "id": "05b17bb5-2f53-4e9b-b28e-11d6249d5939",
+        "title": "AI Engineer Apprentice",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1796122299,
+        "date_posted": 1795705797,
+        "url": "https://accenture.pinpointhq.com/en/postings/5ccdc16c-a443-441c-9728-ec68d0735724?ats=pinpointhq",
+        "locations": [
+            "Manchester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Accenture-FS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Robinhood",
+        "id": "5e4b67d5-87fe-484c-8db3-279875da5bce",
+        "title": "Software Engineer Intern - iOS",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796121412,
+        "date_posted": 1796112034,
+        "url": "https://boards.greenhouse.io/robinhood/jobs/8417735",
+        "locations": [
+            "Menlo Park, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Robinhood",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ByteDance",
+        "id": "bbd5c0b4-c660-4946-bf58-3e6bd4125114",
+        "title": "Software Engineer Graduate Intern",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1796120864,
+        "date_posted": 1796120714,
+        "url": "https://jobs.bytedance.com/en/position/7714218114375764277/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Lightmatter",
+        "id": "03fdd188-998d-442d-9dc7-4af4dbfdca92",
+        "title": "Firmware Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796115976,
+        "date_posted": 1795626667,
+        "url": "https://boards.greenhouse.io/lightmatter/jobs/5492829008",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lightmatter",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
