@@ -107800,7 +107800,7 @@
         "company_name": "Google",
         "id": "1af2873b-32c5-4dac-9ccb-9af00aa0c9a3",
         "title": "Student Researcher",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -234909,7 +234909,7 @@
         "company_name": "Oshkosh",
         "id": "1077b180-26c4-40a3-b846-540361c38b08",
         "title": "Autonomy Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -269633,7 +269633,7 @@
         "company_name": "POET",
         "id": "1c05aeb6-1548-460d-ac98-cca04204d3a7",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -289419,7 +289419,7 @@
         "company_name": "GE Vernova",
         "id": "09599528-f7de-41ed-bd57-0f77cd04778a",
         "title": "Systems Architecture Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -316830,7 +316830,7 @@
         "company_name": "Amplify",
         "id": "12643349-9dbf-44e4-96de-6f938fdd7979",
         "title": "Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -354900,7 +354900,7 @@
         "company_name": "Intercontinental Exchange",
         "id": "054da912-83d7-407d-92b6-28e69322dbf6",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -370638,7 +370638,7 @@
         "company_name": "Samsara",
         "id": "0a166f66-2d80-4495-b1b9-2706d5329ded",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -391828,7 +391828,7 @@
         "company_name": "Sallie Mae",
         "id": "0d7de9f1-ab29-4d17-998f-41d56c74b639",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410066,7 +410066,7 @@
         "company_name": "Motorola Solutions",
         "id": "12f90a2b-6ce8-43f5-8990-7b086f90944e",
         "title": "RFIC Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
