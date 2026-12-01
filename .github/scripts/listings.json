@@ -129765,7 +129765,7 @@
         "company_name": "Belvedere Trading",
         "id": "c2163298-bd36-4efb-8554-64b9997a0b1b",
         "title": "Quantitative Trading Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -250857,7 +250857,7 @@
         "company_name": "General Motors",
         "id": "ee7c7524-9f03-4556-a197-bdf877a10f55",
         "title": "Embedded and Systems Engineering Intern - Digital Product",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -263414,7 +263414,7 @@
         "company_name": "Bluestaq",
         "id": "d314f5f4-0dfc-4dcd-9b4a-b27f1694d1b9",
         "title": "Software Engineering Resident - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -398601,7 +398601,7 @@
         "company_name": "TASI Measurement",
         "id": "eb43f5ab-fc9d-4b94-b837-0c633b69762c",
         "title": "Embedded Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
