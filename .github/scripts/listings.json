@@ -408345,7 +408345,7 @@
         "company_name": "ASML",
         "id": "dccc0222-fd1f-4685-ad7e-b91848041b66",
         "title": "Optical Imaging Product Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -409786,7 +409786,7 @@
         "company_name": "Northrop Grumman",
         "id": "e5b662d9-e548-4694-b0ee-f89dd8ecd3a4",
         "title": "Digital Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409810,7 +409810,7 @@
         "company_name": "Northrop Grumman",
         "id": "e73355ab-c6d4-4106-a0d4-1e54bf59e4c4",
         "title": "Electronics Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414167,7 +414167,7 @@
         "company_name": "CrowdStrike",
         "id": "f546c4dc-1432-4699-8dd2-2d783fa4fa58",
         "title": "AI Research Intern - Launch",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -415862,6 +415862,29 @@
         "sponsorship": "Other",
         "degrees": [
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Avanade",
+        "id": "c19f991b-a267-4d9d-8095-0fa77d80b438",
+        "title": "Data Engineering Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796128765,
+        "date_posted": 1794528000,
+        "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Winter-Internship---Canada-2027_R00371984",
+        "locations": [
+            "Ottawa, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Avanade",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
