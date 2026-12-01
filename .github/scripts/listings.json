@@ -299320,7 +299320,7 @@
         "company_name": "ByteDance",
         "id": "d55233d5-c04b-4722-b48b-b39c50e6b4c9",
         "title": "Software Engineer Project Intern - AI Infrastructure - PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -388200,7 +388200,7 @@
         "company_name": "Shopify",
         "id": "c8718487-1c23-48cb-9c04-3d4d44bc977b",
         "title": "Data Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
