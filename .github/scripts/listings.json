@@ -401020,7 +401020,7 @@
         "company_name": "DraftKings",
         "id": "bf7be755-266e-4016-ad50-096a56afdd42",
         "title": "Data Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -414924,6 +414924,277 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Enterprise Holdings",
+        "id": "5095e289-cd51-40ec-a6d3-6dcdd0079bbf",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796083581,
+        "date_posted": 1795996800,
+        "url": "https://us-erac.icims.com/jobs/592871/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Enterprise-Holdings",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Commence",
+        "id": "80859ca8-2166-4d47-a194-7ca02e9ad049",
+        "title": "Health Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796083211,
+        "date_posted": 1795565267,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690996",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Commence",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Zynga",
+        "id": "71855459-4bcb-456d-afed-5bd14dba5312",
+        "title": "Ad Research & Measurement Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796083211,
+        "date_posted": 1795645000,
+        "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6266006004",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Zynga",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Zynga",
+        "id": "51469e5d-cdff-4b21-8a0f-bf0e61001671",
+        "title": "Technical Art Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796083211,
+        "date_posted": 1795648528,
+        "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6256039004",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Zynga",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Zynga",
+        "id": "cf10f410-66ba-4e32-b67e-2782706e5f8b",
+        "title": "Software Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796083211,
+        "date_posted": 1795646845,
+        "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264896004",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Zynga",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Zynga",
+        "id": "618b9996-0bcb-43f4-9a8f-15abc5df2dfc",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796083228,
+        "date_posted": 1795535186,
+        "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Zynga",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MarshBerry",
+        "id": "1cf474d8-d2d8-4839-81b9-f5ee419d48e4",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796083211,
+        "date_posted": 1796083111,
+        "url": "https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e",
+        "locations": [
+            "Beachwood, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/MarshBerry",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Zynga",
+        "id": "026b15ba-a3cc-4242-906f-634ec0213871",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796083211,
+        "date_posted": 1795648204,
+        "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255474004",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Zynga",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "840df014-b6ce-43ef-8117-21c0c2d793ac",
+        "title": "Data Analyst Intern Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796083242,
+        "date_posted": 1795996800,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Zynga",
+        "id": "07255f06-1e08-4a67-abbf-a8dac5a584c7",
+        "title": "Yield Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796083211,
+        "date_posted": 1795645544,
+        "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255459004",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Zynga",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Zynga",
+        "id": "22ff0cf6-2339-47c9-8b16-a79a55fb0582",
+        "title": "Product Manager Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796083230,
+        "date_posted": 1795647101,
+        "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264895004",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Zynga",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "6d7c8aff-38bf-47ae-9a8f-d0e59340c82d",
+        "title": "Data Science Analyst Co-op Intern - Audit AI & Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796083247,
+        "date_posted": 1795996800,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
