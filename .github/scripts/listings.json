@@ -340745,7 +340745,7 @@
         "company_name": "David Yurman",
         "id": "030fdb6b-01ac-436e-9527-c49cc3723afe",
         "title": "Strategic Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -371219,7 +371219,7 @@
         "company_name": "Salesforce",
         "id": "000d33ac-e9e5-467f-bca9-5f233205ca83",
         "title": "Product Management Intern - Product Management",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412125,7 +412125,7 @@
         "company_name": "Genentech",
         "id": "121b2ed7-2565-400f-947f-3130bf843c9e",
         "title": "AI for Drug Discovery Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
