@@ -81905,7 +81905,7 @@
         "company_name": "The Campbell's Company",
         "id": "9315a5c7-3baf-4ea9-8603-12edf167d918",
         "title": "Data Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -107751,7 +107751,7 @@
         "company_name": "Google",
         "id": "817799e0-f2c4-4c4c-8634-508da3e89b72",
         "title": "Student Researcher",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -129786,7 +129786,7 @@
         "company_name": "Belvedere Trading",
         "id": "8448183d-9b74-41ff-993d-5918d540dd73",
         "title": "Quantitative Trading Intern - Winter Quarter 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -278593,7 +278593,7 @@
         "company_name": "Intuit",
         "id": "af2c6dba-8d51-48ed-84a8-04702a77d384",
         "title": "Marketing Intern - AI Tooling for Marketing Efficiency",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -283763,7 +283763,7 @@
         "company_name": "Micron Technology",
         "id": "a9fac60c-ea65-44e7-9695-b276fef51545",
         "title": "Next-Generation HBM Architecture Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -315426,7 +315426,7 @@
         "company_name": "Robert Bosch Venture Capital",
         "id": "d19bf91f-90c0-4799-9c56-302b3703168a",
         "title": "Software Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -317775,7 +317775,7 @@
         "company_name": "Horizon Industries",
         "id": "8617ce4d-04fe-4f3d-ab6d-ea8c0dba1bea",
         "title": "Appian Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -323842,7 +323842,7 @@
         "company_name": "OpenArt AI",
         "id": "9183556c-e8a0-41e3-96d3-0650e4310267",
         "title": "Early Adopter & Product Builder Intern - Creative AI",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -351130,7 +351130,7 @@
         "company_name": "Newmont",
         "id": "b1af74c5-7bce-4b61-a57f-bdbb3cb3926e",
         "title": "Resource Modeling Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -358835,7 +358835,7 @@
         "company_name": "GlobalFoundries",
         "id": "96473a10-c969-46e3-93de-64ab0f07a746",
         "title": "Device Engineer Intern - Silicon Photonics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -383195,7 +383195,7 @@
         "company_name": "Carlisle Companies",
         "id": "dfd777ef-1459-4737-affd-d7a4cb6e6d47",
         "title": "AI & Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -407649,7 +407649,7 @@
         "company_name": "State Street",
         "id": "a2c45241-3c90-4ea6-8fe0-afb15cc64580",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -408114,7 +408114,7 @@
         "company_name": "Baxter International",
         "id": "a06428e2-e6ca-4fe1-8f98-12d299d25750",
         "title": "Engineering R&D Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -413250,7 +413250,7 @@
         "company_name": "Nightwing Intelligence Solutions",
         "id": "92130142-193d-42b2-a847-97ec7e867d1d",
         "title": "Cyber Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
