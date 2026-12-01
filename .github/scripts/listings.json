@@ -176947,7 +176947,7 @@
         "company_name": "General Dynamics UK",
         "id": "128a31c3-d894-45ac-91aa-5e9c19b785ef",
         "title": "Software Engineering Co-op - 8 Months",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -259511,7 +259511,7 @@
         "company_name": "Tesla",
         "id": "be11dc29-6925-4c06-99a2-79e488a51c35",
         "title": "Robotics Electrical Design Engineer Intern - Tactile Sensing",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -269349,7 +269349,7 @@
         "company_name": "AeroVironment",
         "id": "062dc1c0-eb28-4df2-983a-3ee7f5d36ef7",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -356313,7 +356313,7 @@
         "company_name": "KEEN Footwear",
         "id": "0d253bd6-79a4-4803-b6e9-2a5ba8db885f",
         "title": "Merchandising & Product Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -415847,7 +415847,7 @@
         "company_name": "Intel",
         "id": "0b58ab5f-f113-46a0-b6c0-f61694b7cd7a",
         "title": "Compiler Engineer Graduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
