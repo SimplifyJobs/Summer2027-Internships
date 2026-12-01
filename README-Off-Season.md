@@ -24661,7 +24661,7 @@ We're back! Use this repo to share and keep track of software, tech, CS, PM, qua
 <td>3mo</td>
 </tr>
 <tr>
-<td><strong><a href="https://simplify.jobs/c/cd479602-45c9-4e92-aa87-4d2a97acfd66?utm_source=GHList&utm_medium=company">Commence</a></strong></td>
+<td><strong><a href="https://simplify.jobs/c/Commence?utm_source=GHList&utm_medium=company">Commence</a></strong></td>
 <td>Health Data Analyst Intern</td>
 <td>Virginia Beach, VA</td>
 <td>Fall 2026</td>
