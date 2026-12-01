@@ -277430,7 +277430,7 @@
         "company_name": "xAI",
         "id": "d9fd892f-4128-4b27-8d13-be649b77a0ba",
         "title": "Software Engineering Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -415377,6 +415377,76 @@
             "Foster City, CA"
         ],
         "company_url": "https://simplify.jobs/c/Zoox",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Meta",
+        "id": "764cf40b-f340-4e08-b750-522b43d29670",
+        "title": "Research Scientist Intern - Multimodal Agentic Post-Training",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796094204,
+        "date_posted": 1796094029,
+        "url": "https://www.metacareers.com/jobs/4748097332169551",
+        "locations": [
+            "Menlo Park, CA",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Meta",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Snorkel AI",
+        "id": "669afffc-3c95-4392-ba98-128ac12ff92f",
+        "title": "Research Intern - Open Benchmarks Red Team",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796094221,
+        "date_posted": 1796088554,
+        "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
+        "locations": [
+            "SF",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Snorkel-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Snorkel AI",
+        "id": "1c0d6e08-4a37-45bd-8dc9-440e30f2e8a2",
+        "title": "Research Internship - Human AI Systems",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796094193,
+        "date_posted": 1796090152,
+        "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+        "locations": [
+            "SF",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Snorkel-AI",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
