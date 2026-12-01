@@ -135051,7 +135051,7 @@
         "company_name": "Northwestern Mutual",
         "id": "afe83bdb-f13d-462d-90e5-43f8851a4563",
         "title": "Quantitative Analyst Intern - Public Investments",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -260868,7 +260868,7 @@
         "company_name": "Ameren",
         "id": "47ef5abc-2878-4502-b445-bf173df908ab",
         "title": "Robotics Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -321534,7 +321534,7 @@
         "company_name": "TruStage",
         "id": "8b26c26a-93b7-4702-b463-83420efc11af",
         "title": "Information Technology Development and Infrastructure Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -407171,7 +407171,7 @@
         "company_name": "Saputo",
         "id": "f497d387-0f4f-4c59-8c14-9d7486cd22fc",
         "title": "Packaging Data and Sustainability Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -415840,5 +415840,28 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intel",
+        "id": "0b58ab5f-f113-46a0-b6c0-f61694b7cd7a",
+        "title": "Compiler Engineer Graduate Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796128039,
+        "date_posted": 1796083200,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520",
+        "locations": [
+            "Folsom, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
     }
 ]
