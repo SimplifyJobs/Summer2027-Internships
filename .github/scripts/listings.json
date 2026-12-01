@@ -217488,7 +217488,7 @@
         "company_name": "L3Harris Technologies",
         "id": "ac04848e-a38c-4f0f-afe4-c755230a04df",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -253849,7 +253849,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -257997,7 +257997,7 @@
         "company_name": "University of Virginia",
         "id": "e3fdb2df-5e0d-4317-9acc-91d19f0c62f1",
         "title": "Direct Marketing Data Assistant - Student Wage",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -271014,7 +271014,7 @@
         "company_name": "MetLife",
         "id": "7ad6c160-b084-4ec2-9be1-3617d01137d1",
         "title": "Global Technology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -350309,7 +350309,7 @@
         "company_name": "Microsoft",
         "id": "1f1a4ec9-6b11-40b4-9bcd-f8fd1b305d61",
         "title": "Applied Science PhD Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -372838,7 +372838,7 @@
         "company_name": "KLA Corporation",
         "id": "726334ce-e0bd-4723-bd02-a23351f93f44",
         "title": "Advanced Algorithm Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -401670,7 +401670,7 @@
         "company_name": "Runna",
         "id": "233bb5b9-1103-49b3-abb1-83af20b1b8dd",
         "title": "AI Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -414773,7 +414773,7 @@
         "company_name": "Wex",
         "id": "ddbac60e-0b24-43ec-9cec-8853df90230f",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -415886,5 +415886,143 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bandwidth",
+        "id": "5c719855-9f43-4ee5-a451-d9fa19557d65",
+        "title": "Data Platform Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796138828,
+        "date_posted": 1796133019,
+        "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Bandwidth",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wayve",
+        "id": "cbece196-2460-4eb1-b9ad-e079b81688a7",
+        "title": "Spatial AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796138667,
+        "date_posted": 1796083200,
+        "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
+        "locations": [
+            "Sunnyvale, CA",
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Wayve",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "State Street",
+        "id": "c7fba807-5093-4c31-8530-a4f7cc173e57",
+        "title": "Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796138682,
+        "date_posted": 1796083200,
+        "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Street",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "State Street",
+        "id": "8aa16404-864c-42f8-981e-dee25f5c4307",
+        "title": "Enterprise Risk Management \u2013 Interest Rate Risk Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796138678,
+        "date_posted": 1796083200,
+        "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Interest-Rate-Risk-Internship---Summer-2027_R-801738",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Street",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wayve",
+        "id": "15714a59-bfd1-402a-8df7-ff72cb66194c",
+        "title": "Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796138660,
+        "date_posted": 1796083200,
+        "url": "https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb/application?embed=true",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Wayve",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "West Bend Insurance",
+        "id": "cc6b1096-954a-4ade-8be3-ff4be76454f0",
+        "title": "IT Intern - IT Software Engineer",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796138154,
+        "date_posted": 1796083200,
+        "url": "https://careers-thesilverlining.icims.com/jobs/3752/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Madison, WI",
+            "West Bend, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/West-Bend-Insurance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
