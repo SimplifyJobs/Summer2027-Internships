@@ -71185,7 +71185,7 @@
         "company_name": "ByteDance",
         "id": "f96f37aa-90f1-4570-b25c-870dcbcee499",
         "title": "Research Intern - AI/LLM Network",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -71864,7 +71864,7 @@
         "company_name": "ByteDance",
         "id": "72a3e549-a2c0-4365-a2df-1210910b0451",
         "title": "Research Intern - AI/LLM Network",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -72125,7 +72125,7 @@
         "company_name": "ByteDance",
         "id": "ee7765e2-658f-4be4-a4a8-45e6f41a7c4b",
         "title": "Machine Learning Engineer Intern - E-commerce Governance Algorithms",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -97435,7 +97435,7 @@
         "company_name": "TikTok",
         "id": "fec6fb73-1803-46db-9cba-34474df3c382",
         "title": "Applied Scientist Intern - Recommendation AI Lab",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -345963,7 +345963,7 @@
         "company_name": "Indie",
         "id": "07aad510-60aa-4f59-a810-1efbb9d74d6f",
         "title": "Applications Software Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -407382,7 +407382,7 @@
         "company_name": "State Street",
         "id": "f51d810c-dbb6-4276-b0e4-4b178fbd4947",
         "title": "Quantitative Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407481,7 +407481,7 @@
         "company_name": "State Street",
         "id": "e9eb6d51-8c37-4196-9134-c0b9b44e674b",
         "title": "Data Scientist Intern - Data Scientist",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409225,7 +409225,7 @@
         "company_name": "Sanofi",
         "id": "ffcd1dda-430c-4bac-a2d0-edc85a659fa6",
         "title": "NCES Statistician Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -415450,6 +415450,99 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "iHeartMedia",
+        "id": "78a35ded-3ce4-4799-b09c-79fef31c42f9",
+        "title": "Sales Research Insights Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796110023,
+        "date_posted": 1796083200,
+        "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Sales-Research-Insights-Intern_Req39769-3",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/IHeartMedia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ByteDance",
+        "id": "8822c8c6-f61f-4478-974a-ecb7282600a0",
+        "title": "Software Engineer Intern - CIS",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796109691,
+        "date_posted": 1796109498,
+        "url": "https://jobs.bytedance.com/en/position/7713877957139810613/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Portland State University Foundation",
+        "id": "dbdcd245-9d63-4800-9c5f-53b51808e606",
+        "title": "Data and Technology Assistant Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796109527,
+        "date_posted": 1796109460,
+        "url": "https://psuf.bamboohr.com/careers/46/",
+        "locations": [
+            "Portland, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Portland-State-University-Foundation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "GoFundMe",
+        "id": "26e14830-f390-43cd-894d-74a7084619f0",
+        "title": "Decision Science Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796108762,
+        "date_posted": 1796095319,
+        "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/GoFundMe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
             "PhD"
         ]
     }
