@@ -162461,7 +162461,7 @@
         "company_name": "Dimensional Fund Advisors",
         "id": "2dd7e557-6d6f-4e8e-881c-5fa5d8be48d2",
         "title": "Investment Solutions Intern - Undergraduate & Master's",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -193685,7 +193685,7 @@
         "company_name": "Ameren",
         "id": "46cf2e1a-9885-45e9-a32e-3ef2ed8e6af6",
         "title": "GIS Real Estate Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -217014,7 +217014,7 @@
         "company_name": "L3Harris Technologies",
         "id": "42797efd-8f96-4166-b8a7-519b651db994",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -365651,7 +365651,7 @@
         "company_name": "Intercontinental Exchange",
         "id": "379d14c1-45c0-457b-8346-c24ef16b6d2e",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410415,7 +410415,7 @@
         "company_name": "GlobalFoundries",
         "id": "25569abd-e3a9-4b9e-b6f7-052007e7c140",
         "title": "AI-Enabled PDK Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410877,7 +410877,7 @@
         "company_name": "RTX",
         "id": "24f84daf-027b-4476-8fdf-6e284260b7fa",
         "title": "Embedded Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
