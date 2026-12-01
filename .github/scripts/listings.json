@@ -191554,7 +191554,7 @@
         "company_name": "Winsupply",
         "id": "67041569-f40a-4034-9b65-745d5d33c1ee",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -193304,7 +193304,7 @@
         "company_name": "TikTok",
         "id": "497d74b1-baa5-412b-ba3d-76ffc87e197d",
         "title": "Global Product Strategy & Operation Project Intern - Ads Interface and Platform Product",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -340515,7 +340515,7 @@
         "company_name": "Micron Technology",
         "id": "7ed754bd-c760-4625-87b1-61a0c559ed7c",
         "title": "CMBU Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
