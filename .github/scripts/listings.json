@@ -93709,7 +93709,7 @@
         "company_name": "IMC Trading",
         "id": "74ebbab0-9a8d-4399-aec0-07e5ad5f7337",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -237874,7 +237874,7 @@
         "company_name": "Texas Instruments",
         "id": "53311897-ff89-413c-811c-2099ff6c4c30",
         "title": "Smart Manufacturing and Automation Intern - SMA Quality & Test",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -238225,7 +238225,7 @@
         "company_name": "ByteDance",
         "id": "82ef6fed-e7e8-4860-81dc-834f0cd0e99a",
         "title": "Research Scientist Intern - Seed Responsible AI",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -259626,7 +259626,7 @@
         "company_name": "ByteDance",
         "id": "526c5ca9-8840-4cfe-97ac-82375a5deade",
         "title": "Student Researcher Intern - Seed Model - Seed Responsible AI",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -277362,7 +277362,7 @@
         "company_name": "xAI",
         "id": "507939af-b1b0-42a5-b103-4c941f8ec184",
         "title": "Software Engineer Intern/Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -378080,7 +378080,7 @@
         "company_name": "Trimble",
         "id": "50f373f0-86f6-4b75-bfae-95734aaa3f6e",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -381708,7 +381708,7 @@
         "company_name": "Analog Devices",
         "id": "89215c85-903d-4d85-8567-3d7858365b22",
         "title": "Analog Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -391361,7 +391361,7 @@
         "company_name": "Invitation Homes",
         "id": "ef2faf73-e6f3-42de-9c9d-4b35b6fdb91f",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -408207,7 +408207,7 @@
         "company_name": "State Employees' Credit Union",
         "id": "8f720993-306f-456d-ad39-0c5dc02b8d63",
         "title": "Product Strategy Business Intelligence Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -415195,6 +415195,53 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Shield AI",
+        "id": "5b3a2ff1-6aea-46b3-943f-253964397a4e",
+        "title": "Component Engineer Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796091374,
+        "date_posted": 1794355200,
+        "url": "https://jobs.ashbyhq.com/shield/0591cbb2-aa91-4421-8746-6074b0c7e5e7/application?embed=true",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Shield-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Uber Freight",
+        "id": "10af6a66-8225-476b-a6ae-500925e3e838",
+        "title": "Software Engineer Intern - Summer 2027",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796091325,
+        "date_posted": 1796086425,
+        "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Uber-Freight",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
