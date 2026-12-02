@@ -153015,7 +153015,7 @@
         "company_name": "Apple",
         "id": "68eeb05f-c94a-49b3-950a-0e69b203c009",
         "title": "GPU Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026",
             "Spring 2027",
@@ -337933,7 +337933,7 @@
         "company_name": "Keysight Technologies",
         "id": "5d8625b4-2f3c-4bb8-a7dc-6bf889d1b5db",
         "title": "R&D Hardware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -342645,7 +342645,7 @@
         "company_name": "GAF",
         "id": "5bc997c6-4537-44f7-b7f7-dc92398953e6",
         "title": "R&D Commercial Product Development Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -363644,7 +363644,7 @@
         "company_name": "Publicis Groupe",
         "id": "6a614540-0ae2-4f36-ae68-ab93d4857da1",
         "title": "Product Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -407627,7 +407627,7 @@
         "company_name": "Nasdaq",
         "id": "75ae59c1-6620-4618-9191-6fc87e899ff2",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
