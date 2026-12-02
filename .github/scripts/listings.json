@@ -87652,7 +87652,7 @@
         "company_name": "Later",
         "id": "169ee4eb-3319-4a8b-9ea1-9e765661b92b",
         "title": "AI Automation Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -131482,7 +131482,7 @@
         "company_name": "Tesla",
         "id": "3ee0c355-bfb2-4580-a632-b2cd47e53858",
         "title": "Electronic Design Engineer Intern - Electronic Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -222759,7 +222759,7 @@
         "company_name": "Lyft",
         "id": "1fc58c27-f803-4765-8d88-dbaa558aaaa5",
         "title": "Software Developer Intern - Backend",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -262256,7 +262256,7 @@
         "company_name": "Aevex Aerospace",
         "id": "098cf2c0-cd84-4afd-9bfe-1d053e3c08ae",
         "title": "Robotics Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -350903,7 +350903,7 @@
         "company_name": "AtriCure",
         "id": "0d21e8b2-0056-4b2f-98f1-e4bb4d29f89b",
         "title": "IT ERP Data Migration Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -402211,7 +402211,7 @@
         "company_name": "Fervo Energy",
         "id": "0eb6394b-8d34-4f2f-80c4-1241604bd151",
         "title": "GIS Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -405860,7 +405860,7 @@
         "company_name": "ABB",
         "id": "167c604c-6a78-4a97-8b53-1e1ce681abe3",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
