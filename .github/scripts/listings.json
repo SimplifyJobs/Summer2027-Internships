@@ -223053,7 +223053,7 @@
         "company_name": "Lyft",
         "id": "c7521562-9599-4ee6-a407-0b8d73212142",
         "title": "Software Engineer Intern - Backend",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -253849,7 +253849,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -399630,7 +399630,7 @@
         "company_name": "Neros Technologies",
         "id": "cc0456f2-4b03-4d99-8bb3-90e5b9259771",
         "title": "Autonomy Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -399653,7 +399653,7 @@
         "company_name": "Neros Technologies",
         "id": "9602bf3d-66e6-4284-abbb-5a93b37a12d1",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -399907,7 +399907,7 @@
         "company_name": "Neros Technologies",
         "id": "c2b3d6cb-a6e8-4677-b5cb-24255710302d",
         "title": "Firmware/Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418595,5 +418595,169 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Klick",
+        "id": "c0676277-eeaa-4586-a975-333de01f7239",
+        "title": "Associate Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796180293,
+        "date_posted": 1796171481,
+        "url": "https://jobs.smartrecruiters.com/Klick1/744000164670459",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Klick",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "cef5d03d-6ca0-4d34-8fe9-e017f393a0c0",
+        "title": "Hardware Validation Engineer Intern - Optimus",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796180255,
+        "date_posted": 1796180170,
+        "url": "https://www.tesla.com/careers/search/job/291556",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Klick",
+        "id": "7ce3f5a1-e2bc-4cfc-8a57-fb82fdc6e8fa",
+        "title": "Associate Data Solutions Consultant Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796180264,
+        "date_posted": 1796171518,
+        "url": "https://jobs.smartrecruiters.com/Klick1/744000164669430",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Klick",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "587fdaaa-ae51-41b4-838d-74d3631f8601",
+        "title": "Hardware Validation Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796180258,
+        "date_posted": 1796180194,
+        "url": "https://www.tesla.com/careers/search/job/291638",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "48955f63-88cd-42c8-919b-0dbd3f1cd65e",
+        "title": "Test Engineer Intern - Vehicle Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796180258,
+        "date_posted": 1796180168,
+        "url": "https://www.tesla.com/careers/search/job/291555",
+        "locations": [
+            "Palo Alto, CA",
+            "Fremont, CA",
+            "California"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Applied Materials",
+        "id": "86196470-cb19-41f4-81ee-ee4c99963f45",
+        "title": "Quantum Technology Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796179359,
+        "date_posted": 1796083200,
+        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Applied-Materials",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Constellation Brands",
+        "id": "c86feaa6-c035-4f65-ab07-51e0796dabee",
+        "title": "Data Governance Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796179169,
+        "date_posted": 1796083200,
+        "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Data-Governance_R-41818",
+        "locations": [
+            "Rochester, NY",
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Constellation-Brands",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
