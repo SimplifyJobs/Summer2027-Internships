@@ -408776,7 +408776,7 @@
         "company_name": "The Aerospace Corporation",
         "id": "0f7722a0-3929-40ca-971d-682b38935a87",
         "title": "Electronic Components Lab Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
