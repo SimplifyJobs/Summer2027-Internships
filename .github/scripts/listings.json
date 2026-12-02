@@ -1,31 +1,5 @@
 [
     {
-        "date_updated": 1776943643,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.ashbyhq.com/whatnot/8250532f-4bfd-4ee5-a041-4a2e54047cf7",
-        "company_name": "Whatnot",
-        "title": "Software Engineer Intern",
-        "locations": [
-            "San Francisco, CA",
-            "Los Angeles, CA",
-            "New York, NY",
-            "Seattle, WA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "DereC4",
-        "id": "38958284-9f56-456f-a30c-c30a0d020e34",
-        "date_posted": 1775472043,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "date_updated": 1779698795,
         "sponsorship": "Other",
         "active": false,
@@ -64707,7 +64681,7 @@
         "company_name": "NewsBreak",
         "id": "ee5e38e3-bc10-4546-b6de-d39065ac25f1",
         "title": "Research Intern - Agent Reinforcement Learning Training",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -235236,7 +235210,7 @@
         "company_name": "APEX Analytix",
         "id": "ca1230ad-cc73-4cd9-a19a-9bfc1d42fb23",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -318236,7 +318210,7 @@
         "company_name": "Microsoft",
         "id": "cac4012f-81b7-43f8-a2fd-c655e91ac0b8",
         "title": "Data Science \u2013 Forward Deployed Engineer: PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -324002,7 +323976,7 @@
         "company_name": "Apple",
         "id": "f0c77c3d-ac7c-476b-b0dc-7d681b3ab21f",
         "title": "Compiler Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -413912,7 +413886,7 @@
         "company_name": "Thornton Tomasetti",
         "id": "646c7c11-75e1-496e-8928-a054ee3286c3",
         "title": "AI & Computer Vision Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
