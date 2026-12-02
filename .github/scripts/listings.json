@@ -360806,7 +360806,7 @@
         "company_name": "Trimble",
         "id": "edcb0851-74cc-4eda-8752-622b149fc905",
         "title": "AI Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416961,7 +416961,7 @@
         "company_name": "Centene",
         "id": "fc5c0e9b-c3b9-4df4-8c64-0580ec21363b",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
