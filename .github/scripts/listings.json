@@ -1,74 +1,5 @@
 [
     {
-        "date_updated": 1779698795,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://priscorp.applicantpro.com/jobs/4042721",
-        "company_name": "Preferred Risk Insurance Services",
-        "title": "Internship: Full Stack Developer (Java)",
-        "locations": [
-            "Bedford Park, IL"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "DereC4",
-        "id": "0ee1534d-c77f-46cb-b0ea-45fd8b3d4796",
-        "date_posted": 1775477807,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1779698795,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://priscorp.applicantpro.com/jobs/4042878",
-        "company_name": "Preferred Risk Insurance Services",
-        "title": "Internship: Full Stack Developer (C# .Net Core and React)",
-        "locations": [
-            "Bedford Park, IL"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "DereC4",
-        "id": "d2770c4d-6372-4b0f-be1c-8e8ef4bafa76",
-        "date_posted": 1775477887,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1775478019,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://careers.veeva.com/job/4df9c2ca-d702-4d41-af82-290deff66564/intern-software-engineer-summer-2026-pleasanton-ca/",
-        "company_name": "Veeva",
-        "title": "Intern Software Engineer",
-        "locations": [
-            "Pleasanton, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "DereC4",
-        "id": "d07dc6c0-69ed-42e6-a0f0-732bbe5b72fc",
-        "date_posted": 1775478019,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "date_updated": 1775478975,
         "sponsorship": "U.S. Citizenship is Required",
         "active": true,
@@ -275052,7 +274983,7 @@
         "company_name": "The Home Depot",
         "id": "73cce5ae-4123-4752-9ad2-67b8ab0e009f",
         "title": "Full Stack Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
