@@ -269537,7 +269537,7 @@
         "company_name": "AMCA",
         "id": "9cb9b3d0-14d5-47cb-bd55-ce2ce7c5213e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -383260,7 +383260,7 @@
         "company_name": "Cintas",
         "id": "c75045c9-5445-4e97-b041-41bab0c8bb71",
         "title": "IT OT Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
