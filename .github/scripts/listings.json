@@ -2,29 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "University of Virginia",
-        "id": "3e05ba21-dfb7-4545-9f4c-cb1ec8241137",
-        "title": "Data Engineering Student Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775484182,
-        "date_posted": 1775484093,
-        "url": "https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Data-Engineering-Student-Intern--Student-Wage-_R0082207",
-        "locations": [
-            "Charlottesville, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/University-Of-Virginia",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "The Walt Disney Company",
         "id": "f02c3596-6ed2-4b37-8d26-0b8ecd5fff69",
         "title": "Revenue Planning & Analytics Intern",
@@ -330142,7 +330119,7 @@
         "company_name": "NatWest Group",
         "id": "eb493015-e9fd-4f89-a4fa-3a1e85c4759a",
         "title": "Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -389941,7 +389918,7 @@
         "company_name": "Amazon",
         "id": "3d381561-5185-4f99-9edc-b39a9744f1aa",
         "title": "ASIC Design Verification Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -405554,7 +405531,7 @@
         "company_name": "Apple",
         "id": "4817c149-ca7d-47b8-b5d6-7a36ddf722a3",
         "title": "Software Engineer Interview Intern - Apple Services",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -418572,5 +418549,30 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Flexion Robotics",
+        "id": "4119cc71-3201-4ac5-9551-800bda42bc8b",
+        "title": "Research Intern - World Representations",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796218758,
+        "date_posted": 1796216165,
+        "url": "https://apply.workable.com/flexion-robotics/j/41D551E5FD/apply",
+        "locations": [
+            "SF",
+            "Z\u00fcrich, Switzerland"
+        ],
+        "company_url": "https://simplify.jobs/c/Flexion-Robotics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
     }
 ]
