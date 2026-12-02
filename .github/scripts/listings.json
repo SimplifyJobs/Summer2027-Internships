@@ -396417,7 +396417,7 @@
         "company_name": "Ulteig",
         "id": "4cfcbda9-a456-478d-b056-40194e240ac7",
         "title": "GIS Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -399721,7 +399721,7 @@
         "company_name": "OLG",
         "id": "4ccf9764-a0d1-4496-ac93-21fe9ea38a0f",
         "title": "Forensic Investigations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
