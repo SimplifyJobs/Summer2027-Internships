@@ -418532,5 +418532,51 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Rivet Industries",
+        "id": "e67b12cb-e904-45dd-a5da-cc577ef9c6fd",
+        "title": "Hardware Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796227237,
+        "date_posted": 1796169600,
+        "url": "https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true",
+        "locations": [
+            "San Jose, CA",
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rivet-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Apple",
+        "id": "7ff6d6a6-f7ff-4002-a487-3495a7a1513a",
+        "title": "Adaptive Modeling Speech Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796227235,
+        "date_posted": 1796227134,
+        "url": "https://jobs.apple.com/en-us/details/200697450",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
     }
 ]
