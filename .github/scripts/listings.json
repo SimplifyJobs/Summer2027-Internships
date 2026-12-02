@@ -225677,7 +225677,7 @@
         "company_name": "NewsBreak",
         "id": "6f1652fb-4396-40dc-bf65-0aaf4c8db667",
         "title": "AI Intern - Engineering Track",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2026"
         ],
@@ -253800,7 +253800,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -287155,7 +287155,7 @@
         "company_name": "Boston Scientific",
         "id": "80c856e0-3ec4-4026-9444-8ee61d28bf1e",
         "title": "Equipment Engineering AI Vision Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -363137,7 +363137,7 @@
         "company_name": "Toyota Research Institute",
         "id": "adf27a1a-83ec-43d1-9803-5725ebe314bc",
         "title": "Robotics Research Intern - Manipulation",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -381268,7 +381268,7 @@
         "company_name": "Nintendo",
         "id": "75014cf1-4d7c-4284-8672-b23816cee666",
         "title": "IT Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -387666,7 +387666,7 @@
         "company_name": "Pfizer",
         "id": "ec1da18f-202a-4664-af1c-3dc9e0593e7f",
         "title": "Integrated Insights & Strategy Undergraduate Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2027"
         ],
@@ -404282,7 +404282,7 @@
         "company_name": "Harvard Companies",
         "id": "6d9381cc-2655-4404-851d-efb28660dba7",
         "title": "AI Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -413912,7 +413912,7 @@
         "company_name": "Thornton Tomasetti",
         "id": "646c7c11-75e1-496e-8928-a054ee3286c3",
         "title": "AI & Computer Vision Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
