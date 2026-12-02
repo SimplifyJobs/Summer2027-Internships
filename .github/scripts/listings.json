@@ -199582,7 +199582,7 @@
         "company_name": "General Dynamics UK",
         "id": "64710cc0-783e-46c6-bf40-0094991af6e5",
         "title": "Software Engineering Co-op - 4 months - 8 months",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -246351,7 +246351,7 @@
         "company_name": "Formlabs",
         "id": "3d4dd2b5-1f89-4cc5-8cf1-ab79dd00e3c1",
         "title": "Hardware Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -282751,7 +282751,7 @@
         "company_name": "General Motors",
         "id": "206b933c-d14d-4bf7-952c-895af8edc9ac",
         "title": "Summer Intern - AI & Hardware Analytics - Adpt",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -288977,7 +288977,7 @@
         "company_name": "DocuSign",
         "id": "2216540f-0c95-48ab-9ac1-9a2581596dce",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -292555,7 +292555,7 @@
         "company_name": "General Motors",
         "id": "4913c550-8d67-43b2-b8e5-63063de8ada6",
         "title": "AV Sensor Design, Release and Integration Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -292786,7 +292786,7 @@
         "company_name": "DocuSign",
         "id": "3957ba6a-2e15-4316-9555-093683e2831e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -357527,7 +357527,7 @@
         "company_name": "Constellation Brands",
         "id": "3cf5097c-7238-4b24-9364-f1a0f955ae53",
         "title": "Full Stack Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -368665,7 +368665,7 @@
         "company_name": "SAS",
         "id": "4c1d2a29-8238-4827-a622-c10a3a4efcf9",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -389665,7 +389665,7 @@
         "company_name": "SAS",
         "id": "4525469a-3426-4f73-b478-c3a841f40428",
         "title": "Econometrics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -404793,7 +404793,7 @@
         "company_name": "Verisk",
         "id": "399f3f9f-52cd-45b5-9640-6a20d8d3cdd5",
         "title": "Integration Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412276,7 +412276,7 @@
         "company_name": "Nucor",
         "id": "432e60f0-f4e4-4063-bb04-172b596b03a8",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417226,7 +417226,7 @@
         "company_name": "NVIDIA",
         "id": "3ad575d4-f04c-4932-adab-09d4c4467844",
         "title": "Deep Learning Applied Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
