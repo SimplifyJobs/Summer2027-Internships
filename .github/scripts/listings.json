@@ -227659,7 +227659,7 @@
         "company_name": "Genworth Financial",
         "id": "b5e6a97a-6f1f-44bf-9fbf-61e72278b985",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -277394,7 +277394,7 @@
         "company_name": "General Motors",
         "id": "a30de93c-bc93-469c-bd77-3bb267556f84",
         "title": "Systems/Calibration Engineer Intern - ADAS Drive",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -282845,7 +282845,7 @@
         "company_name": "General Motors",
         "id": "9eb980d0-a05f-4268-9ca9-c84dfc35cefb",
         "title": "ADAS Software Engineer Intern - Adpt",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -402025,7 +402025,7 @@
         "company_name": "CarGurus",
         "id": "b730a995-0701-41d5-84f5-aa52b4735693",
         "title": "Data Governance Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -402095,7 +402095,7 @@
         "company_name": "CarGurus",
         "id": "99fe7134-4906-4bd6-a0ab-47d4ab11103b",
         "title": "Product Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409652,7 +409652,7 @@
         "company_name": "KLA",
         "id": "3d1801d0-c726-46cb-af66-d99635922823",
         "title": "Product Development Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
