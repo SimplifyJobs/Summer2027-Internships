@@ -367407,7 +367407,7 @@
         "company_name": "Intel",
         "id": "3091e560-9956-44b8-bf32-80e620e9d1b9",
         "title": "GPU Architecture Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411135,7 +411135,7 @@
         "company_name": "Leidos",
         "id": "3b5df21b-b551-47e9-b055-982b7c1f12ee",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417143,7 +417143,7 @@
         "company_name": "Centene",
         "id": "25669f95-786f-49d4-981c-e433366c249f",
         "title": "Software Engineer Intern - Undergraduate",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
