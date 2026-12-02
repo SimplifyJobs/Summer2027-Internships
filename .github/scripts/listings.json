@@ -177645,7 +177645,7 @@
         "company_name": "US Foods",
         "id": "7e3901fd-05cd-4661-ae40-da887b489ca8",
         "title": "Product Analyst Intern - Digital Commerce",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -182824,7 +182824,7 @@
         "company_name": "McKesson",
         "id": "2fb8aa8a-8920-42b2-9a24-167f54d6cc81",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -195799,7 +195799,7 @@
         "company_name": "Emerson Electric",
         "id": "640267ea-75f8-4809-867d-5b98a529ed1e",
         "title": "Product Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -240307,7 +240307,7 @@
         "company_name": "Louisiana Blue",
         "id": "7b30c293-e1da-4d18-af42-189e6b28c6d4",
         "title": "Healthcare Data Science Intern - Spring 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -330148,7 +330148,7 @@
         "company_name": "Emerson Electric",
         "id": "72c48da1-7aad-4eaa-a948-1dec1f7508aa",
         "title": "Product Marketing Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -353048,7 +353048,7 @@
         "company_name": "Qualcomm",
         "id": "8a7085b5-0e67-4b10-8a83-ff58e83ab53b",
         "title": "High-Speed Electrical and Optical Systems Validation Co-op Intern - Interim Engineering Intern - HW",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -375706,7 +375706,7 @@
         "company_name": "Selective Insurance",
         "id": "7a74692b-0b32-47df-baa6-04c6d52dacd8",
         "title": "IT E&S Insurance Product Delivery Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -384656,7 +384656,7 @@
         "company_name": "Shield AI",
         "id": "54dd4a2d-1c29-46fc-abe9-339b86237bc5",
         "title": "Hardware Test Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -392200,7 +392200,7 @@
         "company_name": "Lucid",
         "id": "79c63349-953a-4d76-82a2-2c01a95745f7",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418354,6 +418354,246 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intuitive Surgical",
+        "id": "0a3ff0b7-6f71-4431-9cd2-5f721e6d2043",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796178450,
+        "date_posted": 1796170371,
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intuitive-Surgical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Intuitive Surgical",
+        "id": "071e0048-7016-4a0a-989c-88bfc9b5f3bd",
+        "title": "Data Science & Analytics Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796178427,
+        "date_posted": 1796170582,
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668224",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intuitive-Surgical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Intuitive Surgical",
+        "id": "fc0a92c8-bbe6-45f5-bb91-ecb5f4a7c748",
+        "title": "Embedded Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796178451,
+        "date_posted": 1796170144,
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668489",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intuitive-Surgical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intuitive Surgical",
+        "id": "eabbd4ff-4a77-4d6b-ab7a-59dae90e1ad8",
+        "title": "AI Solutions Engineer Intern - Global Operations",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796178468,
+        "date_posted": 1796170488,
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668000",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intuitive-Surgical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Intuitive Surgical",
+        "id": "48ec7114-260c-4931-8181-1e80872d7e1e",
+        "title": "Medical Imaging Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796178427,
+        "date_posted": 1796169931,
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668289",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intuitive-Surgical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ASML",
+        "id": "09883111-1a30-42d3-96e7-8e745b882866",
+        "title": "Operational Efficiency Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796178078,
+        "date_posted": 1796083200,
+        "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ASML",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Proofpoint",
+        "id": "0e5523e8-cc0e-443b-9759-515aee1871b5",
+        "title": "Software Engineer Intern - Agentic Security",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796177957,
+        "date_posted": 1796083200,
+        "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineering-Intern--Agentic-Security_R15072",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Proofpoint",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Microsoft",
+        "id": "c6e71168-5228-45f2-aae2-4d2e90ad34a0",
+        "title": "Research Intern - AI-Assisted Hardware Design and Security",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796177564,
+        "date_posted": 1796177471,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Microsoft",
+        "id": "8e06a607-9399-48e5-8bf0-e469a69d5d8a",
+        "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796177562,
+        "date_posted": 1796177470,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Snorkel AI",
+        "id": "ac07ca3a-2ab0-4872-8cfe-b1e6ab1b6849",
+        "title": "Research Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796177375,
+        "date_posted": 1796169750,
+        "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
+        "locations": [
+            "SF",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Snorkel-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
