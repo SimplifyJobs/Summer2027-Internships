@@ -134513,7 +134513,7 @@
         "company_name": "Ancestry",
         "id": "06b0612c-a611-422f-8305-6138964b2e4b",
         "title": "Machine Learning Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -185521,7 +185521,7 @@
         "company_name": "Tesla",
         "id": "8a718c8c-b26b-49bc-9e9d-ee9da1db4be8",
         "title": "Electrical Engineer Intern - Energy Service Tooling",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -199837,7 +199837,7 @@
         "company_name": "Tesla",
         "id": "afee18fd-88ec-4b55-92fd-e276d5e01481",
         "title": "Electrical Engineer Intern - Energy Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -267640,7 +267640,7 @@
         "company_name": "AMCA",
         "id": "0efc8582-bd30-4197-a5c3-cb1555baf0fd",
         "title": "Electrical Engineering Internship - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -346674,7 +346674,7 @@
         "company_name": "Tesla",
         "id": "92028585-06ce-429a-8702-8cc1d5ce13f5",
         "title": "Data Engineer Intern - Energy",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027"
@@ -359115,7 +359115,7 @@
         "company_name": "Lloyds Bank",
         "id": "1fc0a9f9-7328-424d-bbd6-a70e647f434e",
         "title": "Applied Data and AI Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -392269,7 +392269,7 @@
         "company_name": "Lucid",
         "id": "1344faa8-1ac5-42aa-9e6f-7777257aca98",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -415226,7 +415226,7 @@
         "company_name": "Uber Freight",
         "id": "10af6a66-8225-476b-a6ae-500925e3e838",
         "title": "Software Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
