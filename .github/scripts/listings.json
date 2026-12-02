@@ -235210,7 +235210,7 @@
         "company_name": "APEX Analytix",
         "id": "ca1230ad-cc73-4cd9-a19a-9bfc1d42fb23",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -253774,7 +253774,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -323976,7 +323976,7 @@
         "company_name": "Apple",
         "id": "f0c77c3d-ac7c-476b-b0dc-7d681b3ab21f",
         "title": "Compiler Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -367451,7 +367451,7 @@
         "company_name": "Nooks",
         "id": "cfd26574-5efc-4bbd-b6de-4bb2f99e75dd",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
