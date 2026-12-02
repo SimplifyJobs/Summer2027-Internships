@@ -134541,7 +134541,7 @@
         "company_name": "TMEIC Corporation Americas",
         "id": "6a24db4e-df46-4cfb-94c1-a7709787033d",
         "title": "Applications Intern - AI and Machine Learning",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -177323,7 +177323,7 @@
         "company_name": "NJM Insurance Group",
         "id": "e1ba63cb-576e-4561-8453-e83787707f2c",
         "title": "Insurance Product Management Analyst Intern 3",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -227356,7 +227356,7 @@
         "company_name": "Enact Mortgage Insurance",
         "id": "c27aa2e9-dd87-4f06-91ee-4134e27b2e2d",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -267012,7 +267012,7 @@
         "company_name": "Moderna",
         "id": "b3f22d24-703f-4c3e-b73f-e2f5fbc6c23c",
         "title": "Biometrics Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -310272,7 +310272,7 @@
         "company_name": "Royal Caribbean Group",
         "id": "ddca61ef-e1db-4670-a09d-a0d95c626118",
         "title": "Guest Travel Services Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -313769,7 +313769,7 @@
         "company_name": "Leonardo",
         "id": "677d3c08-54bb-458a-b36e-e468988c2bf5",
         "title": "Electronics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -349523,7 +349523,7 @@
         "company_name": "Signify",
         "id": "ead75aa9-984d-4541-9ae4-b274528493c0",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -406333,7 +406333,7 @@
         "company_name": "KLA",
         "id": "b0c7209c-9d6e-4e8d-ad7a-d9d0121465e3",
         "title": "Optical Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -418363,6 +418363,77 @@
             "Z\u00fcrich, Switzerland"
         ],
         "company_url": "https://simplify.jobs/c/Flexion-Robotics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wayve",
+        "id": "d0d929e9-8c17-4f13-aa1b-ea7f24fdfeb3",
+        "title": "Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796225295,
+        "date_posted": 1796169600,
+        "url": "https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1/application?embed=true",
+        "locations": [
+            "London, UK",
+            "Sunnyvale, CA",
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Wayve",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "First PREMIER Bank",
+        "id": "46f334fc-c4fd-46ce-87c9-867983a2397f",
+        "title": "Software Development Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796225252,
+        "date_posted": 1796169600,
+        "url": "https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
+        "locations": [
+            "Sioux Falls, SD"
+        ],
+        "company_url": "https://simplify.jobs/c/First-PREMIER-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "The Hartford",
+        "id": "89b064ae-3cc1-4729-a0b8-fcf1d67b3418",
+        "title": "Model & AI Risk Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796224524,
+        "date_posted": 1796083200,
+        "url": "https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969",
+        "locations": [
+            "Hartford, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/Hartford-Financial-Services",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
