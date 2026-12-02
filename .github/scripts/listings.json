@@ -62672,7 +62672,7 @@
         "company_name": "ASM Global",
         "id": "f5725c26-b649-4b69-9680-c06c8f5019d5",
         "title": "Hospitality and Merchandise Insights Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -133670,7 +133670,7 @@
         "company_name": "Quantbot Technologies",
         "id": "f26b598d-fb2f-48d8-9e25-00a30de66fed",
         "title": "Quantitative Researcher Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -217663,7 +217663,7 @@
         "company_name": "L3Harris Technologies",
         "id": "96cb7017-c8f1-4f02-92ae-1626a4d433b8",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2026"
         ],
@@ -241798,7 +241798,7 @@
         "company_name": "Avis Budget Group",
         "id": "94de9c2f-79c0-484e-a4c4-f930292172f8",
         "title": "Data Analytics Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -251896,7 +251896,7 @@
         "company_name": "Symbotic",
         "id": "6a8df327-be36-4d08-802c-d5a2793c0b67",
         "title": "Robot Perception",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -253292,7 +253292,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -329870,7 +329870,7 @@
         "company_name": "NatWest Group",
         "id": "ba72bc0a-c5ca-41ea-87bc-e7b5abe02f6a",
         "title": "Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -415269,7 +415269,7 @@
         "company_name": "Daycos",
         "id": "8d5cd9b7-9ae8-4461-836a-5ce3ca456fbc",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416044,7 +416044,7 @@
         "company_name": "Bruce Power",
         "id": "f907a234-612e-4156-aff9-0f83d9be4342",
         "title": "GIS Development Student Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418440,5 +418440,97 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Red Bull",
+        "id": "e4c91584-a7b7-425d-8e3d-905bb4d7e7ce",
+        "title": "Data Analytics & CRM Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1796227052,
+        "date_posted": 1796226435,
+        "url": "https://jobs.smartrecruiters.com/RedBull/744000164823832",
+        "locations": [
+            "Harrison, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Red-Bull",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "e776f9ee-f54c-42a8-b725-85cbf02e1208",
+        "title": "Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796226687,
+        "date_posted": 1796169600,
+        "url": "https://careers-gdms.icims.com/jobs/84936/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Scottsdale, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "92466f0e-11bb-454e-998a-52ca5577ad7d",
+        "title": "Enterprise Software Asset Management Data Quality Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796226691,
+        "date_posted": 1796169600,
+        "url": "https://careers-gdms.icims.com/jobs/76212/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "McLeansville, NC",
+            "Chantilly, VA",
+            "Pittsfield, MA",
+            "Scottsdale, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "RaceTrac",
+        "id": "138fa19a-364b-484b-9cb5-f50be661353b",
+        "title": "Operation Data and Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796226124,
+        "date_posted": 1796169600,
+        "url": "https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/RaceTrac",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
