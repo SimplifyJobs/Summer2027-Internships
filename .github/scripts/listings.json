@@ -418758,5 +418758,77 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Calico Labs",
+        "id": "b77011dd-08a1-4a14-bbc9-87a128ce460c",
+        "title": "Machine Learning for Molecule Design Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796198779,
+        "date_posted": 1796182159,
+        "url": "https://www.calicolabs.com/careers/?gh_jid=8967962002",
+        "locations": [
+            "South SF"
+        ],
+        "company_url": "https://simplify.jobs/c/CalicoLabs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Calico Labs",
+        "id": "4a4636b1-43e0-4545-81ab-f22f56acf17c",
+        "title": "Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796198781,
+        "date_posted": 1796182141,
+        "url": "https://www.calicolabs.com/careers/?gh_jid=8967959002",
+        "locations": [
+            "South SF"
+        ],
+        "company_url": "https://simplify.jobs/c/CalicoLabs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Calico Labs",
+        "id": "0a5b72b7-724f-4cb2-aa77-b7e6655b7903",
+        "title": "Machine Learning and Genomics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796198781,
+        "date_posted": 1796182129,
+        "url": "https://www.calicolabs.com/careers/?gh_jid=8967953002",
+        "locations": [
+            "South SF"
+        ],
+        "company_url": "https://simplify.jobs/c/CalicoLabs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
     }
 ]
