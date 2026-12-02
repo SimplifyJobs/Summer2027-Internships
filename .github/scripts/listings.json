@@ -198227,7 +198227,7 @@
         "company_name": "General Dynamics UK",
         "id": "f6c5ebc4-d026-40ec-a28c-ba2c0d6c0cfb",
         "title": "Software Engineering Co-op - 4 - 8 months",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -309223,7 +309223,7 @@
         "company_name": "National Laboratory of the Rockies",
         "id": "8ac76c64-329b-4e0a-ae91-9cc1568008bb",
         "title": "Connected Vehicle Engineer Intern - V2X - Communications Modeling and Traffic Simulation",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -343495,7 +343495,7 @@
         "company_name": "Applied Materials",
         "id": "a2bf8715-fb02-46c9-8a4f-a645ea60e64c",
         "title": "Business Intelligence Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -384239,7 +384239,7 @@
         "company_name": "Envita Solutions",
         "id": "b38678ed-cd5b-41bc-9453-c63367824c7b",
         "title": "Data Scientist Intern - Applied AI",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -384262,7 +384262,7 @@
         "company_name": "Envita Solutions",
         "id": "84683a1c-87f6-45c9-a94e-879f4dd879e8",
         "title": "Software Engineer Intern - Applied AI",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -399747,7 +399747,7 @@
         "company_name": "Allegion",
         "id": "829f073a-df9b-4448-a870-7d6bc38f0d7d",
         "title": "Software Engineer Intern - Software Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -409015,7 +409015,7 @@
         "company_name": "Baker Hughes",
         "id": "c2c9e307-708a-4d6b-8cdb-7fd2df9f24cb",
         "title": "Modelling and Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411829,7 +411829,7 @@
         "company_name": "Intel",
         "id": "8f881809-e645-4be0-9a85-6faeb5945981",
         "title": "Signal Integrity Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -417180,7 +417180,7 @@
         "company_name": "Zynga",
         "id": "89f1e306-46d7-4c42-8227-33d6fade1d8b",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417271,7 +417271,7 @@
         "company_name": "Somnigroup",
         "id": "94c6a4a9-09c2-446f-b1af-6159a1f3432b",
         "title": "Market Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
