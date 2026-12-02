@@ -200660,7 +200660,7 @@
         "company_name": "Hy-Vee",
         "id": "0a09d266-9cc5-488d-a0f1-a5950423f368",
         "title": "Data Integration Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -255526,7 +255526,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -360852,7 +360852,7 @@
         "company_name": "Trimble",
         "id": "07dd289c-f9fe-4637-a062-777f953b086b",
         "title": "AI Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -374356,7 +374356,7 @@
         "company_name": "DreamWorks Animation",
         "id": "1ea499cb-d2f3-472f-986f-bf425b1a45c5",
         "title": "Digital Transformation AR/VR Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -386886,7 +386886,7 @@
         "company_name": "Ciena",
         "id": "0e303eb4-b2a7-4b14-93a4-89b286202f08",
         "title": "Technical Solution Engineer Intern - SE&I",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -397572,7 +397572,7 @@
         "company_name": "Garmin",
         "id": "041edcf7-e73c-47c8-b5e3-7a232fb1367f",
         "title": "Engineering Technician Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
