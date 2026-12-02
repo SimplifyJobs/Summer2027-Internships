@@ -225677,7 +225677,7 @@
         "company_name": "NewsBreak",
         "id": "6f1652fb-4396-40dc-bf65-0aaf4c8db667",
         "title": "AI Intern - Engineering Track",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -255526,7 +255526,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -265125,7 +265125,7 @@
         "company_name": "Acuity",
         "id": "4305964e-67a9-4802-9788-7885664c1c5c",
         "title": "Firmware Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -381315,7 +381315,7 @@
         "company_name": "Nintendo",
         "id": "67dcd601-0896-4297-950a-3ec8b5d57109",
         "title": "Business Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -387666,7 +387666,7 @@
         "company_name": "Pfizer",
         "id": "ec1da18f-202a-4664-af1c-3dc9e0593e7f",
         "title": "Integrated Insights & Strategy Undergraduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -397882,7 +397882,7 @@
         "company_name": "Biohub",
         "id": "3e95bd83-3d96-4d6d-b233-f8ff7fe4738b",
         "title": "AI Research Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -403099,7 +403099,7 @@
         "company_name": "City of Campbell River",
         "id": "663452b4-b060-4430-8058-dea460c7c787",
         "title": "OMS Project Co-op - Capital Projects",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -404282,7 +404282,7 @@
         "company_name": "Harvard Companies",
         "id": "6d9381cc-2655-4404-851d-efb28660dba7",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -418830,5 +418830,27 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Renishaw",
+        "id": "17cb816e-ab0f-43ed-a7fe-630f4e5e44d7",
+        "title": "Work Experience Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796204376,
+        "date_posted": 1796083200,
+        "url": "https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Work-Experience_R10513",
+        "locations": [
+            "New Mills, High Peak, UK",
+            "Miskin, Pontyclun, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Renishaw",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
