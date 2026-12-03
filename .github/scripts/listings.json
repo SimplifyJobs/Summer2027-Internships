@@ -64619,7 +64619,7 @@
         "company_name": "L3Harris Technologies",
         "id": "45eafadf-67f0-4868-993f-51f648acb433",
         "title": "Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026",
             "Fall 2026"
@@ -170410,7 +170410,7 @@
         "company_name": "Booz Allen",
         "id": "4c8571fd-a704-4542-babd-54c89d6aeff3",
         "title": "Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -177539,7 +177539,7 @@
         "company_name": "Booz Allen",
         "id": "3da73fff-cf02-46b3-b53a-85633a4986ec",
         "title": "Systems Engineer Intern - Summer Games",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -247054,7 +247054,7 @@
         "company_name": "Wellmark",
         "id": "515f1b04-c8f4-4920-ba4c-8564e312dca9",
         "title": "Software Engineer Intern - Technology Healthcare Innovation",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -310134,7 +310134,7 @@
         "company_name": "Wellmark",
         "id": "5354a143-5ec3-43a2-a801-bc2d80b6a8ec",
         "title": "Software Engineer Intern - Technology Health Plan",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -359709,7 +359709,7 @@
         "company_name": "Chubb",
         "id": "213c4f73-ae7f-470e-a3d9-2ad8c9d9ca2d",
         "title": "Business Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -383010,7 +383010,7 @@
         "company_name": "ServiceNow",
         "id": "576b979b-5662-44cb-a8ba-a25adc3fbdf1",
         "title": "Senior Inbound Product Manager Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -394380,7 +394380,7 @@
         "company_name": "ServiceNow",
         "id": "508fc924-1d5c-4bc7-a1a6-9af031033913",
         "title": "Security Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
@@ -418298,6 +418298,34 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Costello Medical",
+        "id": "3cfc6801-9e18-45dc-9055-6ddb5fe23677",
+        "title": "Health Economics Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2027"
+        ],
+        "date_updated": 1796319380,
+        "date_posted": 1796315622,
+        "url": "https://apply.workable.com/costello-medical/j/B1F662A16C/apply",
+        "locations": [
+            "London, UK",
+            "Bristol, UK",
+            "Cambridge, UK",
+            "Manchester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Costello-Medical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
