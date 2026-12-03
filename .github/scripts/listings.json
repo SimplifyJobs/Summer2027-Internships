@@ -131299,7 +131299,7 @@
         "company_name": "Gartner",
         "id": "9dc8db6c-b35c-402e-9c20-fa7fae5fdc61",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -158754,7 +158754,7 @@
         "company_name": "Booz Allen",
         "id": "9388e6b1-f360-486e-b324-4bde10bf52a9",
         "title": "Data Scientist Intern - Summer Games",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -170094,7 +170094,7 @@
         "company_name": "Tower Research Capital",
         "id": "abf9ff48-15ec-4c97-8118-6df81229ed2c",
         "title": "Quantitative Trader/Researcher Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -170862,7 +170862,7 @@
         "company_name": "Booz Allen",
         "id": "a04221b8-f136-4a5d-beb9-2807f67970c2",
         "title": "Data Scientist Intern - 2027 Summer Games",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -177999,7 +177999,7 @@
         "company_name": "Shure",
         "id": "9a6bfc62-3b30-4eb9-ae60-710c5f62d722",
         "title": "Application Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -207237,7 +207237,7 @@
         "company_name": "Navy Federal",
         "id": "ba118ced-217b-406f-8885-fb001cb6f2ee",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -265441,7 +265441,7 @@
         "company_name": "L3Harris Technologies",
         "id": "9072bb82-c619-4c08-bbce-0bd8e0b92cd4",
         "title": "Manufacturing Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -275507,7 +275507,7 @@
         "company_name": "Shure",
         "id": "b645d72b-c6ef-4d01-9338-2730eccd3665",
         "title": "Electrical Engineering Intern - Digital Circuitry",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -290261,7 +290261,7 @@
         "company_name": "Symbotic",
         "id": "9513d076-0116-4b22-94c4-85a429e7e9de",
         "title": "Machine Learning Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -307737,7 +307737,7 @@
         "company_name": "Kepler Communications",
         "id": "8e66e047-4b95-43bf-aece-a2b0196f0aa7",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -332579,7 +332579,7 @@
         "company_name": "Booz Allen",
         "id": "c033b014-3543-4799-8be7-042be636bc14",
         "title": "Summer Games Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -332602,7 +332602,7 @@
         "company_name": "Booz Allen",
         "id": "8ebd0a44-2e7c-4174-adf7-a6c4c147af85",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -332648,7 +332648,7 @@
         "company_name": "Booz Allen",
         "id": "8c2d4fa4-d2b6-4ca2-bf92-4bbd38e700d1",
         "title": "Summer Games Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -351238,7 +351238,7 @@
         "company_name": "ParetoHealth",
         "id": "b1d9f56a-e2f8-42b6-ac39-13079b471af8",
         "title": "Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -351841,7 +351841,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "bfd1f082-b3b1-42ef-991a-a02e70be9982",
         "title": "Technical Writer / Data Analytics Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -358543,7 +358543,7 @@
         "company_name": "Leidos",
         "id": "994390d2-e931-4203-9755-1169361ef34d",
         "title": "Software Engineering & AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -360888,7 +360888,7 @@
         "company_name": "Intercontinental Exchange",
         "id": "c7c02b39-6c32-469d-892e-e21288988cce",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -388431,7 +388431,7 @@
         "company_name": "Scout Space",
         "id": "a8d87113-aa75-4085-aa94-8b2b2fee847a",
         "title": "Computer Vision Engineer Intern - AI/ML",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
