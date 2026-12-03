@@ -251624,7 +251624,7 @@
         "company_name": "RTX",
         "id": "4259e95a-563f-417d-8577-c3ab43c04d1e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -268963,7 +268963,7 @@
         "company_name": "Intel",
         "id": "8d699dd6-89fb-4c17-8319-47d01a7f9bf3",
         "title": "Research Scientist Intern - Graphics - ML",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -324063,7 +324063,7 @@
         "company_name": "CVS Health",
         "id": "63e6ac11-18af-4a74-b78e-fb596834ab90",
         "title": "Innovation & Technology Software Engineering: Platform & Applications Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -342012,7 +342012,7 @@
         "company_name": "NatWest Group",
         "id": "af8b55c5-b26f-4d7a-8a0e-08f7777eb2b7",
         "title": "Quantitative Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -376365,7 +376365,7 @@
         "company_name": "DraftKings",
         "id": "43fae795-fcaa-4f9c-8fdb-899db9ff856e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -398130,7 +398130,7 @@
         "company_name": "AJ Bell",
         "id": "55da762f-4d6d-4896-a252-592b49e94f26",
         "title": "Digital Degree Apprentice - Software Development Pathway",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
