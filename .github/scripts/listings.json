@@ -374556,7 +374556,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "402b91bc-9773-4d5f-acdc-da6a76d80934",
         "title": "AI/ML Business Intelligence Development Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -401717,7 +401717,7 @@
         "company_name": "Best Egg",
         "id": "9a6ae307-1eff-4d21-b2ba-40a642057f99",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417873,6 +417873,31 @@
         "date_updated": 1796301010,
         "date_posted": 1796256000,
         "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Application-Engineer-Intern_2643260-1",
+        "locations": [
+            "Milpitas, CA",
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "KLA",
+        "id": "bd2a3081-2f8c-4386-9a00-2cccf3b1ff43",
+        "title": "Software Application Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796308750,
+        "date_posted": 1796256000,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Application-Engineer-Intern_2643260",
         "locations": [
             "Milpitas, CA",
             "Austin, TX"
