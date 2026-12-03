@@ -298623,7 +298623,7 @@
         "company_name": "Life Fitness",
         "id": "aea07001-c82a-489e-acfd-63739fbbbb08",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -365362,7 +365362,7 @@
         "company_name": "AstraZeneca",
         "id": "ba1f1bc5-e94b-415b-84c8-61a6c4affb8b",
         "title": "Manufacturing Digital and AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
