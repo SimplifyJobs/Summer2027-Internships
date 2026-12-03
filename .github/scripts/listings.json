@@ -251124,7 +251124,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -300975,7 +300975,7 @@
         "company_name": "Netflix",
         "id": "fa621e40-4b60-4912-8246-670d0d5554a6",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -380818,7 +380818,7 @@
         "company_name": "Bask Health",
         "id": "f998d09f-9c9c-49be-93b6-49b526534bc4",
         "title": "AI Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
