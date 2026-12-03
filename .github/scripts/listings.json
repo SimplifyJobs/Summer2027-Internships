@@ -113731,7 +113731,7 @@
         "company_name": "National Laboratory of the Rockies",
         "id": "d821822b-83af-4852-9853-6c6285ac4f11",
         "title": "Focused Ion Beam, Electron Microscopy, and Autonomous Characterization Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -160058,7 +160058,7 @@
         "company_name": "Booz Allen",
         "id": "c36ab777-30bb-4843-9f8e-eb51269d6083",
         "title": "Software Developer Intern - University - 2027 Summer Games",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -160176,7 +160176,7 @@
         "company_name": "Booz Allen",
         "id": "de4cd0c6-05b6-4e77-9479-486a018a8683",
         "title": "Data Scientist Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -160199,7 +160199,7 @@
         "company_name": "Booz Allen",
         "id": "c7d3b494-6183-4201-ae92-c7ddbae1ae27",
         "title": "Software Developer Intern - Summer Games",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -170502,7 +170502,7 @@
         "company_name": "Booz Allen",
         "id": "b8511dba-1f6c-40d2-b3b7-e50e87163026",
         "title": "Systems Engineer Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -171958,7 +171958,7 @@
         "company_name": "Booz Allen",
         "id": "c067fe94-7764-4b4b-b95a-74df217fe320",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -256996,7 +256996,7 @@
         "company_name": "Brevan Howard",
         "id": "c6a44f0e-0232-4a26-ab20-59c15c086e9a",
         "title": "Systematic Trading Intern - Systematic Trading",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -260297,7 +260297,7 @@
         "company_name": "CesiumAstro",
         "id": "db9b14b4-2c6f-4ea8-baf5-b481e71a3635",
         "title": "Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -301119,7 +301119,7 @@
         "company_name": "ServiceNow",
         "id": "e7154c19-1906-4634-9226-1da16eb77416",
         "title": "AI Engineering Associate Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -344687,7 +344687,7 @@
         "company_name": "ProCogia",
         "id": "dfba2a45-4bb5-4cc4-aee8-3ac8f4af97f6",
         "title": "LLM Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Winter 2027"
@@ -354562,7 +354562,7 @@
         "company_name": "Booz Allen",
         "id": "b68ac5d6-b7be-4531-a97e-c8921390cb1a",
         "title": "Summer Games Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -361282,7 +361282,7 @@
         "company_name": "General Dynamics Mission Systems",
         "id": "e28bc2b5-da52-4348-a45e-d5604ec71d0e",
         "title": "FPGA Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -366260,7 +366260,7 @@
         "company_name": "KLA Corporation",
         "id": "cb106770-4593-4842-8f17-c2a20661ba46",
         "title": "Software Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -382987,7 +382987,7 @@
         "company_name": "ServiceNow",
         "id": "eb2140d4-c14b-41d4-b79a-7ead14815c8f",
         "title": "Senior Outbound Product Manager Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -388292,7 +388292,7 @@
         "company_name": "L3Harris Technologies",
         "id": "d4a4c695-f09c-471f-9a81-d1ce0c2d7d75",
         "title": "Project Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -406285,7 +406285,7 @@
         "company_name": "Schweitzer Engineering Laboratories",
         "id": "b4026d8d-d052-4147-9b37-916793c15e46",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411707,7 +411707,7 @@
         "company_name": "Zynga",
         "id": "cf10f410-66ba-4e32-b67e-2782706e5f8b",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416026,7 +416026,7 @@
         "company_name": "Eaton",
         "id": "dd6f2105-c5a7-4496-b5ea-1c3af980392f",
         "title": "Software Development Intern - Research & Development Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
