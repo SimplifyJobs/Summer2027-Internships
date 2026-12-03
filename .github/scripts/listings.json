@@ -274593,7 +274593,7 @@
         "company_name": "Affirm",
         "id": "b7368293-9c8c-4b02-8787-dddbcf2af626",
         "title": "Software Engineer Intern - Machine Learning",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -300975,7 +300975,7 @@
         "company_name": "Netflix",
         "id": "fa621e40-4b60-4912-8246-670d0d5554a6",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -352895,7 +352895,7 @@
         "company_name": "Roku",
         "id": "ee9ecff7-1a10-4b66-ae21-f2afcc5ac4a0",
         "title": "Software Engineer Intern - AI Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -386449,7 +386449,7 @@
         "company_name": "Forterra",
         "id": "9b07113a-678a-41b9-bb98-fd8e35931087",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -409565,7 +409565,7 @@
         "company_name": "Bank of Montreal",
         "id": "7fe913ae-a03d-465d-bb0d-53351103d575",
         "title": "Software Engineer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -418409,6 +418409,31 @@
         "date_updated": 1796292046,
         "date_posted": 1796169600,
         "url": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true",
+        "locations": [
+            "Palo Alto, CA",
+            "Irvine, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rivian-And-Volkswagen-Group-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Rivian and Volkswagen Group Technologies",
+        "id": "9a381f02-f649-485e-982a-70a56391561f",
+        "title": "Software Engineer Intern - Applications - Infotainment & Mobile",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796293839,
+        "date_posted": 1792718954,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160/application?embed=true",
         "locations": [
             "Palo Alto, CA",
             "Irvine, CA"
