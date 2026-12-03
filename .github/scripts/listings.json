@@ -2,78 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "SiFive",
-        "id": "72874aa8-4f06-4f8f-931e-a84f076d1f48",
-        "title": "Intern Platform Technology",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775543082,
-        "date_posted": 1775542006,
-        "url": "https://sifive.wd1.myworkdayjobs.com/en-US/sifivecareers/job/Austin-Texas-United-States/Intern---Platform-Technology_R-101065",
-        "locations": [
-            "Boston, MA",
-            "Austin, TX",
-            "Cambridge, UK",
-            "Santa Clara, CA",
-            "Berkeley, CA",
-            "Marseille, France"
-        ],
-        "company_url": "https://simplify.jobs/c/SiFive",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "SiFive",
-        "id": "20b07139-5b6f-4f2a-b807-446f62276e8e",
-        "title": "Intern Firesim Development",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775543019,
-        "date_posted": 1775542005,
-        "url": "https://sifive.wd1.myworkdayjobs.com/en-US/sifivecareers/job/Berkeley-California-United-States/Intern---Firesim-Development_R-101079",
-        "locations": [
-            "Berkeley, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/SiFive",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "LMI ",
-        "id": "20a9a46b-618a-4e14-8759-949cb8a2bbe0",
-        "title": "Data Scientist Intern - GenAI & ML Research",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775542681,
-        "date_posted": 1775542073,
-        "url": "https://careers-lmi.icims.com/jobs/13863/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Vienna, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/LMI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Fortive",
         "id": "82c6a950-1527-48b6-8a77-3f1480cd9d15",
         "title": "Software Engineering Intern - AI Enablement",
@@ -276292,7 +276220,7 @@
         "company_name": "HNTB",
         "id": "92c455d6-d3f6-4d95-b523-eeca0104e5a8",
         "title": "AI Business Process Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -276315,7 +276243,7 @@
         "company_name": "HNTB",
         "id": "7510db54-c95e-441b-b7e1-b239a1119742",
         "title": "AI Business Process Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
