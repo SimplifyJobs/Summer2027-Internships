@@ -239844,7 +239844,7 @@
         "company_name": "Keysight Technologies",
         "id": "3560b9fe-52fc-4370-8c2a-da157231f4bf",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2026"
         ],
@@ -252850,7 +252850,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -354674,7 +354674,7 @@
         "company_name": "Paccar",
         "id": "3a491712-efae-41c7-9cf5-9e0c3367e9e1",
         "title": "AI-Driven Vehicle Definition Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -387592,7 +387592,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -398386,7 +398386,7 @@
         "company_name": "Paccar",
         "id": "3c63e1b8-3433-4cb8-9a82-bbda924ef085",
         "title": "Vehicle Software Integration Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -411142,7 +411142,7 @@
         "company_name": "Paccar",
         "id": "5687d68b-0bee-4957-ae59-972f189caa21",
         "title": "Advanced Controls Automated Vehicle Diagnostics Intern 1",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414989,7 +414989,7 @@
         "company_name": "Substrate Bio",
         "id": "3bf530ac-1e37-4dcc-bc59-fb6467c77ff7",
         "title": "Science Intern - AI and Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416183,7 +416183,7 @@
         "company_name": "Flexion Robotics",
         "id": "4119cc71-3201-4ac5-9551-800bda42bc8b",
         "title": "Research Intern - World Representations",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -418343,6 +418343,32 @@
             "Bachelor's",
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Rivian and Volkswagen Group Technologies",
+        "id": "2e784207-cffc-43ae-86f3-ee1d4339433f",
+        "title": "Software Engineer Intern - Embedded Platforms",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796290227,
+        "date_posted": 1792718955,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048/application?embed=true",
+        "locations": [
+            "Palo Alto, CA",
+            "Champaign, IL",
+            "Irvine, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rivian-And-Volkswagen-Group-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
