@@ -157635,7 +157635,7 @@
         "company_name": "Zipline",
         "id": "78fa2a7e-f922-4d62-a833-4d9225cacd2c",
         "title": "Embedded Systems Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -220424,7 +220424,7 @@
         "company_name": "Lyft",
         "id": "7e6e88a0-5330-4613-aa83-3784cab66781",
         "title": "Software Engineer Intern - Backend",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -296522,7 +296522,7 @@
         "company_name": "Arizona State University",
         "id": "6f1a27e9-3515-4a43-a644-80dbddacc4bb",
         "title": "Student Web Developer & Content Specialist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -398927,7 +398927,7 @@
         "company_name": "ViaSat",
         "id": "61d55973-b2c9-4001-ad5e-42a852f95674",
         "title": "Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408641,7 +408641,7 @@
         "company_name": "The Home Depot",
         "id": "7e1a5aa8-5b28-4e3e-ac1b-f332da63dc00",
         "title": "Product & Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -414380,7 +414380,7 @@
         "company_name": "Centene",
         "id": "8e727c9d-0aa4-4eb9-9f9b-ab156088475b",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418039,5 +418039,168 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Analysis Group",
+        "id": "f89e430a-e20b-409f-b831-ebac39a9354e",
+        "title": "Senior Data Science Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1796264836,
+        "date_posted": 1796256000,
+        "url": "https://datasciencecareers-analysisgroup.icims.com/jobs/3289/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Analysis-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Keysight Technologies",
+        "id": "c7f81a60-648b-442a-98e0-b98d75e68f0f",
+        "title": "R&D Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796264900,
+        "date_posted": 1785179700,
+        "url": "https://jobs.keysight.com/jobs/53652?icims=1&lang=en-us",
+        "locations": [
+            "Santa Clara, CA",
+            "Calabasas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Keysight-Technologies-Inc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Analysis Group",
+        "id": "a2597b81-a54a-42a0-854e-1f747c64fbcd",
+        "title": "Data Science Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796264836,
+        "date_posted": 1796256000,
+        "url": "https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Analysis-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Analysis Group",
+        "id": "9d090c43-ad06-4903-af36-e3516a65c141",
+        "title": "Senior Data Science Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796264900,
+        "date_posted": 1796256000,
+        "url": "https://datasciencecareers-analysisgroup.icims.com/jobs/3290/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Analysis-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Analysis Group",
+        "id": "4490900f-c7c7-4501-8130-f2c41c45b1e5",
+        "title": "Data Science Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796264836,
+        "date_posted": 1796256000,
+        "url": "https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Analysis-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Philips",
+        "id": "a0181b29-1ec1-416b-a351-9ba1dc4fe0f7",
+        "title": "MBA Marketing Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796264338,
+        "date_posted": 1796169600,
+        "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---MBA-Marketing---San-Diego--CA---Summer-2027_593270",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Philips",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "GoFundMe",
+        "id": "cc8cd3c9-85fc-446e-bdce-945de6ee24c5",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796264107,
+        "date_posted": 1796261089,
+        "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380406",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/GoFundMe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Incomplete"
+        ]
     }
 ]
