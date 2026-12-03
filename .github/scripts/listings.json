@@ -157654,7 +157654,7 @@
         "company_name": "Booz Allen",
         "id": "e7293c88-f396-415f-920c-742686dde2e3",
         "title": "Data Scientist Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -159965,7 +159965,7 @@
         "company_name": "Booz Allen",
         "id": "f12db905-e4bc-477c-b339-4c9306913d42",
         "title": "Data Scientist Intern - Summer Games",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -172119,7 +172119,7 @@
         "company_name": "Booz Allen",
         "id": "f5f6acb8-6462-4878-a7a4-60a67c219943",
         "title": "Software Developer Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -221936,7 +221936,7 @@
         "company_name": "ibotta",
         "id": "eb4588fd-1b28-4f95-b27c-2742b4ca906e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -231339,7 +231339,7 @@
         "company_name": "L3Harris Technologies",
         "id": "fd2cf4cf-23e1-4ac9-b1af-3a9a99e4ff1f",
         "title": "FPGA Designer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -322399,7 +322399,7 @@
         "company_name": "Symbotic",
         "id": "f7ab51e5-51b0-4110-bafa-eedb30aa6138",
         "title": "Machine Learning Ops Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -325702,7 +325702,7 @@
         "company_name": "Booz Allen",
         "id": "eb018f1b-b97d-4c3d-b1c7-5a59d0b8efc2",
         "title": "Technologist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -333859,7 +333859,7 @@
         "company_name": "Booz Allen",
         "id": "f1276b45-1dc3-4ceb-8560-5b4741b33a8b",
         "title": "Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -344662,7 +344662,7 @@
         "company_name": "ProCogia",
         "id": "e6808cfb-6fc0-41a3-aa2a-b27d76e71392",
         "title": "AI Applied & Agentic AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
