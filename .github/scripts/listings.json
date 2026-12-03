@@ -239844,7 +239844,7 @@
         "company_name": "Keysight Technologies",
         "id": "3560b9fe-52fc-4370-8c2a-da157231f4bf",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -252850,7 +252850,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -269894,7 +269894,7 @@
         "company_name": "AfterQuery",
         "id": "0dd2a24d-6ed2-46e0-ad44-2b1f11989d18",
         "title": "Research Fellow",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -395181,7 +395181,7 @@
         "company_name": "Alberta Investment Management Corporation",
         "id": "08c84138-875e-4818-935f-7922825628a4",
         "title": "Risk Modelling Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
