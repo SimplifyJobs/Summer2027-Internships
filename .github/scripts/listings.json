@@ -388899,7 +388899,7 @@
         "company_name": "Airbnb",
         "id": "27c63eb2-f606-4f11-bf9a-3392a2d765f1",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -397977,7 +397977,7 @@
         "company_name": "Genentech",
         "id": "32c50724-f6fc-4017-90f7-6d760a94adec",
         "title": "AI for Drug Discovery Intern - AI for Drug Discovery - AIDD",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410274,7 +410274,7 @@
         "company_name": "Rochester Regional Health",
         "id": "3c7a8890-4a68-4d74-aea1-3cf42ad70826",
         "title": "Web Applications Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
