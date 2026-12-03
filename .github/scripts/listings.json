@@ -160245,7 +160245,7 @@
         "company_name": "Booz Allen",
         "id": "1253e2b5-8a22-4c0e-bcd9-e44d32ecfc90",
         "title": "Software Developer Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -160268,7 +160268,7 @@
         "company_name": "Booz Allen",
         "id": "0b789ff7-5e0b-41ba-98b2-35370afdd223",
         "title": "Software Developer Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -170479,7 +170479,7 @@
         "company_name": "Booz Allen",
         "id": "0e9bb9cd-7dee-4ce0-a479-654d1552f1bc",
         "title": "Systems Engineer Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -172050,7 +172050,7 @@
         "company_name": "Booz Allen",
         "id": "183e5059-a65a-4031-89cb-16f14f42f6f0",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -209898,7 +209898,7 @@
         "company_name": "Garmin",
         "id": "1497b24b-487f-4977-a5ba-8c56c2ffb099",
         "title": "Software Engineer Intern - Real Time Aviation Data",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -357061,7 +357061,7 @@
         "company_name": "Spring Venture Group",
         "id": "0c75e8d4-61e1-4bdc-ad83-48103037033c",
         "title": "Data Integrity Specialist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -390950,7 +390950,7 @@
         "company_name": "Scout Space",
         "id": "13c833d6-f1c2-40e7-aa7c-c3c48b43f398",
         "title": "Embedded Firmware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -406710,7 +406710,7 @@
         "company_name": "Motorola Solutions",
         "id": "02188847-698e-475f-b547-99379addbfe8",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
