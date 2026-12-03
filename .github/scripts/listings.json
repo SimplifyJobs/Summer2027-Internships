@@ -92647,7 +92647,7 @@
         "company_name": "University of Maryland - College Park",
         "id": "ac237463-1f16-49c9-a219-27e3ac54a9a3",
         "title": "Office of Career Services Intern - Technology Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -160222,7 +160222,7 @@
         "company_name": "Booz Allen",
         "id": "ab6cb65d-01c3-421d-bc8b-48584e8d4cba",
         "title": "Data Scientist Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -171981,7 +171981,7 @@
         "company_name": "Booz Allen",
         "id": "a6206b6e-60eb-4a46-b839-118d12bfeb6a",
         "title": "Software Developer Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -172073,7 +172073,7 @@
         "company_name": "Booz Allen",
         "id": "6cba10bd-bcb9-4b0c-834b-31c33c3e5125",
         "title": "Data Scientist Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -216889,7 +216889,7 @@
         "company_name": "Booz Allen",
         "id": "631d0528-a176-456e-8072-fb2bd76f4b02",
         "title": "Systems Engineer Intern - Summer Games",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -222320,7 +222320,7 @@
         "company_name": "Qualcomm",
         "id": "4f3b12a6-0ecd-425c-8959-5b8f1ce9d772",
         "title": "Machine Learning Compiler & Performance Engineering Intern - Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -249787,7 +249787,7 @@
         "company_name": "Epic Games",
         "id": "6747a804-3d64-4369-a51e-9309bb720e0c",
         "title": "Engine Programmer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -333905,7 +333905,7 @@
         "company_name": "Booz Allen",
         "id": "5f3ee0c2-89e2-4e7a-a6f4-0dfa76336d4d",
         "title": "Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -333928,7 +333928,7 @@
         "company_name": "Booz Allen",
         "id": "5b845bf6-dc2f-44da-bb1c-afb5cf727cde",
         "title": "Systems Engineer Intern - Summer Games",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -333974,7 +333974,7 @@
         "company_name": "Booz Allen",
         "id": "765cf08e-bec4-4b7c-b810-b06b2b3d4040",
         "title": "Software Developer Intern - University - Summer Games",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -385488,7 +385488,7 @@
         "company_name": "ServiceNow",
         "id": "abe940a9-ab2d-4ad8-a09c-c78904056271",
         "title": "Inbound Product Manager Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -385511,7 +385511,7 @@
         "company_name": "ServiceNow",
         "id": "a636d4ab-c3a9-4cf8-8ee7-ebf8b6151781",
         "title": "Forward Deployed Solution Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411730,7 +411730,7 @@
         "company_name": "Zynga",
         "id": "618b9996-0bcb-43f4-9a8f-15abc5df2dfc",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
