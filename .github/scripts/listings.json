@@ -65277,7 +65277,7 @@
         "company_name": "L3Harris Technologies",
         "id": "45eafadf-67f0-4868-993f-51f648acb433",
         "title": "Embedded Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026",
             "Fall 2026"
@@ -150745,7 +150745,7 @@
         "company_name": "Garmin",
         "id": "afa7917f-eec9-411a-9a5c-e3aad5839ae6",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -232136,7 +232136,7 @@
         "company_name": "L3Harris Technologies",
         "id": "a80dc6ea-2958-4237-b12b-8d8b6836940d",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -290130,7 +290130,7 @@
         "company_name": "RTX",
         "id": "a09d5d2b-9532-4945-a5a3-fd9ced82b420",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
@@ -343950,7 +343950,7 @@
         "company_name": "Samsung Research America",
         "id": "a9b5d6ff-de58-4d8a-8d1b-7fafcf154301",
         "title": "Health AI Scholar Intern - Digital Health Algorithms Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -398903,7 +398903,7 @@
         "company_name": "Noblis",
         "id": "a59dace8-5aed-4def-bb71-8aca612be915",
         "title": "Data Innovations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -406966,7 +406966,7 @@
         "company_name": "Signet Jewelers",
         "id": "a014bdcb-b818-451c-b76b-0622a8e2cd29",
         "title": "Software Engineer Intern - Digital Commerce",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408128,7 +408128,7 @@
         "company_name": "RTX",
         "id": "9cc37727-8cef-4132-94fe-609013856905",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410296,7 +410296,7 @@
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "id": "764212be-a252-443d-b401-fdf308e980ce",
         "title": "Engineer/Analyst Intern - ISRT and BMC2 Applications",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -415130,7 +415130,7 @@
         "company_name": "NVIDIA",
         "id": "3ad575d4-f04c-4932-adab-09d4c4467844",
         "title": "Deep Learning Applied Research Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -418201,6 +418201,125 @@
         "sponsorship": "Other",
         "degrees": [
             "Incomplete"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Roche",
+        "id": "6f6febf6-fe27-448c-ac9e-cd92c1a3c72d",
+        "title": "Product Definition Intern - Multiple Teams",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796265948,
+        "date_posted": 1796169600,
+        "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Roche",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Samsung Research America",
+        "id": "da1913e7-ef1a-4e83-a101-c84476090344",
+        "title": "AI Wireless Research Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796265749,
+        "date_posted": 1796254399,
+        "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002",
+        "locations": [
+            "Berkeley Heights, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Samsung-Research-America",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Revelyst",
+        "id": "82acafcd-20ce-4601-8a04-ab8517a52d71",
+        "title": "Marketing Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796265542,
+        "date_posted": 1796169600,
+        "url": "https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Marketing-Analyst-Intern_R0013674-1",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Revelyst",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SK hynix",
+        "id": "052d3c94-2e54-4c3f-ad42-22375920d4f0",
+        "title": "ECC Design Engineering Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2027"
+        ],
+        "date_updated": 1796265226,
+        "date_posted": 1796259177,
+        "url": "https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SK-Hynix",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Rivian and Volkswagen Group Technologies",
+        "id": "aae4a505-73ce-45bf-9d8a-59cad4c243e2",
+        "title": "Software Engineer Intern - Connected Systems",
+        "active": true,
+        "terms": [
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1796265215,
+        "date_posted": 1796256000,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true",
+        "locations": [
+            "Palo Alto, CA",
+            "Irvine, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rivian-And-Volkswagen-Group-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
