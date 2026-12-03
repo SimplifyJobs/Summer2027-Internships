@@ -206365,7 +206365,7 @@
         "company_name": "Trimble",
         "id": "ca3d442d-982e-4251-b443-6e607ffd2504",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -218408,7 +218408,7 @@
         "company_name": "Walmart",
         "id": "f00e8399-0777-4e56-b2cb-0fd0631a0655",
         "title": "Software Engineer 2 Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -289752,7 +289752,7 @@
         "company_name": "Strada",
         "id": "dda0fafe-5154-41de-b113-06d8e40e4a12",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -403624,7 +403624,7 @@
         "company_name": "Roche",
         "id": "fb6e08bd-ccef-41bb-8bdf-886723cf0019",
         "title": "Service Data and Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412616,7 +412616,7 @@
         "company_name": "Zebra Technologies",
         "id": "f37bc8e5-75cf-46b0-88e9-2c69046c694f",
         "title": "Product Management Intern - Gen AI",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418271,6 +418271,29 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Synopsys",
+        "id": "2638f740-e8d2-4cce-80f0-b5acffb29862",
+        "title": "Technical Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796282678,
+        "date_posted": 1796282519,
+        "url": "https://synopsys.avature.net/careers/JobDetail/19923",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Synopsys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
             "Master's"
         ]
     }
