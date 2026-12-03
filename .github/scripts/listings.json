@@ -224741,7 +224741,7 @@
         "company_name": "Viavi Solutions",
         "id": "d868dd61-4273-4a03-8416-bce9089b387f",
         "title": "Hardware Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -249529,7 +249529,7 @@
         "company_name": "Marvell",
         "id": "8d331a2d-b001-4caa-8b4b-d156010085c0",
         "title": "Digital IC Design Intern - BS",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -251196,7 +251196,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -314705,7 +314705,7 @@
         "company_name": "Inversion Space",
         "id": "e0945d4c-fd78-4677-981a-b7cf12cea361",
         "title": "AI & Internal Tools Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -349788,7 +349788,7 @@
         "company_name": "Life Fitness",
         "id": "e7f4a849-c09d-4fed-bde0-08835ca77125",
         "title": "IT Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -400608,7 +400608,7 @@
         "company_name": "Reach Labs",
         "id": "9e52e349-d863-4322-94e2-b6c2d08b4316",
         "title": "Hardware Prototyping Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -401239,7 +401239,7 @@
         "company_name": "X Development",
         "id": "ea676687-2aed-4508-ba3d-fc66f2c21586",
         "title": "PhD / Master's Resident - Revolutionary Nanodevice Measurement and Characterization - Early Stage Project",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -402977,7 +402977,7 @@
         "company_name": "Encepta",
         "id": "eb145360-48cc-4186-866e-897b5631839b",
         "title": "GIS Data Technician Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -418315,6 +418315,30 @@
             "Irvine, CA"
         ],
         "company_url": "https://simplify.jobs/c/Rivian-And-Volkswagen-Group-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Shield AI",
+        "id": "bcd8fe66-ebf3-4099-a4fa-ffc9ac59f4ea",
+        "title": "Electrical Engineering Co-op - Electrical Engineering - Hardware Test",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796267197,
+        "date_posted": 1796169600,
+        "url": "https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Shield-AI",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
