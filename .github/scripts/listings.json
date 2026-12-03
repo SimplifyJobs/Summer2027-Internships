@@ -311974,7 +311974,7 @@
         "company_name": "Leonardo",
         "id": "3d611c48-2d70-4344-b72a-4c767608aed5",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -376342,7 +376342,7 @@
         "company_name": "DraftKings",
         "id": "d4c53c63-9dbe-4a0d-8121-cf0a9a7d853c",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
