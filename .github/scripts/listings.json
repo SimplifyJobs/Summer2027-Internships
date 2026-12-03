@@ -274593,7 +274593,7 @@
         "company_name": "Affirm",
         "id": "b7368293-9c8c-4b02-8787-dddbcf2af626",
         "title": "Software Engineer Intern - Machine Learning",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -315161,7 +315161,7 @@
         "company_name": "Trimble",
         "id": "4faaca93-0c42-437d-9ffe-3b46d8d67e62",
         "title": "Hardware/Software Testing Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -326142,7 +326142,7 @@
         "company_name": "Fab2",
         "id": "689b5e55-539c-4e44-a8f4-195107c27518",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -386449,7 +386449,7 @@
         "company_name": "Forterra",
         "id": "9b07113a-678a-41b9-bb98-fd8e35931087",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -387592,7 +387592,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -412228,7 +412228,7 @@
         "company_name": "Commence",
         "id": "80859ca8-2166-4d47-a194-7ca02e9ad049",
         "title": "Health Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -418361,6 +418361,56 @@
         "locations": [
             "Palo Alto, CA",
             "Champaign, IL",
+            "Irvine, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rivian-And-Volkswagen-Group-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Rivian and Volkswagen Group Technologies",
+        "id": "8321b8ef-54bc-436c-82d1-f788465a00c2",
+        "title": "Software Engineer Intern - Connected Systems",
+        "active": true,
+        "terms": [
+            "Spring 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1796292930,
+        "date_posted": 1792718955,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec/application?embed=true",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Rivian-And-Volkswagen-Group-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Rivian and Volkswagen Group Technologies",
+        "id": "6636783e-d3e6-4159-8e47-6741855ccaea",
+        "title": "Software Engineer Intern - Applications - Infotainment & Mobile",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796292046,
+        "date_posted": 1796169600,
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true",
+        "locations": [
+            "Palo Alto, CA",
             "Irvine, CA"
         ],
         "company_url": "https://simplify.jobs/c/Rivian-And-Volkswagen-Group-Technologies",
