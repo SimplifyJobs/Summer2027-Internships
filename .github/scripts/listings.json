@@ -180006,7 +180006,7 @@
         "company_name": "Shure",
         "id": "052aae75-1cb8-41e7-9062-f49eac2a2fd6",
         "title": "Automated Test Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -406545,7 +406545,7 @@
         "company_name": "Varian",
         "id": "04028e32-8510-4c82-b9de-cb2280434bd7",
         "title": "Research Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
