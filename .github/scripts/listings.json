@@ -417909,5 +417909,50 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "First Citizens BancShares",
+        "id": "50ffe965-96b7-4a4c-b170-a66ceb47abda",
+        "title": "Model Risk/Validation Intern - Model Risk Management/Validation",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796311297,
+        "date_posted": 1796310720,
+        "url": "https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/First-Citizens-BancShares",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Cell Signaling Technology",
+        "id": "11944d5e-3511-4bc4-aaa8-6fb9baeb6f1f",
+        "title": "Automation Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796310573,
+        "date_posted": 1795389377,
+        "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006",
+        "locations": [
+            "Danvers, MA",
+            "Beverly, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Cell-Signaling-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
