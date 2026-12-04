@@ -250774,7 +250774,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -273223,7 +273223,7 @@
         "company_name": "General Motors",
         "id": "037d751e-e964-4164-ad1e-5cd1b7b6cb57",
         "title": "Machine Learning Engineer Intern - AV/AI Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -415355,7 +415355,7 @@
         "company_name": "Sierra Space",
         "id": "0f95e88e-10c7-4f90-b466-c8ddb0bba74e",
         "title": "Intern Test Engineering - Test Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417916,7 +417916,7 @@
         "company_name": "WSP",
         "id": "302da94d-d8be-46a5-aae8-f721bd8f4ebb",
         "title": "Web Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
