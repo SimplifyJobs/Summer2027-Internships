@@ -202072,7 +202072,7 @@
         "company_name": "Marvell",
         "id": "e9a597c0-36ab-4bb4-879e-5c857a826fff",
         "title": "Reliability Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -379358,7 +379358,7 @@
         "company_name": "Huawei",
         "id": "52bbf56a-d355-47d0-9bab-5bd8ee11476f",
         "title": "Physical AI Researcher Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417052,7 +417052,7 @@
         "company_name": "Blackberry",
         "id": "981d6ebc-6ed0-4b97-ae53-95b896319d94",
         "title": "Open Source Software Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
