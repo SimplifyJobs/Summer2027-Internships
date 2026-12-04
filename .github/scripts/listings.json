@@ -261592,7 +261592,7 @@
         "company_name": "Foresters Financial",
         "id": "250a970b-e052-49fd-b1d5-5048c48c3200",
         "title": "Software Engineer Co-op Student",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -310953,7 +310953,7 @@
         "company_name": "Keysight Technologies",
         "id": "25543c5c-6366-493f-bf2b-7f7b2c5ec5d7",
         "title": "R&D Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -313945,7 +313945,7 @@
         "company_name": "Intel",
         "id": "373613a0-5aec-44b7-b558-00424f8347e1",
         "title": "Data Science / Software Engineering PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407303,7 +407303,7 @@
         "company_name": "Water for Good",
         "id": "3e7d83ee-5381-4ad9-85cf-b2a3250d9452",
         "title": "Impact Assessment and Reporting Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2026"
         ],
@@ -411923,7 +411923,7 @@
         "company_name": "Trade Republic",
         "id": "3a37a286-4e9c-4260-8693-715101b62485",
         "title": "Product Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
