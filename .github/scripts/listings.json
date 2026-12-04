@@ -156751,7 +156751,7 @@
         "company_name": "CesiumAstro",
         "id": "896b0108-cef7-4d08-a0b3-a8969f63f4dc",
         "title": "Software Engineering Intern - Advanced Projects Group",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Spring 2027"
@@ -164224,7 +164224,7 @@
         "company_name": "Arch Capital Group",
         "id": "483a6e7d-49d9-4b1b-823b-1c0e3be6b318",
         "title": "Data and Analytics Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -195738,7 +195738,7 @@
         "company_name": "CIBC",
         "id": "5824240e-2adc-4a7c-9e37-ff62114f248e",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -201602,7 +201602,7 @@
         "company_name": "GE Appliances",
         "id": "1e3d3a80-84e2-4576-8274-bb56e5167f47",
         "title": "Electrical Engineer Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Spring 2027"
         ],
@@ -222872,7 +222872,7 @@
         "company_name": "Oshkosh",
         "id": "7f72ef87-208f-40f9-9375-4c3aa13839b1",
         "title": "Autonomy Engineering Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -244750,7 +244750,7 @@
         "company_name": "Lazard",
         "id": "cd9a9dea-bbcd-4793-b6b4-a65c46522966",
         "title": "AI Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -247517,7 +247517,7 @@
         "company_name": "Fidelity Investments",
         "id": "e90daa3f-ccbc-4cb4-a7b9-b19d4eaf6594",
         "title": "Quantitative Development & Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -282708,7 +282708,7 @@
         "company_name": "IDEMIA",
         "id": "ca81a621-2f36-49ca-a53c-8b2ade452ded",
         "title": "Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -295278,7 +295278,7 @@
         "company_name": "Parsons",
         "id": "5ce92528-85a6-48e7-9cc5-4cd1222d3250",
         "title": "Engineering Internship/Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -318640,7 +318640,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "ca54c597-62db-4da0-94dc-586e386ef525",
         "title": "AI and Estimation Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -361017,7 +361017,7 @@
         "company_name": "Intercontinental Exchange",
         "id": "9c388406-be93-48e8-b285-806496588877",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -368876,7 +368876,7 @@
         "company_name": "CSAA Insurance Group",
         "id": "ff4d41a0-0915-46b2-a488-12a97e51ea51",
         "title": "Advanced Analysis Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -370746,7 +370746,7 @@
         "company_name": "GlobalFoundries",
         "id": "ead5f751-f243-49c0-8ed5-4ac0867e4f57",
         "title": "Device Engineering Intern - Silicon Photonics",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -385155,7 +385155,7 @@
         "company_name": "NorthStar Earth & Space",
         "id": "fb8c19af-6f4e-4bce-8ee3-4b265a51000f",
         "title": "Research Intern - AI for Earth Observation",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2028"
         ],
@@ -393784,7 +393784,7 @@
         "company_name": "Los Angeles Dodgers",
         "id": "e9b6d851-286c-4149-93f0-cd51fb5d9b2f",
         "title": "Summer Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416112,7 +416112,7 @@
         "company_name": "Mayo Clinic",
         "id": "b3c2f4c6-b8b6-43b5-9228-42855b231d67",
         "title": "Computational Pathology and AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417811,6 +417811,729 @@
             "Superior Township, MI"
         ],
         "company_url": "https://simplify.jobs/c/Hyundai-Motor-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Life Time",
+        "id": "7611c125-a5f0-4261-9d93-689cee0f804b",
+        "title": "Digital Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796342256,
+        "date_posted": 1796256000,
+        "url": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Analytics-Intern_R-177991",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Life-Time",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Life Time",
+        "id": "9b9e7d1a-d79f-4729-bd50-83e60622d75d",
+        "title": "Digital Product Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796342255,
+        "date_posted": 1796256000,
+        "url": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Product-Analyst-Intern_R-178180",
+        "locations": [
+            "Chanhassen, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Life-Time",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Life Time",
+        "id": "e00d1f62-b73e-44e5-9e72-2b8c3242b084",
+        "title": "Machine Learning Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796342256,
+        "date_posted": 1796256000,
+        "url": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Life-Time",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Waters",
+        "id": "a5acdfe8-d038-472e-bc4d-49b96b756367",
+        "title": "IT Intern - AI Center of Excellence",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796342254,
+        "date_posted": 1796256000,
+        "url": "https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Milford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Waters-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Microsoft",
+        "id": "72a4a02d-2420-406e-a13b-ca4f937fa528",
+        "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796342093,
+        "date_posted": 1796341981,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "GlobalFoundries",
+        "id": "54657553-fc79-4a87-bb9f-bbe6838d4a4e",
+        "title": "Commercial Data & Insights Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796341863,
+        "date_posted": 1796256000,
+        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230",
+        "locations": [
+            "Austin, TX",
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/GlobalFoundries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Northeastern University",
+        "id": "16f11bea-cc28-4b5a-89cd-de8ce8800774",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796341883,
+        "date_posted": 1796256000,
+        "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Data-Analyst_R143620",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Northeastern-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Jabil",
+        "id": "af768959-b110-4ecf-84f3-6c1148591f6b",
+        "title": "Software Engineer Intern - Power Electronics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796341863,
+        "date_posted": 1796256000,
+        "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637",
+        "locations": [
+            "St. Petersburg, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Jabil",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CME Group",
+        "id": "00883d20-21fc-4f74-a246-04ef12615a6c",
+        "title": "Data & Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796341688,
+        "date_posted": 1796256000,
+        "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/CME-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RTX",
+        "id": "aed46626-2965-4146-92df-87f285778d61",
+        "title": "Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796341598,
+        "date_posted": 1796256000,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052",
+        "locations": [
+            "East Hartford, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Blue Cross Blue Shield of Massachusetts",
+        "id": "4d983fc4-cb1d-4620-8477-d1ebed7446d2",
+        "title": "Healthcare Data Analytics & Cost Reporting Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796341577,
+        "date_posted": 1796256000,
+        "url": "https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112",
+        "locations": [
+            "Hingham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Blue-Cross-Blue-Shield-Of-Massachusetts",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "RTX",
+        "id": "2472978d-ee5c-4534-8ed1-1c8ec9bbeaf7",
+        "title": "Software Engineer Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796341596,
+        "date_posted": 1796256000,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Toyota Research Institute",
+        "id": "4fa11a30-dc72-4f73-9b56-7fcde2c04d45",
+        "title": "Postdoctoral Researcher Intern - Trustworthy Learning under Uncertainty - Robotics",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796341600,
+        "date_posted": 1796341472,
+        "url": "https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4/apply",
+        "locations": [
+            "Los Altos, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Toyota-Research-Institute",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Toyota Research Institute",
+        "id": "42fa7bef-edc6-429a-b9b6-a78f3be35392",
+        "title": "Robotics Intern - Tactile Sensing",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796341507,
+        "date_posted": 1796341473,
+        "url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Toyota-Research-Institute",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Starkey",
+        "id": "5dc0e75e-683f-4694-b3b2-cc95b0c11e1f",
+        "title": "Systems Engineering Intern \u2013 Data Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796341564,
+        "date_posted": 1796341385,
+        "url": "https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816",
+        "locations": [
+            "Eden Prairie, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Starkey",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "WSP",
+        "id": "302da94d-d8be-46a5-aae8-f721bd8f4ebb",
+        "title": "Web Developer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796341507,
+        "date_posted": 1796341333,
+        "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100625",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/WSP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "General Dynamics Information Technology",
+        "id": "f5f6995d-0014-4e7e-b50b-036fa14d0631",
+        "title": "Technical Writer / Data Analytics Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796341349,
+        "date_posted": 1796256000,
+        "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170",
+        "locations": [
+            "Bossier City, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/GDIT",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Arkansas Blue Cross",
+        "id": "06372494-a064-40a7-8c24-9ac8b0c381ed",
+        "title": "Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796341330,
+        "date_posted": 1796256000,
+        "url": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896",
+        "locations": [
+            "Little Rock, AR"
+        ],
+        "company_url": "https://simplify.jobs/c/Arkansas-Blue-Cross",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intact Insurance Specialty Solutions",
+        "id": "9aa07028-b182-4cbc-9c52-3aa711939c74",
+        "title": "Software Developer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2026"
+        ],
+        "date_updated": 1796341188,
+        "date_posted": 1796341139,
+        "url": "https://recruiting.ultipro.com/ONE1004ONEB/JobBoard/72fdae0d-0544-4d81-ae26-562ccfcb8266/OpportunityDetail?opportunityId=bc026cd3-5093-4037-b912-3e21fda2728a",
+        "locations": [
+            "Quincy, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intact-Insurance-Specialty-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SiMa.ai",
+        "id": "f01f7048-0320-486b-90d6-08df95cf86e8",
+        "title": "VLSI CAD and Design Methodologies Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796341147,
+        "date_posted": 1796341020,
+        "url": "https://jobs.jobvite.com/simaai/job/o9raBfw5?nl=1&nl=1&fr=false",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SiMa-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Marvell",
+        "id": "81beef64-58e3-4471-827b-dd95656df07f",
+        "title": "Hardware & Design Verification Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796341147,
+        "date_posted": 1796256000,
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Marvell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Cambridge Associates",
+        "id": "2319d4da-2427-470b-8a60-d20b403641b7",
+        "title": "Data Science & AI Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796341162,
+        "date_posted": 1796256000,
+        "url": "https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Cambridge-Associates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Intel",
+        "id": "577a01b0-8e70-4bcc-a9ac-5ddf3524c7c5",
+        "title": "Design Verification Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_updated": 1796341179,
+        "date_posted": 1796256000,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "GE Appliances",
+        "id": "56078e96-cea7-4dc4-a285-c79e13e91786",
+        "title": "AI Lab Co-op: Synthetic Crowds & AI for Insights",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796341163,
+        "date_posted": 1796256000,
+        "url": "https://haier.wd3.myworkdayjobs.com/ge_appliances/job/USA-Louisville-KY/AI-Lab-Co-op-Synthetic-Crowds---AI-for-Insights_REQ-27474",
+        "locations": [
+            "Louisville, KY"
+        ],
+        "company_url": "https://simplify.jobs/c/GE-Appliances",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Schneider Electric",
+        "id": "15815a58-ff80-46fd-8ff6-127e06fcabfb",
+        "title": "Product & Marketing Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796341168,
+        "date_posted": 1796332260,
+        "url": "https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us",
+        "locations": [
+            "Boston, MA",
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Schneider-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "KLA",
+        "id": "962061f1-67a4-4241-bc0f-d7befa9ad5ad",
+        "title": "Scanning Electron Microscopy Digital Twin Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796340996,
+        "date_posted": 1796256000,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "KLA",
+        "id": "86799902-d631-4976-b3cf-b9a18945c02e",
+        "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796340992,
+        "date_posted": 1796256000,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Pacific Defense",
+        "id": "30183857-b7a3-4985-b6f2-d8db104f0ae1",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796340809,
+        "date_posted": 1796337687,
+        "url": "https://apply.workable.com/pacific-defense/j/C5EDC22A89/apply",
+        "locations": [
+            "Mukilteo, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Pacific-Defense",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Solidigm",
+        "id": "9e249b8e-6ce3-406a-8e73-a8a498313a51",
+        "title": "AI Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796340791,
+        "date_posted": 1796315090,
+        "url": "https://jobs.smartrecruiters.com/Solidigm/744000165085689",
+        "locations": [
+            "Longmont, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Solidigm",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Sonatype",
+        "id": "e1413004-a2f7-419b-a867-841a5275d405",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796340602,
+        "date_posted": 1796340557,
+        "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Sonatype",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Motorola Solutions",
+        "id": "91074a55-e602-41e9-bc05-554c8ab92430",
+        "title": "Data Scientist Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796340622,
+        "date_posted": 1796256000,
+        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
+        "locations": [
+            "Schaumburg, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
