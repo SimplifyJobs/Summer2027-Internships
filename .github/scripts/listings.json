@@ -228198,7 +228198,7 @@
         "company_name": "HF Sinclair",
         "id": "5f69747c-4942-44d9-ba42-62bf5a9891e5",
         "title": "Engineering Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -277752,7 +277752,7 @@
         "company_name": "bioM\u00e9rieux",
         "id": "5880290d-76ca-4275-a87f-5c15736fcf49",
         "title": "Data Science Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -315462,7 +315462,7 @@
         "company_name": "Micron Technology",
         "id": "6fe65c46-3262-4ee8-9f5b-27fd77cfecf3",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -414606,7 +414606,7 @@
         "company_name": "Microchip Technology",
         "id": "6b5b1b56-4907-48a6-abe8-c0bd07d598a0",
         "title": "Engineer Intern - High Power Solutions",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416349,7 +416349,7 @@
         "company_name": "Space Dynamics Laboratory",
         "id": "5524e1b5-0e5b-40a8-bbfb-ffa35353377b",
         "title": "Applied Scientific AI and Machine Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
