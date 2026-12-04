@@ -382890,7 +382890,7 @@
         "company_name": "Instil Software Ltd",
         "id": "30bd4dfd-b823-4a01-841f-76c3c17f0de1",
         "title": "Software Engineer Placement Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -394236,7 +394236,7 @@
         "company_name": "GIRO",
         "id": "79319947-ff13-43ec-ba20-dd86e6a6b401",
         "title": "Front-End Web Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -404470,7 +404470,7 @@
         "company_name": "Moderna",
         "id": "ef9b6fb5-d879-4284-8f7a-e3bdc6e94b37",
         "title": "mRNA Design Co-op - mRNA Design Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -418725,6 +418725,31 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Johnson & Johnson",
+        "id": "af7624cf-35ed-44fc-b5b9-2612e3321a9a",
+        "title": "AI/ML Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796391762,
+        "date_posted": 1796342400,
+        "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002",
+        "locations": [
+            "Maidenhead, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Johnson-Johnson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
             "PhD"
         ]
     }
