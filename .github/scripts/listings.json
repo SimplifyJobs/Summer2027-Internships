@@ -1,191 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Intel",
-        "id": "22f15cd1-e579-45e8-8385-94a5f1ee1773",
-        "title": "Discrete Graphics Power Delivery Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775612881,
-        "date_posted": 1775610551,
-        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Discrete-Graphics-Power-Delivery-Intern_JR0282669",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Intel",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Rockwell Automation",
-        "id": "e9610b49-5e32-4309-90fc-9bd9b8c66bad",
-        "title": "Intern Digital Client",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775612162,
-        "date_posted": 1775610507,
-        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-1872-1",
-        "locations": [
-            "Mequon, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/Rockwell-Automation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "ATPCO",
-        "id": "89eeb8dd-a98a-478f-880b-8f419a639c50",
-        "title": "Data Analyst",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775612252,
-        "date_posted": 1775610228,
-        "url": "https://jobs.smartrecruiters.com/ATPCO1/744000119253267",
-        "locations": [
-            "Reston, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/e38ff337-ef4e-42b4-b1fc-e1834b3b603f",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Smith+Nephew",
-        "id": "72fc10fd-93cb-41e6-88fa-cab7f7733033",
-        "title": "Intern Data Analytics",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775611801,
-        "date_posted": 1775610355,
-        "url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Oklahoma-City-OK/Intern-Data-Analytics--Oklahoma-City-_R89648",
-        "locations": [
-            "Oklahoma City, OK"
-        ],
-        "company_url": "https://simplify.jobs/c/Smith-Nephew",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "SoFi",
-        "id": "5d18abf8-350a-4818-ae4c-c488b835f551",
-        "title": "Intern \u2013 Software Engineer",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775611801,
-        "date_posted": 1775611431,
-        "url": "https://www.sofi.com/careers/sofi-university/7581753003?gh_jid=7581753003",
-        "locations": [
-            "California"
-        ],
-        "company_url": "https://simplify.jobs/c/SoFi",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Sono Bello",
-        "id": "501de5f6-a3e7-4de1-85c1-435178e210ee",
-        "title": "Intern SharePoint & Knowledge Management",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775612210,
-        "date_posted": 1775610758,
-        "url": "https://job-boards.greenhouse.io/sonobello/jobs/5180293008",
-        "locations": [
-            "Bellevue, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Sono-Bello",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Rockwell Automation",
-        "id": "4ecba065-c50e-4c3e-9c98-aa500be8597e",
-        "title": "Intern Digital Client",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775612164,
-        "date_posted": 1775610458,
-        "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-1872",
-        "locations": [
-            "Mequon, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/Rockwell-Automation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Legrand North America",
-        "id": "2eaad985-e5f2-4ae1-9fc5-c8046ef59583",
-        "title": "Applied Data Analytics Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775611801,
-        "date_posted": 1775610435,
-        "url": "https://jobs-legrand.icims.com/jobs/9986/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Syracuse, NY"
-        ],
-        "company_url": "https://simplify.jobs/c/Legrand-North-America",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Tessera Labs",
         "id": "5023b582-d7cc-49cf-9ae0-49dca04f35b1",
@@ -261893,7 +261708,7 @@
         "company_name": "Peak Energy",
         "id": "08264811-d767-497d-b0da-835dff66cf7b",
         "title": "Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -283344,7 +283159,7 @@
         "company_name": "NVIDIA",
         "id": "0e97ac62-0c17-4e03-94cd-c494e43101ee",
         "title": "PCIe Design Verification Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -407248,7 +407063,7 @@
         "company_name": "TMX Group",
         "id": "0a4d4a7b-403d-4138-b90f-ad98083a8ac2",
         "title": "Capital Markets Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
