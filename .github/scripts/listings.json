@@ -190859,7 +190859,7 @@
         "company_name": "Innovative Systems",
         "id": "d0242b0d-eda0-4a81-b130-d0719520e546",
         "title": "Software Engineer Intern/Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -343490,7 +343490,7 @@
         "company_name": "Carrier Global",
         "id": "aff7fd01-67e4-478b-82b8-3177bd859bcf",
         "title": "Lab Assistant Engineer Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -367778,7 +367778,7 @@
         "company_name": "Blackberry",
         "id": "e2e8b457-9143-4eb9-84fb-e69c9e851644",
         "title": "Marketing Data & AI Analyst Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -370167,7 +370167,7 @@
         "company_name": "GlobalFoundries",
         "id": "47bfdcc8-4ce1-4a8a-b57e-2a7fecbbaaae",
         "title": "Design Verification Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -388341,7 +388341,7 @@
         "company_name": "Ralliant",
         "id": "ffd308ae-0047-4f00-9033-765b3021b684",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -404797,7 +404797,7 @@
         "company_name": "Motorola Solutions",
         "id": "f95531bd-891a-4f0b-9f0c-230b5113464f",
         "title": "Mission Critical Networks Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418614,5 +418614,72 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Abbott",
+        "id": "3a297c8c-4390-4acd-a606-b59faee647c9",
+        "title": "Commercial Excellence Intern - Ani",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796399864,
+        "date_posted": 1796342400,
+        "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174",
+        "locations": [
+            "Maidenhead, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Abbott",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bloomberg Industry Group",
+        "id": "ea7f063a-652f-4ce4-bfa5-dfaaebcbf1f0",
+        "title": "Engineering Intern - News Automation",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796398208,
+        "date_posted": 1796342400,
+        "url": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern---News-Automation_146017",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bloomberg-Industry-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hammond Power Solutions",
+        "id": "e3220795-c4b8-473b-a004-32305ccd99f4",
+        "title": "HRIS & Data Analytics Co-op",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796398255,
+        "date_posted": 1796398119,
+        "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63",
+        "locations": [
+            "Guelph, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Hammond-Power-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
