@@ -189300,7 +189300,7 @@
         "company_name": "Saab",
         "id": "c4b04101-1a96-40a4-ab89-9a4100b785eb",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -213045,7 +213045,7 @@
         "company_name": "L3Harris Technologies",
         "id": "96cb7017-c8f1-4f02-92ae-1626a4d433b8",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -341701,7 +341701,7 @@
         "company_name": "Sallie Mae",
         "id": "c24dc4cf-1483-4344-a627-727c9a26aeb3",
         "title": "Data Science and Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -386495,7 +386495,7 @@
         "company_name": "GIRO",
         "id": "cd9fa12e-1ae0-4151-ae6b-3a709f7ae230",
         "title": "Software Development and Artificial Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
