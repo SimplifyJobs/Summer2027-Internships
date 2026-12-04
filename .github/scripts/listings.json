@@ -1,74 +1,5 @@
 [
     {
-        "date_updated": 1780319640,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://external-canoncareers.icims.com/jobs/34090/software-intern/job",
-        "company_name": "Canon",
-        "title": "Software Intern",
-        "locations": [
-            "Irvine, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "23f03587-d1ec-4156-bd12-6919cd67c504",
-        "date_posted": 1775646677,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1780659649,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.lever.co/go-cloudforce/a6fc45dd-d6e8-484f-8254-1b1f69dff362",
-        "company_name": "Cloudforce",
-        "title": "Cloud Solutions Intern",
-        "locations": [
-            "National Harbor, Maryland"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "ddf83ab4-5c6c-4801-b63a-692b115f69b9",
-        "date_posted": 1775646936,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1775647598,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": true,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.lever.co/go-cloudforce/cf2f1855-3ad7-4d4a-a100-2e627f703af4",
-        "company_name": "Cloudforce",
-        "title": "AI Agent Builder Intern",
-        "locations": [
-            "National Harbor, MD"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "c635048f-2bb2-4949-b1ab-bd8c0d76ec14",
-        "date_posted": 1775647598,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Ryder System",
@@ -249025,7 +248956,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -280970,7 +280901,7 @@
         "company_name": "Visa",
         "id": "bc9b8b9a-3e10-4a78-965e-9f4778893a71",
         "title": "Staff Research Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -327524,7 +327455,7 @@
         "company_name": "Intel",
         "id": "4682062a-174a-4af2-b268-ac033f270793",
         "title": "AI Hardware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -392515,7 +392446,7 @@
         "company_name": "Welltower",
         "id": "ff539098-625a-45b9-8e7d-26bdb0672f12",
         "title": "Capital Project Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -408819,7 +408750,7 @@
         "company_name": "CIBC",
         "id": "3b6c2dc4-9ba9-40ac-8819-8d5285bd9987",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411800,7 +411731,7 @@
         "company_name": "Bruce Power",
         "id": "29787c68-cb6b-407f-bf9a-d727392818d2",
         "title": "Data Analytics Development Student Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
