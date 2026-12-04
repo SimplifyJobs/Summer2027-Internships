@@ -212272,7 +212272,7 @@
         "company_name": "Garmin",
         "id": "d1e686fc-d9b4-434c-abd0-59ea94ff2688",
         "title": "Electrical Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -263628,7 +263628,7 @@
         "company_name": "Rockwell Automation",
         "id": "b584b221-8984-4b73-aa94-433363f4e9ee",
         "title": "Product Management Intern - Digital Client",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2026"
         ],
@@ -268305,7 +268305,7 @@
         "company_name": "The Home Depot",
         "id": "e16ac71f-72f4-4100-b277-2a92a88c6d05",
         "title": "AI Machine Learning Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -297161,7 +297161,7 @@
         "company_name": "Waymo",
         "id": "e80ebee1-3fe9-4a36-ad51-08f17f3179c8",
         "title": "Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -336919,7 +336919,7 @@
         "company_name": "FormFactor",
         "id": "e8606879-563d-41b2-95b4-fdb2205d94f0",
         "title": "Electrical Design Automation Intern - AI & EDA Automation",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -338166,7 +338166,7 @@
         "company_name": "Tapestry",
         "id": "b333deda-97d7-4a96-9799-34132becee84",
         "title": "E-Commerce Intern - E-Commerce",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -359676,7 +359676,7 @@
         "company_name": "Markel Group",
         "id": "d1a00b5b-0da8-4b04-9e89-3f259a701ce6",
         "title": "AI Automation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -376626,7 +376626,7 @@
         "company_name": "TMX Group",
         "id": "94b49ba1-6d5b-4127-b0e4-d5d20509a4a9",
         "title": "AI Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -384583,7 +384583,7 @@
         "company_name": "Invitation Homes",
         "id": "ef2faf73-e6f3-42de-9c9d-4b35b6fdb91f",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -396391,7 +396391,7 @@
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "id": "5c4ff4e4-2ba8-4244-9b38-08135d57623f",
         "title": "Robotics Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -417173,6 +417173,560 @@
             "Bachelor's",
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "DLH",
+        "id": "46269850-88b4-4389-9530-03cb698df1dc",
+        "title": "AI & Technology Support Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796426824,
+        "date_posted": 1796408233,
+        "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/DLH",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Live Nation Entertainment",
+        "id": "31f13c49-c4eb-48c8-b7d1-6223d71e641d",
+        "title": "Product Management Intern - Festiverse - College Associate",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796426849,
+        "date_posted": 1796342400,
+        "url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Live-Nation-Entertainment",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "First Financial Bank",
+        "id": "1bfa7089-c40d-47eb-9d3b-26036b03d2c0",
+        "title": "Advanced Analytics & Product Delivery Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796426871,
+        "date_posted": 1796342400,
+        "url": "https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/First-Financial-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Teza Technologies",
+        "id": "12c9cbe7-cfc0-4977-abc5-d1db7163857b",
+        "title": "Quantitative Research Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796426839,
+        "date_posted": 1796342400,
+        "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true",
+        "locations": [
+            "London, UK",
+            "Austin, TX",
+            "Yerevan, Armenia"
+        ],
+        "company_url": "https://simplify.jobs/c/Teza-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "McKinstry",
+        "id": "c9d27c80-dd80-4ceb-9270-c5a733dfbfeb",
+        "title": "AI Software Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796426824,
+        "date_posted": 1796426657,
+        "url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/McKinstry",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "McKinstry",
+        "id": "50d57005-a641-4086-83a9-eb863993571d",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796426824,
+        "date_posted": 1796426657,
+        "url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/McKinstry",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Integration Innovation (i3)",
+        "id": "3dae7c70-da42-46cf-b5cd-6111792c080c",
+        "title": "Software Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796426688,
+        "date_posted": 1796398380,
+        "url": "https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/I3",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Microsoft",
+        "id": "ef8a61f9-888f-4e90-8516-8ee777851b21",
+        "title": "Research Intern - AI System Architecture Modeling and Performance",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796426514,
+        "date_posted": 1796426462,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
+        "locations": [
+            "Redmond, WA",
+            "Hillsboro, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "US Foods",
+        "id": "6b40d21a-c1fb-40c7-867b-c093208634df",
+        "title": "Application Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796426513,
+        "date_posted": 1796342400,
+        "url": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447",
+        "locations": [
+            "Rosemont, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/US-Foods",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASML",
+        "id": "6b8f7fe8-83f8-43d3-9fb5-f7c096675149",
+        "title": "Repair and Reuse Database Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796426329,
+        "date_posted": 1796342400,
+        "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ASML",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "iHeartMedia",
+        "id": "d8b262ec-876d-463c-9441-7704b4aa0292",
+        "title": "Digital Product Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796426282,
+        "date_posted": 1796342400,
+        "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/IHeartMedia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Jones Lang LaSalle",
+        "id": "72af3309-5d59-49ab-85b3-78fd0a27b5bf",
+        "title": "Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796426176,
+        "date_posted": 1796342400,
+        "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Jones-Lang-LaSalle",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "cd9782c0-19ba-4429-baa8-85a47ec46223",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796425953,
+        "date_posted": 1796425832,
+        "url": "https://amazon.jobs/en/jobs/10621263/software-engineering-intern",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "c37c39e0-e278-4f9a-94ce-01f713c1c902",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796425958,
+        "date_posted": 1796425836,
+        "url": "https://amazon.jobs/en/jobs/10621264/software-engineering-intern",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KLA",
+        "id": "9719a6ce-7b6a-4407-bf54-d89e70747592",
+        "title": "Systems Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796425924,
+        "date_posted": 1796342400,
+        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "8f97ff87-45cb-4571-a5ab-4d2e77cd0600",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796425953,
+        "date_posted": 1796425832,
+        "url": "https://amazon.jobs/en/jobs/10621262/software-engineering-intern",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bloom Nutrition",
+        "id": "d870bf46-b550-4296-97f7-f1c6388a3ad4",
+        "title": "Influencer Marketing Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796425924,
+        "date_posted": 1796342400,
+        "url": "https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/Influencer-Marketing-Data-Analyst-Intern_R-100429",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Bloom-Nutrition",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "d04d8182-b95d-435b-8d69-edae227c13e2",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796425954,
+        "date_posted": 1796425833,
+        "url": "https://amazon.jobs/en/jobs/10621266/software-engineering-intern",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "8bef8833-ee66-4207-8b89-73a952f5d553",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796425957,
+        "date_posted": 1796425833,
+        "url": "https://amazon.jobs/en/jobs/10621265/software-engineering-intern",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "76b51087-c66e-4d41-84f0-b19d683f2e8a",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796425957,
+        "date_posted": 1796425834,
+        "url": "https://amazon.jobs/en/jobs/10621267/software-engineering-intern",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Auburn University",
+        "id": "f13352d4-3dbc-4fe3-96c7-d318271fd3c1",
+        "title": "Student Web Assistant Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796425820,
+        "date_posted": 1796414700,
+        "url": "https://jobs.auburn.edu/jobs/12896?icims=1&lang=en-us",
+        "locations": [
+            "Auburn, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Auburn-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tesla",
+        "id": "e48f9440-9bcc-4b3a-8972-a54fc764bbc1",
+        "title": "Service Engineer Intern - Product Support Engineer - Service Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796425782,
+        "date_posted": 1796425565,
+        "url": "https://www.tesla.com/careers/search/job/292179",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Johns Hopkins Applied Physics Laboratory",
+        "id": "d97fdebd-ff83-49bc-be7c-ef097c4ef136",
+        "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796425801,
+        "date_posted": 1796406300,
+        "url": "https://careers.jhuapl.edu/jobs/61308?icims=1&lang=en-us",
+        "locations": [
+            "Laurel, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "North Carolina's Electric Cooperatives",
+        "id": "5d78fec5-505e-45bf-9cfd-a4487d68b865",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796425565,
+        "date_posted": 1796425409,
+        "url": "https://recruiting.ultipro.com/NCE1000NCEM/JobBoard/43e4a9c7-9321-42e7-8795-035a140772d9/OpportunityDetail?opportunityId=be6e8fc5-24d3-498e-a427-3d30d36fc354",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/North-Carolinas-Electric-Cooperatives",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
