@@ -238752,7 +238752,7 @@
         "company_name": "Lennox International",
         "id": "d2ed8bfd-47d2-42c8-a039-2a2a90b3c635",
         "title": "Hardware Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2026"
         ],
@@ -363311,7 +363311,7 @@
         "company_name": "Uhaul",
         "id": "e4251f03-b220-46b4-af8d-e74915f6ef3b",
         "title": "Rates & Distribution Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -367778,7 +367778,7 @@
         "company_name": "Blackberry",
         "id": "e2e8b457-9143-4eb9-84fb-e69c9e851644",
         "title": "Marketing Data & AI Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -415346,7 +415346,7 @@
         "company_name": "PrizePicks",
         "id": "be4234b3-9857-49bd-957f-8dbf4ba0ee68",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
