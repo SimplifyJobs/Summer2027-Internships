@@ -392446,7 +392446,7 @@
         "company_name": "Welltower",
         "id": "ff539098-625a-45b9-8e7d-26bdb0672f12",
         "title": "Capital Project Analyst Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -411731,7 +411731,7 @@
         "company_name": "Bruce Power",
         "id": "29787c68-cb6b-407f-bf9a-d727392818d2",
         "title": "Data Analytics Development Student Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
