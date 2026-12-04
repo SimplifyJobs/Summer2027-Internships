@@ -251825,7 +251825,7 @@
         "company_name": "Figure",
         "id": "74c6f147-4883-4604-aff2-061d1669fc6b",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -343290,7 +343290,7 @@
         "company_name": "ProCogia",
         "id": "726bf5e5-369b-4f1f-8aa3-984297944379",
         "title": "Statistical Programming Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026",
             "Fall 2026"
@@ -354406,7 +354406,7 @@
         "company_name": "ASML",
         "id": "7772f70d-d994-4fdf-8874-04f00ed5e24b",
         "title": "Electrical Engineer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -370540,7 +370540,7 @@
         "company_name": "The Marzetti Company",
         "id": "c050f36e-820f-4cd1-90dc-939c7c6c2b4a",
         "title": "IT Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416661,7 +416661,7 @@
         "company_name": "L3Harris Technologies",
         "id": "701ad7d6-9722-4a13-a41e-49b101e2dbba",
         "title": "Embedded Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -418443,6 +418443,147 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oregon State University",
+        "id": "204cae6e-3576-4ca5-abd1-fad2db6b798e",
+        "title": "Research Assistant Intern - Apparel Design",
+        "active": true,
+        "terms": [
+            "Winter 2026"
+        ],
+        "date_updated": 1796351256,
+        "date_posted": 1796256000,
+        "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/Research-Assistant---Apparel-Design_JR0002138",
+        "locations": [
+            "Corvallis, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Oregon-State-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tesla",
+        "id": "11dd9b32-ae9e-460c-958f-69deff33ee49",
+        "title": "Software Engineer Intern - Robotaxi",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796351271,
+        "date_posted": 1796351195,
+        "url": "https://www.tesla.com/careers/search/job/291830",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CHIRP Robotics",
+        "id": "aa9bcffe-0d66-4a14-b77c-9014cc33b4e9",
+        "title": "Hardware Intern - Electrical - Embedded Systems",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796351047,
+        "date_posted": 1796350983,
+        "url": "https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09/apply",
+        "locations": [
+            "Torrance, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Chirp-Robotics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Keysight Technologies",
+        "id": "e5cc359d-79a3-484b-9f12-003d6f474ad2",
+        "title": "Machine Learning Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796350527,
+        "date_posted": 1796343480,
+        "url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
+        "locations": [
+            "Santa Rosa, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Keysight-Technologies-Inc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "30373e59-2ce3-4c10-872f-389f0a6d7f99",
+        "title": "Research Associate Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796350353,
+        "date_posted": 1796256000,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs-Research-Associate-Intern_1219930",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Sunday Robotics",
+        "id": "4cd81082-8d61-4caa-8c93-17619bd07af0",
+        "title": "Robotics Systems Engineer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1796350065,
+        "date_posted": 1796342400,
+        "url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true",
+        "locations": [
+            "Redwood City, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Sunday-Robotics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     }
 ]
