@@ -334794,7 +334794,7 @@
         "company_name": "Meta",
         "id": "25e422e0-1299-4ca3-9866-69b81ebe4afa",
         "title": "Research Scientist Intern - Youth Safety - PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -363311,7 +363311,7 @@
         "company_name": "Lumbermen's",
         "id": "328d4568-bcae-457f-96e8-ea5e59164c08",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -384947,7 +384947,7 @@
         "company_name": "Critical Environment Technologies",
         "id": "22ffdc54-a0ba-4f2a-990a-f4fde578fb3f",
         "title": "Computer Science Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -415856,7 +415856,7 @@
         "company_name": "Blackberry",
         "id": "315c5a94-562d-4c2a-aadc-fe59204c6fbe",
         "title": "Open Source Software Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
