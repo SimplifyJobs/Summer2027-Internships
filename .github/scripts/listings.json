@@ -83568,7 +83568,7 @@
         "company_name": "Clio",
         "id": "23548c7d-01ff-437f-ae9c-07e51f4c86b4",
         "title": "Software Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Winter 2026",
@@ -155743,7 +155743,7 @@
         "company_name": "Vertiv",
         "id": "356b198c-0ed6-4dda-a900-d413165fc712",
         "title": "Power Management Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -225257,7 +225257,7 @@
         "company_name": "Saab",
         "id": "2b3e7e0e-c98f-485f-a747-d5e7d92a1918",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -255739,7 +255739,7 @@
         "company_name": "Marvell",
         "id": "2d866a2b-fec0-4355-b608-8833148a995f",
         "title": "Analog Design Intern Co-op - Master\u2019s",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -370167,7 +370167,7 @@
         "company_name": "GlobalFoundries",
         "id": "47bfdcc8-4ce1-4a8a-b57e-2a7fecbbaaae",
         "title": "Design Verification Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -386449,7 +386449,7 @@
         "company_name": "Fanatics",
         "id": "382e68bd-7f9a-433c-a906-cf3b15984178",
         "title": "Product Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -396451,7 +396451,7 @@
         "company_name": "Runna",
         "id": "454c1586-5186-4801-ac1a-670c32001a32",
         "title": "Full Stack Engineer Intern - Growth",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -396495,7 +396495,7 @@
         "company_name": "Runna",
         "id": "233bb5b9-1103-49b3-abb1-83af20b1b8dd",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411043,7 +411043,7 @@
         "company_name": "Lettuce Entertain You",
         "id": "39266f9b-3a9c-478f-8449-d5d840975313",
         "title": "Lettuce Corporate Intern - Marketing Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417075,7 +417075,7 @@
         "company_name": "PNC Financial Services",
         "id": "2b8f148d-d5dc-4ca0-97cb-c5d714c68693",
         "title": "Product Innovation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
