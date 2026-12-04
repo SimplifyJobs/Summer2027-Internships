@@ -14204,7 +14204,7 @@
         "company_name": "TikTok",
         "id": "74c89fde-4677-4b10-b706-43f45065e8e4",
         "title": "Research Scientist Intern - E-commerce Recommendation - LLM Applications",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -116923,7 +116923,7 @@
         "company_name": "TikTok",
         "id": "7488c664-80c5-4270-8dba-8eeb45c1397a",
         "title": "Machine Learning Scientist Intern - Content Ecology - LLM Application",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -120153,7 +120153,7 @@
         "company_name": "TikTok",
         "id": "6f9b09ce-ac3f-47ef-9225-03bace1084c7",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -120272,7 +120272,7 @@
         "company_name": "TikTok",
         "id": "6fa46b99-9c48-44b2-8d38-e17ef2651837",
         "title": "Software Engineer Intern - Ads Interface",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -120391,7 +120391,7 @@
         "company_name": "TikTok",
         "id": "708992c3-129c-4bbd-9c10-a0ae59f29fd2",
         "title": "Machine Learning Engineer Intern - Performance Monetization",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -120721,7 +120721,7 @@
         "company_name": "TikTok",
         "id": "722bb14f-670f-48c9-8320-e07db2eff930",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -152989,7 +152989,7 @@
         "company_name": "TikTok",
         "id": "76570b32-69dc-4557-ad0d-dfd2480f1605",
         "title": "AI Infrastructure Engineer Intern - Recommendation & LLM",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -201323,7 +201323,7 @@
         "company_name": "Marvell",
         "id": "185a7671-20a9-4d9b-b2d1-54fcd0ec81d1",
         "title": "Reliability Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -226159,7 +226159,7 @@
         "company_name": "North Atlantic Industries",
         "id": "681ee3a4-4960-4e5f-a52d-e808a1eb414a",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -250774,7 +250774,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -377677,7 +377677,7 @@
         "company_name": "Toyota Research Institute",
         "id": "4bed73ce-0d2b-4eff-8458-0f0acf9a99a0",
         "title": "Robotics Intern - Prototyping and Research Operations",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -383170,7 +383170,7 @@
         "company_name": "Toyota Research Institute",
         "id": "7773a702-7d45-44c7-b86b-0b8ad53a257b",
         "title": "Research Intern - Spatial Intelligence for Robotics",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -385516,7 +385516,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -396075,7 +396075,7 @@
         "company_name": "JP Morgan Chase",
         "id": "5d0d0eae-1321-4bd4-adaf-c4a3ea617d41",
         "title": "Machine Learning Intern - Time Series and Reinforcement Learning",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -398786,7 +398786,7 @@
         "company_name": "Charles Schwab",
         "id": "4e617c54-d8d6-419c-8227-7acd67ed01b7",
         "title": "Treasury Modeling Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410085,7 +410085,7 @@
         "company_name": "University Corporation for Atmospheric Research",
         "id": "21cf3bf4-2698-4ea1-8926-1ce2d133ffba",
         "title": "EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -416816,7 +416816,7 @@
         "company_name": "Costello Medical",
         "id": "3cfc6801-9e18-45dc-9055-6ddb5fe23677",
         "title": "Health Economics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
