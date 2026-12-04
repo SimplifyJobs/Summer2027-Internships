@@ -408567,7 +408567,7 @@
         "company_name": "CIBC",
         "id": "48682495-fddb-42c5-8805-e575263a0f2a",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
