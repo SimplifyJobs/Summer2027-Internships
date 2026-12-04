@@ -274756,7 +274756,7 @@
         "company_name": "Navy Federal",
         "id": "a3265bb9-bf8d-4ab6-b4ed-809f2362a4ed",
         "title": "Associate Intern - Lending Automation Technology & Solutions",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -343561,7 +343561,7 @@
         "company_name": "Arch Capital Group",
         "id": "ba0de6a9-5863-4ea4-ae9c-f02606a2461d",
         "title": "Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -395012,7 +395012,7 @@
         "company_name": "Neogen",
         "id": "9c9115ad-7e10-4ed2-9f6d-b00d4a2c8f1c",
         "title": "Embedded Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
