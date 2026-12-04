@@ -176876,7 +176876,7 @@
         "company_name": "Oshkosh",
         "id": "c30bd5ad-aa4e-49e5-9d77-90ebd7322fd1",
         "title": "Supply Chain Data Analytics Intern - Year Round",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -379358,7 +379358,7 @@
         "company_name": "Huawei",
         "id": "52bbf56a-d355-47d0-9bab-5bd8ee11476f",
         "title": "Physical AI Researcher Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -409325,7 +409325,7 @@
         "company_name": "RTX",
         "id": "28a7f343-7c92-46e5-8622-cd33e436bc49",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409533,7 +409533,7 @@
         "company_name": "Intermountain Healthcare",
         "id": "35682b42-deb3-4bc9-a414-a447d30bc8d9",
         "title": "Summer Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
