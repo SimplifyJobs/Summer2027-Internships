@@ -418539,5 +418539,95 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "The Andersons",
+        "id": "cd1367e5-3901-4191-a371-333c94139364",
+        "title": "Application Development Intern - Information Services",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796342774,
+        "date_posted": 1796256000,
+        "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469",
+        "locations": [
+            "Maumee, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Andersons",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Andersons",
+        "id": "c30b4911-944f-40f8-8749-f247e99a100a",
+        "title": "Data Analytics Intern - Information Services",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796342774,
+        "date_posted": 1796256000,
+        "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474",
+        "locations": [
+            "Maumee, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Andersons",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Andersons",
+        "id": "0bdc204b-b384-47e0-a000-c153b92520c6",
+        "title": "AI Development Intern - Information Services",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796342774,
+        "date_posted": 1796256000,
+        "url": "https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/AI-Development-Intern---Information-Services--Summer-2027-_R12472",
+        "locations": [
+            "Maumee, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Andersons",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Synopsys",
+        "id": "ffe8ec63-4d83-4263-bed1-c73d1eaf56c3",
+        "title": "Research and Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796342431,
+        "date_posted": 1796342230,
+        "url": "https://synopsys.avature.net/careers/JobDetail/19962",
+        "locations": [
+            "Marlborough, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Synopsys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
