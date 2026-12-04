@@ -9282,7 +9282,7 @@
         "company_name": "Zoox",
         "id": "948a7229-20bf-4220-9876-ec5879966d9c",
         "title": "Student Worker Intern - Firmware Engineer - Firmware Thermal/Body",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -98668,7 +98668,7 @@
         "company_name": "Databricks",
         "id": "ae507b57-02d4-4bfc-a7e8-6e6d6c0a6521",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -117390,7 +117390,7 @@
         "company_name": "StepStone Group",
         "id": "cef354bd-2b12-4392-972a-2a70f24ca3c6",
         "title": "AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -140227,7 +140227,7 @@
         "company_name": "Epic Games",
         "id": "bc9d071a-1dae-48fc-a18e-293c48a4ccb0",
         "title": "Tools Programmer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -201829,7 +201829,7 @@
         "company_name": "Burlington Stores",
         "id": "8de05538-819d-40af-a938-46dd512caaeb",
         "title": "Sustainability Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -346133,7 +346133,7 @@
         "company_name": "MANN+HUMMEL",
         "id": "ccd783d4-b8da-44c9-93bd-529368e9b01c",
         "title": "Product Management & Market Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -386971,7 +386971,7 @@
         "company_name": "Docusign",
         "id": "ce4d0d8e-1e2b-40d2-af65-feb695922f47",
         "title": "Product Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
