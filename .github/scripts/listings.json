@@ -418656,5 +418656,76 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "3fe29fe8-4ebb-494c-b505-23364603acf6",
+        "title": "Eco & Social Creation Project Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796353767,
+        "date_posted": 1796353606,
+        "url": "https://lifeattiktok.com/search/7715237361527572741",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Toyota Research Institute",
+        "id": "9c29dbc8-cb0e-4206-8a66-5c62e2be5560",
+        "title": "Robotics Intern - Research Transfer and Operations",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796353216,
+        "date_posted": 1796353140,
+        "url": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply",
+        "locations": [
+            "Los Altos, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Toyota-Research-Institute",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Toyota Research Institute",
+        "id": "730f64e0-f424-4e1e-88d3-410bd9cde491",
+        "title": "Automated Driving Advanced Development Intern - Pre-training and Interpretability",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796353216,
+        "date_posted": 1796353139,
+        "url": "https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374/apply",
+        "locations": [
+            "Los Altos, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Toyota-Research-Institute",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
     }
 ]
