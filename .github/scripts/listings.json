@@ -104081,7 +104081,7 @@
         "company_name": "Hubs.is",
         "id": "6a849ae3-5b64-44ef-8bcc-a7bb32766d9f",
         "title": "Product Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -237349,7 +237349,7 @@
         "company_name": "Visa",
         "id": "5f405c1a-fcc4-4c61-996b-826be17bfb30",
         "title": "Research Scientist Intern - Quantum",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -240010,7 +240010,7 @@
         "company_name": "Toyota Research Institute",
         "id": "bc20048b-8487-4494-bbf4-4471e014be8c",
         "title": "Human-Centered AI Research Intern - Causal Reasoning Models",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -344327,7 +344327,7 @@
         "company_name": "Toyota Research Institute",
         "id": "7f61dfdd-f708-4cc6-9b60-e611d259033f",
         "title": "Human Interactive Driving Research Intern - Decision-Making for Driving at the Limits",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -351837,7 +351837,7 @@
         "company_name": "Corning",
         "id": "b2d11e7f-5df2-478b-bced-42cf9f6b3b8f",
         "title": "Haptic Metrology & Stylus Tablet Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -358385,7 +358385,7 @@
         "company_name": "Toyota Research Institute",
         "id": "adf27a1a-83ec-43d1-9803-5725ebe314bc",
         "title": "Robotics Research Intern - Manipulation",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -384373,7 +384373,7 @@
         "company_name": "Forterra",
         "id": "9b07113a-678a-41b9-bb98-fd8e35931087",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -385516,7 +385516,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -411587,7 +411587,7 @@
         "company_name": "Direct Agents",
         "id": "99531ba5-ae13-4b70-b465-14adcb2509b2",
         "title": "AI Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -418772,6 +418772,29 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Trane Technologies",
+        "id": "92409d26-9be3-4292-b9f3-7baede50ba4e",
+        "title": "Electronics Technician Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796379842,
+        "date_posted": 1796169727,
+        "url": "https://careers.tranetechnologies.com/global/en/job/JR-18168",
+        "locations": [
+            "La Crosse, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Trane-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
         ]
     }
 ]
