@@ -215452,7 +215452,7 @@
         "company_name": "National Information Solutions Cooperative",
         "id": "18f5abd9-952b-44fb-9486-05eb2fbf3ff7",
         "title": "Database Conversion Programming Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -376841,7 +376841,7 @@
         "company_name": "Bracco",
         "id": "146e2884-2956-4a84-9f53-3abbc462c608",
         "title": "Software Engineer Intern/Co-op - R&D Sustaining",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
