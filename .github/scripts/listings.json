@@ -1,76 +1,5 @@
 [
     {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Tessera Labs",
-        "id": "5023b582-d7cc-49cf-9ae0-49dca04f35b1",
-        "title": "Software Engineering Intern - Frontend",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775629261,
-        "date_posted": 1775628495,
-        "url": "https://jobs.ashbyhq.com/tessera-labs/4614d053-2c8f-4317-8cd2-1d1290721b06/application",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tessera-Labs",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "LMI ",
-        "id": "b4af7487-860d-4d23-825b-6a638dcf0981",
-        "title": "Data & Financial Analytics Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775629261,
-        "date_posted": 1775628284,
-        "url": "https://careers-lmi.icims.com/jobs/13868/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/LMI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "ByteDance",
-        "id": "00b962ad-7300-4a69-b5ea-dc0b7bad5669",
-        "title": "Security Engineering Project - Watermark",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775629599,
-        "date_posted": 1775628547,
-        "url": "https://jobs.bytedance.com/en/position/7625759034518128901/detail",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/ByteDance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
         "date_updated": 1777633706,
         "sponsorship": "Does Not Offer Sponsorship",
         "active": false,
@@ -14252,7 +14181,7 @@
         "company_name": "TikTok",
         "id": "55c29391-7472-4e4d-a26f-2f38c7efc55e",
         "title": "Research Scientist Intern - E-commerce Recommendation - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -28335,7 +28264,7 @@
         "company_name": "TikTok",
         "id": "810e50c9-00ba-458d-bdb0-89ae72adc9f9",
         "title": "Research Scientist Intern - Nextgen LLM",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -116734,7 +116663,7 @@
         "company_name": "TikTok",
         "id": "69040dc4-2a49-4a97-8a41-75f8926c7b5a",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -116758,7 +116687,7 @@
         "company_name": "TikTok",
         "id": "55417269-0302-4607-96a4-1ed2b420ba05",
         "title": "Software Engineer Intern - Trust and Safety Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -116782,7 +116711,7 @@
         "company_name": "TikTok",
         "id": "54936466-1738-4f96-99aa-7dca5c1c5fb1",
         "title": "Machine Learning Engineer Intern - Data Search Search Quality",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -116805,7 +116734,7 @@
         "company_name": "TikTok",
         "id": "53d06972-e847-4ab6-baf8-27f2642beba6",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -116923,7 +116852,7 @@
         "company_name": "TikTok",
         "id": "583da786-a806-4182-a9ea-6299307644ac",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -117351,7 +117280,7 @@
         "company_name": "TikTok",
         "id": "8f05dd2f-befa-4ddd-8488-134b03cc716d",
         "title": "Software Engineer Intern - Agentic Creation-Effect Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -117399,7 +117328,7 @@
         "company_name": "TikTok",
         "id": "53a8204a-f36a-48a4-acc6-87134c891a73",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -117494,7 +117423,7 @@
         "company_name": "TikTok",
         "id": "7ebfe14e-9cc5-4d58-a36d-60f66838f248",
         "title": "Software Engineer Intern - Business Integrity",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -120248,7 +120177,7 @@
         "company_name": "TikTok",
         "id": "4ef18c97-61e7-45fb-96b5-55d9163a1786",
         "title": "Software Engineer Intern - Effects Performance",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -120531,7 +120460,7 @@
         "company_name": "TikTok",
         "id": "6c0be2d1-eac9-429a-b900-df719577d679",
         "title": "Machine Learning Engineer Intern - Commerce Ads - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -120651,7 +120580,7 @@
         "company_name": "TikTok",
         "id": "6454b1b2-6daf-4a13-9e9f-47209a333d39",
         "title": "Backend Software Engineer Intern - LIVE Foundation Governance Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -120745,7 +120674,7 @@
         "company_name": "TikTok",
         "id": "5182ae3f-a0b7-4e07-80fd-25a69767ee5d",
         "title": "Software Engineer Intern - Transaction Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -122173,7 +122102,7 @@
         "company_name": "TikTok",
         "id": "861c7a8a-d9c3-4137-b070-331f0d26e5b3",
         "title": "Data Scientist Intern - VOD Data",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -122245,7 +122174,7 @@
         "company_name": "TikTok",
         "id": "7fdf2de6-75ca-4715-8764-720c7cc52695",
         "title": "Data Engineer Intern - Ads Targeting",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -131602,7 +131531,7 @@
         "company_name": "TikTok",
         "id": "5c3d16dc-fd92-4496-aeb5-c3bead9bdd18",
         "title": "Data Science Intern - Advertisement Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -132996,7 +132925,7 @@
         "company_name": "TikTok",
         "id": "56973e0e-ee92-4898-b2d3-7f5df827f064",
         "title": "Product Manager Intern - Scaled Growth",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -138774,7 +138703,7 @@
         "company_name": "TikTok",
         "id": "5fef5ebc-9956-4edd-8a29-1eee01522d58",
         "title": "Software Engineer Intern - TikTok Search Data Infrastructure",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -142155,7 +142084,7 @@
         "company_name": "TikTok",
         "id": "7a6d014a-e6ad-4587-8acf-9acfe710342d",
         "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -142179,7 +142108,7 @@
         "company_name": "TikTok",
         "id": "4ecdff57-6188-48f4-9540-4521c485bc53",
         "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -142471,7 +142400,7 @@
         "company_name": "TikTok",
         "id": "79ddabd2-cd14-4fd6-8aec-f82858b2190e",
         "title": "Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -144782,7 +144711,7 @@
         "company_name": "TikTok",
         "id": "892947b6-4cac-464b-941a-7244615e4d0a",
         "title": "Data Engineer Intern - E-commerce",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -146361,7 +146290,7 @@
         "company_name": "TikTok",
         "id": "7fff5796-fc88-4d04-a6fa-be35e0bdb2e0",
         "title": "AI Product Manager Intern - Product Social",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -150056,7 +149985,7 @@
         "company_name": "TikTok",
         "id": "63b147f7-67e5-40ea-bf27-906ad1de151c",
         "title": "Product Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -179940,7 +179869,7 @@
         "company_name": "TikTok",
         "id": "82b82765-ac44-4015-94fc-97d512495e37",
         "title": "AI Governance Strategy Product Manager Intern - Platform Trust and Ecosystem",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -240642,7 +240571,7 @@
         "company_name": "TikTok",
         "id": "7c51e306-a24c-4fac-b188-b36e0bc3f128",
         "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -288847,7 +288776,7 @@
         "company_name": "TikTok",
         "id": "8b0296b6-e7e6-41b4-a423-68e926dd861f",
         "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -289431,7 +289360,7 @@
         "company_name": "TikTok",
         "id": "5b324f86-93db-4206-a6be-2406d36267e0",
         "title": "Machine Learning Engineer Intern - Monetization Technology - Ads Core Global",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -300670,7 +300599,7 @@
         "company_name": "TikTok",
         "id": "82b6632f-b168-481a-8a24-958666999060",
         "title": "Machine Learning Engineer Intern - E-Commerce User Growth",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -302792,7 +302721,7 @@
         "company_name": "TikTok",
         "id": "6a52bbeb-8e4d-4bdc-a47d-146909ee1af7",
         "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -302954,7 +302883,7 @@
         "company_name": "TikTok",
         "id": "5dc52d6c-5a68-444c-93ad-dada1108efae",
         "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -324713,7 +324642,7 @@
         "company_name": "TikTok",
         "id": "52807e76-e549-4151-acee-65e13a613edf",
         "title": "Client Solutions Manager Intern - GBS-LATAM",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -341714,7 +341643,7 @@
         "company_name": "TikTok",
         "id": "514d3f93-a8b0-4017-9379-b1b6253b11d7",
         "title": "Brand Search Ads Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -354988,7 +354917,7 @@
         "company_name": "TikTok",
         "id": "559f2104-6ca2-4331-8157-be28b1324602",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -376516,7 +376445,7 @@
         "company_name": "TikTok",
         "id": "7be3b067-334e-4e71-9af4-fa7933195bdb",
         "title": "Software Engineer Intern - TikTok Search",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -379880,7 +379809,7 @@
         "company_name": "TikTok",
         "id": "8f47d73c-faa0-4332-89e2-eebc74191786",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -402797,7 +402726,7 @@
         "company_name": "State Street",
         "id": "88be1e49-fd4a-47e7-b619-2ae077b5a9b4",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -402944,7 +402873,7 @@
         "company_name": "State Street",
         "id": "6c7b43f4-b15e-4ae1-8489-6a0258f733c5",
         "title": "Data Engineering & Product Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -412758,7 +412687,7 @@
         "company_name": "Leidos",
         "id": "7c45a350-47ac-49d8-a0df-c58b8c558049",
         "title": "Aviation Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -415586,7 +415515,7 @@
         "company_name": "Qualitest",
         "id": "6bc6f8e7-7584-44fb-b7dc-0cdb91c82239",
         "title": "AI & Data Center of Excellence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
