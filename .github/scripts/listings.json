@@ -1,53 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Trane Technologies",
-        "id": "4e27b302-b661-4e1d-ac6d-1b4931f4114d",
-        "title": "Analytics & Data Science Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775716824,
-        "date_posted": 1775714921,
-        "url": "https://careers.tranetechnologies.com/global/en/job/92502564",
-        "locations": [
-            "Minneapolis, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/Trane-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Hewlett Packard Enterprise",
-        "id": "76a26c72-015e-4cc9-8c41-67ead0955ae4",
-        "title": "Product Marketing Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775716393,
-        "date_posted": 1775714921,
-        "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Product-Marketing-Intern_1202315-1",
-        "locations": [
-            "Spring, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Cloudflare",
         "id": "05e0144d-4638-4675-a404-a01fc305640b",
@@ -294740,7 +294693,7 @@
         "company_name": "Manulife Financial",
         "id": "544ce77e-7c9e-4a5b-906c-328f44f3e43c",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -349773,7 +349726,7 @@
         "company_name": "LexisNexis Risk Solutions",
         "id": "5e330896-c4d5-49b9-815e-79ff21bc19c7",
         "title": "Product Management Intern - Insurance",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
