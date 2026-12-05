@@ -417222,5 +417222,58 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "KLA",
+        "id": "c08ecf7c-eb88-4543-842e-7c86506772c7",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2028",
+            "Summer 2028"
+        ],
+        "date_updated": 1796512719,
+        "date_posted": 1796428800,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "KLA",
+        "id": "2a7fb60b-e897-4591-9976-b78f81952ffc",
+        "title": "Materials Science & Data Analytics R&D Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2028",
+            "Summer 2028"
+        ],
+        "date_updated": 1796512698,
+        "date_posted": 1796428800,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
     }
 ]
