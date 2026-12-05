@@ -256617,7 +256617,7 @@
         "company_name": "Greenheck Group",
         "id": "f8aa999f-66d3-4ae6-b0bf-286944064197",
         "title": "Application Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -297807,7 +297807,7 @@
         "company_name": "Meta",
         "id": "011d85a2-4a19-4a98-8741-666607401044",
         "title": "Research Scientist Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
