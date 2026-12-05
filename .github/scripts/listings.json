@@ -243032,7 +243032,7 @@
         "company_name": "Cadence Design Systems",
         "id": "4e7f83af-b1d7-4d3f-87d2-6c7b9c561e5c",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -337298,7 +337298,7 @@
         "company_name": "Applied Materials",
         "id": "429206eb-1f40-45d7-b889-7f15adca52b5",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
