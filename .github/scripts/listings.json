@@ -348679,7 +348679,7 @@
         "company_name": "ParetoHealth",
         "id": "150a2f8b-ff3c-4b5e-b0e9-62ac7286a822",
         "title": "Product Manager Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -355330,7 +355330,7 @@
         "company_name": "Logiqal",
         "id": "18a5b607-afda-4651-8127-866b02920c87",
         "title": "Quantum Error Correction and Architecture Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -412584,7 +412584,7 @@
         "company_name": "Raymond James Financial",
         "id": "1608b956-c070-4a4f-ba60-5c4f0ad87021",
         "title": "Technology Summer Associate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
