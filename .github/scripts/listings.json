@@ -195054,7 +195054,7 @@
         "company_name": "CNA Insurance",
         "id": "282fc534-4cf8-4c34-b2b9-92e29bff62ce",
         "title": "Technology Internship - Software Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -201762,7 +201762,7 @@
         "company_name": "Ingredion",
         "id": "30dd5981-4dd4-4270-a114-1f8d10583205",
         "title": "Supply Chain Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
