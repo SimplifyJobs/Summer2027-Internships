@@ -248635,7 +248635,7 @@
         "company_name": "Rippling",
         "id": "93ae3a0d-e1e0-4d7a-ad67-4adba9311b49",
         "title": "Machine Learning Software Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367646,7 +367646,7 @@
         "company_name": "DreamWorks Animation",
         "id": "7c550bda-63c1-4f24-a286-0415d6f94aa5",
         "title": "Media Tech: Data \u2013 AI & Machine Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418723,7 +418723,7 @@
         "company_name": "TerraPower",
         "id": "66afd4ab-a475-440c-aac5-f0942d381b46",
         "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
