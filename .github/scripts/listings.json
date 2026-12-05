@@ -89666,7 +89666,7 @@
         "company_name": "Citadel Securities",
         "id": "c76dbe61-c0f6-47a8-b05e-b219b4e28fb7",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -211971,7 +211971,7 @@
         "company_name": "National Information Solutions Cooperative",
         "id": "a9bfa56a-2b9d-4f54-922b-5a88a03a6af6",
         "title": "Database Conversion Programming Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -229426,7 +229426,7 @@
         "company_name": "Citadel Securities",
         "id": "25dd4ce6-5b41-41fb-9f9c-dabce0749a16",
         "title": "Quantitative Researcher Intern - US",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -238597,7 +238597,7 @@
         "company_name": "TRC Companies",
         "id": "9e8ec50b-4857-4cc5-b158-8915ba1d6071",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -243173,7 +243173,7 @@
         "company_name": "Cadence Design Systems",
         "id": "63cf14be-15d6-45cd-a870-179516ae1a29",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -386365,7 +386365,7 @@
         "company_name": "Waymo",
         "id": "62a276ae-a9d7-4971-91d6-af6673585530",
         "title": "Agentic AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -393618,7 +393618,7 @@
         "company_name": "QSL",
         "id": "d9d37c94-a957-47d8-acce-351a80f126dc",
         "title": "Software Development and Artificial Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -418898,5 +418898,143 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Snap",
+        "id": "13deec22-62db-4b11-acc6-91cc61cf63fc",
+        "title": "Research Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796437622,
+        "date_posted": 1796342400,
+        "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Snap",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Starfish Space",
+        "id": "f19abac7-34db-421e-bbfb-6b4bf288fca8",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796436758,
+        "date_posted": 1796428800,
+        "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true",
+        "locations": [
+            "Tukwila, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Starfish-Space",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tencent",
+        "id": "a74c7ee2-e18b-4cae-8c98-32b386320bdc",
+        "title": "Large Model Algorithm Researcher Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796436726,
+        "date_posted": 1796342400,
+        "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tencent",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tencent",
+        "id": "16652e28-880b-454c-a2b8-3fc921a03777",
+        "title": "Large Model Algorithm Researcher Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796436726,
+        "date_posted": 1796342400,
+        "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Large-Model-Algorithm-Researcher-Intern_R108458-1",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tencent",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TerraPower",
+        "id": "c877731f-88a4-44d1-85b7-eab9d5e72212",
+        "title": "Operations Technical Data Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796436361,
+        "date_posted": 1796435851,
+        "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009",
+        "locations": [
+            "Everett, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/TerraPower",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Applied Materials",
+        "id": "1ef13ad3-5d4b-4911-8d51-49546d1b1efa",
+        "title": "Product Line Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796436378,
+        "date_posted": 1796342400,
+        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Product-Line-Management-Intern--Bachelor-s--Santa-Clara--CA-_R2632872",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Applied-Materials",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
