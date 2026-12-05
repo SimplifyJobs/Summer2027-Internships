@@ -246957,7 +246957,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367601,7 +367601,7 @@
         "company_name": "DreamWorks Animation",
         "id": "f634ba6c-43d0-4af8-9a2c-a7301b0b3296",
         "title": "Media Tech: Product & Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
