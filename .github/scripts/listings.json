@@ -86051,7 +86051,7 @@
         "company_name": "Citadel",
         "id": "1f74ca3f-e832-45e6-bc13-b8222034e373",
         "title": "Quantitative Research Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -89683,7 +89683,7 @@
         "company_name": "Citadel",
         "id": "48327e8c-a8f7-4339-83a4-019ef774f663",
         "title": "Quantitative Research Analyst Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -89756,7 +89756,7 @@
         "company_name": "Citadel",
         "id": "28286b52-4c99-4d00-a870-d919c13d68c6",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -95729,7 +95729,7 @@
         "company_name": "Citadel",
         "id": "bd8719b9-2be8-458c-ad81-df18b03a5ef2",
         "title": "Quantitative Research Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -125702,7 +125702,7 @@
         "company_name": "Citadel",
         "id": "de926b0a-99e7-4dbd-94cd-334ec565be9f",
         "title": "Sector Data Scientist Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -218112,7 +218112,7 @@
         "company_name": "LabCorp",
         "id": "da9bd09e-497e-4156-97b9-4e15e2f7f027",
         "title": "Financial Analytics & Technology Intern - Financial Analytics Team",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -230859,7 +230859,7 @@
         "company_name": "Citadel",
         "id": "097e4adf-07db-4666-8e68-29b3364bc0eb",
         "title": "Quantitative Researcher Post-Doctoral Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -365496,7 +365496,7 @@
         "company_name": "Kensington",
         "id": "3646873a-8686-46f7-9475-cebfe98ac4ff",
         "title": "BI/Data Analyst Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -393409,7 +393409,7 @@
         "company_name": "Neogen",
         "id": "9c9115ad-7e10-4ed2-9f6d-b00d4a2c8f1c",
         "title": "Embedded Systems Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -418689,6 +418689,255 @@
             "East Syracuse, NY"
         ],
         "company_url": "https://simplify.jobs/c/Saab",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "T-Mobile",
+        "id": "b3ab30a1-a798-4bfe-a142-e67222dc89b9",
+        "title": "Software Engineering AI & Data Intelligence Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796429038,
+        "date_posted": 1796342400,
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/T-Mobile",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "T-Mobile",
+        "id": "68e52937-1caf-43ac-914a-cb537094b82a",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796429039,
+        "date_posted": 1796342400,
+        "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/T-Mobile",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Skanska",
+        "id": "77b437d8-3651-45a8-87be-06c97a7cf843",
+        "title": "Data Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796428982,
+        "date_posted": 1796342400,
+        "url": "https://careers-skanska.icims.com/jobs/10788/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Charlotte, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Skanska",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Pacific Northwest National Laboratory",
+        "id": "08ce2f7b-0219-436d-a44b-ac5d5df33ca4",
+        "title": "Master's Intern - Chemical & Bio Processing",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796429041,
+        "date_posted": 1796414700,
+        "url": "https://careers.pnnl.gov/jobs/15398?icims=1&lang=en-us",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Pacific-Northwest-National-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Xometry",
+        "id": "86fdf543-5691-4cd8-b5fb-b0a1703cb0d9",
+        "title": "Marketing Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796428814,
+        "date_posted": 1796416065,
+        "url": "https://job-boards.greenhouse.io/xometry/jobs/5317432007",
+        "locations": [
+            "Lexington, KY",
+            "North Bethesda, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Xometry",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Honeywell",
+        "id": "9dbecbb2-1953-4baa-aef4-40cde7031286",
+        "title": "Data Science Engineer PhD Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796428847,
+        "date_posted": 1796428629,
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Honeywell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TerraPower",
+        "id": "66afd4ab-a475-440c-aac5-f0942d381b46",
+        "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796428814,
+        "date_posted": 1796419292,
+        "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/TerraPower",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Honeywell",
+        "id": "4eaf54ce-974c-4b66-bd79-a8cec622049c",
+        "title": "Data Engineer Intern - Data Engineering",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796428848,
+        "date_posted": 1796428628,
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159289",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Honeywell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TerraPower",
+        "id": "b3ddfe2a-6c3c-4af3-a41f-84b7188f6f29",
+        "title": "AI Developer Intern - Finance",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796428814,
+        "date_posted": 1796420948,
+        "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/TerraPower",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Honeywell",
+        "id": "57fb29f0-9d9b-4f8b-9b8c-fd720f83679a",
+        "title": "Full Stack Data Engineer Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796428849,
+        "date_posted": 1796428629,
+        "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159301",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Honeywell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TerraPower",
+        "id": "06de1bf6-78c0-46b5-9402-d1729c994fa2",
+        "title": "Digital Twin Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796428814,
+        "date_posted": 1796421579,
+        "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/TerraPower",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
