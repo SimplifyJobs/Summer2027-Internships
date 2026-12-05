@@ -246957,7 +246957,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -248635,7 +248635,7 @@
         "company_name": "Rippling",
         "id": "93ae3a0d-e1e0-4d7a-ad67-4adba9311b49",
         "title": "Machine Learning Software Engineer Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -324202,7 +324202,7 @@
         "company_name": "RTX",
         "id": "7ffed1dc-9635-4e2b-87f6-9098f3eab4ac",
         "title": "Electro-Optics Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367492,7 +367492,7 @@
         "company_name": "DreamWorks Animation",
         "id": "afbcd8c5-60ad-498a-905c-6a091dffe1a3",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367557,7 +367557,7 @@
         "company_name": "DreamWorks Animation",
         "id": "e832399b-6fc9-412c-8faf-1b119592a939",
         "title": "Streaming Platforms \u2013 Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367580,7 +367580,7 @@
         "company_name": "DreamWorks Animation",
         "id": "cd84e473-a1ed-43d0-aa60-ec9767d01242",
         "title": "Media Tech: Data \u2013 AI & Machine Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
