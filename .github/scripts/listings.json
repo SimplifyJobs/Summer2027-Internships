@@ -419015,5 +419015,27 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Preference Model",
+        "id": "bc6d749e-26aa-45ee-8c96-5b92e6a1846b",
+        "title": "Research Fellow - Alignment & Safety",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1796454554,
+        "date_posted": 1796428800,
+        "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Preference-Model",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
