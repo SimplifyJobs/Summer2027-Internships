@@ -113232,7 +113232,7 @@
         "company_name": "Baseten",
         "id": "1fefa123-5f4a-45e9-b0eb-c51de18773df",
         "title": "Fellow",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -194473,7 +194473,7 @@
         "company_name": "Super",
         "id": "5381d494-c740-425b-9fff-4d9d0b1fe091",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -309563,7 +309563,7 @@
         "company_name": "Citco",
         "id": "2016c8e0-5c76-4879-97e8-90fecbc6eb8f",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -372546,7 +372546,7 @@
         "company_name": "NBCUniversal",
         "id": "54a75919-6e10-4a6a-8257-af5ebf85bf60",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418723,7 +418723,7 @@
         "company_name": "TerraPower",
         "id": "66afd4ab-a475-440c-aac5-f0942d381b46",
         "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
