@@ -412466,7 +412466,7 @@
         "company_name": "Northrop Grumman",
         "id": "e4d5b49b-34d0-46d7-9e4a-94eef0443516",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412536,7 +412536,7 @@
         "company_name": "Veradigm",
         "id": "924e30ed-5f9a-4dcf-980c-cc3e473e4b12",
         "title": "Client Success Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
