@@ -2,30 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "Cloudflare",
-        "id": "05e0144d-4638-4675-a404-a01fc305640b",
-        "title": "Global Customer Services \u2013 AI Builder Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775728989,
-        "date_posted": 1775726376,
-        "url": "https://boards.greenhouse.io/cloudflare/jobs/7736663",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Cloudflare",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Robert Bosch Venture Capital",
         "id": "bb1fd9d2-9d1b-4262-b5ff-bfc8e32edd2a",
         "title": "ETAS Agile Project Delivery Intern",
@@ -184140,7 +184116,7 @@
         "company_name": "Nationwide",
         "id": "02d9e13e-0a78-4ac3-ac88-bcc860a02ee5",
         "title": "State Product Analyst Intern - Personal Lines",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -309587,7 +309563,7 @@
         "company_name": "Citco",
         "id": "2016c8e0-5c76-4879-97e8-90fecbc6eb8f",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -367558,7 +367534,7 @@
         "company_name": "DreamWorks Animation",
         "id": "111a5ae2-cb1d-4c0a-9713-cddf5bff9aec",
         "title": "Studio Operations \u2013 Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367739,7 +367715,7 @@
         "company_name": "DreamWorks Animation",
         "id": "11062ea1-3848-48c8-9f5c-dca8a645a06e",
         "title": "Advertising & Partnerships: Ad Products Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -419037,5 +419013,28 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tactile Medical",
+        "id": "04c53469-2eb9-4dfa-9c39-559e2833adfd",
+        "title": "Payer Relations Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796461750,
+        "date_posted": 1796334814,
+        "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009",
+        "locations": [
+            "Minneapolis, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Tactile-Medical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
