@@ -2,27 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Tandem Diabetes Care",
-        "id": "3d3c84a4-42aa-4981-ba2e-f8cb88cdd251",
-        "title": "Agentic AI Analytics Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775697670,
-        "date_posted": 1775696758,
-        "url": "https://tandemdiabetes.wd12.myworkdayjobs.com/tandemdiabetes/job/California---Barnes/Agentic-AI-Analytics-Intern_JR100980-1",
-        "locations": [
-            "Del Mar, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tandem-Diabetes-Care",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "Trane Technologies",
         "id": "4e27b302-b661-4e1d-ac6d-1b4931f4114d",
         "title": "Analytics & Data Science Intern",
@@ -6660,28 +6639,6 @@
         "date_posted": 1776158013,
         "company_url": "",
         "is_visible": true
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Superbet",
-        "id": "6f605e37-42f0-46bc-86a0-75836f976cc3",
-        "title": "Super Erasmus Traineeship",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1776162317,
-        "date_posted": 1775696901,
-        "url": "https://job-boards.eu.greenhouse.io/superbet/jobs/4807395101",
-        "locations": [
-            "London, UK",
-            "Madrid, Spain"
-        ],
-        "company_url": "https://simplify.jobs/c/Superbet",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -363148,7 +363105,7 @@
         "company_name": "Docusign",
         "id": "0d908546-5e6a-4bc3-9b63-4306b910d816",
         "title": "Product Manager Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
