@@ -167456,7 +167456,7 @@
         "company_name": "TWG Global",
         "id": "41911f17-07a7-48d7-851e-c45ea9dc2e89",
         "title": "Data Science Intern - MAQR",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -167527,7 +167527,7 @@
         "company_name": "TWG Global",
         "id": "249dfb65-9e20-4363-a0e2-63f60ee6ee41",
         "title": "Data Science Intern - SOLT",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
