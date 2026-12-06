@@ -123290,7 +123290,7 @@
         "company_name": "Rockwell Automation",
         "id": "64937bd9-0018-42de-9034-181d0d384f1d",
         "title": "Embedded Software Engineer Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027",
             "Spring 2027"
@@ -211967,7 +211967,7 @@
         "company_name": "Walmart",
         "id": "f00e8399-0777-4e56-b2cb-0fd0631a0655",
         "title": "Software Engineer 2 Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -215724,7 +215724,7 @@
         "company_name": "LabCorp",
         "id": "da9bd09e-497e-4156-97b9-4e15e2f7f027",
         "title": "Financial Analytics & Technology Intern - Financial Analytics Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -244683,7 +244683,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -406984,7 +406984,7 @@
         "company_name": "Verizon Communications",
         "id": "b583180c-e8d7-4c11-8a03-422d2c997de6",
         "title": "Marketing Technology Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407594,7 +407594,7 @@
         "company_name": "Synopsys",
         "id": "e501a2aa-2c41-4e32-96d8-08df2a35aeb0",
         "title": "Technical-Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
