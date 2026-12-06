@@ -55657,7 +55657,7 @@
         "company_name": "NewsBreak",
         "id": "ee5e38e3-bc10-4546-b6de-d39065ac25f1",
         "title": "Research Intern - Agent Reinforcement Learning Training",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -378805,7 +378805,7 @@
         "company_name": "Toyota Research Institute",
         "id": "7773a702-7d45-44c7-b86b-0b8ad53a257b",
         "title": "Research Intern - Spatial Intelligence for Robotics",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
