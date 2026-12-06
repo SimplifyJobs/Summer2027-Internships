@@ -2,54 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Workato",
-        "id": "9192d236-f16d-4cf9-8ba9-11e6e202a763",
-        "title": "Intern AI Engineering",
-        "active": false,
-        "terms": [
-            "Winter 2026",
-            "Spring 2027"
-        ],
-        "date_updated": 1775802944,
-        "date_posted": 1775802076,
-        "url": "https://job-boards.greenhouse.io/workato/jobs/8492935002",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Workato",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "d6bac751-7058-4ed0-98bf-bebbffe2e038",
-        "title": "Software Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775802912,
-        "date_posted": 1775800971,
-        "url": "https://careers-gdms.icims.com/jobs/71986/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Scottsdale, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "Octopus Energy",
         "id": "a02605a9-5690-46b4-a310-79bfa8d9cdf4",
         "title": "Octopus In Colour Intern - Flexibility - Data",
