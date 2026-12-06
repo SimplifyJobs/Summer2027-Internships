@@ -218629,7 +218629,7 @@
         "company_name": "Oshkosh",
         "id": "a95a5a5f-cc5c-44fe-9046-aeebb25d6f3c",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
