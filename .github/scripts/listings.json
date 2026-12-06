@@ -339939,7 +339939,7 @@
         "company_name": "Toyota Research Institute",
         "id": "e3c3ec07-903b-4d30-ab26-7781d86dbcb9",
         "title": "Human Interactive Driving Research Intern - Perception for Driving at the Limits",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -339962,7 +339962,7 @@
         "company_name": "Toyota Research Institute",
         "id": "7f61dfdd-f708-4cc6-9b60-e611d259033f",
         "title": "Human Interactive Driving Research Intern - Decision-Making for Driving at the Limits",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -358690,7 +358690,7 @@
         "company_name": "Toyota Research Institute",
         "id": "c856142a-f394-49c5-b12d-1b6b4aaade29",
         "title": "Robotics Intern - Human-Robot Interaction",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -364796,7 +364796,7 @@
         "company_name": "Toyota Research Institute",
         "id": "f8f1d3de-c885-4d0f-b2bb-5d806c23fd4d",
         "title": "Automated Driving Advanced Development Intern - Machine Learning Research",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -388765,7 +388765,7 @@
         "company_name": "Biohub",
         "id": "3e95bd83-3d96-4d6d-b233-f8ff7fe4738b",
         "title": "AI Research Scientist Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
