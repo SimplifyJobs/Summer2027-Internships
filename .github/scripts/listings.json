@@ -167503,7 +167503,7 @@
         "company_name": "TWG Global",
         "id": "9c26a485-d943-4b6b-af9f-3c1abadde094",
         "title": "AI Data Science Intern - AI/ML Center of Excellence",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -415301,7 +415301,7 @@
         "company_name": "Parsons",
         "id": "8e2cbe53-f1e9-40ac-b13e-5525a58c8eb8",
         "title": "Computer Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
