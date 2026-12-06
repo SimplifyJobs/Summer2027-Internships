@@ -384444,7 +384444,7 @@
         "company_name": "Texas Instruments",
         "id": "09de125b-81fc-4aaf-abf4-9de34a890a79",
         "title": "Systems Engineer Intern - Gan",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416910,6 +416910,315 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Colgate-Palmolive",
+        "id": "2c39041e-16a9-4628-af94-d7b2bf79c76a",
+        "title": "Customer Experience Service Center Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796549260,
+        "date_posted": 1790201371,
+        "url": "https://jobs.colgate.com/job/Overland-Park-CXEC-Analyst-Intern-KS-66062/1433011900/?ats=successfactors",
+        "locations": [
+            "Overland Park, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Colgate-Palmolive",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Skyworks",
+        "id": "2a8c10d1-a83a-4c0d-81b4-2ffaec5ba772",
+        "title": "Product Engineering Co-op",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2027",
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1796549252,
+        "date_posted": 1790029051,
+        "url": "https://careers.skyworksinc.com/job/Ottawa-Product-Engineering-Co-Op-(Jan-Dec-2027)-ON-K2K-3G7/1432258100/?ats=successfactors",
+        "locations": [
+            "Ottawa, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Colgate-Palmolive",
+        "id": "261810ee-5952-4ed0-af3b-7fcf80ba1220",
+        "title": "CX Measurement Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796549047,
+        "date_posted": 1790201371,
+        "url": "https://jobs.colgate.com/job/Overland-Park-CX-Measurement-Analyst-Intern-KS-66062/1432946400/?ats=successfactors",
+        "locations": [
+            "Overland Park, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Colgate-Palmolive",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Skyworks",
+        "id": "1fb418ad-a3f5-46e2-a656-bc2a9fa86cbc",
+        "title": "Semiconductor Module Design Co-op",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2027"
+        ],
+        "date_updated": 1796548878,
+        "date_posted": 1786565378,
+        "url": "https://careers.skyworksinc.com/job/Irvine-Semiconductor-Module-Design-Co-Op-(WinterSpring-2027)-CA-92617/1418787500/?ats=successfactors",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Skyworks",
+        "id": "1f106c83-8f75-413f-8c8a-c60c0dcadf47",
+        "title": "Digital Systems Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796548863,
+        "date_posted": 1793226498,
+        "url": "https://careers.skyworksinc.com/job/Greensboro-Digital-Systems-Engineering-Intern-NC-27409/1444656500/?ats=successfactors",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Skyworks",
+        "id": "21e5f93e-c355-40ee-9a8f-0065071b8782",
+        "title": "Software Engineer Intern - Software R&D",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796548886,
+        "date_posted": 1793052779,
+        "url": "https://careers.skyworksinc.com/job/Greensboro-Software-Engineering-Intern,-SWR-NC-27409/1443852300/?ats=successfactors",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Skyworks",
+        "id": "1bf66123-b5cc-4e7a-bf00-983666df4088",
+        "title": "Product Test Engineer Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796548712,
+        "date_posted": 1790000122,
+        "url": "https://careers.skyworksinc.com/job/Austin-Co-Op-TX-78702/1431937600/?ats=successfactors",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Skyworks",
+        "id": "1671cc1d-e232-4d35-84da-0a15a2189a9d",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796548702,
+        "date_posted": 1790000121,
+        "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431938900/?ats=successfactors",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Skyworks",
+        "id": "119db96f-72b5-430c-ab66-31ab464115ab",
+        "title": "Firmware Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796548541,
+        "date_posted": 1795562355,
+        "url": "https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200/?ats=successfactors",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Colgate-Palmolive",
+        "id": "0fccc7a7-9d1f-497d-9ecc-584771c97d6e",
+        "title": "Key Account Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796548502,
+        "date_posted": 1796399255,
+        "url": "https://jobs.colgate.com/job/Surrey-Key-Account-Intern-(fmd)-ENG/1455945700/?ats=successfactors",
+        "locations": [
+            "Woking, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Colgate-Palmolive",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Skyworks",
+        "id": "059b7ccd-48a8-4ea4-8211-92f979643e43",
+        "title": "Product/Test Engineering Co-op",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796548166,
+        "date_posted": 1789417907,
+        "url": "https://careers.skyworksinc.com/job/Milpitas-ProductTest-Engineering-Co-Op-(Jan-June-2027)-CA-95035/1429765300/?ats=successfactors",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Skyworks",
+        "id": "04909af8-4ff9-44ef-a2c5-e73ff4b40a6b",
+        "title": "Technician Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796548171,
+        "date_posted": 1791584047,
+        "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1438866700/?ats=successfactors",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Skyworks",
+        "id": "03e47aa8-ae82-497d-b1fb-5d3b96b66ce1",
+        "title": "Timing Analog Mixed Signal Design Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796548038,
+        "date_posted": 1793749380,
+        "url": "https://careers.skyworksinc.com/job/Nashua-Timing-Analog-Mixed-Signal-Design-Summer-2027-Intern-NH-03062/1447410000/?ats=successfactors",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Skyworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
