@@ -177908,7 +177908,7 @@
         "company_name": "MSA Safety",
         "id": "8fa032f8-d51f-4223-a529-d347b0267fab",
         "title": "Electrochemistry Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -179728,7 +179728,7 @@
         "company_name": "Applied Intuition",
         "id": "af8c8ecc-e6b9-4b08-beaf-15035af3472b",
         "title": "Research Intern - World-Action Foundation Model - Robotics",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -179752,7 +179752,7 @@
         "company_name": "Applied Intuition",
         "id": "a8275d8b-68c2-4d00-9987-b0ca5a505662",
         "title": "Research Intern - Reinforcement Learning - Robotics",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -227672,7 +227672,7 @@
         "company_name": "Louisiana Blue",
         "id": "9b938727-59f8-45b6-a22a-cb7aee082355",
         "title": "Value Based Operations Analyst Intern - Spring 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -243372,7 +243372,7 @@
         "company_name": "L3Harris Technologies",
         "id": "92981dfe-a4e6-41b8-add4-c935b4b7e72a",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -314095,7 +314095,7 @@
         "company_name": "KION Group",
         "id": "7103d806-4eb2-4d9a-9d3d-14938fbaffa2",
         "title": "Software Analytics Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -322103,7 +322103,7 @@
         "company_name": "KLA",
         "id": "94d98aed-f229-4614-bd75-a53c2673f538",
         "title": "Software Engineer Intern - AI/ML for Diagnostics & Calibration",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -332789,7 +332789,7 @@
         "company_name": "Qualcomm",
         "id": "935c3dc5-adb9-4d56-8fa5-02526cd37a3d",
         "title": "Deep Learning Research Intern - Interim Engineering Intern - Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -345014,7 +345014,7 @@
         "company_name": "Tecsys",
         "id": "932b8b82-9a55-4a83-a9a8-8cdead995b71",
         "title": "Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -403334,7 +403334,7 @@
         "company_name": "Gusto",
         "id": "b251ec7b-f829-40c1-81e0-97f54d07609a",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
