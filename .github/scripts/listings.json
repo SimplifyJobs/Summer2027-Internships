@@ -174233,7 +174233,7 @@
         "company_name": "Tesla",
         "id": "6e3c0adb-d5a0-4338-84f4-8952eff0c717",
         "title": "Embedded Software Engineer Intern - High Voltage Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -174328,7 +174328,7 @@
         "company_name": "Tesla",
         "id": "426b172d-0484-4838-80d6-08e3d84a357e",
         "title": "Software Integration Engineer Intern - Battery Management Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -183663,7 +183663,7 @@
         "company_name": "Tesla",
         "id": "1215457c-e499-4e58-b72b-fb231b5eb754",
         "title": "Software Engineer Intern - Torque Path & Chassis Controls - Vehicle Software",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -212904,7 +212904,7 @@
         "company_name": "Tesla",
         "id": "da6c09b8-173d-4c72-bf85-472ace81bd4b",
         "title": "Content Integration Engineer Intern - Vehicle Firmware",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -249708,7 +249708,7 @@
         "company_name": "Semtech",
         "id": "1541d4e9-320a-423a-9a36-737a2e1a5cac",
         "title": "Validation Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -255744,7 +255744,7 @@
         "company_name": "RTX",
         "id": "9ab13260-bac2-4bc2-9334-a6f0d248d8be",
         "title": "Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -380620,7 +380620,7 @@
         "company_name": "Firefly Aerospace",
         "id": "189abd7e-504a-48da-a428-77b194d234c0",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -382257,7 +382257,7 @@
         "company_name": "Atlantic Health System",
         "id": "0bb74ea0-6f5c-4892-9675-62883390af80",
         "title": "Pharmacy Intern - Data Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -386412,7 +386412,7 @@
         "company_name": "Mackenzie Investments",
         "id": "0f778216-9855-4109-a28c-04240cb2a6b7",
         "title": "AI Program Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -393541,7 +393541,7 @@
         "company_name": "Tecsys",
         "id": "1725daf8-54c2-43a4-9e0c-c71429a089ba",
         "title": "Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -407527,7 +407527,7 @@
         "company_name": "Intuitive Surgical",
         "id": "0a3ff0b7-6f71-4431-9cd2-5f721e6d2043",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407552,7 +407552,7 @@
         "company_name": "Intuitive Surgical",
         "id": "071e0048-7016-4a0a-989c-88bfc9b5f3bd",
         "title": "Data Science & Analytics Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
