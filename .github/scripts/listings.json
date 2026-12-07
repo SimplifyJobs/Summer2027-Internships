@@ -2,30 +2,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "Intel",
-        "id": "3e394c36-8da5-4c27-bf62-4c58ea81a857",
-        "title": "CPU Verification Undergraduate Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1775946632,
-        "date_posted": 1775945296,
-        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Texas-Austin/CPU-Verification-Undergraudate-Intern_JR0282865",
-        "locations": [
-            "Austin, TX",
-            "Hillsboro, OR"
-        ],
-        "company_url": "https://simplify.jobs/c/Intel",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "Parsons",
         "id": "b0765f9a-486a-4128-979c-3cd1149f3f3d",
         "title": "Software Engineer Intern",
@@ -71250,7 +71226,7 @@
         "company_name": "The Campbell's Company",
         "id": "843fba41-132c-404a-8b80-8c1564b35d52",
         "title": "Data Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -78002,7 +77978,7 @@
         "company_name": "Applied Intuition",
         "id": "83cb8151-53dc-4c90-9b6a-cf6be66d0457",
         "title": "Research Intern - 3D Vision and Generation - Self-Driving",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -78026,7 +78002,7 @@
         "company_name": "Applied Intuition",
         "id": "75e652f6-6c0d-4dca-90c1-9bc0a5e03ad2",
         "title": "Research Intern - Reinforcement Learning - Self-Driving",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -78050,7 +78026,7 @@
         "company_name": "Applied Intuition",
         "id": "59023951-9789-4da2-b485-241751672517",
         "title": "Research Intern - Robotic Hardware - Simulation and Data",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -88641,7 +88617,7 @@
         "company_name": "Jump Trading",
         "id": "807f7a33-061f-4c85-9cf4-1d8edfa19135",
         "title": "Campus Quantitative Researcher Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -242357,7 +242333,7 @@
         "company_name": "ONE Finance",
         "id": "5a7c2b4d-1df9-478c-b742-c98a38d125ee",
         "title": "AI Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -258039,7 +258015,7 @@
         "company_name": "Iridium Communications",
         "id": "7e94c6d9-c88c-4d70-8bd0-51a2cc801485",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -305903,7 +305879,7 @@
         "company_name": "Qualcomm",
         "id": "5909d019-a6db-4841-bb23-8cb269af7f44",
         "title": "QDSP Hardware Physical Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -318539,7 +318515,7 @@
         "company_name": "HF Sinclair",
         "id": "7ddf277e-2015-4e65-ba79-906aa7c813de",
         "title": "Business Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -336745,7 +336721,7 @@
         "company_name": "Wave Life Sciences USA",
         "id": "8d877b1b-437c-4ddd-94ef-af8b4819b9fb",
         "title": "Intellectual Property/Data Science Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -383919,7 +383895,7 @@
         "company_name": "Piper Sandler",
         "id": "8ba99fbd-63b7-40d0-a543-94677e208bdd",
         "title": "Data Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -404097,7 +404073,7 @@
         "company_name": "Enterprise Holdings",
         "id": "5095e289-cd51-40ec-a6d3-6dcdd0079bbf",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408616,7 +408592,7 @@
         "company_name": "RTX",
         "id": "8bb802b3-ceac-4daf-a348-11eee82a75ff",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412677,7 +412653,7 @@
         "company_name": "Proofpoint",
         "id": "7a4106be-3dea-4a19-9ac5-843d47a089de",
         "title": "AI GTM Engineer Intern - Marketing Intelligence",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414106,7 +414082,7 @@
         "company_name": "NCR Voyix",
         "id": "693a5e35-7838-4182-8279-b68c6b1d4762",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
