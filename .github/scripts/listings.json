@@ -142138,7 +142138,7 @@
         "company_name": "InfiniteQuant",
         "id": "d55a832d-489f-468a-8688-f419fb8b1b38",
         "title": "Quantitative Developer Internship - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -193758,7 +193758,7 @@
         "company_name": "InfiniteQuant",
         "id": "cebe2404-0f14-43f7-a80e-93b201cd0441",
         "title": "Quantitative Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -208515,7 +208515,7 @@
         "company_name": "Magna",
         "id": "3b8054b4-b834-4716-8fec-1a92b82af807",
         "title": "Engineering Software Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2026"
         ],
@@ -249603,7 +249603,7 @@
         "company_name": "Semtech",
         "id": "9b7901c8-5b22-4b22-b17a-66c8d6197d9c",
         "title": "IC Packaging Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -343882,7 +343882,7 @@
         "company_name": "Intercontinental Exchange",
         "id": "16eb930e-0ac5-48f4-b2e1-0092e4756c31",
         "title": "Agentic AI Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -354575,7 +354575,7 @@
         "company_name": "Intercontinental Exchange",
         "id": "cc498de5-5a4f-4bc7-9742-a133afaa8570",
         "title": "Agentic AI Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -396814,7 +396814,7 @@
         "company_name": "State Street",
         "id": "a2c45241-3c90-4ea6-8fe0-afb15cc64580",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -416985,6 +416985,96 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Analog Devices",
+        "id": "e0c3669a-b473-460b-b3e8-88c0b59d089f",
+        "title": "Test Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796658711,
+        "date_posted": 1796601600,
+        "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868",
+        "locations": [
+            "San Jose, CA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Analog-Devices",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Rabobank",
+        "id": "97968f22-4481-4e24-9a6a-e1de62b6d65d",
+        "title": "GEM Summer Commodities Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796658676,
+        "date_posted": 1796658486,
+        "url": "https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/New-York-NY/GEM-Summer-Commodities-Intern_JR_00146162",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Rabobank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "UL Solutions",
+        "id": "515e0980-0535-4886-a73e-a730fd30e575",
+        "title": "SAR Laboratory Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796658304,
+        "date_posted": 1796658234,
+        "url": "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11656",
+        "locations": [
+            "Basingstoke, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/UL-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Saputo",
+        "id": "d31bae41-dc38-403b-8ae4-df47a2e9b419",
+        "title": "Business Intelligence Analyst Intern - Finance & HR Solutions",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796657621,
+        "date_posted": 1796601600,
+        "url": "https://saputo.wd5.myworkdayjobs.com/saputo_external_careers/job/Montral-QC/Intern--Business-Intelligence-Analyst-Finance---HR-Solutions_JR68380",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Saputo",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
