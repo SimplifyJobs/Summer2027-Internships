@@ -348563,7 +348563,7 @@
         "company_name": "KION Group",
         "id": "03c9a04b-0184-44c4-a9a3-fd2d18ea7e18",
         "title": "Real-Time Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -363323,7 +363323,7 @@
         "company_name": "AstraZeneca",
         "id": "07769a6e-2466-4807-9571-6fe6219b64aa",
         "title": "Network Planning & Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -378324,7 +378324,7 @@
         "company_name": "Bound",
         "id": "212428e1-6f7b-4829-bf5f-a43560a86ad7",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -401533,7 +401533,7 @@
         "company_name": "Genentech",
         "id": "049e7c3d-16e1-4ab9-adde-4ece12c192be",
         "title": "Software Engineer Intern - Robotics - Lab Automation",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -401859,7 +401859,7 @@
         "company_name": "PayPal",
         "id": "078a0d59-f760-49ed-85e4-bee8ad39b32e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -405094,7 +405094,7 @@
         "company_name": "TikTok",
         "id": "262b80d8-2327-414d-acca-19c0a99325c7",
         "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
