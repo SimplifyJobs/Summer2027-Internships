@@ -53017,7 +53017,7 @@
         "company_name": "Base Power",
         "id": "e2e3917f-309a-4c40-9db2-2b8beedf29be",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -243014,7 +243014,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -292151,7 +292151,7 @@
         "company_name": "CoStar Group",
         "id": "dc12ad6e-94a3-4674-995b-d23b3b5013e8",
         "title": "Product Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -313331,7 +313331,7 @@
         "company_name": "Textron",
         "id": "de308300-adab-4771-916f-fb126c60ad40",
         "title": "Autonomy Engineer Intern - Air Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -355642,7 +355642,7 @@
         "company_name": "Little Caesars Enterprises",
         "id": "fe236070-be61-4ddf-b369-1eab4543e031",
         "title": "Data IT Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -379291,7 +379291,7 @@
         "company_name": "KLA",
         "id": "852ba030-95f1-4c5a-afa9-3dfe3eef2762",
         "title": "Firmware Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416961,6 +416961,30 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Apple",
+        "id": "8f0b7693-f7fc-444b-ac02-ab871daa7d78",
+        "title": "Character Animation with Neural Networks Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796657246,
+        "date_posted": 1796657067,
+        "url": "https://jobs.apple.com/en-us/details/200697249",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
