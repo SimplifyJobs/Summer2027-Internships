@@ -1077,29 +1077,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Magna",
-        "id": "cb857a6c-6db1-4b1f-a428-c2dbe8249e4f",
-        "title": "Destruct Lab Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776079031,
-        "date_posted": 1775901424,
-        "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Clinton-Tennessee-US/Quality-Intern--Destruct-Lab_R00237578",
-        "locations": [
-            "Oak Ridge, TN"
-        ],
-        "company_url": "https://simplify.jobs/c/Magna",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "EQ Bank",
         "id": "04d028c2-711a-4166-88c0-4e3473cb1410",
@@ -378324,7 +378301,7 @@
         "company_name": "Bound",
         "id": "212428e1-6f7b-4829-bf5f-a43560a86ad7",
         "title": "Product Management Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -401935,7 +401912,7 @@
         "company_name": "PayPal",
         "id": "243281e3-c7a9-42b8-a213-52ebfb710113",
         "title": "Mobile Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -405094,7 +405071,7 @@
         "company_name": "TikTok",
         "id": "262b80d8-2327-414d-acca-19c0a99325c7",
         "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -415732,7 +415709,7 @@
         "company_name": "Intel",
         "id": "14de3c35-e9be-473f-8731-cc251ccaaa07",
         "title": "GPU Compiler Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
