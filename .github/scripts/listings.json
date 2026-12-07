@@ -88663,7 +88663,7 @@
         "company_name": "Jump Trading",
         "id": "45cb500e-6cea-48a1-941e-f33226a37036",
         "title": "Campus Quantitative Trader Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -329258,7 +329258,7 @@
         "company_name": "Renesas Electronics",
         "id": "5ef845ef-48a9-46a2-b813-ae3353972e64",
         "title": "Analog Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -348345,7 +348345,7 @@
         "company_name": "NVIDIA",
         "id": "46fd3fa6-a273-49da-b7ac-7cb7fcf894a9",
         "title": "AI Compiler and Kernel Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -362299,7 +362299,7 @@
         "company_name": "The Federal Reserve System",
         "id": "24826417-180f-4a45-aa6a-5a16f745a927",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -364850,7 +364850,7 @@
         "company_name": "Selective Insurance",
         "id": "1bd5c700-e454-4a26-bbbd-9880cefb4be7",
         "title": "IT Information Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -399304,7 +399304,7 @@
         "company_name": "KLA",
         "id": "498e5eca-7553-4583-bf04-626cbbd6674d",
         "title": "Firmware Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411226,7 +411226,7 @@
         "company_name": "CARIAD",
         "id": "2e1d1f55-3f32-4441-81c2-9577786ab40b",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -415272,7 +415272,7 @@
         "company_name": "Skyworks",
         "id": "2a8c10d1-a83a-4c0d-81b4-2ffaec5ba772",
         "title": "Product Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027",
