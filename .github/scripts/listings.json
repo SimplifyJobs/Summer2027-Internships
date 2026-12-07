@@ -353035,7 +353035,7 @@
         "company_name": "PayPal",
         "id": "895e7a39-8d76-43eb-8176-ea90e58b2223",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367394,7 +367394,7 @@
         "company_name": "Trimble",
         "id": "50f373f0-86f6-4b75-bfae-95734aaa3f6e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
