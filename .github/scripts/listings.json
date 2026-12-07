@@ -213048,7 +213048,7 @@
         "company_name": "Veeam Software",
         "id": "14536234-60d9-4e3f-a4e0-395db39bd0ea",
         "title": "Customer Care AI Analyst Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -213165,7 +213165,7 @@
         "company_name": "Tesla",
         "id": "92fe6d6b-6590-49b9-aa41-bb0f877535d9",
         "title": "Data Engineer Intern - Fleet Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -236424,7 +236424,7 @@
         "company_name": "Gemini",
         "id": "1748ecb3-9afd-4e60-a8c1-84278fc38f37",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -255673,7 +255673,7 @@
         "company_name": "RTX",
         "id": "159f82a2-c7ed-4eee-8157-6d300f593c83",
         "title": "Systems Engineer Co-op - Spring/Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -279661,7 +279661,7 @@
         "company_name": "Sigma Computing",
         "id": "020d221e-9e1f-4ed0-9e98-add0f65d7c47",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -346587,7 +346587,7 @@
         "company_name": "Textron",
         "id": "16ffdc52-e025-48ae-87f2-6935ed5dd2e2",
         "title": "Information Technology Intern - Information Technology",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -355527,7 +355527,7 @@
         "company_name": "PA Consulting",
         "id": "13ae0986-a01d-49be-bcf1-629b72f1b02f",
         "title": "Data and Decision Intelligence Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -406972,7 +406972,7 @@
         "company_name": "Sundt",
         "id": "1222d5d0-ce0b-4aae-b484-de1eae9f6f34",
         "title": "Data Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -412938,7 +412938,7 @@
         "company_name": "CoStar Group",
         "id": "061220e7-e07e-45f6-bc4e-050062808254",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
