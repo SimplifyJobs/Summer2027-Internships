@@ -97344,7 +97344,7 @@
         "company_name": "NeoSigma",
         "id": "f472ec8a-728e-429e-ba5c-4e72d559732f",
         "title": "Member of Technical Staff Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -237002,7 +237002,7 @@
         "company_name": "Together AI",
         "id": "c44d5bae-3113-405a-844d-b54205f48458",
         "title": "Research Intern - Frontier Agents",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -237184,7 +237184,7 @@
         "company_name": "Together AI",
         "id": "464ccc3f-81f5-4e38-b8ac-aeac069c2533",
         "title": "Research Intern - Model Shaping",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -237232,7 +237232,7 @@
         "company_name": "Together AI",
         "id": "71d40ca7-1546-417c-8bf5-c360ac814bb0",
         "title": "Systems Research Engineer Intern - GPU Programming",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -237322,7 +237322,7 @@
         "company_name": "Together AI",
         "id": "0e0fdf41-a922-4b76-8eaf-6445d1277b48",
         "title": "Research Intern - Inference",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
