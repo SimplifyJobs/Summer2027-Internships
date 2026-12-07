@@ -288988,7 +288988,7 @@
         "company_name": "Parsons",
         "id": "5ce92528-85a6-48e7-9cc5-4cd1222d3250",
         "title": "Engineering Internship/Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -294890,7 +294890,7 @@
         "company_name": "Aon",
         "id": "6af5e7e9-0fa2-4fbf-a037-ce3ebedd3daf",
         "title": "Actuarial Consulting Industrial Placement Intern - Actuarial Consulting - Pensions",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -295927,7 +295927,7 @@
         "company_name": "LSEG",
         "id": "8a2d9b32-6b34-4e11-ab1a-faf886eae48a",
         "title": "Finance Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -295950,7 +295950,7 @@
         "company_name": "LSEG",
         "id": "81f6a6a0-ca1b-4a27-aafa-49735204bc0e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -296089,7 +296089,7 @@
         "company_name": "LSEG",
         "id": "60675f9d-44aa-4f9c-a843-a1160824d1f8",
         "title": "Quantitative Services Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -337807,7 +337807,7 @@
         "company_name": "Interco",
         "id": "b4f1d153-4ecd-4b94-884f-4d49046d3e01",
         "title": "Software Development Intern - Software Development - React",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -402229,7 +402229,7 @@
         "company_name": "RTX",
         "id": "df49dd9f-acb2-4bb4-9e85-d547b3605d9e",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
