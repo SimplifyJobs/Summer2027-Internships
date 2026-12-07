@@ -241376,7 +241376,7 @@
         "company_name": "Fidelity Investments",
         "id": "e90daa3f-ccbc-4cb4-a7b9-b19d4eaf6594",
         "title": "Quantitative Development & Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -288150,7 +288150,7 @@
         "company_name": "Workday",
         "id": "94a30c63-9e16-4706-b9bb-9713c9b0afd0",
         "title": "Software Development Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -288222,7 +288222,7 @@
         "company_name": "Workday",
         "id": "9187fc2c-03e7-4644-8d01-d1d0a44fc73d",
         "title": "Machine Learning Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -352850,7 +352850,7 @@
         "company_name": "PayPal",
         "id": "e60dfb39-6279-46ca-9802-7328d053355a",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -377029,7 +377029,7 @@
         "company_name": "Pfizer",
         "id": "ec1da18f-202a-4664-af1c-3dc9e0593e7f",
         "title": "Integrated Insights & Strategy Undergraduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -380234,7 +380234,7 @@
         "company_name": "Havas",
         "id": "cd5de118-e876-4d4d-a89d-8260ff33254d",
         "title": "Junior Google Analytics Platformer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -396183,7 +396183,7 @@
         "company_name": "Canadian Tire",
         "id": "ee4ffabb-44dc-4369-9e85-9b80cca54beb",
         "title": "Software Development Student Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -398253,7 +398253,7 @@
         "company_name": "LabCorp",
         "id": "6833143b-60fe-448d-82ed-097ea19d1645",
         "title": "IT Product Owner Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410861,7 +410861,7 @@
         "company_name": "Northrop Grumman",
         "id": "6ca248a0-0aef-43d6-b39a-2a3fef4b3775",
         "title": "Computer Systems Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416942,6 +416942,78 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Solventum",
+        "id": "d399c341-4a3c-4c0f-96e3-69859255bb3e",
+        "title": "Data Science Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796628241,
+        "date_posted": 1796515200,
+        "url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
+        "locations": [
+            "Eagan, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Solventum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "RTX",
+        "id": "861a6ed1-bad9-4d89-bc7e-5e8c2022ddb1",
+        "title": "Engine Diagnostics Analytics and Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796627419,
+        "date_posted": 1796515200,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
+        "locations": [
+            "Connecticut",
+            "East Hartford, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "RTX",
+        "id": "7dc4ec01-5082-4ac8-a68a-fe8400ca9bae",
+        "title": "Statistics & Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796627347,
+        "date_posted": 1796515200,
+        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
+        "locations": [
+            "East Hartford, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/RTX",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
