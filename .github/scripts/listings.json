@@ -195012,7 +195012,7 @@
         "company_name": "Merck",
         "id": "f93be601-39da-4fc8-ab4a-538dbf9976e3",
         "title": "Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -364249,7 +364249,7 @@
         "company_name": "RTX",
         "id": "fd4ddbc3-2093-48b5-b364-7e8f72f0aa2d",
         "title": "Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -389124,7 +389124,7 @@
         "company_name": "Cadence Design Systems",
         "id": "f4212f95-684f-43bd-8587-e11bbb39b8eb",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417014,6 +417014,30 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Apple",
+        "id": "be780d34-2eb4-4df4-bf81-acc6659daab5",
+        "title": "Applied ML Intern - Applied Machine Learning - Developer Publications Intelligence",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796629901,
+        "date_posted": 1796629829,
+        "url": "https://jobs.apple.com/en-us/details/200698078",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
