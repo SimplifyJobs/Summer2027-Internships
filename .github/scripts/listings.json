@@ -198086,7 +198086,7 @@
         "company_name": "RTX",
         "id": "a1c4c9f3-d62d-413d-937e-97b35075c9c6",
         "title": "Systems Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027"
@@ -204359,7 +204359,7 @@
         "company_name": "Booz Allen",
         "id": "bf4ff037-a559-4845-9678-eb93cb17a890",
         "title": "Quantum Computing Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -248253,7 +248253,7 @@
         "company_name": "IMC Trading",
         "id": "c09501b3-944d-4fa2-a12b-031be140f633",
         "title": "Hardware Machine Learning PhD Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -256525,7 +256525,7 @@
         "company_name": "RTX",
         "id": "adc7d58d-45c9-4d40-9767-800a3c274f01",
         "title": "Systems Engineer Co-op - Avi MIL Fms/Das",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
@@ -279636,7 +279636,7 @@
         "company_name": "Sigma Computing",
         "id": "b29f7462-630f-4a75-8dca-924bcd83bd11",
         "title": "Software Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -300453,7 +300453,7 @@
         "company_name": "Abridge",
         "id": "abedfbfb-5d56-4e56-a4bc-2ce1b5424f8d",
         "title": "Member of Technical Staff Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Spring 2027",
@@ -319026,7 +319026,7 @@
         "company_name": "RTX",
         "id": "ba02c1f4-7c0e-4af7-9491-23050dd2fa93",
         "title": "AGS Software Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
@@ -364782,7 +364782,7 @@
         "company_name": "Selective Insurance",
         "id": "d1cc7b38-cd60-45a0-a763-480753694ed9",
         "title": "Commercial Lines Product Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -385054,7 +385054,7 @@
         "company_name": "Flare",
         "id": "ca3f8898-4242-437d-93c0-86e4161f061a",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -398597,7 +398597,7 @@
         "company_name": "Highmark Health",
         "id": "a0de0241-28d4-4bd8-92dc-bcf180391490",
         "title": "Healthcare Interoperability Data Engineer & Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -405035,7 +405035,7 @@
         "company_name": "Avanade",
         "id": "c19f991b-a267-4d9d-8095-0fa77d80b438",
         "title": "Data Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -407576,7 +407576,7 @@
         "company_name": "Intuitive Surgical",
         "id": "fc0a92c8-bbe6-45f5-bb91-ecb5f4a7c748",
         "title": "Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407600,7 +407600,7 @@
         "company_name": "Intuitive Surgical",
         "id": "eabbd4ff-4a77-4d6b-ab7a-59dae90e1ad8",
         "title": "AI Solutions Engineer Intern - Global Operations",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -410602,7 +410602,7 @@
         "company_name": "Huawei",
         "id": "cb8f485a-9a60-4aec-b3d1-e0c649be1d73",
         "title": "Researcher Intern - Physical AI",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416120,7 +416120,7 @@
         "company_name": "Skyworks",
         "id": "9957f620-f29c-464d-93db-2e18837311eb",
         "title": "RFIC Design Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
