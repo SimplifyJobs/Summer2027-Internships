@@ -165355,7 +165355,7 @@
         "company_name": "Clarios",
         "id": "40b99c31-78d9-4ae9-aff3-a7c300843b1c",
         "title": "Forward Deployed Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -195909,7 +195909,7 @@
         "company_name": "Vertiv",
         "id": "3a1f441d-2573-4f7e-9d7a-82df81365165",
         "title": "Design Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -233857,7 +233857,7 @@
         "company_name": "Church & Dwight",
         "id": "22c7894f-b45d-4a2c-acf9-6b149c73474e",
         "title": "AI Developer Co-op - Graduate Program",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -270957,7 +270957,7 @@
         "company_name": "Capstone Investment Advisors",
         "id": "307d782e-1cab-4427-88d5-99b15f53f3f7",
         "title": "Risk Tech Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -296643,7 +296643,7 @@
         "company_name": "Skydio",
         "id": "320e6968-10fc-43e7-9cda-ef3bd156161c",
         "title": "Manufacturing Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -333028,7 +333028,7 @@
         "company_name": "RTX",
         "id": "3f3c57d3-3d85-4024-9f7f-43350270aabf",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -341940,7 +341940,7 @@
         "company_name": "Samsung",
         "id": "416d49b8-14d3-47a2-a332-7e1577131547",
         "title": "SRAM Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -361439,7 +361439,7 @@
         "company_name": "Kensington",
         "id": "3646873a-8686-46f7-9475-cebfe98ac4ff",
         "title": "BI/Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -405270,7 +405270,7 @@
         "company_name": "QTS",
         "id": "353598e3-d47c-4b21-8c18-40e3c1be1064",
         "title": "Software Engineering & DevOps Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410577,7 +410577,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "47f4d842-bdf7-4093-a623-835fb32cc792",
         "title": "Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417299,6 +417299,29 @@
             "Hunt Valley, Cockeysville, MD"
         ],
         "company_url": "https://simplify.jobs/c/Textron",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "RAVE Aerospace",
+        "id": "c751ffe5-8fde-4dba-b733-68eb474d0e66",
+        "title": "Engineering Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796679382,
+        "date_posted": 1796675812,
+        "url": "https://apply.workable.com/raveaerospace/j/181611F66A/apply",
+        "locations": [
+            "Brea, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/RAVE-Aerospace",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
