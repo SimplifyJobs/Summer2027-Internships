@@ -321390,7 +321390,7 @@
         "company_name": "GlobalFoundries",
         "id": "aa6b3f61-8852-49af-89cc-be95af37f033",
         "title": "New Product Development Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -349705,7 +349705,7 @@
         "company_name": "Arlo Technologies",
         "id": "af6fdf38-6eaa-4d83-b6cd-42adfe581363",
         "title": "Hardware Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
