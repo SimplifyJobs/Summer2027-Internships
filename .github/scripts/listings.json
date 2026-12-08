@@ -114001,7 +114001,7 @@
         "company_name": "Microsoft",
         "id": "7e143f06-1c28-41b7-9291-53a869d86325",
         "title": "Software Engineer Intern - Cloud & Distributed Backend",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -237003,7 +237003,7 @@
         "company_name": "NERv Technology Inc. D.B.A. FluidAI Medical",
         "id": "73aba348-3766-42da-95f5-af2bf255384f",
         "title": "Data and AI Engineering Associate",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -290396,7 +290396,7 @@
         "company_name": "Electronic Arts",
         "id": "9c64ea05-ef86-4f4e-a20c-74a25b071a10",
         "title": "Data and AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -390767,7 +390767,7 @@
         "company_name": "Workstream",
         "id": "be2051f8-a2d6-43b6-b1fb-1c07cd506c24",
         "title": "Wearable Devices Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -392333,7 +392333,7 @@
         "company_name": "Meta",
         "id": "da151fb0-478a-4dc8-a909-d1d905f8c391",
         "title": "Battery Engineer Intern - Battery Systems Engineering",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -410784,7 +410784,7 @@
         "company_name": "4AG Robotics",
         "id": "ae63c6bd-790d-42b7-9fd8-6b2cadbcd42c",
         "title": "Multidisciplinary Data Analyst Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -413028,7 +413028,7 @@
         "company_name": "Entrust",
         "id": "30260c08-748b-414c-b441-1ba224b85f13",
         "title": "Applied Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
