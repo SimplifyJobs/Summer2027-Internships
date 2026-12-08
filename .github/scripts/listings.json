@@ -211075,7 +211075,7 @@
         "company_name": "Vishay Intertechnology",
         "id": "62fa11fb-2b9b-447b-85b5-8549eec6428f",
         "title": "R&D Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -321124,7 +321124,7 @@
         "company_name": "Auto-Owners Insurance",
         "id": "69f01b48-7d56-4df4-946d-c163ffc2eacc",
         "title": "Business Intelligence Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
