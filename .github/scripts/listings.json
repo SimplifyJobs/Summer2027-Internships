@@ -259361,7 +259361,7 @@
         "company_name": "KLA Corporation",
         "id": "e0190f47-ebc1-4e15-884d-ef5b3ddda1b3",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -267662,7 +267662,7 @@
         "company_name": "Vertiv",
         "id": "276b9b18-94f2-45df-8f22-e098bd1a84b1",
         "title": "Design Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -387978,7 +387978,7 @@
         "company_name": "Fidelity Bank",
         "id": "30dc3855-0151-4bc1-bc73-852befcb0a29",
         "title": "Digital Operations Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -399351,7 +399351,7 @@
         "company_name": "Pennsylvania State University",
         "id": "5eb14a24-148e-4571-baf3-86d571572227",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -405223,7 +405223,7 @@
         "company_name": "QTS",
         "id": "353598e3-d47c-4b21-8c18-40e3c1be1064",
         "title": "Software Engineering & DevOps Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413077,7 +413077,7 @@
         "company_name": "DLH",
         "id": "46269850-88b4-4389-9530-03cb698df1dc",
         "title": "AI & Technology Support Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -420138,6 +420138,29 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "RAVE Aerospace",
+        "id": "e28e5e49-8df3-46f0-afb3-82afbe06f60f",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796766015,
+        "date_posted": 1796765823,
+        "url": "https://apply.workable.com/raveaerospace/j/3DB5554B06/apply",
+        "locations": [
+            "Brea, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/RAVE-Aerospace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
