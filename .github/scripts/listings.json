@@ -90774,7 +90774,7 @@
         "company_name": "Akuna Capital University",
         "id": "13b103af-8b5c-4685-9b00-18ce29399f40",
         "title": "Software Engineer Intern - Python",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -147655,7 +147655,7 @@
         "company_name": "WhiteWater Midstream",
         "id": "0421e841-beed-4315-83cf-cbc7ffc68617",
         "title": "Data Science Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -279169,7 +279169,7 @@
         "company_name": "F5",
         "id": "1fd32548-9b70-43de-815b-740a8ac20359",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -284788,7 +284788,7 @@
         "company_name": "Nissan Global",
         "id": "1ec2496b-4201-4388-920c-918002942b70",
         "title": "National and Regional Carflow Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -377484,7 +377484,7 @@
         "company_name": "LinkedIn",
         "id": "1aad775b-e368-402d-afc4-1c375d8015fe",
         "title": "Systems & Infrastructure Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411624,7 +411624,7 @@
         "company_name": "Northeastern University",
         "id": "16f11bea-cc28-4b5a-89cd-de8ce8800774",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
