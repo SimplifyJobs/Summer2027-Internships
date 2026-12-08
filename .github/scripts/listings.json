@@ -126037,7 +126037,7 @@
         "company_name": "Crowe",
         "id": "8876789e-be2c-4a8f-9478-572e3f0085cb",
         "title": "AI Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -242967,7 +242967,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -389513,7 +389513,7 @@
         "company_name": "Sallie Mae",
         "id": "a64de37c-5495-494f-b664-ea86288f3242",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -419850,6 +419850,219 @@
             "Dublin, OH"
         ],
         "company_url": "https://simplify.jobs/c/OCLC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Keyrock",
+        "id": "444e88ea-8054-4ab6-8e87-855ba40b6f8e",
+        "title": "DeFi Quant Research Intern - Digital Assets Market Making",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1796745463,
+        "date_posted": 1796688000,
+        "url": "https://jobs.ashbyhq.com/keyrock/5dc81385-337e-471a-9269-baa9fc08005d/application?embed=true",
+        "locations": [
+            "London, UK",
+            "Brussels, Belgium"
+        ],
+        "company_url": "https://simplify.jobs/c/Keyrock",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Kroll Bond Rating Agency",
+        "id": "eedfbc7b-439b-4911-8bb2-204b97a51d22",
+        "title": "Quantitative Modeling Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796744731,
+        "date_posted": 1796742239,
+        "url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Kroll-Bond-Rating-Agency",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "SharkNinja",
+        "id": "fbf49932-4366-4e85-88d8-1deca0411ab4",
+        "title": "Product Development Co-op",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1796744563,
+        "date_posted": 1796741838,
+        "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731384006",
+        "locations": [
+            "Needham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/SharkNinja",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "SharkNinja",
+        "id": "8978963e-0975-4995-a34b-0312667ae072",
+        "title": "Product Development Co-op",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1796744561,
+        "date_posted": 1796737179,
+        "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006",
+        "locations": [
+            "Needham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/SharkNinja",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Innovative Defense Technologies",
+        "id": "9c3d3213-3eba-47c4-9000-37fafadf40b9",
+        "title": "AI Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796744162,
+        "date_posted": 1796740534,
+        "url": "https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq",
+        "locations": [
+            "Mt Laurel Township, NJ",
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Innovative-Defense-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Madison International Realty",
+        "id": "1e92bf04-c6d4-4c7a-8f8f-cbe8fedae96d",
+        "title": "Business Analytics Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1796744225,
+        "date_posted": 1796744014,
+        "url": "https://madisonint.bamboohr.com/careers/21/",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Madison-International-Realty",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Innovative Defense Technologies",
+        "id": "f251118b-b435-4771-8b8d-36e6a60e6b39",
+        "title": "AI Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796744162,
+        "date_posted": 1796740187,
+        "url": "https://idtus.pinpointhq.com/en/postings/f2e5c34f-0544-477e-9424-ba1f6062a6c0?ats=pinpointhq",
+        "locations": [
+            "Mt Laurel Township, NJ",
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Innovative-Defense-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Innovative Defense Technologies",
+        "id": "b252aa27-d479-471b-accc-7d2243702e86",
+        "title": "Tactical Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796744162,
+        "date_posted": 1796739748,
+        "url": "https://idtus.pinpointhq.com/en/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4?ats=pinpointhq",
+        "locations": [
+            "Mt Laurel Township, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Innovative-Defense-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Arthur J. Gallagher & Co.",
+        "id": "2780bdc5-7dbd-49a2-b567-98054ab7b802",
+        "title": "Actuarial Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796743820,
+        "date_posted": 1796688000,
+        "url": "https://jobs.ajg.com/jobs/72275?icims=1&lang=en-us",
+        "locations": [
+            "Leeds, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Arthur-Gallagher-Co",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
