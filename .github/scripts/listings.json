@@ -236003,7 +236003,7 @@
         "company_name": "CME Group",
         "id": "26e8e7c9-e37c-42ee-b931-4f4a447fec2d",
         "title": "Software Engineering Fellow",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -280794,7 +280794,7 @@
         "company_name": "Auto-Owners Insurance",
         "id": "26dd2b73-7f9e-47f3-8c63-9003aec2977e",
         "title": "Business Intelligence Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -305482,7 +305482,7 @@
         "company_name": "Symbotic",
         "id": "283213fc-0d11-43a9-bd90-2104401c919a",
         "title": "Robot Manipulation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -395421,7 +395421,7 @@
         "company_name": "Altera",
         "id": "4ccc4882-9c6b-4b28-b158-1e19f13789d6",
         "title": "Embedded Solutions Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -401573,7 +401573,7 @@
         "company_name": "L.L.Bean",
         "id": "31c47d4d-261e-4d94-a922-da1d8e31f5f2",
         "title": "Marketing Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -403404,7 +403404,7 @@
         "company_name": "Voya Financial",
         "id": "3a5fba26-c533-4cdd-980e-4c56406cc608",
         "title": "Summer Student Intern - Risk Analytics and Reporting",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
