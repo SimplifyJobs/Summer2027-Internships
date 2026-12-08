@@ -149549,7 +149549,7 @@
         "company_name": "Dimensional Fund Advisors",
         "id": "ca0cc910-e9e7-48a4-ac62-3536b3421ae2",
         "title": "Investment Engineering Intern - Undergraduate & Master's",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -316055,7 +316055,7 @@
         "company_name": "Rockwell Automation",
         "id": "9f034677-a3d3-4f7d-9504-7620ce4703fa",
         "title": "Firmware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -337143,7 +337143,7 @@
         "company_name": "Qualcomm",
         "id": "a5c09908-c437-4b31-badf-24f0d4accd96",
         "title": "AI Software Engineering Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -349596,7 +349596,7 @@
         "company_name": "Arlo Technologies",
         "id": "b6c8fdca-cbde-4152-a0d4-7ba0e1728432",
         "title": "Firmware Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -374424,7 +374424,7 @@
         "company_name": "Micron Technology",
         "id": "ab519586-cca5-4beb-9801-f78a8ba360d9",
         "title": "Enterprise SSD Architecture Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -400595,7 +400595,7 @@
         "company_name": "Elevance Health",
         "id": "9882c730-e43c-4583-a51f-8030dea79044",
         "title": "Undergraduate Clinical Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412639,7 +412639,7 @@
         "company_name": "Chick-fil-A",
         "id": "954f9373-fd46-49bf-abea-1414344ef13f",
         "title": "Digital Transformation and Technology Software Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420003,6 +420003,29 @@
             "Brea, CA"
         ],
         "company_url": "https://simplify.jobs/c/RAVE-Aerospace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Geoprobe Systems",
+        "id": "13f0dbeb-5789-49c5-b1ff-165ca521215e",
+        "title": "Software Development Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796769542,
+        "date_posted": 1796769388,
+        "url": "https://apply.workable.com/geoprobe/j/C17B5D6E69/apply",
+        "locations": [
+            "Salina, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Geoprobe-Systems",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
