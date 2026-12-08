@@ -190132,7 +190132,7 @@
         "company_name": "Schonfeld",
         "id": "ce15dae3-7399-4de2-93b2-1047bc6aedc8",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -195816,7 +195816,7 @@
         "company_name": "M3USA",
         "id": "f399fec7-04c5-4420-adfe-5cdef6866b8a",
         "title": "AI Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -248159,7 +248159,7 @@
         "company_name": "Symbotic",
         "id": "c59a1b99-17f3-442e-99fa-80e233cb39fb",
         "title": "Robot Perception Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -248368,7 +248368,7 @@
         "company_name": "Micron Technology",
         "id": "980bdd56-1481-4272-bb42-a09ca9ce94e8",
         "title": "Design Engineer Intern - High Bandwidth Memory",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -260086,7 +260086,7 @@
         "company_name": "Dandy",
         "id": "bd15f88f-f59c-49a4-915c-8c54dc3c8adc",
         "title": "PhD Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -260946,7 +260946,7 @@
         "company_name": "Rivian",
         "id": "a92fa0b6-3ef2-4c58-8fc3-5597e8ac9fcb",
         "title": "Audio Hardware Engineer Intern Co-op - Audio Hardware and DSP",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -264053,7 +264053,7 @@
         "company_name": "Pinterest",
         "id": "c3ead52d-fb95-4b7d-acf2-d1d88814aa89",
         "title": "Machine Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -332719,7 +332719,7 @@
         "company_name": "Qualcomm",
         "id": "af5f9d69-9892-4e3a-84cb-d8faaa3b9a56",
         "title": "Camera Design Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -355320,7 +355320,7 @@
         "company_name": "Minerals Technologies",
         "id": "a75290cc-dc2e-4f40-8f0b-ffa8ffba7549",
         "title": "Finance Intern - Data Analysis",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -366497,7 +366497,7 @@
         "company_name": "Bank of Montreal",
         "id": "a6054289-fae5-465f-bd01-46f595652f77",
         "title": "Treasury & Payment Solutions Strategy Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -367104,7 +367104,7 @@
         "company_name": "Bank of Montreal",
         "id": "b396261a-43b1-4768-afb9-f123bde8e362",
         "title": "Treasury & Payment Solutions Strategy Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -385307,7 +385307,7 @@
         "company_name": "MDA Space",
         "id": "b720bb1f-7ec3-4397-9391-d9af72d5315f",
         "title": "Engineering Student Co-op - AI/ML Specialist",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -390041,7 +390041,7 @@
         "company_name": "Playfly Sports",
         "id": "a5b1e709-3c40-4f69-9d26-a662fedb49e8",
         "title": "Research & Insights Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408987,7 +408987,7 @@
         "company_name": "TMX Group",
         "id": "9f7b6909-ed76-4cc4-80f0-cbac740670ba",
         "title": "Index Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Spring 2027"
