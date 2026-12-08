@@ -171405,7 +171405,7 @@
         "company_name": "Shure",
         "id": "d677575f-4784-434b-855b-91bd6c615a7c",
         "title": "Applied Research Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -222420,7 +222420,7 @@
         "company_name": "HF Sinclair",
         "id": "daf167f2-aa4c-47af-8b2c-dc084aef4354",
         "title": "Monitoring and Optimization Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -224687,7 +224687,7 @@
         "company_name": "Micron Technology",
         "id": "f79a534a-9fa4-4f5a-970a-603c7c67ce1e",
         "title": "ASIC Validation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -331072,7 +331072,7 @@
         "company_name": "Zus Health",
         "id": "f6eaac34-845f-4574-96eb-d3728a2ad24e",
         "title": "Data Acquisition Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -419014,7 +419014,7 @@
         "company_name": "Torch Technologies",
         "id": "efc9933d-9693-4041-9acb-ee41487c7038",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
