@@ -134879,7 +134879,7 @@
         "company_name": "Flagright",
         "id": "b5555ab8-6ef3-4ef5-9be9-74a2dfd8311f",
         "title": "Product Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -402807,7 +402807,7 @@
         "company_name": "OLG",
         "id": "ae3abc4b-720e-453b-8c2e-ed6803d43679",
         "title": "Information Governance Specialist Student Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
