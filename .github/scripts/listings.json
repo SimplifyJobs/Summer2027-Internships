@@ -27602,7 +27602,7 @@
         "company_name": "Cohere",
         "id": "3c716e20-040d-41dc-9d9d-b398aa4b7f77",
         "title": "Research Internship",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Winter 2026"
@@ -266976,7 +266976,7 @@
         "company_name": "Arc",
         "id": "3547945d-8818-43f2-878c-5ba1e5fc23e5",
         "title": "Electrical Hardware Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -309755,7 +309755,7 @@
         "company_name": "Picton Mahoney Asset Management",
         "id": "42bed99f-4c2b-48e8-8628-267f69e7eaca",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -321564,7 +321564,7 @@
         "company_name": "Multiply Labs",
         "id": "25742b69-ab27-4a60-b5cb-6409d23c5bfe",
         "title": "Robotics Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -383799,7 +383799,7 @@
         "company_name": "Lucid Motors",
         "id": "23c15372-9632-404c-a541-af54e55a15f8",
         "title": "AI & Data Intern - Applied AI/Machine Learning",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411062,7 +411062,7 @@
         "company_name": "Analog Devices",
         "id": "2def8634-3841-4101-af8f-19354f2ee016",
         "title": "Analog Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
