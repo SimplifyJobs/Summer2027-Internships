@@ -110466,7 +110466,7 @@
         "company_name": "TikTok",
         "id": "ff726677-73d4-416f-9342-25617fee706e",
         "title": "Research Scientist Intern - Foundations & Intelligence Service",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -242967,7 +242967,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -286460,7 +286460,7 @@
         "company_name": "TikTok",
         "id": "ffaf0532-3d86-47e9-913d-f140b9704039",
         "title": "Creative Product Operations Intern - Multiple Teams",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -316278,7 +316278,7 @@
         "company_name": "TikTok",
         "id": "9e4636b4-4768-4f2d-9f37-957a86be35e0",
         "title": "Seller Content Project Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -316301,7 +316301,7 @@
         "company_name": "TikTok",
         "id": "281c0af5-17e1-496d-ad14-165ab03654b9",
         "title": "Seller Content Project Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -419564,5 +419564,85 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wayve",
+        "id": "ff657a88-b620-4eb7-ab4d-c7ec92fada51",
+        "title": "Research Scientist Intern - GAIA World Models",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796728501,
+        "date_posted": 1794268800,
+        "url": "https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a/application?embed=true",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Wayve",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mistral AI",
+        "id": "f215e573-64e4-4168-879b-374ea11a4d8f",
+        "title": "AI Scientist Intern - Agentic Engineering - AI4Engineering",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796728170,
+        "date_posted": 1795478400,
+        "url": "https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b/application?embed=true",
+        "locations": [
+            "London, UK",
+            "\u00cele-de-France, France",
+            "Amsterdam, Netherlands",
+            "Linz, Austria",
+            "Munich, Germany"
+        ],
+        "company_url": "https://simplify.jobs/c/Mistral-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mistral AI",
+        "id": "ed096387-03a6-4365-a778-30a2feae66f8",
+        "title": "AI Scientist Intern - Physics Models",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796727987,
+        "date_posted": 1795478400,
+        "url": "https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2/application?embed=true",
+        "locations": [
+            "London, UK",
+            "\u00cele-de-France, France",
+            "Amsterdam, Netherlands",
+            "Linz, Austria",
+            "Munich, Germany"
+        ],
+        "company_url": "https://simplify.jobs/c/Mistral-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
     }
 ]
