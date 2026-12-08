@@ -277355,7 +277355,7 @@
         "company_name": "Rivian",
         "id": "ca5d8304-7380-4a1a-a052-d7817054ca09",
         "title": "Engineering Intern Co-op - AI/ML ASIC CAD",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -319750,7 +319750,7 @@
         "company_name": "Viatris",
         "id": "f1e0a5b1-cd00-4864-9585-52fb514ec81f",
         "title": "Student Worker Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -367174,7 +367174,7 @@
         "company_name": "International",
         "id": "d9461ffc-f97d-4212-9d5c-5603ebac867a",
         "title": "Artificial Intelligence/Machine Learning Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -371181,7 +371181,7 @@
         "company_name": "Vishay Intertechnology",
         "id": "e7b2c1b2-7217-412f-a15b-4ec2479d0620",
         "title": "R&D Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -405223,7 +405223,7 @@
         "company_name": "QTS",
         "id": "353598e3-d47c-4b21-8c18-40e3c1be1064",
         "title": "Software Engineering & DevOps Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -419643,6 +419643,217 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Noblis",
+        "id": "cf0ffcdf-1404-4677-ac98-934b4e5ad92e",
+        "title": "Computer Hardware Integration Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1796743472,
+        "date_posted": 1796740140,
+        "url": "https://careers.noblis.org/jobs/29435?icims=1&lang=en-us",
+        "locations": [
+            "Virginia Beach, VA",
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Noblis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Validus Risk Management",
+        "id": "1f769c65-0ee5-4abb-a597-1eae68f446da",
+        "title": "Macro Strategies Intern Co-op",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796743278,
+        "date_posted": 1796743097,
+        "url": "https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Validus-Risk-Management",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Axcelis Technologies",
+        "id": "b57fc923-168f-42b1-96e8-25859a07796c",
+        "title": "Data Scientist Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796742903,
+        "date_posted": 1796688000,
+        "url": "https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184",
+        "locations": [
+            "Beverly, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Axcelis-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "National Life",
+        "id": "4682a951-aa3a-4995-b3ec-2054fa633b00",
+        "title": "Data Science Intern - Summer 2027",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796742729,
+        "date_posted": 1796741818,
+        "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
+        "locations": [
+            "Montpelier, VT",
+            "Addison, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/National-Life",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Banner Engineering",
+        "id": "bc9dd616-1c69-4f0e-aab4-0570894b0fc0",
+        "title": "Electrical Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796742817,
+        "date_posted": 1796742677,
+        "url": "https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2",
+        "locations": [
+            "Plymouth, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/BannerEngineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Medpace",
+        "id": "b1159376-0ef1-49f2-8839-3f739344085a",
+        "title": "Software Development Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796742785,
+        "date_posted": 1796738580,
+        "url": "https://careers.medpace.com/jobs/14082?icims=1&lang=en-us",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Medpace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "OCLC",
+        "id": "2f29b3a8-2136-4b6b-8718-d92c37e373da",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796742370,
+        "date_posted": 1796688000,
+        "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996",
+        "locations": [
+            "Dublin, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/OCLC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wayve",
+        "id": "b76294ab-9e28-4ca6-abbb-20c351eabfb6",
+        "title": "Research Scientist Intern - Reward Models & Reinforcement Learning",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796742548,
+        "date_posted": 1792022400,
+        "url": "https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc/application?embed=true",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Wayve",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "OCLC",
+        "id": "3d06cf48-d0d6-44ed-8270-845df2518af0",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796742370,
+        "date_posted": 1796688000,
+        "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994",
+        "locations": [
+            "Dublin, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/OCLC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
