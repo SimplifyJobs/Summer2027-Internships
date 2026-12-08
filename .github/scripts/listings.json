@@ -110466,7 +110466,7 @@
         "company_name": "TikTok",
         "id": "ff726677-73d4-416f-9342-25617fee706e",
         "title": "Research Scientist Intern - Foundations & Intelligence Service",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -113977,7 +113977,7 @@
         "company_name": "Microsoft",
         "id": "ed31bd8d-9acf-436c-9628-1d4c79959bac",
         "title": "Full-Stack Product Engineer Intern - Web + Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -286460,7 +286460,7 @@
         "company_name": "TikTok",
         "id": "ffaf0532-3d86-47e9-913d-f140b9704039",
         "title": "Creative Product Operations Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -390767,7 +390767,7 @@
         "company_name": "Workstream",
         "id": "be2051f8-a2d6-43b6-b1fb-1c07cd506c24",
         "title": "Wearable Devices Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -410784,7 +410784,7 @@
         "company_name": "4AG Robotics",
         "id": "ae63c6bd-790d-42b7-9fd8-6b2cadbcd42c",
         "title": "Multidisciplinary Data Analyst Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
