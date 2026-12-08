@@ -126176,7 +126176,7 @@
         "company_name": "Teledyne",
         "id": "46378d7c-8f2b-4684-9119-6454bb14df9b",
         "title": "Software Engineer Intern - NHRC",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -171500,7 +171500,7 @@
         "company_name": "Shure",
         "id": "6d54d38d-e5ea-4b4e-8d05-dbea32923015",
         "title": "Application Systems Development Intern - Motive Mix",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -276141,7 +276141,7 @@
         "company_name": "MistyWest",
         "id": "6600c0e4-142c-46cc-9692-49736c7b28c2",
         "title": "Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -303214,7 +303214,7 @@
         "company_name": "Ascension",
         "id": "73b77dc7-3276-4d7b-87c8-394b4520f7ac",
         "title": "Managed Care Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -365582,7 +365582,7 @@
         "company_name": "Altice USA",
         "id": "74b0f9c6-dbb2-4f07-9509-ca5e705fcde3",
         "title": "Product Management Intern - Video CPE",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -391840,7 +391840,7 @@
         "company_name": "CarGurus",
         "id": "5d18bb66-893c-41fc-ae16-41e29cd81046",
         "title": "Finance AI Solutions Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -398249,7 +398249,7 @@
         "company_name": "Analog Devices",
         "id": "6a9ed7c1-3a19-4e96-adf6-bf49872bdb11",
         "title": "Digital Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417636,7 +417636,7 @@
         "company_name": "Cryptic Vector",
         "id": "56915002-69cc-4e19-84cc-caea96c1262b",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -419330,6 +419330,150 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Woven",
+        "id": "f50b8554-b043-4841-8f08-99b7b8700279",
+        "title": "Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796696857,
+        "date_posted": 1796696804,
+        "url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Woven-Planet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Smartsheet",
+        "id": "e5b3e14d-c3ad-4946-ba43-d81148fc8179",
+        "title": "Software Engineer Intern - Find Team",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796696473,
+        "date_posted": 1796686226,
+        "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Smartsheet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "NVIDIA",
+        "id": "dc560d03-9e80-4e4b-b8db-bf5d16e31b1e",
+        "title": "Product Management MBA Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796696461,
+        "date_posted": 1796601600,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440",
+        "locations": [
+            "Canada",
+            "Santa Clara, CA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Smartsheet",
+        "id": "a42361e1-3b85-4ba7-bcc8-13f27e565342",
+        "title": "Software Engineering Intern - Vsactual",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796696479,
+        "date_posted": 1796688194,
+        "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Smartsheet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bristol Myers Squibb",
+        "id": "48c39a8a-3a9a-4a08-9c82-c537bfd50f7d",
+        "title": "Agentic AI & Enterprise Workflow Automation Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796695741,
+        "date_posted": 1796601600,
+        "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Princeton---NJ---US/Agentic-AI---Enterprise-Workflow-Automation-Intern_R1609336",
+        "locations": [
+            "Remote in USA",
+            "Princeton, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Bristol-Myers-Squibb",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bristol Myers Squibb",
+        "id": "2e30605e-0ce4-44c8-9bdf-7065b7d76dbf",
+        "title": "Spatial Omics Data Platform & AI Agents Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796695741,
+        "date_posted": 1796601600,
+        "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335",
+        "locations": [
+            "Cambridge, MA",
+            "Princeton, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Bristol-Myers-Squibb",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
