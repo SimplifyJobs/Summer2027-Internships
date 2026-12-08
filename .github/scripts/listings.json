@@ -237003,7 +237003,7 @@
         "company_name": "NERv Technology Inc. D.B.A. FluidAI Medical",
         "id": "73aba348-3766-42da-95f5-af2bf255384f",
         "title": "Data and AI Engineering Associate",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -380900,7 +380900,7 @@
         "company_name": "DriveWealth",
         "id": "3f1088e9-3742-4919-8f86-1fb30cc82265",
         "title": "AI Consulting Associate Program People Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -392333,7 +392333,7 @@
         "company_name": "Meta",
         "id": "da151fb0-478a-4dc8-a909-d1d905f8c391",
         "title": "Battery Engineer Intern - Battery Systems Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -413028,7 +413028,7 @@
         "company_name": "Entrust",
         "id": "30260c08-748b-414c-b441-1ba224b85f13",
         "title": "Applied Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -414643,7 +414643,7 @@
         "company_name": "Skanska",
         "id": "77b437d8-3651-45a8-87be-06c97a7cf843",
         "title": "Data Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416991,7 +416991,7 @@
         "company_name": "UL Solutions",
         "id": "515e0980-0535-4886-a73e-a730fd30e575",
         "title": "SAR Laboratory Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -419519,6 +419519,48 @@
             "London, UK"
         ],
         "company_url": "https://simplify.jobs/c/Odyssey-ML",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Thorlabs",
+        "id": "49777806-d11d-4a4b-8912-8f746f402c4e",
+        "title": "Graduate Software Engineering Scholarship Programme Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796722781,
+        "date_posted": 1796722679,
+        "url": "https://apply.workable.com/thorlabs/j/B8F04DB426/apply",
+        "locations": [
+            "Ely, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Thorlabs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Nestle",
+        "id": "35f2c989-1d86-4986-be67-77d0282e5c50",
+        "title": "Ecommerce Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796722242,
+        "date_posted": 1796426338,
+        "url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Nestle",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
