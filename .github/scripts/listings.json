@@ -247386,7 +247386,7 @@
         "company_name": "Figma",
         "id": "cb130a57-72be-4745-8c77-a3538eea00b7",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -330180,7 +330180,7 @@
         "company_name": "ACLU Kentucky",
         "id": "cadc94e7-9726-4c36-8cce-d06bf21a5a85",
         "title": "Undergraduate Software Engineer Intern - Technology and Analytics Department-Educate Pod",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -336516,7 +336516,7 @@
         "company_name": "TobogganLabs",
         "id": "d3fea6f1-3557-4f70-b650-ab6dedaf6706",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -355595,7 +355595,7 @@
         "company_name": "Little Caesars Enterprises",
         "id": "fe236070-be61-4ddf-b369-1eab4543e031",
         "title": "Data IT Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -359259,7 +359259,7 @@
         "company_name": "Pennsylvania State University",
         "id": "c194dfb1-1842-4eec-b5ea-bf4d1cbd6786",
         "title": "Autonomous Processing Research & Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -362488,7 +362488,7 @@
         "company_name": "Fortrea",
         "id": "de7fe0e3-6022-4f95-a291-1b8cc48f3f10",
         "title": "AIML Rapid Development Studio Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
