@@ -277635,7 +277635,7 @@
         "company_name": "F5",
         "id": "6682ab3e-72f8-49a9-928c-220d51a81e0d",
         "title": "Software Development Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -344369,7 +344369,7 @@
         "company_name": "Peraton",
         "id": "681c6933-2937-47c4-9608-44e26bd1cb06",
         "title": "Sustainability Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027"
