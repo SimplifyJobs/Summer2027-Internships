@@ -126176,7 +126176,7 @@
         "company_name": "Teledyne",
         "id": "46378d7c-8f2b-4684-9119-6454bb14df9b",
         "title": "Software Engineer Intern - NHRC",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -236212,7 +236212,7 @@
         "company_name": "Centene",
         "id": "a3df12be-fbf0-4c4f-a784-f55100ad8aaa",
         "title": "Data and Analytics Intern - Undergraduate",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -242990,7 +242990,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -256114,7 +256114,7 @@
         "company_name": "Wilbur-Ellis",
         "id": "832aac0c-1baa-4c0b-b658-f53d040bb204",
         "title": "Branded Products Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -264686,7 +264686,7 @@
         "company_name": "Certara",
         "id": "87936000-a3cf-45e2-86db-6a819789493b",
         "title": "Junior Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -275029,7 +275029,7 @@
         "company_name": "Judi Health",
         "id": "8a42bb1e-8594-4567-9b1b-3293a2451a1f",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -277753,7 +277753,7 @@
         "company_name": "Meta",
         "id": "966f0f0e-d5c7-48c6-ac8f-b3f2ca30d81a",
         "title": "Software Engineer Intern - Systems and Infrastructure - PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026",
             "Spring 2026",
@@ -374738,7 +374738,7 @@
         "company_name": "FieldPulse",
         "id": "e2891986-e22a-4697-9681-abff81a91c81",
         "title": "Product Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -419474,6 +419474,29 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ByteDance",
+        "id": "98b5a9b6-9b3e-4e0a-9a9c-906ca759af1a",
+        "title": "Software Engineer Intern - Infrastructure Distributed Storage",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796697721,
+        "date_posted": 1796697591,
+        "url": "https://jobs.bytedance.com/en/position/7714139341548554501/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
