@@ -416486,7 +416486,7 @@
         "company_name": "Skyworks",
         "id": "44b874ba-b5fb-4334-8a6f-5189e00cbb42",
         "title": "RFIC Design Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -416584,7 +416584,7 @@
         "company_name": "Skyworks",
         "id": "33d02041-0db7-424c-9628-6f1146eea25e",
         "title": "Electronic Design Automation Co-op - Jan-June",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
