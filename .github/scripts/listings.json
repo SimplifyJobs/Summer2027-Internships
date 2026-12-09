@@ -329588,7 +329588,7 @@
         "company_name": "Great American Insurance Company",
         "id": "29d4669a-675b-4d18-914c-50fdee2a6431",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -400067,7 +400067,7 @@
         "company_name": "Elevance Health",
         "id": "ce906989-c7dc-4f41-82ef-bc731f5ca853",
         "title": "Clinical Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
