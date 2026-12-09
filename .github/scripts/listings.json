@@ -263885,7 +263885,7 @@
         "company_name": "The Home Depot",
         "id": "e16ac71f-72f4-4100-b277-2a92a88c6d05",
         "title": "AI Machine Learning Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -406244,7 +406244,7 @@
         "company_name": "State of Nebraska",
         "id": "b94eca58-f201-40b0-8b39-e0f84c2d8d74",
         "title": "Data Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -421626,5 +421626,49 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Acquired Data Solutions",
+        "id": "ccb5c5ed-3ef5-484d-ae95-135cd95d3564",
+        "title": "Test Integration Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1796801082,
+        "date_posted": 1796800957,
+        "url": "https://acquiredata.bamboohr.com/careers/26/",
+        "locations": [
+            "Rockville, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/Acquired-Data-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "EPRI",
+        "id": "23ea0c88-6c4a-40e3-b961-b506a58cf873",
+        "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796800728,
+        "date_posted": 1796774400,
+        "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209",
+        "locations": [
+            "Remote in USA",
+            "Charlotte, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/EPRI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
