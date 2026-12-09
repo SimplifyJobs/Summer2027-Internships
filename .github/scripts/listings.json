@@ -93681,7 +93681,7 @@
         "company_name": "Chevron Corporation",
         "id": "09855ad6-f11c-4939-b41a-39ff8df98ee6",
         "title": "Software Engineer Intern - Information Technology - Software Engineer",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -278331,7 +278331,7 @@
         "company_name": "NVIDIA",
         "id": "0b668c4d-84e2-4e02-9e89-88d8fb0cc46e",
         "title": "PhD Research Intern - Cross-Disciplinary Vision Science",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -370484,7 +370484,7 @@
         "company_name": "Illinois Tool Works",
         "id": "14085e38-d7e6-4dde-89a8-5714d59445d5",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411325,7 +411325,7 @@
         "company_name": "Oregon State University",
         "id": "204cae6e-3576-4ca5-abd1-fad2db6b798e",
         "title": "Research Assistant Intern - Apparel Design",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
