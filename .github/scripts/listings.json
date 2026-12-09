@@ -1,28 +1,5 @@
 [
     {
-        "date_updated": 1778679388,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jbb.applytojob.com/apply/SCtkdVCvur/Software-Engineering-Intern",
-        "company_name": "JB&B",
-        "title": "Software Engineering Intern",
-        "locations": [
-            "New York, NY"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "DereC4",
-        "id": "5eab8b50-11eb-463a-9918-f693b94ccd2d",
-        "date_posted": 1776068694,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "date_updated": 1776158977,
         "sponsorship": "Does Not Offer Sponsorship",
         "active": false,
@@ -242651,7 +242628,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
