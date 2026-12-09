@@ -412500,7 +412500,7 @@
         "company_name": "CareBridge",
         "id": "f9cb0c16-8499-49f3-9846-6dc6e996a4fc",
         "title": "Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412525,7 +412525,7 @@
         "company_name": "CareBridge",
         "id": "b0b20f60-9759-4032-a983-b4a1caba9f3f",
         "title": "Engineering Graduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413651,7 +413651,7 @@
         "company_name": "Spotify",
         "id": "f7d970b3-6428-41b9-8d83-9ea6dfeb6448",
         "title": "Research Scientist Intern - Content Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421670,5 +421670,28 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Emerson Electric",
+        "id": "9f19ba96-69dd-4e35-9d54-8c77550b5b39",
+        "title": "Cloud Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796802154,
+        "date_posted": 1796802064,
+        "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Emerson-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
