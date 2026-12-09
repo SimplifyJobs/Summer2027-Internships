@@ -110442,7 +110442,7 @@
         "company_name": "TikTok",
         "id": "2e35f7c5-6439-4055-8645-1f6e1035fcd6",
         "title": "Backend Software Engineer Intern - Digital Content Center",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -113505,7 +113505,7 @@
         "company_name": "TikTok",
         "id": "6f9b09ce-ac3f-47ef-9225-03bace1084c7",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -113624,7 +113624,7 @@
         "company_name": "TikTok",
         "id": "6fa46b99-9c48-44b2-8d38-e17ef2651837",
         "title": "Software Engineer Intern - Ads Interface",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -113812,7 +113812,7 @@
         "company_name": "TikTok",
         "id": "6c0be2d1-eac9-429a-b900-df719577d679",
         "title": "Machine Learning Engineer Intern - Commerce Ads - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -113861,7 +113861,7 @@
         "company_name": "TikTok",
         "id": "6dabe551-58cb-4dd5-9ba4-5656067dd84a",
         "title": "Machine Learning Engineer Intern - Brand Ads",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -244126,7 +244126,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -252086,7 +252086,7 @@
         "company_name": "Charles Schwab",
         "id": "3152ae06-a916-4744-ac21-2db63ab6e278",
         "title": "Model Risk Governance & Validation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -296281,7 +296281,7 @@
         "company_name": "TikTok",
         "id": "2a4e1069-9cf2-40f7-8610-0110cfc1fdeb",
         "title": "Machine Learning Engineer Intern - E-Commerce Governance",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -303490,7 +303490,7 @@
         "company_name": "Lendable",
         "id": "49740871-4c1c-4e2d-9d6d-42cca17e1b2f",
         "title": "Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -317994,7 +317994,7 @@
         "company_name": "TikTok",
         "id": "52807e76-e549-4151-acee-65e13a613edf",
         "title": "Client Solutions Manager Intern - GBS-LATAM",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -325813,7 +325813,7 @@
         "company_name": "Booz Allen",
         "id": "21c18eb8-3afc-47cf-8cb6-7ee1838386b5",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -334995,7 +334995,7 @@
         "company_name": "TikTok",
         "id": "514d3f93-a8b0-4017-9379-b1b6253b11d7",
         "title": "Brand Search Ads Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -367136,7 +367136,7 @@
         "company_name": "Riot Games",
         "id": "6c623df8-7d81-4f90-be6f-b3fdde876280",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -369281,7 +369281,7 @@
         "company_name": "Riot Games",
         "id": "5ba9451c-c34f-47bc-9930-d18b4a4494c0",
         "title": "Technical Game Design Intern - League of Legends and Teamfight Tactics",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -372222,7 +372222,7 @@
         "company_name": "Vital Lyfe",
         "id": "f856d645-fee3-4ce9-a3ca-7610daf558ca",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -378868,7 +378868,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -389230,7 +389230,7 @@
         "company_name": "TikTok",
         "id": "3a161bb0-8dda-47d6-bb3a-7db211a89d97",
         "title": "Client Security & Data Foundation Software Engineer Intern - BRIC",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -405833,7 +405833,7 @@
         "company_name": "RaceTrac",
         "id": "29057e76-e76e-4c47-ac48-77058c00ed23",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413088,7 +413088,7 @@
         "company_name": "TikTok",
         "id": "5b5c0a7b-0ccc-4995-b825-529ecad4e2f1",
         "title": "Product Operations Project Intern - Search Model Data",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417113,7 +417113,7 @@
         "company_name": "State of North Carolina",
         "id": "23962888-a6cd-4b93-b3fd-b71932cee564",
         "title": "Groundwater Quality Data & Visualization Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
