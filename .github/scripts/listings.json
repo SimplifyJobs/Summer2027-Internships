@@ -90795,7 +90795,7 @@
         "company_name": "Amazon",
         "id": "4762de7d-d90a-4004-bf12-486138c11efc",
         "title": "Software Development Engineer Apprentice - Military Veterans",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -108198,7 +108198,7 @@
         "company_name": "Hendrick Motorsports",
         "id": "3da38c8c-84b4-4241-baac-86f895a2bc4f",
         "title": "Project and Race Support Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -281510,7 +281510,7 @@
         "company_name": "DocuSign",
         "id": "504d6356-cc77-4f95-9ec6-0040078b9953",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -333727,7 +333727,7 @@
         "company_name": "Akuna Capital",
         "id": "30477a1b-7f2d-4af5-9d87-8a06d1283d67",
         "title": "Quantitative Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -364425,7 +364425,7 @@
         "company_name": "EquipmentShare",
         "id": "3a397fee-4500-48e2-86cf-d5b0b00079d8",
         "title": "Uptime Management Center Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -380485,7 +380485,7 @@
         "company_name": "Samsung",
         "id": "520e9dc3-4b51-497a-a614-d9034a3244a2",
         "title": "LLM Inference Acceleration Architecture Intern - Distributed Memory-Centric Accelerators",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -382478,7 +382478,7 @@
         "company_name": "Uplinq",
         "id": "42bd2197-857c-4f16-9442-c07dc58c078a",
         "title": "Software Engineer Intern - ASU",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -397998,7 +397998,7 @@
         "company_name": "CrowdStrike",
         "id": "3a509517-b97a-45ca-8f3a-dc7a5b9f434f",
         "title": "Product Engineer Intern - Falcon Guardian",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418248,7 +418248,7 @@
         "company_name": "Proofpoint",
         "id": "3d456d2f-2661-4823-aeb9-5b07e34b4c3a",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
