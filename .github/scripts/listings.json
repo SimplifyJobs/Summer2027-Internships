@@ -109853,7 +109853,7 @@
         "company_name": "TikTok",
         "id": "f5390082-331a-4384-ba8f-6385c2291080",
         "title": "Machine Learning Engineer Intern - Basic Ranking",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -110229,7 +110229,7 @@
         "company_name": "TikTok",
         "id": "f1a4558f-cc89-48e1-8df1-49420374b44d",
         "title": "Backend Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -113389,7 +113389,7 @@
         "company_name": "TikTok",
         "id": "f51e897f-3776-452b-9c35-46c88e0185ae",
         "title": "Machine Learning Engineer Intern - Data Search Local Service",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -113840,7 +113840,7 @@
         "company_name": "TikTok",
         "id": "f3e5daf4-604e-43d1-9fbc-8dc1c33b4ec5",
         "title": "Machine Learning Engineer Intern - Performance Monetization",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -114912,7 +114912,7 @@
         "company_name": "TikTok",
         "id": "f7298edb-1fb0-4e58-bc88-d30b54d9deea",
         "title": "Product Operations Intern - Apps and API",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -242331,7 +242331,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -282130,7 +282130,7 @@
         "company_name": "TikTok",
         "id": "f5c083c4-8c51-47e5-b0b9-9e74ab87ed5f",
         "title": "Machine Learning Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -359908,7 +359908,7 @@
         "company_name": "TikTok",
         "id": "f303399c-a772-4484-a337-6a409adfe1bf",
         "title": "GEO Content Product Manager Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -413663,7 +413663,7 @@
         "company_name": "Tactile Medical",
         "id": "f7c9ba99-ad33-4268-93de-ed319273a136",
         "title": "Digital Firmware Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -421436,6 +421436,74 @@
             "Brussels, Belgium"
         ],
         "company_url": "https://simplify.jobs/c/Keyrock",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Keysight Technologies",
+        "id": "2ff34c75-2e73-4618-abe0-59dbc7fe10de",
+        "title": "Software Engineer Placement Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796815125,
+        "date_posted": 1795709520,
+        "url": "https://jobs.keysight.com/jobs/58786?icims=1&lang=en-us",
+        "locations": [
+            "Paignton, UK",
+            "Daventry, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Keysight-Technologies-Inc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ascension",
+        "id": "28655a91-0db5-42b5-8be7-06e5f1b189cd",
+        "title": "Technology Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796814915,
+        "date_posted": 1796814862,
+        "url": "https://jobs.ascension.org/us/en/job/33927",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Ascension",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Javelin Global Commodities",
+        "id": "b3620f7a-f3b8-4a1e-aa91-b5c371abafe5",
+        "title": "Software Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796814758,
+        "date_posted": 1796814589,
+        "url": "https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Javelin-Global-Commodities",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
