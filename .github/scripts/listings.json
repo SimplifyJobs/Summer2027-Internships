@@ -152753,7 +152753,7 @@
         "company_name": "Clerkie",
         "id": "0cac198d-5b59-411b-8ddf-3138668da722",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -258050,7 +258050,7 @@
         "company_name": "Tesla",
         "id": "b5e54246-5cf1-4854-8ea2-77816df0b012",
         "title": "Embedded Software Engineer Intern - Silicon Development",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -411517,7 +411517,7 @@
         "company_name": "CME Group",
         "id": "00883d20-21fc-4f74-a246-04ef12615a6c",
         "title": "Data & Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421283,7 +421283,7 @@
         "company_name": "Securian Financial Group",
         "id": "1855194e-2743-41b8-a8de-a85b5629351f",
         "title": "Data Engineering Apprentice - Application Development",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
