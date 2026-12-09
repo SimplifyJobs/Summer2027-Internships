@@ -1,51 +1,5 @@
 [
     {
-        "date_updated": 1776440234,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://careers.leonardodrs.com/job/Cypress-2026-Technical-Co-Op-Intern-Software-Engineering-Cypress-CA-CA-90630/1381187400",
-        "company_name": "Leonardo DRS",
-        "title": "Technical Co-Op Intern - Software Engineering",
-        "locations": [
-            "Cypress, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "DereC4",
-        "id": "3b67fbae-f90f-4a69-8f60-ec73bb398ac4",
-        "date_posted": 1776054294,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1779873153,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.dayforcehcm.com/en-US/otg/CANDIDATEPORTAL/jobs/39712",
-        "company_name": "On the Go",
-        "title": "Software Intern",
-        "locations": [
-            "New York, NY"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "DereC4",
-        "id": "11cbf164-5975-475d-8059-97d2aa75e0bf",
-        "date_posted": 1776054371,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "TD Bank",
