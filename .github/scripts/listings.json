@@ -150466,7 +150466,7 @@
         "company_name": "Clyde Companies",
         "id": "88972c67-d774-451f-b5f3-ae9d047a6191",
         "title": "Enterprise Business Solutions Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -179502,7 +179502,7 @@
         "company_name": "Human Computer Lab",
         "id": "93005bff-d5f2-49e9-bcee-112d24984b29",
         "title": "Controls Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -201155,7 +201155,7 @@
         "company_name": "Kinaxis",
         "id": "5ac1d7a8-5581-4468-b12a-92c221dd3cd0",
         "title": "Developer Intern - AI Solutions",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -242813,7 +242813,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -306482,7 +306482,7 @@
         "company_name": "Patreon",
         "id": "55628d30-a337-40eb-9aa0-d4fe2dc1d4ff",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416816,7 +416816,7 @@
         "company_name": "Rabobank",
         "id": "97968f22-4481-4e24-9a6a-e1de62b6d65d",
         "title": "GEM Summer Commodities Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421740,6 +421740,53 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Aerospace Corporation",
+        "id": "8ce759df-3cb0-40d4-b500-41dbd93e5a00",
+        "title": "Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796782167,
+        "date_posted": 1796688000,
+        "url": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436",
+        "locations": [
+            "El Segundo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Aerospace-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Samsung Research America",
+        "id": "8383d2e6-d632-42ce-a63a-7b25c42295fd",
+        "title": "Machine Learning Research Engineer Intern - AI Agent Security",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796782029,
+        "date_posted": 1796776348,
+        "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Samsung-Research-America",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
