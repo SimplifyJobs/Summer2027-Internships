@@ -144296,7 +144296,7 @@
         "company_name": "Brunswick",
         "id": "87b11195-7636-4d15-98ef-a30cea2dff16",
         "title": "Systems Engineer Co-op - Software Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -226081,7 +226081,7 @@
         "company_name": "Decagon",
         "id": "886b58df-3da6-4888-8b8d-ac9eef06b1a7",
         "title": "Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -233768,7 +233768,7 @@
         "company_name": "Centene",
         "id": "a3df12be-fbf0-4c4f-a784-f55100ad8aaa",
         "title": "Data and Analytics Intern - Undergraduate",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -238879,7 +238879,7 @@
         "company_name": "Marvell",
         "id": "8d331a2d-b001-4caa-8b4b-d156010085c0",
         "title": "Digital IC Design Intern - BS",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -313719,7 +313719,7 @@
         "company_name": "General Motors",
         "id": "a10cab7e-d751-4b42-bb73-16774cde0eb1",
         "title": "Data Governance Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -409067,7 +409067,7 @@
         "company_name": "Life Time",
         "id": "9b9e7d1a-d79f-4729-bd50-83e60622d75d",
         "title": "Digital Product Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
