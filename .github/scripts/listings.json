@@ -219657,7 +219657,7 @@
         "company_name": "MBDA",
         "id": "0f05f901-79ef-44c8-8b4a-32d22a87c73c",
         "title": "Weapon Systems Algorithms Engineer - Summer Placement 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -325472,7 +325472,7 @@
         "company_name": "Analog Devices",
         "id": "429df269-4c2b-4780-ae21-ea5b57ce3281",
         "title": "Embedded Systems Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
