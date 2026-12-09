@@ -45150,7 +45150,7 @@
         "company_name": "Nuclear Promise X",
         "id": "f86d892b-fb64-4c55-97c8-e0ad57d5c369",
         "title": "Software Developer Intern - Digital Transformation",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -306297,7 +306297,7 @@
         "company_name": "Patreon",
         "id": "f6a2b87f-8d79-42e5-b672-1818e34256c5",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -363830,7 +363830,7 @@
         "company_name": "onsemi",
         "id": "f36a517a-9344-409d-a38c-a642ac6bb401",
         "title": "AI & Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
