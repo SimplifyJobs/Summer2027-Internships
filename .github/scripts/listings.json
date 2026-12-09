@@ -111992,7 +111992,7 @@
         "company_name": "Chicago Trading Company",
         "id": "ca124ec8-21c1-40d5-8aba-dea45cf0fe0d",
         "title": "Quantitative Trading Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -241499,7 +241499,7 @@
         "company_name": "Rivian",
         "id": "e337510d-b3f0-4632-8d6b-f904a2bbbc7a",
         "title": "MBA Intern Co-op - Product Management Product Development",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -289375,7 +289375,7 @@
         "company_name": "Life Fitness",
         "id": "e37213e4-b577-4fe8-8489-091b1ea2837b",
         "title": "Android Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -321152,7 +321152,7 @@
         "company_name": "Citi",
         "id": "f4efdf50-f493-45be-a118-8178438f8958",
         "title": "Technology Summer Analyst Intern - Application Development",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -356000,7 +356000,7 @@
         "company_name": "Toyota Research Institute",
         "id": "c856142a-f394-49c5-b12d-1b6b4aaade29",
         "title": "Robotics Intern - Human-Robot Interaction",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -388402,7 +388402,7 @@
         "company_name": "Viavi Solutions",
         "id": "d71c5ba9-0935-4cef-bd4c-21f2c50b2e47",
         "title": "Robotics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411258,7 +411258,7 @@
         "company_name": "The Andersons",
         "id": "c30b4911-944f-40f8-8749-f247e99a100a",
         "title": "Data Analytics Intern - Information Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
