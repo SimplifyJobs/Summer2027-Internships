@@ -395592,7 +395592,7 @@
         "company_name": "NVIDIA",
         "id": "ad11f524-0929-491f-9aaa-55d13ed77160",
         "title": "Software Engineer Intern - Simulation Technology",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411379,7 +411379,7 @@
         "company_name": "RTX",
         "id": "aed46626-2965-4146-92df-87f285778d61",
         "title": "Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420543,7 +420543,7 @@
         "company_name": "Boston Scientific",
         "id": "a244530a-4306-47c3-819c-b7e18872fe23",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
