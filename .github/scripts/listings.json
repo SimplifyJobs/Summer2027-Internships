@@ -267135,7 +267135,7 @@
         "company_name": "X Development",
         "id": "0cdfc48a-76e9-4e43-87a1-e9872b66e532",
         "title": "PhD Resident - AI for Science - Early Stage Project",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -295092,7 +295092,7 @@
         "company_name": "onsemi",
         "id": "1471d571-8c78-4a1d-8de2-247bdee89637",
         "title": "Semiconductor AI Specialist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -314862,7 +314862,7 @@
         "company_name": "Booz Allen",
         "id": "07734488-59c0-444f-8d79-5ab6d4283215",
         "title": "Enterprise Cybersecurity Data and Business Intelligence Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -376850,7 +376850,7 @@
         "company_name": "Toyota Research Institute",
         "id": "168ba909-6064-4747-bdff-92fe004850cd",
         "title": "Automated Driving Advanced Development Intern - Machine Learning Research",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411279,7 +411279,7 @@
         "company_name": "The Andersons",
         "id": "0bdc204b-b384-47e0-a000-c153b92520c6",
         "title": "AI Development Intern - Information Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411346,7 +411346,7 @@
         "company_name": "Tesla",
         "id": "11dd9b32-ae9e-460c-958f-69deff33ee49",
         "title": "Software Engineer Intern - Robotaxi",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412147,7 +412147,7 @@
         "company_name": "First Financial Bank",
         "id": "1bfa7089-c40d-47eb-9d3b-26036b03d2c0",
         "title": "Advanced Analytics & Product Delivery Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
