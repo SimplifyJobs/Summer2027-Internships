@@ -82835,7 +82835,7 @@
         "company_name": "Human Computer Lab",
         "id": "2e647756-f76c-4086-aadb-3957cc7031e7",
         "title": "Software/ML Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -179527,7 +179527,7 @@
         "company_name": "Human Computer Lab",
         "id": "4c81aab4-10de-4e2d-96a8-d41fed0a66ac",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -290382,7 +290382,7 @@
         "company_name": "Life Fitness",
         "id": "2913f51c-b047-4d51-9c43-d25fb9b7f7f0",
         "title": "Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
