@@ -122797,7 +122797,7 @@
         "company_name": "Tower Research Capital",
         "id": "cd194423-9eab-40c1-90e6-bcf43cbdc91e",
         "title": "Quantitative Research Intern - Central Execution Research",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -214194,7 +214194,7 @@
         "company_name": "Stand Together",
         "id": "b8af3c73-ae72-4e65-9e91-d90b4215c39d",
         "title": "Strategic Research Intern - Pacific Legal Foundation",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408132,7 +408132,7 @@
         "company_name": "Boston Dynamics",
         "id": "9c50a221-76ff-42b7-a5dc-0ed7ed014075",
         "title": "Electrical Engineer Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -414779,7 +414779,7 @@
         "company_name": "Skyworks",
         "id": "ce2d9f8c-bb68-4447-8b8b-d4145e031e1a",
         "title": "Radio Frequency Test Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
