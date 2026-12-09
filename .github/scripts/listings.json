@@ -1,74 +1,5 @@
 [
     {
-        "date_updated": 1776440234,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.ashbyhq.com/golinks/a744b69b-2ef9-4865-ab80-2f68a3815d7e",
-        "company_name": "GoLinks",
-        "title": "Fullstack Engineering Intern - Hybrid",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "ed386f82-9d50-47fb-9c13-51c92a28b0c4",
-        "date_posted": 1776074539,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1778679388,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://careersen-mackenzieinvestments.icims.com/jobs/5845/fall-intern-2026----investment-management---software-developer/job",
-        "company_name": "Mackenzie Investments",
-        "title": "Investment Management - Fixed Income Platform Engineering",
-        "locations": [
-            "Toronto, ON, CAN"
-        ],
-        "terms": [
-            "Fall 2026"
-        ],
-        "category": "Quantitative Finance",
-        "source": "AlmondCroffle",
-        "id": "79c1b9a2-339b-4d21-9e3c-5d6f4147b346",
-        "date_posted": 1776074714,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1779873153,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://gainsystems.applytojob.com/apply/LYgorNYL2m/Data-Science-Intern",
-        "company_name": "GAINS",
-        "title": "Data Science Intern",
-        "locations": [
-            "Atlanta, GA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "cf0b636f-e3fc-4f8c-aa5e-863546aa8d03",
-        "date_posted": 1776075089,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "source": "Simplify",
         "category": "Software",
         "company_name": "University of Virginia",
@@ -110514,7 +110445,7 @@
         "company_name": "TikTok",
         "id": "b39e7951-0395-4c53-8303-28b2f26bd237",
         "title": "Software Engineer Intern - Data Architecture - E-commerce",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -113505,7 +113436,7 @@
         "company_name": "TikTok",
         "id": "6f9b09ce-ac3f-47ef-9225-03bace1084c7",
         "title": "Machine Learning Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -113601,7 +113532,7 @@
         "company_name": "TikTok",
         "id": "b1a212f9-bfdc-4a20-bc91-e34800cb57f6",
         "title": "Machine Learning Engineer Intern - Commercial AI-CRM and Transaction",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -113624,7 +113555,7 @@
         "company_name": "TikTok",
         "id": "6fa46b99-9c48-44b2-8d38-e17ef2651837",
         "title": "Software Engineer Intern - Ads Interface",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -113812,7 +113743,7 @@
         "company_name": "TikTok",
         "id": "6c0be2d1-eac9-429a-b900-df719577d679",
         "title": "Machine Learning Engineer Intern - Commerce Ads - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -113861,7 +113792,7 @@
         "company_name": "TikTok",
         "id": "6dabe551-58cb-4dd5-9ba4-5656067dd84a",
         "title": "Machine Learning Engineer Intern - Brand Ads",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -113955,7 +113886,7 @@
         "company_name": "TikTok",
         "id": "b11dddb4-7bc4-4864-8ee8-ab5d5bb12c9a",
         "title": "Machine Learning Engineer Intern - App Ads and Gaming",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -114002,7 +113933,7 @@
         "company_name": "TikTok",
         "id": "b05ba4c5-016d-48b3-888c-f09fa7f253ad",
         "title": "Frontend Engineer Intern - Global CRM",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -116808,7 +116739,7 @@
         "company_name": "TikTok",
         "id": "b2cd571c-f4e5-486e-b725-8596bbcb6db9",
         "title": "Product Operations Intern - TikTok Shop Apps and API - MBA",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -121683,7 +121614,7 @@
         "company_name": "TikTok",
         "id": "b54ab32d-a9c1-471a-8365-6e0bdc0eaeb0",
         "title": "AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -135508,7 +135439,7 @@
         "company_name": "TikTok",
         "id": "af4f346b-7d83-473b-b205-a8487c067438",
         "title": "Software Engineer Intern - TikTok Search Architecture",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -249419,7 +249350,7 @@
         "company_name": "Ameren",
         "id": "47ef5abc-2878-4502-b445-bf173df908ab",
         "title": "Robotics Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -310981,7 +310912,7 @@
         "company_name": "Paccar",
         "id": "a72f908f-55c1-401b-81f9-3c73db8f10b6",
         "title": "Fleet Pricing Intern - Fleet Pricing",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -354892,7 +354823,7 @@
         "company_name": "PA Consulting",
         "id": "8cd2e960-a8c8-4158-a3df-5beb0da1dbf3",
         "title": "Digital Apprentice - Digital - Software Development",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -360000,7 +359931,7 @@
         "company_name": "TikTok",
         "id": "b21b1dd0-f3e1-498f-b48e-8ca16e2503a8",
         "title": "Data Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367136,7 +367067,7 @@
         "company_name": "Riot Games",
         "id": "6c623df8-7d81-4f90-be6f-b3fdde876280",
         "title": "Data Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -378868,7 +378799,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -383809,7 +383740,7 @@
         "company_name": "iA",
         "id": "3a112a1d-cf3e-4003-9e9c-a7b03b3b753a",
         "title": "Software Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -405833,7 +405764,7 @@
         "company_name": "RaceTrac",
         "id": "29057e76-e76e-4c47-ac48-77058c00ed23",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -409579,7 +409510,7 @@
         "company_name": "General Dynamics Mission Systems",
         "id": "7e94f4c1-747f-4996-aae7-d0497275bee8",
         "title": "Data Engineering and Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -410239,7 +410170,7 @@
         "company_name": "4AG Robotics",
         "id": "a1cce1e8-815e-4d33-b41d-d412ffd281b3",
         "title": "Robotics Software Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -421437,6 +421368,74 @@
             "Austin, TX"
         ],
         "company_url": "https://simplify.jobs/c/Emerson-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "848ed207-eb0f-4844-9f78-2f4090ddc535",
+        "title": "Product Operations Project Intern - Search Model Data",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796810981,
+        "date_posted": 1796428495,
+        "url": "https://lifeattiktok.com/search/7715247750312544517",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "PA Consulting",
+        "id": "9db3ebf6-29f4-4a67-be0d-5ec98aa98a72",
+        "title": "Digital Apprentice - Software Development",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1796811700,
+        "date_posted": 1793892584,
+        "url": "https://jobs.smartrecruiters.com/PAConsulting/744000166156579",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/PA-Consulting",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Keyrock",
+        "id": "6e44dae0-e538-4afa-beaf-17e7585e2c0c",
+        "title": "Innovation Quant Developer Intern - DeFi/Corporate Development",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1796810419,
+        "date_posted": 1793232000,
+        "url": "https://jobs.ashbyhq.com/keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7/application?embed=true",
+        "locations": [
+            "London, UK",
+            "Brussels, Belgium"
+        ],
+        "company_url": "https://simplify.jobs/c/Keyrock",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
