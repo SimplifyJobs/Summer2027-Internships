@@ -241993,7 +241993,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -320222,7 +320222,7 @@
         "company_name": "MSA Safety",
         "id": "dabc8ae4-5aec-4b6c-9ccd-12444c1f39c6",
         "title": "AI Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -388539,7 +388539,7 @@
         "company_name": "Sallie Mae",
         "id": "a64de37c-5495-494f-b664-ea86288f3242",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -421170,6 +421170,167 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "iCapital Network",
+        "id": "59f715e6-566f-4ef8-864c-49081924e9d2",
+        "title": "Business Solutions Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796829883,
+        "date_posted": 1796826137,
+        "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/ICapital-Network",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "iCapital Network",
+        "id": "0202748c-c745-4e92-8873-dc9b1b466891",
+        "title": "Post-Investments Technology Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796829862,
+        "date_posted": 1796826017,
+        "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/ICapital-Network",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "World Mechanics",
+        "id": "b4b127c6-573a-4f6b-9e57-cedf81bdf037",
+        "title": "Fellow",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796829377,
+        "date_posted": 1796774400,
+        "url": "https://jobs.ashbyhq.com/worldmechanics/3c632989-dcdc-49dc-881b-2b5b73ba71c8/application?embed=true",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Berkeley, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/World-Mechanics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Sallie Mae",
+        "id": "f10cafac-55ca-4bef-a9a3-c9695d03f192",
+        "title": "College Intern - Product Management - Student Lending",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796829123,
+        "date_posted": 1796774400,
+        "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743",
+        "locations": [
+            "Newark, DE"
+        ],
+        "company_url": "https://simplify.jobs/c/Sallie-Mae",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Schneider Electric",
+        "id": "e903f8a0-c2bb-4427-80df-f85a9595f1d2",
+        "title": "Electrical Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796829005,
+        "date_posted": 1796828400,
+        "url": "https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/Schneider-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Multiverse Computing",
+        "id": "9ac7ca06-45e2-4824-b7c8-08492cba8146",
+        "title": "Machine Learning Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796828941,
+        "date_posted": 1796822084,
+        "url": "https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern?ats=teamtailor",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Multiverse-Computing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Schneider Electric",
+        "id": "1bf642ad-e8eb-455a-a6e7-3724a6858c5b",
+        "title": "Firmware/Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796829008,
+        "date_posted": 1796825100,
+        "url": "https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/Schneider-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     }
 ]
