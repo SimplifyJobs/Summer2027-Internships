@@ -70,50 +70,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "1df8808f-a878-46a2-ba15-70c3fbeae304",
-        "title": "Research Scientist Intern - Nextgen Recommendation",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776076395,
-        "date_posted": 1776071714,
-        "url": "https://lifeattiktok.com/search/7519768631745087752",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "PlayStation",
-        "id": "12a4a3eb-1484-4a1a-83e1-66738a5c4539",
-        "title": "Graduate Engineer",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1776080169,
-        "date_posted": 1776071364,
-        "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5834432004",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/PlayStation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "University of Virginia",
         "id": "a4ec3387-2133-4020-8ec4-33c398fb8027",
@@ -36250,29 +36206,6 @@
         "degrees": [
             "Bachelor's",
             "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "2bb44dc9-b217-44bd-b0b7-b6aebd3ad58d",
-        "title": "Online Architecture Research Intern - TikTok Generalized Arch - PhD",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776076395,
-        "date_posted": 1776071493,
-        "url": "https://lifeattiktok.com/search/7549086862464338184",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
         ]
     },
     {
@@ -110509,7 +110442,7 @@
         "company_name": "TikTok",
         "id": "2e35f7c5-6439-4055-8645-1f6e1035fcd6",
         "title": "Backend Software Engineer Intern - Digital Content Center",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -244193,7 +244126,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -296348,7 +296281,7 @@
         "company_name": "TikTok",
         "id": "2a4e1069-9cf2-40f7-8610-0110cfc1fdeb",
         "title": "Machine Learning Engineer Intern - E-Commerce Governance",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -372289,7 +372222,7 @@
         "company_name": "Vital Lyfe",
         "id": "f856d645-fee3-4ce9-a3ca-7610daf558ca",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414530,7 +414463,7 @@
         "company_name": "Tactile Medical",
         "id": "04c53469-2eb9-4dfa-9c39-559e2833adfd",
         "title": "Payer Relations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
