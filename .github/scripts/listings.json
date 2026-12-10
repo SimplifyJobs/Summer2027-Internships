@@ -116016,7 +116016,7 @@
         "company_name": "Axon",
         "id": "6eff9788-f38e-4357-8646-cd6f5984f3cb",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -245167,7 +245167,7 @@
         "company_name": "Symbotic",
         "id": "60dfdc9e-b8e3-49d2-81b6-1e7cd70c9881",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -246662,7 +246662,7 @@
         "company_name": "Ciena",
         "id": "5b58ee77-e8de-4139-8c62-ca2bdc041bb0",
         "title": "Software Intern - WaveLogic",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -310989,7 +310989,7 @@
         "company_name": "KION Group",
         "id": "7103d806-4eb2-4d9a-9d3d-14938fbaffa2",
         "title": "Software Analytics Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -319981,7 +319981,7 @@
         "company_name": "KRAFTON",
         "id": "5bb4ece4-430e-448a-b283-4429b6fa0aa5",
         "title": "UI Programming Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -356198,7 +356198,7 @@
         "company_name": "DataRobot",
         "id": "541b4523-800c-4795-90a5-b1477f0cc1bb",
         "title": "Software Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -362480,7 +362480,7 @@
         "company_name": "Altice USA",
         "id": "5a41cc41-928a-4159-8876-72eabec8b8d9",
         "title": "Product Management B2B Broadband Services Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027",
@@ -373683,7 +373683,7 @@
         "company_name": "Inspire Brands",
         "id": "5489b48c-6f03-4de1-a0f8-57d1516bc247",
         "title": "Digital Experience Performance Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -382270,7 +382270,7 @@
         "company_name": "MDA Space",
         "id": "696bd912-c838-42ee-8341-855650d639ee",
         "title": "Engineering Intern - Test Procedure Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -399975,7 +399975,7 @@
         "company_name": "Thornton Tomasetti",
         "id": "646c7c11-75e1-496e-8928-a054ee3286c3",
         "title": "AI & Computer Vision Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -405396,7 +405396,7 @@
         "company_name": "7-Eleven",
         "id": "6aa170bf-e222-48a6-9347-463d48fbd362",
         "title": "Customer Insights Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407982,7 +407982,7 @@
         "company_name": "Reyes Coca-Cola",
         "id": "58aee413-587f-4b1c-88ae-43b018862c34",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
