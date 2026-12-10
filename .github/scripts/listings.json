@@ -1,146 +1,5 @@
 [
     {
-        "date_updated": 1776157349,
-        "sponsorship": "Other",
-        "active": true,
-        "degrees": [
-            "Master's"
-        ],
-        "url": "https://jobs.ashbyhq.com/output/da2723ca-a418-49f1-b7da-a4f383dd8239",
-        "company_name": "Output Biosciences",
-        "title": "Research Intern, Machine Learning",
-        "locations": [
-            "New York, NY",
-            "San Francisco, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "f301da26-1c76-4bd7-a703-7a4a42159c02",
-        "date_posted": 1776157349,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1776663682,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://ulse.wd5.myworkdayjobs.com/en-US/ulsecareers/job/Research-Triangle-Park-NC/Data-Science---Engineering-Intern_JR1481",
-        "company_name": "UL Standards & Engagement",
-        "title": "Data Science & Engineering Intern",
-        "locations": [
-            "Raleigh-Durham, NC",
-            "Evanston, IL"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "8badae58-c1c5-459f-b10c-0a5dd2d9546f",
-        "date_posted": 1776157415,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1777381408,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": false,
-        "degrees": [
-            "Master's"
-        ],
-        "url": "https://apply.workable.com/ascendis-pharma/j/DD772BCEE8/",
-        "company_name": "Ascendis Pharma",
-        "title": "Data Science Summer Intern",
-        "locations": [
-            "Princeton, NJ",
-            "Palo Alto, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "a88f2925-460f-43dd-b6f9-192ae10371ca",
-        "date_posted": 1776157579,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1779101186,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://imerys.wd3.myworkdayjobs.com/en-US/imerys-careers/job/Johns-Creek-Georgia-USA/S-T-Data-Solidation---AI-Analysis---Intern_REQ-11301",
-        "company_name": "Imerys",
-        "title": "S&T Data Solidation & AI Analysis - Intern",
-        "locations": [
-            "Johns Creek, GA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "29e26e9c-2493-4e95-ace7-463c642d9831",
-        "date_posted": 1776157706,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1776943643,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://careers-jkmoving.icims.com/jobs/3705/data-science-and-ai-intern/job",
-        "company_name": "JK Moving Services",
-        "title": "Data Science and AI Intern",
-        "locations": [
-            "Sterling, VA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "01bdb41f-7b52-4b1d-bb64-db0b2ae8e5c9",
-        "date_posted": 1776157788,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1779873153,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.smartrecruiters.com/ATPCO1/9750ac8f-eda9-44b6-bf34-b3feab4dbab7",
-        "company_name": "ATPCO",
-        "title": "Platform Engineering Intern \u2013 AI & Data Enablement",
-        "locations": [
-            "Herndon, VA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "e4611df3-07f0-4f4b-b444-2d99087ead69",
-        "date_posted": 1776158013,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "source": "Simplify",
         "category": "Software",
         "company_name": "Xylem",
@@ -217481,7 +217340,7 @@
         "company_name": "North Atlantic Industries",
         "id": "0c894f36-0b46-44e0-a2f3-ffe86146935f",
         "title": "Electrical Design Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -283995,7 +283854,7 @@
         "company_name": "SageSure",
         "id": "377048f7-30b7-4b39-9f96-8465dcf9369b",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417313,7 +417172,7 @@
         "company_name": "Arthur J. Gallagher & Co.",
         "id": "2780bdc5-7dbd-49a2-b567-98054ab7b802",
         "title": "Actuarial Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
