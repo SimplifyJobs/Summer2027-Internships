@@ -103257,7 +103257,7 @@
         "company_name": "Virtu Financial",
         "id": "d8419553-b116-44e9-8ec0-d1ae843c6512",
         "title": "Frontend Developer Internship",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -180903,7 +180903,7 @@
         "company_name": "Booz Allen",
         "id": "f88678d0-d026-47de-9d1f-7d68a6063b87",
         "title": "Electronic Warfare FPGA Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -262191,7 +262191,7 @@
         "company_name": "DataRobot",
         "id": "eb685228-591f-46a4-a736-408c01575fef",
         "title": "MCP & Memory Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -338609,7 +338609,7 @@
         "company_name": "Synopsys",
         "id": "f3ea53ba-e5c9-4206-8d4c-5aa29ea06ebd",
         "title": "Technical Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -366495,7 +366495,7 @@
         "company_name": "Zotec Partners",
         "id": "d69e0a7b-ccb4-4d5f-9c61-03e8522cf1e0",
         "title": "Database Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -378682,7 +378682,7 @@
         "company_name": "Mytra",
         "id": "f8d027b7-dcfb-4dc2-8c62-0b33b8491181",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -378967,7 +378967,7 @@
         "company_name": "Space Dynamics Laboratory",
         "id": "ec63f3d6-689a-45ea-aa6a-980217419acf",
         "title": "Software Engineering Assistant Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -394454,7 +394454,7 @@
         "company_name": "McKesson",
         "id": "f28aedd1-22b4-4a36-90d1-229abb4d2321",
         "title": "CMM Technology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407359,7 +407359,7 @@
         "company_name": "Harris Computer",
         "id": "fe8813d6-db8d-4887-a99a-7b2fd4415dae",
         "title": "Stagiaire agent de soutien en informatique Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
