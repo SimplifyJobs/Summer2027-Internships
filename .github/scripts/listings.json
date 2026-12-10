@@ -217166,7 +217166,7 @@
         "company_name": "North Atlantic Industries",
         "id": "e3a4b15d-f907-428a-a1a5-ec42e9818070",
         "title": "Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -217189,7 +217189,7 @@
         "company_name": "North Atlantic Industries",
         "id": "a9c87258-44b4-479b-b798-056f263de8b8",
         "title": "Full Stack Software Engineer Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -269521,7 +269521,7 @@
         "company_name": "Electronic Arts",
         "id": "ec223388-d88d-4b7b-ad95-bc08ce04bd3c",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -391520,7 +391520,7 @@
         "company_name": "OpenSesame",
         "id": "c4e37c25-c2af-42ad-a27a-13daa426ddf8",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -407904,7 +407904,7 @@
         "company_name": "4AG Robotics",
         "id": "ae63c6bd-790d-42b7-9fd8-6b2cadbcd42c",
         "title": "Multidisciplinary Data Analyst Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
