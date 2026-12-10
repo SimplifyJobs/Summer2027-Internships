@@ -325323,7 +325323,7 @@
         "company_name": "Lila Sciences",
         "id": "9ec1752c-1474-4db2-b945-15fdc3102303",
         "title": "Robot Perception & State Estimation Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -326843,7 +326843,7 @@
         "company_name": "Lumerate",
         "id": "e9805a34-6e00-417b-a8df-3889b3616478",
         "title": "Data Associate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -374101,7 +374101,7 @@
         "company_name": "SharkNinja",
         "id": "cb73caee-cfcf-48a6-a1a2-363dbcaf57d5",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420489,7 +420489,7 @@
         "company_name": "Halyard",
         "id": "bf0c0391-2cad-4cfb-901a-6a77c643e8fa",
         "title": "AI Operator Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
