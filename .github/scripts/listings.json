@@ -323869,7 +323869,7 @@
         "company_name": "Booz Allen",
         "id": "765cf08e-bec4-4b7c-b810-b06b2b3d4040",
         "title": "Software Developer Intern - University - Summer Games",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407740,7 +407740,7 @@
         "company_name": "KLA",
         "id": "a0b8d03e-a9be-458a-b9a8-afef222cf539",
         "title": "Software Application Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -407765,7 +407765,7 @@
         "company_name": "KLA",
         "id": "bd2a3081-2f8c-4386-9a00-2cccf3b1ff43",
         "title": "Software Application Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
