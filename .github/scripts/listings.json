@@ -93847,7 +93847,7 @@
         "company_name": "Chicago Trading Company",
         "id": "9ec52711-cf87-406e-83ad-c5bb73c1e65d",
         "title": "Quant Trading Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -202446,7 +202446,7 @@
         "company_name": "Intel",
         "id": "b035a98e-db1a-4187-b55e-8cac0076bc05",
         "title": "Software Solutions Engineer PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -240454,7 +240454,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -245273,7 +245273,7 @@
         "company_name": "Illinois Tool Works",
         "id": "9e770238-e3ff-491f-baa6-08a85518e661",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -287839,7 +287839,7 @@
         "company_name": "Nissan Global",
         "id": "a5a56d2e-e396-48fb-a44e-ddd1461cf086",
         "title": "Purchasing Aftersales Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -289427,7 +289427,7 @@
         "company_name": "Vertiv",
         "id": "c895caac-c3e5-42d8-b949-d01bc0ed32bd",
         "title": "UI/UX Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -299063,7 +299063,7 @@
         "company_name": "AGCO",
         "id": "c890b3c3-40a5-4b61-a4f8-1c635d53c234",
         "title": "Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -320686,7 +320686,7 @@
         "company_name": "Leidos",
         "id": "bf3a1bd0-0f1c-4719-af15-7f67b32b2590",
         "title": "Business Systems AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -341235,7 +341235,7 @@
         "company_name": "Intercontinental Exchange",
         "id": "b4e0a3a3-103b-4d99-a55c-4456842414c8",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -352170,7 +352170,7 @@
         "company_name": "Intercontinental Exchange",
         "id": "bf8068f6-2266-41e3-a2e7-a16e3f7bc6dc",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -406741,7 +406741,7 @@
         "company_name": "Withum",
         "id": "a1c09c80-12bd-4e72-9d1b-0c4e7f726bc1",
         "title": "Technology Innovation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409788,7 +409788,7 @@
         "company_name": "CHIRP Robotics",
         "id": "aa9bcffe-0d66-4a14-b77c-9014cc33b4e9",
         "title": "Hardware Intern - Electrical - Embedded Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -410616,7 +410616,7 @@
         "company_name": "McKinstry",
         "id": "c9d27c80-dd80-4ceb-9270-c5a733dfbfeb",
         "title": "AI Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418838,7 +418838,7 @@
         "company_name": "Gordon Food Service",
         "id": "bd5bcba3-bc5c-484a-a92c-e9c440439f68",
         "title": "MMSC Category Technology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421891,6 +421891,73 @@
             "Bellevue, WA"
         ],
         "company_url": "https://simplify.jobs/c/Smartsheet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Microsoft",
+        "id": "eebe6729-f113-46e2-9fef-3bef819df55d",
+        "title": "Research Intern - Quantum Error Correction",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796869103,
+        "date_posted": 1796868998,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "AstraZeneca",
+        "id": "15bb018d-b34c-43c5-aedd-34e5959886e6",
+        "title": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796868735,
+        "date_posted": 1796774400,
+        "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/AstraZeneca",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Standard Aero",
+        "id": "caf1cdbe-fa3a-4797-9d39-b49dc0059abc",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796868577,
+        "date_posted": 1796868435,
+        "url": "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10361",
+        "locations": [
+            "Winnipeg, MB, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Standard-Aero",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
