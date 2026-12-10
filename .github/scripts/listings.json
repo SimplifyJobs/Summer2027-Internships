@@ -240546,7 +240546,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -333397,7 +333397,7 @@
         "company_name": "Adobe",
         "id": "e7d2687d-8b7e-4615-88e6-df7f4f101331",
         "title": "Technical Support Consultant Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -343965,7 +343965,7 @@
         "company_name": "Zebra Technologies",
         "id": "f95a9943-a08d-468f-9a14-13f5b26ac3e3",
         "title": "Software Engineer Intern - US",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -394087,7 +394087,7 @@
         "company_name": "State Street",
         "id": "9eedabd2-5065-42a7-85b6-681f7d4d0dc9",
         "title": "AI Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -421729,6 +421729,260 @@
             "Scottsdale, AZ"
         ],
         "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KLA",
+        "id": "db82e6d6-482e-47ef-8d81-99bb1e62274c",
+        "title": "Systems Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796861355,
+        "date_posted": 1796774400,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643794",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "DFX5",
+        "id": "793ffded-dc6a-4bf5-98df-8ed23ad0efcc",
+        "title": "AI Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796861414,
+        "date_posted": 1796861207,
+        "url": "https://dfx5hq.bamboohr.com/careers/67/",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/DFX5",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KLA",
+        "id": "3a43cc04-eb97-4d52-bacd-6dea9dd0dd94",
+        "title": "System Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796861408,
+        "date_posted": 1796774400,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/System-Engineering-Intern_2642445",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "DFX5",
+        "id": "e04552c3-e7b9-4f1c-b30f-985fd4bf7839",
+        "title": "AWS Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796861396,
+        "date_posted": 1796861207,
+        "url": "https://dfx5hq.bamboohr.com/careers/69/",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/DFX5",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Constellation Brands",
+        "id": "200e1047-ceff-42d7-a55e-bc37f0fb69ab",
+        "title": "Sales Enablement Product Management Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796861183,
+        "date_posted": 1796774400,
+        "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Sales-Enablement-Product-Management_R-41858",
+        "locations": [
+            "Rochester, NY",
+            "Chicago, IL",
+            "San Antonio, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Constellation-Brands",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Waymo",
+        "id": "9a126aca-463b-4744-8972-b948f678f227",
+        "title": "Software Engineer Intern - Multiple Teams",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796861194,
+        "date_posted": 1796845110,
+        "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Waymo",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Smartsheet",
+        "id": "96b5f520-8a78-452a-862e-1f113301e835",
+        "title": "Software Engineer Intern - Agent Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796861196,
+        "date_posted": 1796841310,
+        "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Smartsheet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ViaSat",
+        "id": "941c47eb-1a67-40de-9134-eafd69da2e82",
+        "title": "Full-Stack Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796860982,
+        "date_posted": 1796857020,
+        "url": "https://careers.viasat.com/jobs/13019?icims=1&lang=en-us",
+        "locations": [
+            "Carlsbad, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ViaSat",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "ASML",
+        "id": "77635ad1-f6c8-4f1d-ad8d-c18732a4a4f9",
+        "title": "Optical Sensor Researcher Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796861001,
+        "date_posted": 1796774400,
+        "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Sensor-Researcher_J-00358394",
+        "locations": [
+            "Wilton, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/ASML",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASML",
+        "id": "509a5b70-21c3-4e5a-b201-8d49361382bb",
+        "title": "Algorithm/Deep Learning Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796860999,
+        "date_posted": 1796774400,
+        "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algorithm-Deep-Learning_J-00359297",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ASML",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Smartsheet",
+        "id": "5e4c77be-be54-4ef3-8b6b-6d5e8c433058",
+        "title": "Product Management Intern - Vsactual Team",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796860888,
+        "date_posted": 1796860127,
+        "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8471315",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Smartsheet",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
