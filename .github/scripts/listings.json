@@ -408863,7 +408863,7 @@
         "company_name": "RTX",
         "id": "2472978d-ee5c-4534-8ed1-1c8ec9bbeaf7",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -414756,7 +414756,7 @@
         "company_name": "State of North Carolina",
         "id": "fc7f9ecf-2ecb-413a-a175-6f3d2f26a636",
         "title": "Recovery Court Data Support Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418350,7 +418350,7 @@
         "company_name": "Synopsys",
         "id": "0858e5e0-a1c9-426b-b27f-8cbcd6a9e53d",
         "title": "DME Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
