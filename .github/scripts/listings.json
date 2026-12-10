@@ -234165,7 +234165,7 @@
         "company_name": "NERv Technology Inc. D.B.A. FluidAI Medical",
         "id": "73aba348-3766-42da-95f5-af2bf255384f",
         "title": "Data and AI Engineering Associate",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -283829,7 +283829,7 @@
         "company_name": "SageSure",
         "id": "8581d540-5c15-4927-a31a-03e9b87aee0b",
         "title": "Software Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -283854,7 +283854,7 @@
         "company_name": "SageSure",
         "id": "377048f7-30b7-4b39-9f96-8465dcf9369b",
         "title": "Data Scientist Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -288269,7 +288269,7 @@
         "company_name": "Meta",
         "id": "4f41f3de-17ab-49df-b857-cb501dbde8e5",
         "title": "Research Scientist Intern - Language and Agents",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -314510,7 +314510,7 @@
         "company_name": "AMEND Consulting",
         "id": "5f9b61ea-c697-42d6-a9f1-fc9dbc1e6318",
         "title": "Quality Assurance Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411066,7 +411066,7 @@
         "company_name": "OCLC",
         "id": "1901651a-186e-4dc7-9923-16657d8f70de",
         "title": "Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -421775,5 +421775,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "OpenSesame",
+        "id": "638e7655-ff1d-4621-b535-8296d99b0482",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796896123,
+        "date_posted": 1796165202,
+        "url": "https://boards.greenhouse.io/opensesame/jobs/8435502",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/OpenSesame",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
