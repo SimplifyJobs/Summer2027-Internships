@@ -229804,7 +229804,7 @@
         "company_name": "The Hartford",
         "id": "612d47bb-ecd4-42e3-8669-3af521907136",
         "title": "Data Science Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -237630,7 +237630,7 @@
         "company_name": "AeroVironment",
         "id": "57559423-a060-473c-bf9a-1654854a0717",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -243347,7 +243347,7 @@
         "company_name": "Vital Lyfe",
         "id": "55a8df83-d3ac-49bf-acf9-3f0994fef2ab",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -393406,7 +393406,7 @@
         "company_name": "NVIDIA",
         "id": "667e7720-4bff-494a-8eb7-6e2041fc3195",
         "title": "Developer Technology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
