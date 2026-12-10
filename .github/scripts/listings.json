@@ -346742,7 +346742,7 @@
         "company_name": "Ciena",
         "id": "3ad36aa7-acb7-4e46-ad37-b83060c3c4e2",
         "title": "Software Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -407568,7 +407568,7 @@
         "company_name": "Synopsys",
         "id": "2638f740-e8d2-4cce-80f0-b5acffb29862",
         "title": "Technical Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -419893,7 +419893,7 @@
         "company_name": "Elevance Health",
         "id": "24de8171-5ac9-4fd1-acb4-41e65c0cb63e",
         "title": "Graduate Clinical Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
