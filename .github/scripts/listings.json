@@ -219872,7 +219872,7 @@
         "company_name": "Huntington Ingalls Industries",
         "id": "a8c12424-098d-4d97-9658-8820b0fdac3e",
         "title": "Computer Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -312404,7 +312404,7 @@
         "company_name": "KION Group",
         "id": "8934c44e-851a-402c-8f79-742fdfd6e34c",
         "title": "Software Analytics Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -377638,7 +377638,7 @@
         "company_name": "Fanatics",
         "id": "382e68bd-7f9a-433c-a906-cf3b15984178",
         "title": "Product Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -418637,7 +418637,7 @@
         "company_name": "Generac",
         "id": "bf1020ec-85a3-4c88-bdd5-827de41e44ba",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -419251,7 +419251,7 @@
         "company_name": "Booz Allen",
         "id": "e4adab82-583a-4d06-b95c-2358c7a9de2f",
         "title": "Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421590,6 +421590,52 @@
             "New Providence, NJ"
         ],
         "company_url": "https://simplify.jobs/c/Nokia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "KLA",
+        "id": "2b21a956-c258-4d06-9442-300f3dc6d5fc",
+        "title": "Edge AI / Smart Sensors Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796916245,
+        "date_posted": 1796860800,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "KLA",
+        "id": "f22c7fd2-abd5-49d5-b01e-ab45c4b89dc4",
+        "title": "Edge AI / Smart Sensors Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796916062,
+        "date_posted": 1796860800,
+        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
