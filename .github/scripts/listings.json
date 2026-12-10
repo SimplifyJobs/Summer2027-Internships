@@ -159098,7 +159098,7 @@
         "company_name": "Textron",
         "id": "d906473e-9355-4328-8074-8a5479ffac70",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -258362,7 +258362,7 @@
         "company_name": "Capstone Investment Advisors",
         "id": "ebc1e083-3dd2-4d20-a7fc-21b48d9f3a63",
         "title": "Quant Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -260836,7 +260836,7 @@
         "company_name": "Metropolitan Transportation Authority",
         "id": "de989ec5-8c92-4fef-bfc4-010853755b39",
         "title": "EAM Value Realization Emerging Talent Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -267141,7 +267141,7 @@
         "company_name": "Argonne National Laboratory",
         "id": "d7644495-ed8e-461e-bb15-55188972ef72",
         "title": "Postdoctoral Appointee Intern - Bioimaging",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -286297,7 +286297,7 @@
         "company_name": "Tower Research Capital",
         "id": "ce57395b-279e-49a4-bf6a-f951366cfdaf",
         "title": "Venture Capital Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Winter 2027"
@@ -344320,7 +344320,7 @@
         "company_name": "Koch Industries",
         "id": "f2022dcb-c697-4dd0-9978-90aaa911c452",
         "title": "Project Controls Analyst Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -354113,7 +354113,7 @@
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "id": "fb34d39d-d7ae-4289-8018-a66c81e94fb7",
         "title": "Maritime Software Development Intern - Maritime Software Development - Ocean Systems and Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -364619,7 +364619,7 @@
         "company_name": "International",
         "id": "d9461ffc-f97d-4212-9d5c-5603ebac867a",
         "title": "Artificial Intelligence/Machine Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -366649,7 +366649,7 @@
         "company_name": "HUB International",
         "id": "dbb7c270-0388-431d-bff1-05473a3db39e",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -369946,7 +369946,7 @@
         "company_name": "Jabil",
         "id": "db4d59b7-dbd5-4991-bfef-36bf53423cca",
         "title": "IT Programmer Analyst Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -416784,7 +416784,7 @@
         "company_name": "Smartsheet",
         "id": "e5b3e14d-c3ad-4946-ba43-d81148fc8179",
         "title": "Software Engineer Intern - Find Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421368,7 +421368,7 @@
         "company_name": "TD Bank",
         "id": "f0ca5430-cae7-455e-a02d-3dd31d63b9c1",
         "title": "Data Science Intern/Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421961,5 +421961,73 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mass General Brigham",
+        "id": "387fa771-46e8-46ba-9b66-984588f751d3",
+        "title": "Digital Research AI Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796870889,
+        "date_posted": 1796774400,
+        "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Somerville-MA/Digital-Research-AI-Co-op_RQ4083676",
+        "locations": [
+            "Somerville, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Mass-General-Brigham",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Crane Co.",
+        "id": "2b316c6c-284c-4ad3-b34f-858a9bffd772",
+        "title": "Systems Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_updated": 1796869802,
+        "date_posted": 1796774400,
+        "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Systems-Engineering-Intern_JR103033",
+        "locations": [
+            "Lynnwood, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Crane-Co",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Crane Co.",
+        "id": "1d14f074-b239-44d5-a494-8fda8aaff680",
+        "title": "Test Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796869819,
+        "date_posted": 1796774400,
+        "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024",
+        "locations": [
+            "Lynnwood, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Crane-Co",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
