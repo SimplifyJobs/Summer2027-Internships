@@ -206115,7 +206115,7 @@
         "company_name": "Masco",
         "id": "ba331cf6-d626-43c1-9b17-6fa5e029be8e",
         "title": "Hardware Engineer Co-op - Electrical Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -284497,7 +284497,7 @@
         "company_name": "GCM Grosvenor",
         "id": "dd2973ae-073f-4dfb-a211-94b50b8b7a19",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -308421,7 +308421,7 @@
         "company_name": "Aon",
         "id": "e7350a2d-fa26-4da5-908e-82eb0a7a4b34",
         "title": "IT / AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407887,7 +407887,7 @@
         "company_name": "Reyes Coca-Cola",
         "id": "db31bbf9-580a-478b-90cd-271c77d5ec39",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412506,7 +412506,7 @@
         "company_name": "Skyworks",
         "id": "e2bd0c1c-7c99-4eef-aa2f-4340f5ea1b8c",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
