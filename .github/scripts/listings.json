@@ -97097,7 +97097,7 @@
         "company_name": "Virtu Financial",
         "id": "800e06ea-4a8a-4db5-a93a-7aae82cfac49",
         "title": "Software Engineer Intern - Software Engineer",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -104943,7 +104943,7 @@
         "company_name": "Virtu Financial",
         "id": "7e585c29-ea99-4f9f-8a51-a5c662d2c404",
         "title": "Hardware Engineer Intern - FPGA",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -221175,7 +221175,7 @@
         "company_name": "Baxter International",
         "id": "a4f155d6-42c5-4340-8b45-953fbb332d21",
         "title": "Associate Data Scientist Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -244219,7 +244219,7 @@
         "company_name": "Keenfinity",
         "id": "d4ea9c35-a002-45a1-9581-1b181489a5f6",
         "title": "Embedded Firmware Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -280685,7 +280685,7 @@
         "company_name": "Leidos",
         "id": "92b36766-febe-474d-941e-0bf16bc2ecc0",
         "title": "Systems Integration and Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -384432,7 +384432,7 @@
         "company_name": "Ardurra",
         "id": "8f9ede0f-ede0-4049-a56f-6c782a042260",
         "title": "GIS/Environmental Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -389672,7 +389672,7 @@
         "company_name": "The Tech Interactive",
         "id": "98f1165f-bf4b-4417-bbc9-2922776a829d",
         "title": "STEM Impact & Data Reporting Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -414553,7 +414553,7 @@
         "company_name": "State of North Carolina",
         "id": "8f397971-6580-432d-bfe7-66915ee279a4",
         "title": "Environmental Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421715,7 +421715,7 @@
         "company_name": "ClearEdge",
         "id": "abb64ca5-8096-419c-b9de-0729219e105c",
         "title": "Software Engineer Intern - Artificial Intelligence/Machine Learning",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
