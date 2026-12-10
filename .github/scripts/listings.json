@@ -234165,7 +234165,7 @@
         "company_name": "NERv Technology Inc. D.B.A. FluidAI Medical",
         "id": "73aba348-3766-42da-95f5-af2bf255384f",
         "title": "Data and AI Engineering Associate",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -250626,7 +250626,7 @@
         "company_name": "Waymo",
         "id": "865a11a8-4b8f-4167-99a1-2b819a80bdf2",
         "title": "Systems Engineer Intern - Autonomous Vehicle Networks & Diagnostics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -283829,7 +283829,7 @@
         "company_name": "SageSure",
         "id": "8581d540-5c15-4927-a31a-03e9b87aee0b",
         "title": "Software Product Management Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -391520,7 +391520,7 @@
         "company_name": "OpenSesame",
         "id": "c4e37c25-c2af-42ad-a27a-13daa426ddf8",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407904,7 +407904,7 @@
         "company_name": "4AG Robotics",
         "id": "ae63c6bd-790d-42b7-9fd8-6b2cadbcd42c",
         "title": "Multidisciplinary Data Analyst Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -414431,7 +414431,7 @@
         "company_name": "OCLC",
         "id": "4725bf3c-2047-4c15-9136-1f116c2a7060",
         "title": "Security Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414954,7 +414954,7 @@
         "company_name": "Robert Bosch Venture Capital",
         "id": "afb1c77d-46e0-47b3-94fe-ef5cebd2a4ed",
         "title": "Scalable Firmware Update Systems Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -419591,7 +419591,7 @@
         "company_name": "Elevance Health",
         "id": "3a904ab6-5044-4891-937d-13fd9a05a44a",
         "title": "Undergraduate Clinical Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
