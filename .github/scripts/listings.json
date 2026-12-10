@@ -205176,7 +205176,7 @@
         "company_name": "The Toro Company",
         "id": "1beafc6b-26c4-4dd9-9396-8b9792b26456",
         "title": "Hardware and Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -270350,7 +270350,7 @@
         "company_name": "FHLBank Chicago",
         "id": "08a7b32c-c0ec-4cad-b92b-e6e3c027b7d7",
         "title": "AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -298367,7 +298367,7 @@
         "company_name": "GlobalFoundries",
         "id": "13931c60-9e58-4b20-a565-00e2bbbe2155",
         "title": "Research Account Management & Field Application Engineering Support Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -351688,7 +351688,7 @@
         "company_name": "Intercontinental Exchange",
         "id": "01be8251-5ef7-4de0-b922-531b89fe891d",
         "title": "Regulatory Products Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
