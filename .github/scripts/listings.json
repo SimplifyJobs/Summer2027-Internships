@@ -1048,29 +1048,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Eversource Energy",
-        "id": "6f91ee76-78c3-47d5-ad64-8cf95c2e65a9",
-        "title": "Transmission Intern - Energy Economic Analyst",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776207273,
-        "date_posted": 1776204085,
-        "url": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Hartford-CT/XMLNAME-2026-Summer-Transmission-Intern--Energy-Economic-Analyst_R-030419",
-        "locations": [
-            "Hartford, CT"
-        ],
-        "company_url": "https://simplify.jobs/c/Eversource-Energy",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Signify",
         "id": "5da54aa9-293d-4957-82b8-4af066179660",
@@ -164692,7 +164669,7 @@
         "company_name": "Formlabs",
         "id": "44a0f2de-9c89-49d5-b0c5-209980baaa01",
         "title": "Hardware Systems Integration Intern - Winter/Spring 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -237128,7 +237105,7 @@
         "company_name": "Windstar Cruises",
         "id": "33a604bd-3a1d-4bbb-b154-2a3401d071e6",
         "title": "Revenue and Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -274576,7 +274553,7 @@
         "company_name": "CAE",
         "id": "3ec7973e-c745-483e-915e-feb7d89804d2",
         "title": "Full Stack Developer Intern - Training Center Operations Experience",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -347886,7 +347863,7 @@
         "company_name": "Meta",
         "id": "4d207b94-6c57-4827-a7b2-35c24b64e728",
         "title": "Research Scientist Intern - ML Innovation for Products",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -358921,7 +358898,7 @@
         "company_name": "Tonic",
         "id": "2f889d44-57d3-4ede-906e-ecf56eef67eb",
         "title": "Forward Deployed Engineer Co-op - Data De-Identification",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -361763,7 +361740,7 @@
         "company_name": "Windstar Cruises",
         "id": "3fdd193e-f76f-44b4-80e5-a220fd3edcd1",
         "title": "Revenue & Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -369233,7 +369210,7 @@
         "company_name": "Stanley Black & Decker",
         "id": "48f299b0-6d42-4aea-8ef4-9d6c0d9fc484",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -371275,7 +371252,7 @@
         "company_name": "Fonds de solidarit\u00e9 FTQ",
         "id": "4ce259f3-c824-4b19-af9c-6d94c9730dcd",
         "title": "Business Intelligence and M365 Solutions Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -403614,7 +403591,7 @@
         "company_name": "Curtiss-Wright",
         "id": "3c0e61c1-2c7c-41db-a784-8a77355cd495",
         "title": "Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -421692,7 +421669,7 @@
         "company_name": "Leidos",
         "id": "2101afa0-f6dc-47a2-a750-9e406651b413",
         "title": "FGPA Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
