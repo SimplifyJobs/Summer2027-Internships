@@ -3388,7 +3388,7 @@
         "company_name": "TikTok",
         "id": "0774f31a-26bd-433d-bc51-3d4bbb820b0d",
         "title": "Research Scientist Intern - TikTok Search / Generative AI - LLM",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -158955,7 +158955,7 @@
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "id": "ecc2c90c-04f4-47ed-9368-45700dfe66c6",
         "title": "Software Development Intern - Multi-Mission Planning Development",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -176857,7 +176857,7 @@
         "company_name": "TikTok",
         "id": "e005d131-f00a-4669-a7e7-1c5f705a7a91",
         "title": "Applied Scientist Intern - Monetization Technology - Global Frontier Tech Recruitment Program",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -294050,7 +294050,7 @@
         "company_name": "RTX",
         "id": "bfe5d69a-bcaa-42b9-b6d2-4cd8986129c9",
         "title": "Software Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027"
@@ -349293,7 +349293,7 @@
         "company_name": "General Dynamics Mission Systems",
         "id": "7aa16338-e3a4-475e-9480-38ffb6d08f4c",
         "title": "Electrical Engineering Intern - FPGA",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -357458,7 +357458,7 @@
         "company_name": "Fortrea",
         "id": "de7fe0e3-6022-4f95-a291-1b8cc48f3f10",
         "title": "AIML Rapid Development Studio Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -378066,7 +378066,7 @@
         "company_name": "EUNA Solutions",
         "id": "bf07fdd4-a43a-470b-afb8-5dde457d4650",
         "title": "Associate AI-Enablement Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -382138,7 +382138,7 @@
         "company_name": "Milliman",
         "id": "d8fa9795-d411-430a-b0a9-508801cbcd74",
         "title": "AI Product Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -423044,5 +423044,205 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Genius Sports",
+        "id": "0f917758-1fe5-43b0-9b33-f121566196ba",
+        "title": "Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797004665,
+        "date_posted": 1797004313,
+        "url": "https://boards.greenhouse.io/geniussports/jobs/7988854003",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Genius-Sports",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Passive Logic",
+        "id": "984eb8f6-f7e8-45b5-a7cc-40cf8f0d68cc",
+        "title": "Embedded Systems Engineer Intern - Wireless Product",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797004298,
+        "date_posted": 1796980276,
+        "url": "https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product?ats=teamtailor",
+        "locations": [
+            "Holladay, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/Passive-Logic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Alayacare",
+        "id": "9c48e25c-0d99-4cd4-8cf7-e0652822540a",
+        "title": "Fullstack Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797003957,
+        "date_posted": 1796998589,
+        "url": "https://alayacare.com/open-positions?gh_jid=8982651002",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/AlayaCare",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Genentech",
+        "id": "c98b1162-e77b-4cbf-8b5a-7011f5d17a9c",
+        "title": "Scientific Reasoning & Agents Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1797003949,
+        "date_posted": 1796947200,
+        "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027",
+        "locations": [
+            "South SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Genentech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Elevance Health",
+        "id": "e7e8da9f-9121-4252-b228-ed5715169dc6",
+        "title": "Commercial Product Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797003761,
+        "date_posted": 1796947200,
+        "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Elevance-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Huawei",
+        "id": "aa64db80-cd77-47fd-aab6-aaa9e2c1f5f6",
+        "title": "Engineer Intern - ML Infrastructure",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797003103,
+        "date_posted": 1796997763,
+        "url": "https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure",
+        "locations": [
+            "Waterloo, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Huawei-Tech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Huawei",
+        "id": "8dd52ccb-e85f-4581-be99-8d272bc23c10",
+        "title": "Engineer Intern - Inference Runtime",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797003091,
+        "date_posted": 1796997736,
+        "url": "https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime",
+        "locations": [
+            "Waterloo, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Huawei-Tech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Huawei",
+        "id": "73f23d91-6cec-42d3-be4d-2b78040edbac",
+        "title": "Engineer Intern - GPU Performance",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797003103,
+        "date_posted": 1796997685,
+        "url": "https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance",
+        "locations": [
+            "Waterloo, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Huawei-Tech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Huawei",
+        "id": "1d6c6f42-c605-4538-a877-4cbbea0649fb",
+        "title": "Engineer Intern - AI Evaluation",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797003101,
+        "date_posted": 1796997713,
+        "url": "https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation",
+        "locations": [
+            "Waterloo, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Huawei-Tech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
