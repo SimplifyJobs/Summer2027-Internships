@@ -122248,7 +122248,7 @@
         "company_name": "TikTok",
         "id": "a0ec26fd-db0f-4eb4-9bed-73b9409cabc5",
         "title": "Product Manager Intern - Content and Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -131746,7 +131746,7 @@
         "company_name": "TikTok",
         "id": "79ddabd2-cd14-4fd6-8aec-f82858b2190e",
         "title": "Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -135636,7 +135636,7 @@
         "company_name": "TikTok",
         "id": "7fff5796-fc88-4d04-a6fa-be35e0bdb2e0",
         "title": "AI Product Manager Intern - Product Social",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -199953,7 +199953,7 @@
         "company_name": "Navy Federal",
         "id": "e7e8e424-49fc-445f-8c93-bc790db57b9f",
         "title": "Business Intelligence Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -221375,7 +221375,7 @@
         "company_name": "Emerson Electric",
         "id": "c2b82460-3fd7-4a0a-a0bf-7ccb3c907332",
         "title": "Software Engineer Intern - ADG System R&D",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -237971,7 +237971,7 @@
         "company_name": "Rivian",
         "id": "a1e3987b-628f-4fd3-9b89-8bb755a6bd26",
         "title": "Software Engineer Co-op Intern - Enterprise Applications",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -253227,7 +253227,7 @@
         "company_name": "Waymo",
         "id": "cdebfd0a-6bc1-4ec9-904b-67106dabdb42",
         "title": "Planner Machine Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -255536,7 +255536,7 @@
         "company_name": "Dandy",
         "id": "7f191783-2ab3-4626-a830-2072091a9f5a",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -295144,7 +295144,7 @@
         "company_name": "Nokia",
         "id": "bf5f9e6b-e0d6-4e38-b697-5a58d85bae2f",
         "title": "Embedded C/C++ Software Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -321918,7 +321918,7 @@
         "company_name": "Marvell",
         "id": "e631350f-e9d8-4902-8345-4793b581e83e",
         "title": "Signal and Power Integrity Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -330398,7 +330398,7 @@
         "company_name": "Indie",
         "id": "e925d6fc-4054-4d56-bd4b-a35f60724d50",
         "title": "Design Verification Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -333081,7 +333081,7 @@
         "company_name": "Meta",
         "id": "863aa53a-69a4-4402-8157-d1656030c5bf",
         "title": "Research Scientist Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -344685,7 +344685,7 @@
         "company_name": "Ciena",
         "id": "d72dce77-ec3e-4046-b385-66b478ca3a5f",
         "title": "Hardware Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -347358,7 +347358,7 @@
         "company_name": "Intel",
         "id": "ea9ed74c-2544-4843-9b30-be909c9c0ca8",
         "title": "Robotics PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -369942,7 +369942,7 @@
         "company_name": "Micron Technology",
         "id": "ab519586-cca5-4beb-9801-f78a8ba360d9",
         "title": "Enterprise SSD Architecture Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
