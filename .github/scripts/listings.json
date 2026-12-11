@@ -53205,7 +53205,7 @@
         "company_name": "Magna",
         "id": "d700b10f-a687-49f6-bd90-94bd0783aeab",
         "title": "Junior Full Stack Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -65534,7 +65534,7 @@
         "company_name": "Valeo",
         "id": "c744757a-3327-4052-bc7a-62b0e22f6dce",
         "title": "Systems Engineering Co-op - Software",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -347129,7 +347129,7 @@
         "company_name": "Texas Instruments",
         "id": "e9dda23d-3911-472d-bbd5-7edadfd89abc",
         "title": "Analog Design Verification Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -367447,7 +367447,7 @@
         "company_name": "Stratolaunch",
         "id": "d3d5d456-9dea-4206-a7a1-3c53ec6ba1c4",
         "title": "Business Intelligence & Systems Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -386358,7 +386358,7 @@
         "company_name": "AQR Capital Management",
         "id": "bf7e70ee-2c50-4692-9d4f-717271c5334f",
         "title": "Micro-Intern - IAP",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -412922,7 +412922,7 @@
         "company_name": "STV",
         "id": "bff88b9b-3c47-4bbc-85ad-7b54c94c6bb4",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -416667,7 +416667,7 @@
         "company_name": "Absci",
         "id": "d17e5d11-0c99-4b04-8f93-f236cbf56190",
         "title": "AI Research Intern - Antibody Design",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418199,7 +418199,7 @@
         "company_name": "OCLC",
         "id": "cf56ef1d-c691-4ccb-9064-d4b696addcfe",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418494,7 +418494,7 @@
         "company_name": "Motorola Solutions",
         "id": "d8b78891-7b9c-42c0-a047-b0ef479204ef",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
