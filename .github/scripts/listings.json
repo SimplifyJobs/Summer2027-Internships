@@ -105821,7 +105821,7 @@
         "company_name": "TikTok",
         "id": "c61645da-785b-4921-a413-a019a2fd8b4e",
         "title": "Machine Learning Scientist Intern - Recommendation",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -119986,7 +119986,7 @@
         "company_name": "TikTok",
         "id": "2546c60d-b4b4-495a-927e-6a112bdefc69",
         "title": "Product Operations Intern - TikTok Shop Apps and API",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -124399,7 +124399,7 @@
         "company_name": "TikTok",
         "id": "154ae79b-60c6-40a6-9be2-a48637bb96ff",
         "title": "Machine Learning Engineer Intern - E-Commerce Governance",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -131313,7 +131313,7 @@
         "company_name": "TikTok",
         "id": "4ecdff57-6188-48f4-9540-4521c485bc53",
         "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2027"
         ],
@@ -131582,7 +131582,7 @@
         "company_name": "TikTok",
         "id": "a908b011-3049-4c5c-831e-b0a4e17ddebf",
         "title": "Machine Learning Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -177252,7 +177252,7 @@
         "company_name": "TikTok",
         "id": "4d6f0e26-8466-48bb-bb61-829dede5babb",
         "title": "Applied Scientist Intern - Business Integrity - Global Frontier Tech Recruitment Program",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -262548,7 +262548,7 @@
         "company_name": "HCSC",
         "id": "d9b64d1c-51e8-4aa5-8275-aee5eb3a274e",
         "title": "Early Careers Automation Programmer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -330304,7 +330304,7 @@
         "company_name": "Indie",
         "id": "07aad510-60aa-4f59-a810-1efbb9d74d6f",
         "title": "Applications Software Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -365211,7 +365211,7 @@
         "company_name": "Bloom Energy",
         "id": "b3250061-6dc6-4189-b542-8f40f0f6c4f3",
         "title": "AI Solutions Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -392710,7 +392710,7 @@
         "company_name": "ASML",
         "id": "c01e5565-126b-4e04-8acc-46961bd071f8",
         "title": "Diagnostics Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -392828,7 +392828,7 @@
         "company_name": "ASML",
         "id": "61a833ef-9a17-4cdc-acc3-7731695da381",
         "title": "Timing and Energy Software Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -400121,7 +400121,7 @@
         "company_name": "TikTok",
         "id": "262b80d8-2327-414d-acca-19c0a99325c7",
         "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -409818,7 +409818,7 @@
         "company_name": "T-Mobile",
         "id": "b3ab30a1-a798-4bfe-a142-e67222dc89b9",
         "title": "Software Engineering AI & Data Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -423065,6 +423065,97 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Dana",
+        "id": "e490970e-f104-44b6-90a6-ecd681d3fac6",
+        "title": "Electrical Design and Embedded Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796988510,
+        "date_posted": 1796988297,
+        "url": "https://jobs.dana.com/job/Boucherville-Electrical-Design-and-Embedded-Software-Engineering-Intern-Queb-Canada/1444676400/?ats=successfactors",
+        "locations": [
+            "Boucherville, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Dana",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Dana",
+        "id": "87e9db48-70ac-4605-a49b-884ef8f3faab",
+        "title": "Electrical Design and Embedded Software Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796988509,
+        "date_posted": 1796988298,
+        "url": "https://jobs.dana.com/job/Boucherville-Stagiaire-Design-%C3%89lectrique-et-Logiciel-embarqu%C3%A9-Qu%C3%A9b-Canada/1444676300/?ats=successfactors",
+        "locations": [
+            "Boucherville, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Dana",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Universal Health Services",
+        "id": "0664462a-9d7a-4e2a-8b85-6e48306bd423",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796988427,
+        "date_posted": 1796914620,
+        "url": "https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us",
+        "locations": [
+            "King of Prussia, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Universal-Health-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mott MacDonald",
+        "id": "a61c521f-3582-4b4f-a2f0-eea742a75834",
+        "title": "GIS Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796988323,
+        "date_posted": 1796988150,
+        "url": "https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors",
+        "locations": [
+            "Charleston, WV"
+        ],
+        "company_url": "https://simplify.jobs/c/Mott-MacDonald",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
