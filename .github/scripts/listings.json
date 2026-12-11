@@ -1,27 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "SDSU Research Foundation",
-        "id": "2a5aea19-0653-4d8a-a99e-d73c3a3fe3bc",
-        "title": "NIWC \u2013 Undergraduate Student 3",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1776217237,
-        "date_posted": 1776214998,
-        "url": "https://careers-sdsurf.icims.com/jobs/20220/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "San Diego, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/SDSU-Research-Foundation",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Nutanix",
         "id": "4f463878-c2e7-4f30-986d-ee550a256752",
@@ -296901,7 +296880,7 @@
         "company_name": "GlobalFoundries",
         "id": "0547ad20-dcaf-49bd-8437-7fc000825f41",
         "title": "Foundation IP Design Verification Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -330466,7 +330445,7 @@
         "company_name": "Indie",
         "id": "07aad510-60aa-4f59-a810-1efbb9d74d6f",
         "title": "Applications Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
