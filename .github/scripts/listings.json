@@ -120298,7 +120298,7 @@
         "company_name": "Specter Aerospace",
         "id": "0904ea85-ce34-417f-8493-06a6299f4673",
         "title": "Embedded Software Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -190298,7 +190298,7 @@
         "company_name": "GE Appliances",
         "id": "1e3d3a80-84e2-4576-8274-bb56e5167f47",
         "title": "Electrical Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -229128,7 +229128,7 @@
         "company_name": "Rivian",
         "id": "04543f6c-1d02-4612-b3ae-e9955fc11ad9",
         "title": "Engineering Intern/Co-op - Test and Validation - Charging Products",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -291514,7 +291514,7 @@
         "company_name": "Texas Instruments",
         "id": "136376b5-a37e-4a10-88ff-4d87f66b86ad",
         "title": "Validation/Characterization Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -292673,7 +292673,7 @@
         "company_name": "Meta",
         "id": "0e475b18-f88f-4d64-85ff-cdf2f7c6190c",
         "title": "Display Array Modeling Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -364337,7 +364337,7 @@
         "company_name": "Ciena",
         "id": "099ef7b6-a38d-4765-8a08-01ca372fb0e3",
         "title": "Layout Design Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -399221,7 +399221,7 @@
         "company_name": "Zynga",
         "id": "07255f06-1e08-4a67-abbf-a8dac5a584c7",
         "title": "Yield Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
