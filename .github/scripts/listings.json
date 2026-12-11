@@ -112685,7 +112685,7 @@
         "company_name": "TikTok",
         "id": "fa4acb7b-e2c6-4b0a-8f93-4d09b537db1b",
         "title": "Software Engineer Intern - Foundation Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -225921,7 +225921,7 @@
         "company_name": "Smith+Nephew",
         "id": "e89448c1-21ee-450a-85e8-84ad429d6f3e",
         "title": "Robotics Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -238301,7 +238301,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -330305,7 +330305,7 @@
         "company_name": "Indie",
         "id": "e925d6fc-4054-4d56-bd4b-a35f60724d50",
         "title": "Design Verification Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -341699,7 +341699,7 @@
         "company_name": "Zebra Technologies",
         "id": "f95a9943-a08d-468f-9a14-13f5b26ac3e3",
         "title": "Software Engineer Intern - US",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -401574,7 +401574,7 @@
         "company_name": "PricewaterhouseCoopers (PwC)",
         "id": "730cf9ce-5005-438e-925b-5b713dc4cbbe",
         "title": "State and Local Tax Intern - Salt - Data Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
