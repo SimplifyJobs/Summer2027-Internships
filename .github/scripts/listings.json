@@ -120250,7 +120250,7 @@
         "company_name": "Specter Aerospace",
         "id": "3bb608c1-4704-4fe1-a877-eaf540f90cc1",
         "title": "Full Stack Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -171135,7 +171135,7 @@
         "company_name": "GE Appliances",
         "id": "31b163c5-2933-4708-b57f-40ac28e156d1",
         "title": "Electrical Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -266200,7 +266200,7 @@
         "company_name": "Zurn Elkay Water Solutions",
         "id": "326100ad-000e-45bb-b619-347263128bdc",
         "title": "Sales Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -300470,7 +300470,7 @@
         "company_name": "NVIDIA",
         "id": "409557ba-787e-483f-90a0-5070340bc017",
         "title": "ASIC Verification Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -357387,7 +357387,7 @@
         "company_name": "Constellation Brands",
         "id": "4be2bded-53a1-49b3-b60a-2ea92469249a",
         "title": "IT Intern - Marketing Technology Product Management",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -399245,7 +399245,7 @@
         "company_name": "Zynga",
         "id": "22ff0cf6-2339-47c9-8b16-a79a55fb0582",
         "title": "Product Manager Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -414520,7 +414520,7 @@
         "company_name": "Nestle",
         "id": "35f2c989-1d86-4986-be67-77d0282e5c50",
         "title": "Ecommerce Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420227,7 +420227,7 @@
         "company_name": "Atlantic Health System",
         "id": "300cfbb1-e6f0-4949-92fa-e869adb57056",
         "title": "Data Management Intern - Clinical Education",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
