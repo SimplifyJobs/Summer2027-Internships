@@ -3641,7 +3641,7 @@
         "company_name": "TikTok",
         "id": "0774f31a-26bd-433d-bc51-3d4bbb820b0d",
         "title": "Research Scientist Intern - TikTok Search / Generative AI - LLM",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -330304,7 +330304,7 @@
         "company_name": "Indie",
         "id": "07aad510-60aa-4f59-a810-1efbb9d74d6f",
         "title": "Applications Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -391773,7 +391773,7 @@
         "company_name": "State Street",
         "id": "9eedabd2-5065-42a7-85b6-681f7d4d0dc9",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -392926,7 +392926,7 @@
         "company_name": "ASML",
         "id": "dde67f43-110e-4993-9e36-82631550eed4",
         "title": "AI Engineer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
