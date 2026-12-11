@@ -398650,7 +398650,7 @@
         "company_name": "The Aerospace Corporation",
         "id": "da867f52-e127-4236-bd9d-00ad6f0e8184",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
