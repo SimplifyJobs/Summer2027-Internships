@@ -131313,7 +131313,7 @@
         "company_name": "TikTok",
         "id": "4ecdff57-6188-48f4-9540-4521c485bc53",
         "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -177252,7 +177252,7 @@
         "company_name": "TikTok",
         "id": "4d6f0e26-8466-48bb-bb61-829dede5babb",
         "title": "Applied Scientist Intern - Business Integrity - Global Frontier Tech Recruitment Program",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -239979,7 +239979,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -301876,7 +301876,7 @@
         "company_name": "Inversion Space",
         "id": "70bea471-fa1c-418c-b745-61bc60d14244",
         "title": "Vehicle Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -374658,7 +374658,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -392757,7 +392757,7 @@
         "company_name": "ASML",
         "id": "1a8ae110-2814-4db9-b607-7034ec469738",
         "title": "AI Engineer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -408878,7 +408878,7 @@
         "company_name": "TikTok",
         "id": "5b5c0a7b-0ccc-4995-b825-529ecad4e2f1",
         "title": "Product Operations Project Intern - Search Model Data",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
