@@ -262548,7 +262548,7 @@
         "company_name": "HCSC",
         "id": "d9b64d1c-51e8-4aa5-8275-aee5eb3a274e",
         "title": "Early Careers Automation Programmer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2026"
         ],
@@ -308388,7 +308388,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "e719d8fb-c202-4b96-9086-53406bbab0f7",
         "title": "Software Development Intern - AI-Assisted Development",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -392853,7 +392853,7 @@
         "company_name": "ASML",
         "id": "4f0a732c-bdd5-450f-85fd-cf6472a424f1",
         "title": "Data & AI Intern - Controls",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -392901,7 +392901,7 @@
         "company_name": "ASML",
         "id": "ea7f53b9-c895-4eaa-ad75-6af0fe802535",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
