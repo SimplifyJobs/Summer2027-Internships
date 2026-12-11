@@ -105893,7 +105893,7 @@
         "company_name": "TikTok",
         "id": "ff726677-73d4-416f-9342-25617fee706e",
         "title": "Research Scientist Intern - Foundations & Intelligence Service",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -109499,7 +109499,7 @@
         "company_name": "TikTok",
         "id": "6f9b09ce-ac3f-47ef-9225-03bace1084c7",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -109855,7 +109855,7 @@
         "company_name": "TikTok",
         "id": "6dabe551-58cb-4dd5-9ba4-5656067dd84a",
         "title": "Machine Learning Engineer Intern - Brand Ads",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -109903,7 +109903,7 @@
         "company_name": "TikTok",
         "id": "f3e5daf4-604e-43d1-9fbc-8dc1c33b4ec5",
         "title": "Machine Learning Engineer Intern - Performance Monetization",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -109949,7 +109949,7 @@
         "company_name": "TikTok",
         "id": "b11dddb4-7bc4-4864-8ee8-ab5d5bb12c9a",
         "title": "Machine Learning Engineer Intern - App Ads and Gaming",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -115713,7 +115713,7 @@
         "company_name": "TikTok",
         "id": "fdd7e7ec-c300-4a26-931c-56c3adc48425",
         "title": "Data Engineer Intern - Monetization Data",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -131358,7 +131358,7 @@
         "company_name": "TikTok",
         "id": "f9783cfd-0933-41da-8102-1c15ae7d9c3c",
         "title": "Software Engineer Intern - Recommendation Infra - Performance Efficiency",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -139237,7 +139237,7 @@
         "company_name": "TikTok",
         "id": "9461eef2-85ff-4810-8147-6cf294000c7d",
         "title": "Product Manager Intern - Pgc",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -281016,7 +281016,7 @@
         "company_name": "TikTok",
         "id": "ed1c0343-bea1-414d-b994-5f703129ea75",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -281062,7 +281062,7 @@
         "company_name": "TikTok",
         "id": "c9025af2-3ad6-4507-b412-99016466963d",
         "title": "Machine Learning Engineer Intern - E-Commerce User Growth",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -282706,7 +282706,7 @@
         "company_name": "SageSure",
         "id": "88b628fa-9041-4dbf-8ac0-1d6f9c9d6f13",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -292046,7 +292046,7 @@
         "company_name": "TikTok",
         "id": "6a52bbeb-8e4d-4bdc-a47d-146909ee1af7",
         "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -328557,7 +328557,7 @@
         "company_name": "Applied Materials",
         "id": "8fc2cb90-08e3-4ad4-bd72-2f24096d4905",
         "title": "Data Scientist Intern - Master's",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -355908,7 +355908,7 @@
         "company_name": "TikTok",
         "id": "f303399c-a772-4484-a337-6a409adfe1bf",
         "title": "GEO Content Product Manager Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -360252,7 +360252,7 @@
         "company_name": "TikTok",
         "id": "ca78c26f-9c4c-4ac1-bcd8-47239a01932d",
         "title": "Product Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -369115,7 +369115,7 @@
         "company_name": "TikTok",
         "id": "98dc807a-1c66-4aa7-be8a-e92415806904",
         "title": "Research Scientist Intern - Content Ecology - Local Services",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -370217,7 +370217,7 @@
         "company_name": "Reliable Robotics",
         "id": "e0680df7-a073-469f-a88f-9dc69750ac8a",
         "title": "Avionics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -373753,7 +373753,7 @@
         "company_name": "The Opus Group",
         "id": "d174fe5d-9211-4aa0-9ec6-572bc4d1baa5",
         "title": "Interactive Resident",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -389694,7 +389694,7 @@
         "company_name": "TikTok",
         "id": "fbf4266e-b848-473e-8302-c9828621276d",
         "title": "Machine Learning Engineer Intern - PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
