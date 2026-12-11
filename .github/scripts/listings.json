@@ -88404,7 +88404,7 @@
         "company_name": "Circleback",
         "id": "75892e9b-bebc-4e60-9e4b-a763af8e0759",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -158404,7 +158404,7 @@
         "company_name": "Booz Allen",
         "id": "1cd3e703-e004-4850-8dc5-440acec35de0",
         "title": "Systems Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -168750,7 +168750,7 @@
         "company_name": "Zipline",
         "id": "78c615cc-dde5-4897-aa80-d2cd8cfc2c60",
         "title": "Maps Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -210271,7 +210271,7 @@
         "company_name": "NewsBreak",
         "id": "6f1652fb-4396-40dc-bf65-0aaf4c8db667",
         "title": "AI Intern - Engineering Track",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -238394,7 +238394,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -315135,7 +315135,7 @@
         "company_name": "Muon Space",
         "id": "733a4e9a-123e-4033-bfa1-d81fb7521453",
         "title": "GNC Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -383770,7 +383770,7 @@
         "company_name": "Applied Materials",
         "id": "5e4572a4-e876-4056-a421-eab41b69f824",
         "title": "Physics & AI Modeling Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -395240,7 +395240,7 @@
         "company_name": "Badger Meter",
         "id": "7bbf679c-370e-4435-8b60-adfa50fe1611",
         "title": "Business Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -399026,7 +399026,7 @@
         "company_name": "Space Dynamics Laboratory",
         "id": "807bc82d-e1c8-4e78-ad2d-2530a445bb5c",
         "title": "Quantum-Optical Technician Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -405962,7 +405962,7 @@
         "company_name": "Johnson Controls",
         "id": "7bba44fc-29f8-4cbe-8b36-2735184c82cf",
         "title": "Digital Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407684,7 +407684,7 @@
         "company_name": "Tesla",
         "id": "11dd9b32-ae9e-460c-958f-69deff33ee49",
         "title": "Software Engineer Intern - Robotaxi",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -422524,6 +422524,171 @@
             "Bachelor's",
             "Master's",
             "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lucid Motors",
+        "id": "f60e4df6-5518-4539-9d01-b5bd965bf2f6",
+        "title": "ADAS Product Benchmarking & Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796955722,
+        "date_posted": 1796947354,
+        "url": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
+        "locations": [
+            "Newark, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lucid-Motors",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NVIDIA",
+        "id": "e3b6108e-a803-4526-b91c-f09007a223a7",
+        "title": "Research Intern - AI Agent Evaluation and Generation",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796955481,
+        "date_posted": 1796860800,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956",
+        "locations": [
+            "Canada",
+            "Santa Clara, CA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Planet Labs",
+        "id": "fddb03c4-5ab3-4b23-9752-167fada38094",
+        "title": "Software Engineer Intern - Enterprise AI",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796954983,
+        "date_posted": 1796951670,
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Planet-Labs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Abbott",
+        "id": "d849fe24-5372-446d-9a8a-800b47107572",
+        "title": "Statistical Programmer Intern - Year in industry placement",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796954976,
+        "date_posted": 1796947200,
+        "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistical-Programmer-Internship---Year-in-industry-placement---start-mid-2027_31168429",
+        "locations": [
+            "Witney, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Abbott",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Booz Allen",
+        "id": "6fc6923a-dcf3-42fe-b3d5-da5f791dfacc",
+        "title": "Systems Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796954981,
+        "date_posted": 1796860800,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053",
+        "locations": [
+            "Fort Walton Beach, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Abbott",
+        "id": "365074b2-6e1a-4abd-aa5b-27292e785680",
+        "title": "Statistician Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796954975,
+        "date_posted": 1796947200,
+        "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistician-Internship---Year-in-industry-placement---start-mid-2027_31169596",
+        "locations": [
+            "Witney, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Abbott",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Hologic",
+        "id": "5790dda3-bf43-4374-8285-0e489f257cc6",
+        "title": "Software Engineer Co-op",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1796954841,
+        "date_posted": 1796954655,
+        "url": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12957",
+        "locations": [
+            "Marlborough, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hologic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
