@@ -218846,7 +218846,7 @@
         "company_name": "Equitable Bank",
         "id": "22e7043b-84da-407e-93c9-4133b65ed242",
         "title": "Credit Risk Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -236000,7 +236000,7 @@
         "company_name": "Rivian",
         "id": "282eda76-ee60-4f60-abe4-e0db76ac4fdb",
         "title": "Software Engineer Co-op Intern - Product Development Portal",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -236305,7 +236305,7 @@
         "company_name": "Rivian",
         "id": "40393754-cddc-4a20-94cc-f5d3c6f488bf",
         "title": "Software Engineer Co-op Intern - Enterprise Applications",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -241361,7 +241361,7 @@
         "company_name": "SeatGeek",
         "id": "28daad08-c435-4e31-b8a0-c2adbbd8eba6",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2028"
         ],
@@ -266378,7 +266378,7 @@
         "company_name": "Atoms",
         "id": "339959f8-3cdc-4c3f-bd22-07c25e9b0ab0",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -284610,7 +284610,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "27c7b2da-9496-41b2-9789-0dbc38114638",
         "title": "Defense Agencies Intern - AI/ML",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -349196,7 +349196,7 @@
         "company_name": "Uline",
         "id": "30f3d124-8689-4553-8520-4e6bfee3b9a6",
         "title": "Marketing Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -355364,7 +355364,7 @@
         "company_name": "Biodesix",
         "id": "4addda59-dd49-4992-a0f7-cdd03e19a8c0",
         "title": "AI Research & Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -376518,7 +376518,7 @@
         "company_name": "Texas Instruments",
         "id": "2e7a7e4f-0095-41b4-bbda-747c6983d3b9",
         "title": "Analog Design Engineer Intern - Gan Device",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -422063,6 +422063,30 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Cotiviti",
+        "id": "1497c112-6957-44c5-8912-4b7a454cc4ff",
+        "title": "Generative AI/Agentic AI/Research Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796721319,
+        "date_posted": 1793864794,
+        "url": "https://careers-cotiviti.icims.com/jobs/18929/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Cotiviti",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "PhD"
         ]
     }
 ]
