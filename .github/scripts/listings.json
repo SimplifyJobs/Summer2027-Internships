@@ -131582,7 +131582,7 @@
         "company_name": "TikTok",
         "id": "a908b011-3049-4c5c-831e-b0a4e17ddebf",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -301876,7 +301876,7 @@
         "company_name": "Inversion Space",
         "id": "70bea471-fa1c-418c-b745-61bc60d14244",
         "title": "Vehicle Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -306080,7 +306080,7 @@
         "company_name": "DP World",
         "id": "a0a234ba-306d-4be2-b894-fa0f79172c2c",
         "title": "Application Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -335402,7 +335402,7 @@
         "company_name": "SK hynix",
         "id": "b38d656b-48be-4515-bed0-c4d343166b32",
         "title": "SSD Firmware Development Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -374658,7 +374658,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -405369,7 +405369,7 @@
         "company_name": "General Dynamics Mission Systems",
         "id": "7e94f4c1-747f-4996-aae7-d0497275bee8",
         "title": "Data Engineering and Analytics Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -419195,7 +419195,7 @@
         "company_name": "M.C. Dean",
         "id": "a8c55a3f-fbb4-461f-b604-1b13c7104222",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -422763,5 +422763,72 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Atlas Copco Group",
+        "id": "77e65a94-151e-41d8-b704-d774a496fa6d",
+        "title": "Applications Engineer Intern - AI",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796984498,
+        "date_posted": 1796984299,
+        "url": "https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Atlas-Copco-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Atlas Copco Group",
+        "id": "521dca87-5b35-4077-9bcb-82ffe7104757",
+        "title": "Business Intelligence Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796984284,
+        "date_posted": 1796984283,
+        "url": "https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors",
+        "locations": [
+            "Rock Hill, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/Atlas-Copco-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Atlas Copco Group",
+        "id": "4638d8c4-9985-444c-9093-7f76d36c0ddc",
+        "title": "Software Engineering Apprentice",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796984284,
+        "date_posted": 1796984260,
+        "url": "https://www.jobs.atlascopcogroup.com/job/Eastbourne-Software-Engineering-Apprentice-(PC-Eastbourne)-Othe/1464179533/?ats=successfactors",
+        "locations": [
+            "Eastbourne, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Atlas-Copco-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
