@@ -1,76 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Nutanix",
-        "id": "4f463878-c2e7-4f30-986d-ee550a256752",
-        "title": "Software Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776234619,
-        "date_posted": 1776233288,
-        "url": "https://jobs.jobvite.com/nutanix/job/oTIbyfw4?nl=1&nl=1&fr=false",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Nutanix",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "0ca482e3-1eca-40bc-bd77-c8e3aaaf6832",
-        "title": "Systems Intern - Cybersecurity and Linux Administration",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776234619,
-        "date_posted": 1776232944,
-        "url": "https://careers-gdms.icims.com/jobs/72046/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "San Antonio, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "PG&E",
-        "id": "10e05443-775e-460c-858c-b6a0c505ffef",
-        "title": "AC Vehicle-to-Grid Product Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776234619,
-        "date_posted": 1776232986,
-        "url": "https://careers.pge.com/job/Oakland-AC-Vehicle-to-Grid-Product-Intern-CA-94612/1382451100/?ats=successfactors",
-        "locations": [
-            "Oakland, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/PGE",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "Uline",
         "id": "bb943695-4c72-49a8-ae96-172fe5e8f219",
@@ -17948,29 +17878,6 @@
             "State College, PA"
         ],
         "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "08be030e-0d92-434c-a26a-9d06868b19d8",
-        "title": "Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777450811,
-        "date_posted": 1776232944,
-        "url": "https://careers-gdms.icims.com/jobs/71987/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Bloomington, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -106009,7 +105916,7 @@
         "company_name": "TikTok",
         "id": "69040dc4-2a49-4a97-8a41-75f8926c7b5a",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -106033,7 +105940,7 @@
         "company_name": "TikTok",
         "id": "55417269-0302-4607-96a4-1ed2b420ba05",
         "title": "Software Engineer Intern - Trust and Safety Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -120877,7 +120784,7 @@
         "company_name": "TikTok",
         "id": "5c3d16dc-fd92-4496-aeb5-c3bead9bdd18",
         "title": "Data Science Intern - Advertisement Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -344200,7 +344107,7 @@
         "company_name": "TikTok",
         "id": "559f2104-6ca2-4331-8157-be28b1324602",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -358796,7 +358703,7 @@
         "company_name": "Philadelphia Gas Works",
         "id": "a46e2718-f6d3-482a-b99c-3c15a6aa0d93",
         "title": "Data and Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -375121,7 +375028,7 @@
         "company_name": "Lightmatter",
         "id": "606c64dc-f35a-44e7-a1d2-74e2b99d8fd8",
         "title": "Product & Test Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409983,7 +409890,7 @@
         "company_name": "T-Mobile",
         "id": "68e52937-1caf-43ac-914a-cb537094b82a",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414609,7 +414516,7 @@
         "company_name": "Zebra Technologies",
         "id": "5d5a6714-9811-45f8-b3da-98bb1cb2524d",
         "title": "Firmware / Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
