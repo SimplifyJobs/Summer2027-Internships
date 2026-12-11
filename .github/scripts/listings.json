@@ -417234,7 +417234,7 @@
         "company_name": "Multiverse Computing",
         "id": "9ac7ca06-45e2-4824-b7c8-08492cba8146",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -420577,7 +420577,7 @@
         "company_name": "Ascension",
         "id": "b6a9b27c-f6d7-4cdb-9dae-ab3489c40d15",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
