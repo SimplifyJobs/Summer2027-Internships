@@ -154886,7 +154886,7 @@
         "company_name": "JP Morgan Chase",
         "id": "d9c3042a-3bd5-4d48-bf69-87f46d9b0d34",
         "title": "Quantitative Research Intern - Risk and Treasury - Off-Cycle",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -176857,7 +176857,7 @@
         "company_name": "TikTok",
         "id": "e005d131-f00a-4669-a7e7-1c5f705a7a91",
         "title": "Applied Scientist Intern - Monetization Technology - Global Frontier Tech Recruitment Program",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -345326,7 +345326,7 @@
         "company_name": "Texas Instruments",
         "id": "d54af37c-a5fe-446f-bb32-9109e3a29f7c",
         "title": "Validation/Characterization Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -422903,6 +422903,146 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Motorola Solutions",
+        "id": "b7f20f74-eee3-46f2-89dc-422b1b41baf1",
+        "title": "SES Support Operations Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797002871,
+        "date_posted": 1796947200,
+        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Rugby-UK-ZUK107/SES-Support-Operations-Analyst----Intern-Placement-12-Months---Summer-27_R70829",
+        "locations": [
+            "Rugby, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bose",
+        "id": "8b8f508d-e151-405f-aeb7-52b27a42f5b5",
+        "title": "Audio Machine Learning Research Intern - Summer 2027",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797002281,
+        "date_posted": 1796947200,
+        "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455",
+        "locations": [
+            "Framingham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bose",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Halliburton",
+        "id": "d76c9da9-ca04-4033-a898-adfd2922c2da",
+        "title": "Geoscience Intern - AI - Machine Learning",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797002130,
+        "date_posted": 1797002037,
+        "url": "https://jobs.halliburton.com/job/Abingdon-Geoscience-Internship-(AI,-Machine-Learning-)-OXF-OX14-4RW/1457910200/?ats=successfactors",
+        "locations": [
+            "Abingdon, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Halliburton",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Northrop Grumman",
+        "id": "d39beb77-3c15-49b6-8a52-40a711874804",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797001806,
+        "date_posted": 1796947200,
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870",
+        "locations": [
+            "Chantilly, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Haleon",
+        "id": "39c7aca8-87cc-470a-a2e1-317537662ffc",
+        "title": "Supply Chain & Logistics Industrial Placement Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797001770,
+        "date_posted": 1796947200,
+        "url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Weybridge-St-Georges-Avenue/Supply-Chain---Logistics-Industrial-Placement_547606",
+        "locations": [
+            "Weybridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Haleon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Nokia",
+        "id": "6365a104-47b4-455e-895c-4980f92205e9",
+        "title": "Photonic Integrated Circuits Test Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797001627,
+        "date_posted": 1797001447,
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Nokia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
