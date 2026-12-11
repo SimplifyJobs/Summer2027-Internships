@@ -196523,7 +196523,7 @@
         "company_name": "Navy Federal",
         "id": "27da423b-2545-4b9a-a284-47eb573fb2d1",
         "title": "Business Intelligence Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -237947,7 +237947,7 @@
         "company_name": "Rivian",
         "id": "2b316c3e-9a1f-4f4d-8a89-0bfaccfe907a",
         "title": "Software Engineer Intern Co-op - Design Automation",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -253025,7 +253025,7 @@
         "company_name": "Ciena",
         "id": "43a087b0-8161-42b8-85f6-745398fec20d",
         "title": "Hardware Design and Verification Intern - PCBA",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -259265,7 +259265,7 @@
         "company_name": "Intuit",
         "id": "4c0ecb7d-5370-4670-b348-d2eb4e6be3f6",
         "title": "Business Data Analyst Intern - Strategy & Planning",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417472,7 +417472,7 @@
         "company_name": "Ascension",
         "id": "28655a91-0db5-42b5-8be7-06e5f1b189cd",
         "title": "Technology Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
