@@ -412468,7 +412468,7 @@
         "company_name": "Booz Allen",
         "id": "7a2b98bd-4c92-48a7-b78c-d42a8b3530fd",
         "title": "Quantum Computing Research Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -422696,5 +422696,27 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Adobe",
+        "id": "1b4c62fa-cacc-4b8f-83f9-0b6e8ba11151",
+        "title": "Design Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796974599,
+        "date_posted": 1796860800,
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616",
+        "locations": [
+            "SF",
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Adobe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
