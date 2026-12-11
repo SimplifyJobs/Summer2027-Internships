@@ -256493,7 +256493,7 @@
         "company_name": "Rivian",
         "id": "aee0379e-2573-4cfb-b9b3-e212ca032e4a",
         "title": "Software Engineer Intern Co-op - Applied AI",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -273136,7 +273136,7 @@
         "company_name": "Meta",
         "id": "966f0f0e-d5c7-48c6-ac8f-b3f2ca30d81a",
         "title": "Software Engineer Intern - Systems and Infrastructure - PhD",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2026",
             "Spring 2026",
@@ -288085,7 +288085,7 @@
         "company_name": "Figma",
         "id": "b6d8ec76-80b9-4666-8292-eba8abebdca5",
         "title": "PhD Intern - Software Engineer - Graphics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -320434,7 +320434,7 @@
         "company_name": "Marvell",
         "id": "be947cb8-0a95-43aa-bc3b-e77243d0e655",
         "title": "Signal and Power Integrity Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -406243,7 +406243,7 @@
         "company_name": "Meta",
         "id": "9d127811-bd27-4937-abfb-0232529b511a",
         "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -415739,7 +415739,7 @@
         "company_name": "Kepler Communications",
         "id": "bdc60487-2e99-43d9-aaca-3923bf150f75",
         "title": "FPGA Digital Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416965,7 +416965,7 @@
         "company_name": "Kaiser Permanente",
         "id": "9f8533ea-a90f-4929-bc54-7d582bff67f0",
         "title": "Master's Level Student Temp Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -422689,6 +422689,105 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "BioMarin",
+        "id": "f6922c6c-c6de-4955-8617-ed66b1eea2a6",
+        "title": "Data Management Science Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796957671,
+        "date_posted": 1796957533,
+        "url": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/BioMarin",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "156b2739-5807-4f8c-be43-b95be96682f3",
+        "title": "ASIC Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796957686,
+        "date_posted": 1796957639,
+        "url": "https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo",
+        "locations": [
+            "Austin, TX",
+            "Redmond, WA",
+            "Sunnyvale, CA",
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Synopsys",
+        "id": "d9789bac-0821-4e2b-b4b0-2396260a8401",
+        "title": "Technical Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796957307,
+        "date_posted": 1796957188,
+        "url": "https://synopsys.avature.net/careers/JobDetail/20003",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Synopsys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "7ac11194-21d7-409f-a276-eaa0473c279a",
+        "title": "Cloud Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1796956228,
+        "date_posted": 1796860800,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
