@@ -1,54 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "Uline",
-        "id": "bb943695-4c72-49a8-ae96-172fe5e8f219",
-        "title": "Product Marketing Internship",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776245051,
-        "date_posted": 1776244799,
-        "url": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers/job/Pleasant-Prairie-WI/Product-Marketing-Internship---Summer-2026_R263043",
-        "locations": [
-            "Waukegan, IL",
-            "Milwaukee, WI",
-            "Pleasant Prairie, WI",
-            "Morton Grove, IL",
-            "Kenosha, WI"
-        ],
-        "company_url": "https://simplify.jobs/c/Uline",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Tencent",
-        "id": "6b4d8345-e963-4503-9cfd-00c53161f3e5",
-        "title": "IT Application Developer \u2013 Intern - AI-Driven IT Ops",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776245712,
-        "date_posted": 1776244861,
-        "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/IT-Application-Developer--AI-Driven-IT-Ops--Intern_R107285",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tencent",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Cambium Learning Group",
         "id": "76cca4c5-7927-4a57-a1c4-47811fae208e",
@@ -104576,7 +104528,7 @@
         "company_name": "Baseten",
         "id": "1fefa123-5f4a-45e9-b0eb-c51de18773df",
         "title": "Fellow",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -120034,7 +119986,7 @@
         "company_name": "TikTok",
         "id": "2546c60d-b4b4-495a-927e-6a112bdefc69",
         "title": "Product Operations Intern - TikTok Shop Apps and API",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -124447,7 +124399,7 @@
         "company_name": "TikTok",
         "id": "154ae79b-60c6-40a6-9be2-a48637bb96ff",
         "title": "Machine Learning Engineer Intern - E-Commerce Governance",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -240027,7 +239979,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -257071,7 +257023,7 @@
         "company_name": "AfterQuery",
         "id": "0dd2a24d-6ed2-46e0-ad44-2b1f11989d18",
         "title": "Research Fellow",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -310414,7 +310366,7 @@
         "company_name": "Meta",
         "id": "1d987e0c-f34d-40f3-9d6b-aac26b690333",
         "title": "Research Scientist Intern - FAIR Chemistry",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -365332,7 +365284,7 @@
         "company_name": "Bloom Energy",
         "id": "0782c3c1-9f23-435c-8099-773f0d072339",
         "title": "Remote Monitoring Control Center Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -400169,7 +400121,7 @@
         "company_name": "TikTok",
         "id": "262b80d8-2327-414d-acca-19c0a99325c7",
         "title": "AI Agent Research Engineer Project Intern - TikTok Generalized Arch",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
