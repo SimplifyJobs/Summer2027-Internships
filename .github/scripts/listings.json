@@ -303077,7 +303077,7 @@
         "company_name": "Ciena",
         "id": "9defe8eb-d389-4c5c-875c-b511da9b3f64",
         "title": "Software Engineer Intern - Security",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -365260,7 +365260,7 @@
         "company_name": "Bloom Energy",
         "id": "892f801f-1144-453c-be20-fdbfbc684a26",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -412001,7 +412001,7 @@
         "company_name": "RTX",
         "id": "861a6ed1-bad9-4d89-bc7e-5e8c2022ddb1",
         "title": "Engine Diagnostics Analytics and Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
