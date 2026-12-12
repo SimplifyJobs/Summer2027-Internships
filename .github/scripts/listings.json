@@ -176327,7 +176327,7 @@
         "company_name": "Centific",
         "id": "479646d1-48e1-47d1-9c04-1e57036052b1",
         "title": "Robotics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -178255,7 +178255,7 @@
         "company_name": "Goldman Sachs",
         "id": "260ebea6-b3a6-4e5e-8824-71490c13d10f",
         "title": "Summer Analyst Intern - Americas - Investment Banking Quantitative Strats",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -393805,7 +393805,7 @@
         "company_name": "Anglian Water",
         "id": "1f0d2096-7dc4-470e-968c-8e1fe5c60755",
         "title": "AI and Automation Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -395531,7 +395531,7 @@
         "company_name": "Rochester Regional Health",
         "id": "3c7a8890-4a68-4d74-aea1-3cf42ad70826",
         "title": "Web Applications Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -410169,7 +410169,7 @@
         "company_name": "Skyworks",
         "id": "35ea42df-d69b-4926-b15d-6c676e955727",
         "title": "Audio AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410217,7 +410217,7 @@
         "company_name": "Philips",
         "id": "3aa5e0ec-86fc-4b98-8172-3e97fe27c59a",
         "title": "Service Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417238,7 +417238,7 @@
         "company_name": "Skyworks",
         "id": "2ff4c042-63fa-4942-9c02-aea4aff84285",
         "title": "Systems Modeling Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418009,7 +418009,7 @@
         "company_name": "Mass General Brigham",
         "id": "387fa771-46e8-46ba-9b66-984588f751d3",
         "title": "Digital Research AI Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
