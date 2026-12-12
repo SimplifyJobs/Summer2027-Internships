@@ -236448,7 +236448,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -294211,7 +294211,7 @@
         "company_name": "Evercore",
         "id": "7ea8d45a-67d3-43f9-ba9e-9166c90992d9",
         "title": "Summer Analyst: Global Technology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2028"
         ],
@@ -387679,7 +387679,7 @@
         "company_name": "WEP Clinical",
         "id": "880b1885-c063-47e9-a837-0a19b875ac2a",
         "title": "IT Intern: AI & Transformation",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -423540,6 +423540,29 @@
             "NYC"
         ],
         "company_url": "https://simplify.jobs/c/Tiffany-And-Co",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cantor Fitzgerald",
+        "id": "6f84c9e5-41a6-406f-b76d-7ffb73c6719c",
+        "title": "FPGA Technology Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797069638,
+        "date_posted": 1796342158,
+        "url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Cantor-Fitzgerald",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
