@@ -236448,7 +236448,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -356638,7 +356638,7 @@
         "company_name": "Kasa Living",
         "id": "b8e1d706-adaa-45d7-800c-1c69eb08ca1c",
         "title": "Hospitality and Events Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -387980,7 +387980,7 @@
         "company_name": "DEPT",
         "id": "f22421d0-9ba8-49f6-9e0b-6e2c924538f0",
         "title": "AI Engineer Trainee - AI Engineer Traineeship",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -423563,6 +423563,29 @@
             "NYC"
         ],
         "company_url": "https://simplify.jobs/c/Cantor-Fitzgerald",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "e3ec8b65-a626-4ec3-900f-ffd56a302df9",
+        "title": "Test Automation Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797072850,
+        "date_posted": 1796774400,
+        "url": "https://careers-gdms.icims.com/jobs/88072/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Scottsdale, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
