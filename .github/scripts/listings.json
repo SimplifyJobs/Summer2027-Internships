@@ -1,51 +1,5 @@
 [
     {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "ByteDance",
-        "id": "1ec0a2b6-2cc9-4667-b452-854d4f0c6865",
-        "title": "AI Vision Research Scientist Intern - Global Tech Research Program - PhD",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776324782,
-        "date_posted": 1776323173,
-        "url": "https://jobs.bytedance.com/en/position/7629159699020024069/detail",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/ByteDance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "ByteDance",
-        "id": "1b59e09e-ab8d-40f0-ab29-f6a0a5ad3ade",
-        "title": "Research Scientist Intern - Multiple Teams",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776324782,
-        "date_posted": 1776323180,
-        "url": "https://jobs.bytedance.com/en/position/7629159746370406661/detail",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/ByteDance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
         "date_updated": 1776440234,
         "sponsorship": "U.S. Citizenship is Required",
         "active": false,
@@ -248562,7 +248516,7 @@
         "company_name": "Neighbor",
         "id": "d67c968b-8ef6-4c00-a980-42d4de678d22",
         "title": "Data Scientist Intern - Current PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
