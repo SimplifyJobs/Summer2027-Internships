@@ -173536,28 +173536,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Neuralink",
-        "id": "537bd6bc-bea5-4f19-ac76-008320fabb19",
-        "title": "Electrical Engineer Intern - Implant Embedded Systems",
-        "active": true,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1785536641,
-        "date_posted": 1776325814,
-        "url": "https://boards.greenhouse.io/neuralink/jobs/7702527003",
-        "locations": [
-            "Austin, TX",
-            "South SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Neuralink",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Springs Window Fashions",
         "id": "1c7c189b-83fd-4021-9d8d-baedf194d7e0",
@@ -236470,7 +236448,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -400000,7 +399978,7 @@
         "company_name": "State of Nebraska",
         "id": "b94eca58-f201-40b0-8b39-e0f84c2d8d74",
         "title": "Data Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -408742,7 +408720,7 @@
         "company_name": "Skyworks",
         "id": "1f106c83-8f75-413f-8c8a-c60c0dcadf47",
         "title": "Digital Systems Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -408838,7 +408816,7 @@
         "company_name": "Skyworks",
         "id": "119db96f-72b5-430c-ab66-31ab464115ab",
         "title": "Firmware Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -408883,7 +408861,7 @@
         "company_name": "Skyworks",
         "id": "059b7ccd-48a8-4ea4-8211-92f979643e43",
         "title": "Product/Test Engineering Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -410123,7 +410101,7 @@
         "company_name": "Skyworks",
         "id": "35ea42df-d69b-4926-b15d-6c676e955727",
         "title": "Audio AI Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -417192,7 +417170,7 @@
         "company_name": "Skyworks",
         "id": "2ff4c042-63fa-4942-9c02-aea4aff84285",
         "title": "Systems Modeling Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -417266,7 +417244,7 @@
         "company_name": "Skyworks",
         "id": "1c3549b4-fd19-45a3-8a51-a7f7e9fdee03",
         "title": "RISC-5 Processing Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -423450,6 +423428,99 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tiffany & Co.",
+        "id": "70f68552-0fd1-4469-a7bc-0a23b691b025",
+        "title": "Digital Product Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797062265,
+        "date_posted": 1797062224,
+        "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Tiffany-And-Co",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tiffany & Co.",
+        "id": "678cb0e1-9dee-45d8-a11c-dc774593d4f9",
+        "title": "MBA Internship - Global Pricing & Product Reporting Analytics",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797062224,
+        "date_posted": 1797062220,
+        "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Tiffany-And-Co",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ByteDance",
+        "id": "1ec0a2b6-2cc9-4667-b452-854d4f0c6865",
+        "title": "AI Vision Research Scientist Intern - Global Frontier Tech Recruitment Program",
+        "active": true,
+        "terms": [
+            "Fall 2026"
+        ],
+        "date_updated": 1788459682,
+        "date_posted": 1780610906,
+        "url": "https://jobs.bytedance.com/en/position/7629159699020024069/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ByteDance",
+        "id": "1b59e09e-ab8d-40f0-ab29-f6a0a5ad3ade",
+        "title": "Research Scientist Intern - Multimodal Sensing & On-Device Perception - Global Frontier Tech Recruitment Program",
+        "active": true,
+        "terms": [
+            "Fall 2026"
+        ],
+        "date_updated": 1788459682,
+        "date_posted": 1780610905,
+        "url": "https://jobs.bytedance.com/en/position/7629159746370406661/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
