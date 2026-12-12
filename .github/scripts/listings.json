@@ -393694,7 +393694,7 @@
         "company_name": "Anglian Water",
         "id": "b5c612e9-5d44-4be8-a9b2-6329ed3d29a3",
         "title": "Data Science Degree Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
