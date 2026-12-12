@@ -178255,7 +178255,7 @@
         "company_name": "Goldman Sachs",
         "id": "260ebea6-b3a6-4e5e-8824-71490c13d10f",
         "title": "Summer Analyst Intern - Americas - Investment Banking Quantitative Strats",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408788,7 +408788,7 @@
         "company_name": "Skyworks",
         "id": "1f106c83-8f75-413f-8c8a-c60c0dcadf47",
         "title": "Digital Systems Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -408884,7 +408884,7 @@
         "company_name": "Skyworks",
         "id": "119db96f-72b5-430c-ab66-31ab464115ab",
         "title": "Firmware Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -408929,7 +408929,7 @@
         "company_name": "Skyworks",
         "id": "059b7ccd-48a8-4ea4-8211-92f979643e43",
         "title": "Product/Test Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -417312,7 +417312,7 @@
         "company_name": "Skyworks",
         "id": "1c3549b4-fd19-45a3-8a51-a7f7e9fdee03",
         "title": "RISC-5 Processing Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
