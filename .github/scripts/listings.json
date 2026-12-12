@@ -193398,7 +193398,7 @@
         "company_name": "Cboe",
         "id": "c0c88d91-0dc1-44d5-84a4-0d4aa282ead5",
         "title": "Software Engineer Intern - Web",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -412592,7 +412592,7 @@
         "company_name": "Northrop Grumman",
         "id": "ac439b9e-f181-49b4-8c99-d03558039e49",
         "title": "AI and Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
