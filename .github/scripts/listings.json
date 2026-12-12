@@ -260574,7 +260574,7 @@
         "company_name": "General Motors",
         "id": "93b4a798-697c-42d2-a104-cda1bb152b83",
         "title": "Software Engineer Intern - AV/AI Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -329278,7 +329278,7 @@
         "company_name": "Adobe",
         "id": "e7d2687d-8b7e-4615-88e6-df7f4f101331",
         "title": "Technical Support Consultant Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
