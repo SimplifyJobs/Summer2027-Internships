@@ -165306,7 +165306,7 @@
         "company_name": "Shure",
         "id": "ff0f5d2c-a6b2-48b7-8fbf-76e568641b0b",
         "title": "Data-Driven Sustainability Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -279278,7 +279278,7 @@
         "company_name": "Texas Instruments",
         "id": "c6d9ec64-c0ff-463b-bd9c-4a87bc738068",
         "title": "Analog IC Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -299383,7 +299383,7 @@
         "company_name": "Micron Technology",
         "id": "f5b59029-db98-4468-a347-16a833889859",
         "title": "HBM Design Engineer Intern - HBM",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -308674,7 +308674,7 @@
         "company_name": "Atoms",
         "id": "dcfec9cd-3dbd-45dc-bff5-52ab399de04a",
         "title": "Machine Learning/Artificial Intelligence Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -326342,7 +326342,7 @@
         "company_name": "Lila Sciences",
         "id": "b77305d7-9883-4121-855c-b583a9ee72db",
         "title": "Data Extraction Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -332267,7 +332267,7 @@
         "company_name": "Samsung",
         "id": "dc50db69-9b07-4a79-9e9f-e3c04664cc2a",
         "title": "Systems Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -345575,7 +345575,7 @@
         "company_name": "Equitable Bank",
         "id": "e214e212-97ea-403f-ac3f-a4dd07f8c2f2",
         "title": "Product Management Intern - Digital Banking",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -345928,7 +345928,7 @@
         "company_name": "Constellation Brands",
         "id": "9d610f75-14b4-4095-8829-06ceb168c9f2",
         "title": "Marketing Technology & Digital Product Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -371362,7 +371362,7 @@
         "company_name": "Texas Instruments",
         "id": "dd209ce8-8940-4c54-897e-3721bbb9056a",
         "title": "Test Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -387776,7 +387776,7 @@
         "company_name": "Xona Space Systems",
         "id": "ffd13569-6671-4e60-abdf-df948c2b2292",
         "title": "Software Engineer Intern - Engineering Productivity",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -392247,7 +392247,7 @@
         "company_name": "Highmark Health",
         "id": "f8929a26-d623-4a1c-b50b-30312cb3b516",
         "title": "Product Management and Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -393948,7 +393948,7 @@
         "company_name": "Anglian Water",
         "id": "7c92ce79-e22a-4fc7-b0a6-434490bd6c8f",
         "title": "Data Engineer Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -419504,7 +419504,7 @@
         "company_name": "Richmond National",
         "id": "abdc6f0c-f102-47d3-b0c6-7a9378a2ba73",
         "title": "Data Intern - IT Department",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -423338,5 +423338,235 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Analog Devices",
+        "id": "ed0a3549-0e1a-4e55-8edb-c0edb7e7907e",
+        "title": "Design Evaluation Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797034164,
+        "date_posted": 1796947200,
+        "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483",
+        "locations": [
+            "Wilmington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Analog-Devices",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Royal Bank of Canada",
+        "id": "dcf16908-e66c-4f4c-b085-9891a9fe7a09",
+        "title": "Creditor Insurance Product Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797033986,
+        "date_posted": 1796947200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819",
+        "locations": [
+            "Mississauga, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Royal Bank of Canada",
+        "id": "692910d8-f099-413e-9326-7fdd62447fb8",
+        "title": "Product Manager Intern - Product Delivery and Growth - Commercial Banking",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797033997,
+        "date_posted": 1796947200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Royal Bank of Canada",
+        "id": "3d64cb59-0624-49e2-ab52-7465a4f170ca",
+        "title": "Data Analyst Intern - Commercial Banking",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797033990,
+        "date_posted": 1796947200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "McGill University",
+        "id": "cf673e2e-0be8-4ce1-a80f-88c03f1f3b52",
+        "title": "IT Assistant C \u2013 Web Development Intern",
+        "active": true,
+        "terms": [
+            "Fall 2026"
+        ],
+        "date_updated": 1797033790,
+        "date_posted": 1796947200,
+        "url": "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Stewart-Biology-Bldg/IT-Assistant-C--Web-Development-Intern-_JR0000083960",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/McGill-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "KLA",
+        "id": "beb182f3-0886-4bea-86d9-4fbe83594db4",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797033790,
+        "date_posted": 1796947200,
+        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014-2",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Eulerity",
+        "id": "a8b66e6f-44df-4b43-98a6-2af923afb717",
+        "title": "Web Development Engineer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797033790,
+        "date_posted": 1797018666,
+        "url": "https://job-boards.greenhouse.io/eulerity/jobs/4735861006",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Eulerity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Clearing House",
+        "id": "8c031ce3-5d35-4d85-8a0f-2238f34fd2b8",
+        "title": "Data & AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797033668,
+        "date_posted": 1796947200,
+        "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251",
+        "locations": [
+            "Winston-Salem, NC",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Clearing-House",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "The Clearing House",
+        "id": "a82291b6-25d8-4b60-a8c6-3b53f59eb558",
+        "title": "Real-Time Payments Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797033671,
+        "date_posted": 1796947200,
+        "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259",
+        "locations": [
+            "Winston-Salem, NC",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Clearing-House",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "The Clearing House",
+        "id": "3309f630-f2fa-4dc7-a6dd-a0372d81cdb9",
+        "title": "Chips Tech Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797033678,
+        "date_posted": 1796947200,
+        "url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252",
+        "locations": [
+            "Winston-Salem, NC",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Clearing-House",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
