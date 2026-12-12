@@ -2,194 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "RTX",
-        "id": "bc9152a5-e64b-4dda-a4b2-8a944dec4800",
-        "title": "Future Ready Lab Intern - Data Analysis for Supplier Approval",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776302686,
-        "date_posted": 1776301580,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-CT-EAST-HARTFORD-D--400-Main-St--BLDG-D/XMLNAME-2026-Pratt---Whitney-Future-Ready-Lab-Intern---Data-Analysis-for-Supplier-Approval_01831386",
-        "locations": [
-            "Hartford, CT"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Trimble",
-        "id": "575fe718-3b2e-48e8-baef-bb3ad7b1aa45",
-        "title": "Software Product Management Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776302289,
-        "date_posted": 1776301712,
-        "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Management-Intern_R55692",
-        "locations": [
-            "Westminster, CO",
-            "Sunnyvale, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Trimble",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Equinix",
-        "id": "39bfda71-b940-48e2-a823-db39957f93b8",
-        "title": "Enterprise AI Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776302289,
-        "date_posted": 1776301756,
-        "url": "https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Enterprise-AI-Intern_JR-160096",
-        "locations": [
-            "San Carlos, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Equinix",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Leidos",
-        "id": "0bd4f3ff-0ae4-4d69-b349-381fad6f7640",
-        "title": "Systems \u2013 Integration and Software Engineer Intern",
-        "active": false,
-        "terms": [
-            "Spring 2026"
-        ],
-        "date_updated": 1776302583,
-        "date_posted": 1776301748,
-        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Eagan-MN/Systems--Integration-and-Software-Engineer-Intern_R-00180874",
-        "locations": [
-            "Eagan, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/Leidos",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TruStage",
-        "id": "5357f5f9-8631-41f8-a67b-ee9c2bb79ee9",
-        "title": "Data Operations Intern",
-        "active": false,
-        "terms": [
-            "Spring 2026",
-            "Summer 2026"
-        ],
-        "date_updated": 1776302289,
-        "date_posted": 1776301645,
-        "url": "https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Data-Operations-Intern--Hybrid-_R-011851",
-        "locations": [
-            "Madison, WI",
-            "Dallas, TX",
-            "Denver, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/TruStage",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Thales",
-        "id": "4742d99b-fff1-403b-a8c1-1e186798331a",
-        "title": "Software Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776302289,
-        "date_posted": 1776301721,
-        "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Plantation/Software-Engineer-Intern_R0323979-2",
-        "locations": [
-            "Plantation, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/Thales",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Trane Technologies",
-        "id": "9c934407-eec1-4535-b80f-08cfceb036f1",
-        "title": "Technician Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776302829,
-        "date_posted": 1776301783,
-        "url": "https://careers.tranetechnologies.com/global/en/job/JR-644",
-        "locations": [
-            "Winona, MN"
-        ],
-        "company_url": "https://simplify.jobs/c/Trane-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Applied Materials",
-        "id": "9b1fe967-f7f6-4164-a3b0-495ff23f191b",
-        "title": "Software Engineer Intern - Software Engineer",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776302637,
-        "date_posted": 1776301720,
-        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/XMLNAME-2026-Summer-Intern---Software-Engineer_R2614549",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Applied-Materials",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "ByteDance",
         "id": "1ec0a2b6-2cc9-4667-b452-854d4f0c6865",
         "title": "AI Vision Research Scientist Intern - Global Tech Research Program - PhD",
@@ -185744,7 +185556,7 @@
         "company_name": "Marvell",
         "id": "56f40262-c4cd-4b41-a304-a541df7d38a7",
         "title": "Advanced Packaging Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027",
@@ -215378,7 +215190,7 @@
         "company_name": "Tesla",
         "id": "f738e9df-005d-49b2-b408-266feeacf24b",
         "title": "Internship - Software Integration Engineer - Factory Firmware Team - Winter/Spring 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -252086,7 +251898,7 @@
         "company_name": "Tesla",
         "id": "bc9e8818-9f8f-4083-9d35-d8f57bc2ddfb",
         "title": "Embedded Software Developer Intern - Vehicle Suspension",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -254780,7 +254592,7 @@
         "company_name": "Tesla",
         "id": "080ae983-f3c6-404a-9df2-ba7e7c54506e",
         "title": "Data Engineer Intern - Data Engineer - Applications Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -254876,7 +254688,7 @@
         "company_name": "Tesla",
         "id": "df5171fa-1ddf-43a0-ad02-00788d2705f3",
         "title": "Data Engineer Intern - Data Engineering & Business Intelligence",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -361513,7 +361325,7 @@
         "company_name": "Anduril",
         "id": "bad6f9e8-fe91-4660-93ea-5cd96b5e822d",
         "title": "Finance Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -408588,7 +408400,7 @@
         "company_name": "Tencent",
         "id": "16652e28-880b-454c-a2b8-3fc921a03777",
         "title": "Large Model Algorithm Researcher Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -421501,7 +421313,7 @@
         "company_name": "Allianz",
         "id": "1649ce2c-8189-4cc5-b591-00ee9542d7fc",
         "title": "Business Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
