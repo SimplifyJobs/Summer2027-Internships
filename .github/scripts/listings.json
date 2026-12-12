@@ -253497,7 +253497,7 @@
         "company_name": "Base Power",
         "id": "fdb23024-9715-4aa9-8c71-4112b295b5bf",
         "title": "Electrical Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2026"
         ],
@@ -387980,7 +387980,7 @@
         "company_name": "DEPT",
         "id": "f22421d0-9ba8-49f6-9e0b-6e2c924538f0",
         "title": "AI Engineer Trainee - AI Engineer Traineeship",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -398775,7 +398775,7 @@
         "company_name": "Centerstone",
         "id": "c945e1d0-b092-4d74-a5fe-040b16ac7580",
         "title": "Bachelor Level Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -423591,5 +423591,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Formlabs",
+        "id": "ff444496-1e1f-48f2-9ca2-7d93404b7eea",
+        "title": "Hardware R&D Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797073563,
+        "date_posted": 1789353861,
+        "url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
+        "locations": [
+            "Somerville, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Formlabs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
