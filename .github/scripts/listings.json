@@ -385592,7 +385592,7 @@
         "company_name": "WEP Clinical",
         "id": "880b1885-c063-47e9-a837-0a19b875ac2a",
         "title": "IT Intern: AI & Transformation",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -409165,7 +409165,7 @@
         "company_name": "Robert Bosch Venture Capital",
         "id": "afb1c77d-46e0-47b3-94fe-ef5cebd2a4ed",
         "title": "Scalable Firmware Update Systems Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -411077,7 +411077,7 @@
         "company_name": "Banner Engineering",
         "id": "bc9dd616-1c69-4f0e-aab4-0570894b0fc0",
         "title": "Electrical Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
