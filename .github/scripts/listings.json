@@ -1,51 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "TikTok",
-        "id": "28522877-38f0-49e4-bc1f-bcb4c2c4b6f0",
-        "title": "Product Manager Project Intern - Brand Effectiveness - Monetization Product",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776417121,
-        "date_posted": 1776417013,
-        "url": "https://lifeattiktok.com/search/7628994830705871157",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "MBA"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Revvity",
-        "id": "03c6688b-bd8f-4323-b4f7-3b5a2ca84981",
-        "title": "Full-Stack AI Developer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776417662,
-        "date_posted": 1776417605,
-        "url": "https://revvity.wd103.myworkdayjobs.com/External/job/CAD-Remote--ON/Full-Stack-AI-Developer-Intern_JR-043504",
-        "locations": [
-            "Remote in Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Revvity",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Pennsylvania State University",
         "id": "8b16adc7-b949-4184-9ba5-920c3300ca37",
@@ -100753,7 +100708,7 @@
         "company_name": "Baseten",
         "id": "1fefa123-5f4a-45e9-b0eb-c51de18773df",
         "title": "Fellow",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -159746,7 +159701,7 @@
         "company_name": "Clearwater Analytics",
         "id": "82ba3c88-5a26-4028-a409-d684e0b80029",
         "title": "Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
