@@ -278341,7 +278341,7 @@
         "company_name": "BorgWarner",
         "id": "03eb8bf0-819f-42fb-9468-e63bf47f7af3",
         "title": "Systems Integration Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -416107,7 +416107,7 @@
         "company_name": "Northrop Grumman",
         "id": "1e306da7-c943-41c5-a50a-ab98f3399d60",
         "title": "Hardware Electronics Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
