@@ -421754,5 +421754,28 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ByteDance",
+        "id": "88cb681d-481d-4dfd-b2b1-e0f3f2cc4b48",
+        "title": "AI Vision Research Scientist Intern - Global Frontier Tech Recruitment Program - Phd",
+        "active": true,
+        "terms": [
+            "Fall 2026"
+        ],
+        "date_updated": 1788459682,
+        "date_posted": 1780391174,
+        "url": "https://jobs.bytedance.com/en/position/7629166796528535813/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
     }
 ]
