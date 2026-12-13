@@ -420518,5 +420518,26 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Goldman Sachs",
+        "id": "1caa9391-936f-4dc3-9df5-ce8e4ad58225",
+        "title": "Summer Analyst Intern - Multiple Teams",
+        "active": true,
+        "terms": [
+            "Summer 2028"
+        ],
+        "date_updated": 1797203215,
+        "date_posted": 1797203005,
+        "url": "https://higher.gs.com/roles/189893?type=students",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Goldman-Sachs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
