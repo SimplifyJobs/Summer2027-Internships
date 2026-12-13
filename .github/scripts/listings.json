@@ -347532,7 +347532,7 @@
         "company_name": "Cintas",
         "id": "93fee1f3-52c2-4e39-b47d-88c9185693aa",
         "title": "IT Intern \u2013 Engineer - Customer Channels",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -421680,6 +421680,52 @@
             "San Jose, CA"
         ],
         "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "55c29391-7472-4e4d-a26f-2f38c7efc55e",
+        "title": "Research Scientist Intern-E-commerce Recommendation - LLM Applications",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796809682,
+        "date_posted": 1781503914,
+        "url": "https://lifeattiktok.com/search/7629188397976586501",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "74c89fde-4677-4b10-b706-43f45065e8e4",
+        "title": "Research Scientist Intern - LLM Applications",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796810660,
+        "date_posted": 1781503910,
+        "url": "https://lifeattiktok.com/search/7629187524074342709",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
