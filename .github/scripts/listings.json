@@ -1,98 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "55c29391-7472-4e4d-a26f-2f38c7efc55e",
-        "title": "Research Scientist Intern - E-commerce Recommendation - Multiple Teams",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776406389,
-        "date_posted": 1776406269,
-        "url": "https://lifeattiktok.com/search/7629188397976586501",
-        "locations": [
-            "Seattle, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "74c89fde-4677-4b10-b706-43f45065e8e4",
-        "title": "Research Scientist Intern - E-commerce Recommendation - LLM Applications",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776406603,
-        "date_posted": 1776406270,
-        "url": "https://lifeattiktok.com/search/7629187524074342709",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "0774f31a-26bd-433d-bc51-3d4bbb820b0d",
-        "title": "Research Scientist Intern - TikTok Search / Generative AI - LLM",
-        "active": true,
-        "terms": [
-            "Summer 2027"
-        ],
-        "date_updated": 1776406681,
-        "date_posted": 1776406269,
-        "url": "https://lifeattiktok.com/search/7629250876813642037",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Revvity",
-        "id": "08f71030-18c7-45c1-854d-1869ede00c6f",
-        "title": "Web and Marketing Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776406235,
-        "date_posted": 1776406090,
-        "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Waltham/Intern---Web-and-Marketing_JR-044137",
-        "locations": [
-            "Waltham, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/Revvity",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "TikTok",
         "id": "28522877-38f0-49e4-bc1f-bcb4c2c4b6f0",
@@ -387161,7 +387069,7 @@
         "company_name": "Thomson Reuters",
         "id": "84c41723-4e0a-4c06-b67d-04a7c0b9392f",
         "title": "Research Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
