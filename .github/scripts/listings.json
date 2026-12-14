@@ -98235,7 +98235,7 @@
         "company_name": "Persona AI",
         "id": "24255193-3808-4715-852f-52963f5a98c1",
         "title": "Machine Learning Intern - Manipulation",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Spring 2027"
@@ -416816,7 +416816,7 @@
         "company_name": "Royal Bank of Canada",
         "id": "4d7bf680-4d9c-42a0-b068-0036f3403b5d",
         "title": "Software Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
