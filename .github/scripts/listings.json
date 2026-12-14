@@ -160269,7 +160269,7 @@
         "company_name": "Booz Allen",
         "id": "6aedf2d9-49ab-471f-8cb3-45c3813875b0",
         "title": "Systems Engineer Intern - University - 2027 Summer Games",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -233033,7 +233033,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -395881,7 +395881,7 @@
         "company_name": "Synopsys",
         "id": "e501a2aa-2c41-4e32-96d8-08df2a35aeb0",
         "title": "Technical-Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -401324,7 +401324,7 @@
         "company_name": "Moog",
         "id": "88f48764-6c86-4fc7-b473-00ac8a7bec00",
         "title": "Electrical Engineer Intern - FPGA Design",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411790,7 +411790,7 @@
         "company_name": "NVIDIA",
         "id": "baff9cfe-e20f-4d09-a6fd-3ae6f3e514e3",
         "title": "Research Intern - Monai-Physio",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412548,7 +412548,7 @@
         "company_name": "Persona AI",
         "id": "d7921e2b-0c8a-4d12-8423-ca53451054b6",
         "title": "Reinforcement Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027",
@@ -412572,7 +412572,7 @@
         "company_name": "Persona AI",
         "id": "c4a06386-3bb3-43fb-9952-3b64ef117cc6",
         "title": "Perception Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027",
@@ -416859,7 +416859,7 @@
         "company_name": "Royal Bank of Canada",
         "id": "d405686e-d380-47fb-b1a5-fead96c1b952",
         "title": "Software Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417267,7 +417267,7 @@
         "company_name": "Booz Allen",
         "id": "6fc6923a-dcf3-42fe-b3d5-da5f791dfacc",
         "title": "Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420445,6 +420445,30 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tiffany & Co.",
+        "id": "2074752d-1b8d-48fd-ad70-5c0f295423ea",
+        "title": "Global Retail Client Experience Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797232336,
+        "date_posted": 1797232162,
+        "url": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Tiffany-And-Co",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Bachelor's"
         ]
     }
 ]
