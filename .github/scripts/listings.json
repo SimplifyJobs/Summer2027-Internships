@@ -112110,7 +112110,7 @@
         "company_name": "ResponsiveAds",
         "id": "95179997-e004-4aab-84b7-07ebc63d814a",
         "title": "Full-Stack Developer Intern - ResponsiveAds - Studio 4",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026",
             "Fall 2026"
@@ -238596,7 +238596,7 @@
         "company_name": "Booz Allen",
         "id": "c0f5bb29-73b3-4d6d-ae4a-8630ce8569e6",
         "title": "Quantum Research Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413388,7 +413388,7 @@
         "company_name": "Royal Bank of Canada",
         "id": "9db9f8ee-1408-4b36-84e2-404d47fff863",
         "title": "Data Analyst Intern - Personal Banking",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416721,7 +416721,7 @@
         "company_name": "Royal Bank of Canada",
         "id": "bfdb1880-bb9b-4aa1-afba-6835a191b8e3",
         "title": "Machine Learning Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418831,7 +418831,7 @@
         "company_name": "Northrop Grumman",
         "id": "aa0cc7b8-a400-4153-9a86-e7e7425e3736",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420422,6 +420422,29 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ByteDance",
+        "id": "f5a9931b-496d-472a-b3d6-3701df506088",
+        "title": "Applied Scientist Intern - LLM Training System as a Service",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1792749763,
+        "date_posted": 1780438061,
+        "url": "https://jobs.bytedance.com/en/position/7629488401364060469/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
