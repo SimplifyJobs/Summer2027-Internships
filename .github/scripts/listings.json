@@ -139803,7 +139803,7 @@
         "company_name": "Tesla",
         "id": "615b2214-ffde-44ff-b1af-d08cea6fe865",
         "title": "Software Engineer Intern - Information Security - Spring 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Fall 2027"
@@ -140604,7 +140604,7 @@
         "company_name": "Tesla",
         "id": "8b74bc73-21bb-499c-a67a-d34845246a91",
         "title": "Backend Engineer Intern - Infrastructure Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -150732,7 +150732,7 @@
         "company_name": "Tesla",
         "id": "d6e09034-f1b8-496a-9b1c-ad916001fc4c",
         "title": "Software Engineer Intern - Fullstack Engineer - Infrastructure Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -151887,7 +151887,7 @@
         "company_name": "Booz Allen",
         "id": "1cd3e703-e004-4850-8dc5-440acec35de0",
         "title": "Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -192084,7 +192084,7 @@
         "company_name": "Tesla",
         "id": "2f8a6e47-2880-4a56-b618-7acbfb79109d",
         "title": "Machine Learning Engineer Intern - Factory Software",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -199960,7 +199960,7 @@
         "company_name": "Tesla",
         "id": "a6be63fe-0ed7-4ad2-a4f7-774bd97b77b8",
         "title": "Software Engineer Intern - Data Platforms",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -391329,7 +391329,7 @@
         "company_name": "National Laboratory of the Rockies",
         "id": "1b368d12-1c41-4d9d-b243-aa16996e912c",
         "title": "Spring Semester Undergraduate Intern - Vehicle Infrastructure Analysis",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -395937,7 +395937,7 @@
         "company_name": "Tesla",
         "id": "472c54f8-bce0-4d4c-88dd-a942811a9e72",
         "title": "Manufacturing Test Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409751,7 +409751,7 @@
         "company_name": "Leidos",
         "id": "1b72a0d1-1c02-4f6d-8f5a-6fa687ce2c9f",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417996,7 +417996,7 @@
         "company_name": "Atoms",
         "id": "17a85f57-2b51-485d-b818-d7e71a739e42",
         "title": "AI Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
