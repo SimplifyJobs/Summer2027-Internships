@@ -137752,7 +137752,7 @@
         "company_name": "Realm",
         "id": "3c0eb87e-dc03-4ec2-a2f7-754825edf8ce",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -197306,7 +197306,7 @@
         "company_name": "Magna",
         "id": "3b8054b4-b834-4716-8fec-1a92b82af807",
         "title": "Engineering Software Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -235670,7 +235670,7 @@
         "company_name": "Zipline",
         "id": "27be24cd-78e1-4eca-9e66-1c1004286831",
         "title": "Autonomy Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -267379,7 +267379,7 @@
         "company_name": "The Toro Company",
         "id": "4fb77a5b-37f8-4fcf-b580-d6216725cf85",
         "title": "Electronics Technician Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416579,7 +416579,7 @@
         "company_name": "Allianz",
         "id": "3d203165-dae4-4ac1-a4df-77c86f832af6",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -419857,7 +419857,7 @@
         "company_name": "Centene",
         "id": "2502bd73-c608-4b3c-9157-22f43ad8cb26",
         "title": "Quality Improvement Undergraduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
