@@ -232943,7 +232943,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420093,7 +420093,7 @@
         "company_name": "Formlabs",
         "id": "ff444496-1e1f-48f2-9ca2-7d93404b7eea",
         "title": "Hardware R&D Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -420917,6 +420917,30 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SAS",
+        "id": "c5a07d4c-20ae-49e9-a71b-b6381caa54b0",
+        "title": "AI and Data Science Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797247112,
+        "date_posted": 1796169600,
+        "url": "https://global-sas.icims.com/jobs/43372/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Marlow, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/SAS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
