@@ -420539,5 +420539,26 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Connelly Partners",
+        "id": "a693592d-f4d2-458c-8493-e0f948817450",
+        "title": "Data & Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797205144,
+        "date_posted": 1797205081,
+        "url": "https://connellypartners.bamboohr.com/careers/223/",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Connelly-Partners",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
