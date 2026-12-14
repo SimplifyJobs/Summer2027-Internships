@@ -56460,7 +56460,7 @@
         "company_name": "TribalScale",
         "id": "f201c4fb-0c02-4b0c-910d-f94f40ef4e92",
         "title": "Agile Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -104434,7 +104434,7 @@
         "company_name": "Valstad",
         "id": "daba25e4-9e11-4769-bf2a-22371dbb26a5",
         "title": "Software Engineer Intern - 3D & Manufacturing Applications",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -291446,7 +291446,7 @@
         "company_name": "John Deere",
         "id": "e4598e3c-3f8e-443e-9334-67f7e7d4869a",
         "title": "Process Automation Student Intern - Process Automation - Data and Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -340507,7 +340507,7 @@
         "company_name": "NVIDIA",
         "id": "ebba2264-4c43-465b-b345-797fd47295cd",
         "title": "VLSI Timing Methodology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -357728,7 +357728,7 @@
         "company_name": "Bose",
         "id": "c6cfbcd7-5b84-4498-baed-bc3ba3014ecb",
         "title": "Digital Signal Processing Machine Learning Software Development Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -369978,7 +369978,7 @@
         "company_name": "Amer Sports",
         "id": "e0372c54-3504-4680-b1f5-17fa8bcfdc10",
         "title": "Golf Product Insights and Data Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -372130,7 +372130,7 @@
         "company_name": "Schonfeld",
         "id": "e9d0a2c4-44d9-4b28-bc49-eee5040711c2",
         "title": "PhD Quantitative Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -378471,7 +378471,7 @@
         "company_name": "Sierra Space",
         "id": "d02efc1c-eb5f-49d1-a6d2-cb54a443c193",
         "title": "Electrical Engineering Intern - Electrical Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -388794,7 +388794,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "da21a63b-79d3-4977-9660-7c97767a607d",
         "title": "AI Engineering Technical Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -392366,7 +392366,7 @@
         "company_name": "Jonas Software",
         "id": "db8fd6dd-e6c4-4c68-9a74-6e9a8d97dbf3",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -409890,7 +409890,7 @@
         "company_name": "Nasdaq",
         "id": "e79c841a-de36-4d81-a7a8-20c83c0c0398",
         "title": "Product Strategy Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418162,7 +418162,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "dc906330-d6bf-4d13-923a-2977c46b92f9",
         "title": "Artificial Intelligence / Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421293,5 +421293,192 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Aptima",
+        "id": "e6ec9ed0-2c4f-4a36-af6e-723004a20170",
+        "title": "AI Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797275352,
+        "date_posted": 1796072279,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571",
+        "locations": [
+            "Woburn, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Aptima",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Propio Language Services",
+        "id": "a84e8cb5-1171-45e8-a133-8323d1f26d4c",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797275375,
+        "date_posted": 1792110148,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527240",
+        "locations": [
+            "Overland Park, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Propio-Language-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Aptima",
+        "id": "9088bc56-a67d-4af7-b70d-296cb0a309b1",
+        "title": "Research Engineer Intern - Human-AI Systems",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797275352,
+        "date_posted": 1796072117,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689641",
+        "locations": [
+            "Woburn, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Aptima",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Propio Language Services",
+        "id": "7643efaa-b9a2-446e-aadd-0ba933290fe5",
+        "title": "AI Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797275352,
+        "date_posted": 1792529389,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542",
+        "locations": [
+            "Overland Park, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Propio-Language-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Propio Language Services",
+        "id": "23c7dbdd-a16e-40ea-8165-066ff81c658f",
+        "title": "Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797275352,
+        "date_posted": 1796784919,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158",
+        "locations": [
+            "Overland Park, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Propio-Language-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Aptima",
+        "id": "01992d36-3007-4894-bac2-d41be31ace5d",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797275352,
+        "date_posted": 1796855806,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662",
+        "locations": [
+            "Fairborn, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Aptima",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Alexander Group",
+        "id": "76e7b3ce-5770-4702-a2c7-7c27386fbe73",
+        "title": "Associate Commercial Data Scientist Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797275249,
+        "date_posted": 1796335561,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/2165194",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Alexander-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Aspida",
+        "id": "34ff4e79-d270-4369-979d-3510fea68b0e",
+        "title": "IT Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797274985,
+        "date_posted": 1788481228,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4478111",
+        "locations": [
+            "Durham, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Aspida",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
