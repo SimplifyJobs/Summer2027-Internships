@@ -1,27 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Pennsylvania State University",
-        "id": "8a815184-1c31-4ca2-a883-b2f68e147d57",
-        "title": "R&D Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776505681,
-        "date_posted": 1776505519,
-        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer-Intern_REQ_0000075861-1",
-        "locations": [
-            "State College, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": " CCC Intelligent Solutions",
         "id": "db8d4e42-24cc-461e-9ff5-bf84dc7a3ddb",
@@ -1044,31 +1023,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "St. Luke's University Health Network",
-        "id": "7a09dc67-3804-4601-930b-88fa051f4bad",
-        "title": "Healthcare Technology Management Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776505058,
-        "date_posted": 1776504791,
-        "url": "https://sluhn.wd1.myworkdayjobs.com/SLUHN/job/Bethlehem-PA---800-Ostrum-St/Healthcare-Technology-Management-Intern--Cover-letter-required-_R138700",
-        "locations": [
-            "Allentown, PA",
-            "Bethlehem, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/St-Lukes-University-Health-Network",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Associate's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "GE Vernova",
         "id": "8f0ceebb-af2c-4489-923e-b632f2b44d36",
         "title": "Sensor Technology Intern",
@@ -1088,50 +1042,6 @@
         "degrees": [
             "Bachelor's"
         ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Pennsylvania State University",
-        "id": "8b147aea-c74c-428c-8253-1eb6b906d174",
-        "title": "Electronic Systems and Hardware Co-Op",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776505681,
-        "date_posted": 1776505532,
-        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Electronic-Systems-and-Hardware-Co-Op_REQ_0000066567-1",
-        "locations": [
-            "Horsham, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Pennsylvania State University",
-        "id": "830dee77-3b49-44dd-aa85-77fa551d21a1",
-        "title": "R&D Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776505321,
-        "date_posted": 1776505213,
-        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer-Intern_REQ_0000068582-1",
-        "locations": [
-            "State College, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
     },
     {
         "source": "Simplify",
@@ -227069,7 +226979,7 @@
         "company_name": "NERv Technology Inc. D.B.A. FluidAI Medical",
         "id": "73aba348-3766-42da-95f5-af2bf255384f",
         "title": "Data and AI Engineering Associate",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -370697,7 +370607,7 @@
         "company_name": "Google",
         "id": "3c660071-514f-4ae0-933a-05082c35f633",
         "title": "People Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -391906,7 +391816,7 @@
         "company_name": "Trimble",
         "id": "182b6b08-02f6-4e5d-9d04-66cff81a01f5",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
