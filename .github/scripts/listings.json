@@ -417763,7 +417763,7 @@
         "company_name": "Dana",
         "id": "e490970e-f104-44b6-90a6-ecd681d3fac6",
         "title": "Electrical Design and Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -420093,7 +420093,7 @@
         "company_name": "Formlabs",
         "id": "ff444496-1e1f-48f2-9ca2-7d93404b7eea",
         "title": "Hardware R&D Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
