@@ -220288,7 +220288,7 @@
         "company_name": "Avis Budget Group",
         "id": "94de9c2f-79c0-484e-a4c4-f930292172f8",
         "title": "Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -249206,7 +249206,7 @@
         "company_name": "Draper",
         "id": "be5ac22c-80eb-4333-a56c-065702c86e60",
         "title": "Integrated Circuits Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -303184,7 +303184,7 @@
         "company_name": "Insperity",
         "id": "cd65bda8-cf23-44d6-be68-57d9430f5451",
         "title": "Rotational Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -333263,7 +333263,7 @@
         "company_name": "AXA",
         "id": "ce8c7adb-0ba0-4fdd-b6e8-4832a9f1043d",
         "title": "Underwriting Data & Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -383013,7 +383013,7 @@
         "company_name": "WEP Clinical",
         "id": "880b1885-c063-47e9-a837-0a19b875ac2a",
         "title": "IT Intern: AI & Transformation",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -397558,7 +397558,7 @@
         "company_name": "Texas Instruments",
         "id": "92b86f3e-586d-4d92-ba12-8d10987db5ac",
         "title": "Systems Engineer Intern - MEMS",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417460,7 +417460,7 @@
         "company_name": "Atoms",
         "id": "b9467387-336c-41f7-a73e-fdd0f0039152",
         "title": "AI Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
