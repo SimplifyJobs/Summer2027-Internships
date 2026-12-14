@@ -120513,7 +120513,7 @@
         "company_name": "KOSTAL Group",
         "id": "d269fad7-d513-4c35-b790-f31017a09c8a",
         "title": "Systems Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -214763,7 +214763,7 @@
         "company_name": "Clearwater Analytics",
         "id": "98223cc9-3ce2-40cf-8b0e-7b50bd7438e8",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -225793,7 +225793,7 @@
         "company_name": "Together AI",
         "id": "c44d5bae-3113-405a-844d-b54205f48458",
         "title": "Research Intern - Frontier Agents",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -307128,7 +307128,7 @@
         "company_name": "Stand Together",
         "id": "b11ac8f2-ec06-42d7-9dec-6ee5b8414cec",
         "title": "Federal Tax Policy Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -328522,7 +328522,7 @@
         "company_name": "New York ISO",
         "id": "a0d8e6af-a3c6-4997-a8df-66b79b70a2ec",
         "title": "Market Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -355388,7 +355388,7 @@
         "company_name": "Schneider Electric",
         "id": "ae9aa4de-c8a0-4a11-9445-175734afdd68",
         "title": "Offer Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -370671,7 +370671,7 @@
         "company_name": "Bose",
         "id": "aadac344-466b-49c1-9edf-8e0bbb15a85d",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -421163,5 +421163,135 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Investment Company Institute",
+        "id": "a8194222-a2eb-4db4-961b-775abbc26e40",
+        "title": "Statistical Research Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797273756,
+        "date_posted": 1797273634,
+        "url": "https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/Investment-Company-Institute",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Illinois Housing Development Authority",
+        "id": "6634e5c1-fa2e-4c1e-a289-425c2da54669",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797273778,
+        "date_posted": 1797273719,
+        "url": "https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Illinois-Housing-Development-Authority",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Scotiabank",
+        "id": "852584a7-4915-4e9e-903a-c75f3865ab32",
+        "title": "Wealth Management Data Analytics Internship/Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797273095,
+        "date_posted": 1797272965,
+        "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Scotiabank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Scotiabank",
+        "id": "1fef8904-8418-447b-bd07-189f09a8c86d",
+        "title": "Analyst Intern Co-op - GWO",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1797273098,
+        "date_posted": 1797272968,
+        "url": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-(12-Month)-Fall-2027-ON/608919017/?ats=successfactors",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Scotiabank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ascend Learning",
+        "id": "8450f47c-0f03-4ab0-8f8a-90fd5c4e6302",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797273100,
+        "date_posted": 1797272968,
+        "url": "https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors",
+        "locations": [
+            "Leawood, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Ascend-Learning",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Scotiabank",
+        "id": "2520e8e9-1972-4b2b-be72-60daaa9843db",
+        "title": "Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797273095,
+        "date_posted": 1797272965,
+        "url": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Scotiabank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
