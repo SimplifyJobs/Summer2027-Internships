@@ -277,97 +277,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "TD Bank",
-        "id": "b9203510-e6bb-4d7f-b6bf-66326b443e60",
-        "title": "P&L Strategy Small Business Banking Deposits Intern/Co-op",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1776524221,
-        "date_posted": 1776523665,
-        "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/P-L-Strategy-Small-Business-Banking-Deposits-Intern-Co-op--FALL-2026-_R_1481362",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/TD-Bank",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "MBA"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "EPRI",
-        "id": "fae7316e-5881-4440-bbe3-3c1ac19cfe3d",
-        "title": "Energy Supply Student Intern Renewable Energy - Renewable Energy",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776525104,
-        "date_posted": 1776523209,
-        "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Renewable-Energy_REQ-3830",
-        "locations": [
-            "Charlotte, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/EPRI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Caterpillar Inc.",
-        "id": "190db6df-4089-4e76-862c-7ad6ec9f69d1",
-        "title": "Global Engine Development Engineering Apprenticeship Level 3 Intern",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1776528308,
-        "date_posted": 1776523552,
-        "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Stafford-United-Kingdom/Global-Engine-Development-Engineering-Apprenticeship-Level-3_R0000363459",
-        "locations": [
-            "Stoke-on-Trent, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Caterpillar-Inc",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Pennsylvania State University",
-        "id": "a91a327a-440b-4f53-b087-4536d201af26",
-        "title": "Part-Time Research Positions-Nuclear Engineering Intern",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1776525300,
-        "date_posted": 1776523384,
-        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Part-Time-Research-Positions--Nuclear-Engineering_REQ_0000064875-1",
-        "locations": [
-            "State College, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Littelfuse",
         "id": "ae673fbd-9db2-40df-bf30-fbefcb53582e",
@@ -439,57 +348,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "Globus Medical",
-        "id": "77813264-5a76-471a-9e97-579dc08eb23a",
-        "title": "Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776524041,
-        "date_posted": 1776523939,
-        "url": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Intern_JR105800-1",
-        "locations": [
-            "King of Prussia, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Globus-Medical",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "General Motors",
-        "id": "10529106-8f42-4165-814f-149d4a47f89e",
-        "title": "Intern - AI/ML Engineer - Cloud and Developer Infrastructure",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776550201,
-        "date_posted": 1776524159,
-        "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Mountain-View-California-United-States-of-America/XMLNAME-2026-Summer-Intern---AI-ML-Engineer--Cloud-and-Developer-Infrastructure--Master-s-_JR-202524316",
-        "locations": [
-            "Milford Charter Twp, MI",
-            "Austin, TX",
-            "Detroit, MI",
-            "Sunnyvale, CA",
-            "Mountain View, CA",
-            "Warren, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Motors",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "Pennsylvania State University",
         "id": "9b3a298c-8894-407e-bb7b-b72434713c39",
         "title": "Embedded Systems and Hardware Co-Op",
@@ -508,101 +366,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "KION Group",
-        "id": "12d5b447-e058-49ed-969e-98ec68a6ef82",
-        "title": "Mobile Robots Intern - Mechatronics Vehicle Feature",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776523501,
-        "date_posted": 1776523403,
-        "url": "https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS/job/Holland-MI-United-States/Mobile-Robots-Intern---Mechatronics-Vehicle-Feature-s--R-D_JR-0088334",
-        "locations": [
-            "Grand Rapids, MI",
-            "Holland, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/KION-Group",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "KION Group",
-        "id": "ba5dff7f-2c0e-4d68-ae54-80d4144e80df",
-        "title": "Mobile Robots Intern - Mechatronics Vehicle Feature",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776523681,
-        "date_posted": 1776523620,
-        "url": "https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Holland-MI-United-States/Mobile-Robots-Intern---Mechatronics-Vehicle-Feature-s--R-D_JR-0088334-1",
-        "locations": [
-            "Grand Rapids, MI",
-            "Holland, MI"
-        ],
-        "company_url": "https://simplify.jobs/c/KION-Group",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Cincinnati Children\u2019s Hospital and Medical Center",
-        "id": "dbd83dd8-ddbd-4b52-9072-bb72fa0c4a37",
-        "title": "Student 2 Co-op",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1776524857,
-        "date_posted": 1776522972,
-        "url": "https://cincinnatichildrens.wd5.myworkdayjobs.com/careersatcincinnatichildrens/job/Offices-at-Vernon-Place/Student-II---Digital-Experience-Center_JR218153",
-        "locations": [
-            "Cincinnati, OH"
-        ],
-        "company_url": "https://simplify.jobs/c/Cincinnati-Childrens-Hospital-And-Medical-Center",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Lumentum",
-        "id": "62a28208-5bfd-46d7-88bf-c2cb349c6b74",
-        "title": "Optical Module Integration Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776524041,
-        "date_posted": 1776523994,
-        "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Optical-Module-Integration-Engineering-Intern_2026296",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Lumentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -6610,29 +6373,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Legrand",
-        "id": "990ef33c-969a-45f9-b9f3-674f96b7935d",
-        "title": "Engineering Firmware Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776524654,
-        "date_posted": 1776522984,
-        "url": "https://milestone.wd1.myworkdayjobs.com/en-US/Milestone_External/job/NJ-Fairfield/Intern---Engineering-Firmware_R03567",
-        "locations": [
-            "Wayne, NJ"
-        ],
-        "company_url": "https://simplify.jobs/c/Legrand",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "ACI Worldwide ",
         "id": "e5d9d0bf-62a7-48bd-9f57-187b91238e3a",
@@ -9147,30 +8887,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "DriveTime",
-        "id": "d1a25725-dd02-45e2-bc1c-586df9c8de7f",
-        "title": "Analytics Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776523501,
-        "date_posted": 1776523477,
-        "url": "https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Analytics-Intern--Summer-2026-_R13157",
-        "locations": [
-            "Tempe, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/drivetime",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -191982,7 +191698,7 @@
         "company_name": "S&P Global",
         "id": "b4d94132-e8a4-4b79-b217-987f984623b5",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -220029,7 +219745,7 @@
         "company_name": "Altar'd State",
         "id": "a8ff8a94-f419-4cfa-b21d-c84fa9400041",
         "title": "IT Ecommerce Product Owner Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -265911,7 +265627,7 @@
         "company_name": "IDEMIA",
         "id": "ca81a621-2f36-49ca-a53c-8b2ade452ded",
         "title": "Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -319904,7 +319620,7 @@
         "company_name": "Glencore",
         "id": "983d9672-a6fb-489d-b4c7-b5528e825fe9",
         "title": "Industrial Placement Intern - Quantitative Research - Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -363736,7 +363452,7 @@
         "company_name": "DraftKings",
         "id": "5e3ec9de-8cd9-4e62-bd37-bb937a73dc1d",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -420545,6 +420261,29 @@
             "Leatherhead, UK"
         ],
         "company_url": "https://simplify.jobs/c/Frazer-Nash-Consultancy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "University of Arkansas",
+        "id": "e4f4a19a-0777-4687-9441-b8f377f86167",
+        "title": "Graduate Assistant Intern - Developer",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1792842307,
+        "date_posted": 1783160303,
+        "url": "https://uasys.wd5.myworkdayjobs.com/uasys/job/Little-Rock/COSMOS---Graduate-Research-Assistant--Developer-_R0053891",
+        "locations": [
+            "Little Rock, AR"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Arkansas",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
