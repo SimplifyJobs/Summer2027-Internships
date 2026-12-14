@@ -226113,7 +226113,7 @@
         "company_name": "Together AI",
         "id": "0e0fdf41-a922-4b76-8eaf-6445d1277b48",
         "title": "Research Intern - Inference",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -262134,7 +262134,7 @@
         "company_name": "Tesla",
         "id": "9b075fba-b6f1-48a1-b9e8-5824cbd2e977",
         "title": "Systems Integration Engineering Intern - Thermal Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -262157,7 +262157,7 @@
         "company_name": "Tesla",
         "id": "3dd4ed62-80e7-46c2-8715-1c3475c26f4f",
         "title": "Embedded Software Engineer Intern - Thermal Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -313191,7 +313191,7 @@
         "company_name": "HCSC",
         "id": "0608b7e5-7ebb-48ff-84fb-1f261025e8f3",
         "title": "Product Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
