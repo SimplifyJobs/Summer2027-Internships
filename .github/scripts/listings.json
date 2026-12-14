@@ -1,53 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "ByteDance",
-        "id": "f5a9931b-496d-472a-b3d6-3701df506088",
-        "title": "Applied Scientist Intern",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1776492823,
-        "date_posted": 1776492550,
-        "url": "https://jobs.bytedance.com/en/position/7629488401364060469/detail",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/ByteDance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Faire",
-        "id": "54f95b95-08c1-4b98-9e1c-d30c0f6362a3",
-        "title": "Data Science Intern - Personalization & Recommender Systems",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776492721,
-        "date_posted": 1776492681,
-        "url": "https://boards.greenhouse.io/faire/jobs/8512996002",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Faire",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Pennsylvania State University",
         "id": "8a815184-1c31-4ca2-a883-b2f68e147d57",
@@ -143194,7 +143147,7 @@
         "company_name": "Persona AI",
         "id": "88ee222e-f092-4c2a-ad37-b63eb0445010",
         "title": "Robotics Software Intern - Manipulation",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Spring 2027",
@@ -163624,7 +163577,7 @@
         "company_name": "Northrop Grumman",
         "id": "68f77e24-7325-4a04-9e6f-048e16a551a1",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -169046,7 +168999,7 @@
         "company_name": "Persona AI",
         "id": "63e35d52-59ef-41f5-9562-df62a222e103",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Spring 2027",
@@ -277415,7 +277368,7 @@
         "company_name": "Applied Materials",
         "id": "5bf92a94-5d4b-4a85-a6c6-ede434a4e74b",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -352561,7 +352514,7 @@
         "company_name": "Persona AI",
         "id": "85e39c78-3214-458c-8c40-cb7cf34d83a1",
         "title": "Humanoid Robotics Software Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027",
@@ -401183,7 +401136,7 @@
         "company_name": "Elevance Health",
         "id": "885cd65a-3156-469d-9e61-e2622f872483",
         "title": "Behavioral Health Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407247,7 +407200,7 @@
         "company_name": "Booz Allen",
         "id": "7a2b98bd-4c92-48a7-b78c-d42a8b3530fd",
         "title": "Quantum Computing Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416885,7 +416838,7 @@
         "company_name": "Royal Bank of Canada",
         "id": "5a9d9971-15e8-4379-87aa-e4a0ba776d05",
         "title": "Technology & Operations Co-op - Technical Systems Analyst",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
