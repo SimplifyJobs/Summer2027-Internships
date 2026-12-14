@@ -1,29 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "ABC Fitness",
-        "id": "a6ade756-a412-470f-8984-5f590e9584f5",
-        "title": "Software Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776550280,
-        "date_posted": 1776549939,
-        "url": "https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Dallas-TX/Software-Engineer---Intern_REQ-1246",
-        "locations": [
-            "Frisco, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/ABC-Fitness",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Zoox",
         "id": "72ebfd2f-c6d5-4867-b8cc-d6d310494d30",
@@ -197512,7 +197489,7 @@
         "company_name": "Bedrock Robotics",
         "id": "7530c688-5657-4159-baad-6d34c53ff482",
         "title": "Onboard Infrastructure Engineer Intern - ML Inference",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -226023,7 +226000,7 @@
         "company_name": "Together AI",
         "id": "71d40ca7-1546-417c-8bf5-c360ac814bb0",
         "title": "Systems Research Engineer Intern - GPU Programming",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -280850,7 +280827,7 @@
         "company_name": "The Toro Company",
         "id": "638d533f-86ec-4b57-9f63-ae7fbb3d6d31",
         "title": "IT Business Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -303341,7 +303318,7 @@
         "company_name": "Insperity",
         "id": "742d7b72-7f85-4aba-824f-5f122487b242",
         "title": "Rotational AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -341313,7 +341290,7 @@
         "company_name": "Bose",
         "id": "80ef3947-a6a1-4822-9ae0-b81b9e52347a",
         "title": "DSP/ML Research Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -343144,7 +343121,7 @@
         "company_name": "General Dynamics Mission Systems",
         "id": "74afe08b-36d0-4e0c-9db1-afd66f4a22da",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -360929,7 +360906,7 @@
         "company_name": "Eversource Energy",
         "id": "6b04973d-41fd-4c44-990d-0a01f8ce700e",
         "title": "GIS Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -378403,7 +378380,7 @@
         "company_name": "CME Group",
         "id": "521a6e1c-c48c-4891-a185-4bb5c9332f7b",
         "title": "Quantitative Data & AI Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -382224,7 +382201,7 @@
         "company_name": "Harvard Companies",
         "id": "6d9381cc-2655-4404-851d-efb28660dba7",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -418491,7 +418468,7 @@
         "company_name": "Royal Bank of Canada",
         "id": "692910d8-f099-413e-9326-7fdd62447fb8",
         "title": "Product Manager Intern - Product Delivery and Growth - Commercial Banking",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
