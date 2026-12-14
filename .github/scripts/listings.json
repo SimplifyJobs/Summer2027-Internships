@@ -142882,7 +142882,7 @@
         "company_name": "Booz Allen",
         "id": "0b789ff7-5e0b-41ba-98b2-35370afdd223",
         "title": "Software Developer Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -393827,7 +393827,7 @@
         "company_name": "Trimble",
         "id": "1accb3be-2917-4ba9-bbad-e22e30bc9b73",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416999,7 +416999,7 @@
         "company_name": "Royal Bank of Canada",
         "id": "1a34ae58-23ac-4106-80e0-584a2f02f5e2",
         "title": "Technology & Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
