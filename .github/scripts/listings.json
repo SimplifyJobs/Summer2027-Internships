@@ -75768,7 +75768,7 @@
         "company_name": "Orennia",
         "id": "3f040704-5c6c-4d37-b7d2-019837f8b910",
         "title": "Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -179064,7 +179064,7 @@
         "company_name": "ENFOS",
         "id": "492852af-0410-4c62-9c26-766e5ec7b288",
         "title": "Software Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -225975,7 +225975,7 @@
         "company_name": "Together AI",
         "id": "464ccc3f-81f5-4e38-b8ac-aeac069c2533",
         "title": "Research Intern - Model Shaping",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -360143,7 +360143,7 @@
         "company_name": "Illinois Tool Works",
         "id": "34061c2f-8da9-45b7-a781-7bdec59ed154",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -375705,7 +375705,7 @@
         "company_name": "Method",
         "id": "3b2feb23-bb5c-496d-bb8d-a059ce89b288",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -400749,7 +400749,7 @@
         "company_name": "Cambridge Associates",
         "id": "2319d4da-2427-470b-8a60-d20b403641b7",
         "title": "Data Science & AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408185,7 +408185,7 @@
         "company_name": "Bristol Myers Squibb",
         "id": "48c39a8a-3a9a-4a08-9c82-c537bfd50f7d",
         "title": "Agentic AI & Enterprise Workflow Automation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -420105,7 +420105,7 @@
         "company_name": "Quest Analytics",
         "id": "466f3c40-f664-49de-8a48-8549eb34eb63",
         "title": "Data Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
