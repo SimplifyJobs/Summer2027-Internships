@@ -415676,7 +415676,7 @@
         "company_name": "Bosch Home Comfort",
         "id": "9068769a-1b47-4a29-843c-351d2d4267f6",
         "title": "Motorsport Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -420941,6 +420941,29 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Frazer-Nash Consultancy",
+        "id": "aa65ff07-6333-4f82-9aff-88f9d864dae4",
+        "title": "Data Science & Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797255245,
+        "date_posted": 1797255106,
+        "url": "https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply",
+        "locations": [
+            "Leatherhead, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Frazer-Nash-Consultancy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
