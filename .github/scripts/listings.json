@@ -79280,7 +79280,7 @@
         "company_name": "Jump Trading",
         "id": "6ebea6a5-6a3e-4838-a4c3-c99817331a2e",
         "title": "Campus Quantitative Researcher Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -173389,7 +173389,7 @@
         "company_name": "Goldman Sachs",
         "id": "60f69f38-4cc3-4dbd-a041-e8208a00725c",
         "title": "Summer Analyst Intern - The Core Quantitative Strats",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -196678,7 +196678,7 @@
         "company_name": "Danaher",
         "id": "90912950-0238-4415-ada4-c22d0cbd6ae8",
         "title": "Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -275764,7 +275764,7 @@
         "company_name": "Capstone Investment Advisors",
         "id": "65d5f968-db70-4ced-968a-605604c841f5",
         "title": "Tech Execution Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -346003,7 +346003,7 @@
         "company_name": "Acumatica",
         "id": "b92e58ab-ad7c-40c4-a4ae-bd50e1d9102a",
         "title": "Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026",
             "Winter 2026"
@@ -402788,7 +402788,7 @@
         "company_name": "OCLC",
         "id": "86fe6940-f296-4dc1-a921-65985edf985c",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -404873,7 +404873,7 @@
         "company_name": "TE Connectivity",
         "id": "8aff9184-5cc8-4994-994f-c6d82b5cb3cb",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409959,7 +409959,7 @@
         "company_name": "Mercury",
         "id": "8e2ce667-3da1-43a7-830c-fde0332fdb2c",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420617,5 +420617,551 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Interactive Brokers",
+        "id": "6ac6ac76-4b36-4c96-a094-9c4b9a9d9bb7",
+        "title": "Software Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797272902,
+        "date_posted": 1787133600,
+        "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2135",
+        "locations": [
+            "Greenwich, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/IBKR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Interactive Brokers",
+        "id": "ffb89946-a69b-44d2-9a2e-70a20c4af016",
+        "title": "Web Applications Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797272904,
+        "date_posted": 1796122800,
+        "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2977",
+        "locations": [
+            "Greenwich, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/IBKR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "HighTower Advisors",
+        "id": "efdff497-c138-4ca7-89e4-61a5826757a9",
+        "title": "Advisor Products and Enablement Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797272899,
+        "date_posted": 1795413600,
+        "url": "https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9294",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/HighTower-Advisors",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Interactive Brokers",
+        "id": "dcb24ee2-f0d4-402e-8214-cb2012a1d86c",
+        "title": "Marketing Data Analytics and Automation Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797272913,
+        "date_posted": 1796727600,
+        "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/3025",
+        "locations": [
+            "Greenwich, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/IBKR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "HighTower Advisors",
+        "id": "85155421-9a12-4395-b6f9-1c6406a235a3",
+        "title": "Enterprise Data Governance and Operations Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797272892,
+        "date_posted": 1795500000,
+        "url": "https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9329",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/HighTower-Advisors",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Give and Go",
+        "id": "22a8d186-3291-4dcc-b160-16af9912e24b",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797272830,
+        "date_posted": 1796274000,
+        "url": "https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6745",
+        "locations": [
+            "Etobicoke, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Give-And-Go",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Indianapolis Colts",
+        "id": "6c4c42e2-5d55-4765-b7a7-40c94900de47",
+        "title": "Business Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797272830,
+        "date_posted": 1796965200,
+        "url": "https://jobs.dayforcehcm.com/en-US/indianapoliscolts/CANDIDATEPORTAL/jobs/2221",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Indianapolis-Colts",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Legence",
+        "id": "7135478b-7b4d-4917-add7-7092fdbdd059",
+        "title": "Software Development Intern - Summer 2027",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797272828,
+        "date_posted": 1792663200,
+        "url": "https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127",
+        "locations": [
+            "Long Beach, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Legence",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ASRC Federal",
+        "id": "0dd08472-8e6d-40b2-a603-f7ae829b72bd",
+        "title": "Super Intelligence Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797272830,
+        "date_posted": 1795410000,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988",
+        "locations": [
+            "Aberdeen Proving Ground, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Landmark Credit Union",
+        "id": "c1f2a906-b157-4430-a8b2-6f744c7e5059",
+        "title": "Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797272878,
+        "date_posted": 1796882400,
+        "url": "https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382",
+        "locations": [
+            "Brookfield, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Landmark-Credit-Union",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ASRC Federal",
+        "id": "82085b93-5be2-47e5-9fb1-ca777476850b",
+        "title": "Software Development Intern - Data Applications",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797272850,
+        "date_posted": 1795410000,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986",
+        "locations": [
+            "Aberdeen Proving Ground, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASRC Federal",
+        "id": "167f171d-d8e0-46f1-bb24-9c8b0eeaac89",
+        "title": "Knowledge Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797272830,
+        "date_posted": 1795410000,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31982",
+        "locations": [
+            "Aberdeen Proving Ground, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASRC Federal",
+        "id": "0f5cf2c0-3c51-4582-801a-216964361bb5",
+        "title": "Business Systems Development & Data Integration Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797272830,
+        "date_posted": 1795496400,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/32059",
+        "locations": [
+            "Aberdeen Proving Ground, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Eclipse Automation",
+        "id": "d36f98aa-ab79-4498-9a82-739a607fa0b9",
+        "title": "Electrical Engineering Hardware Design Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797272775,
+        "date_posted": 1792468800,
+        "url": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4248",
+        "locations": [
+            "Cambridge, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Eclipse-Automation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Eclipse Automation",
+        "id": "b31d500f-39e0-46f4-9f3c-830ec7788d95",
+        "title": "Software Developer Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797272642,
+        "date_posted": 1792468800,
+        "url": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4225",
+        "locations": [
+            "Cambridge, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Eclipse-Automation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Eclipse Automation",
+        "id": "62d10a03-c20e-4bc5-b9b2-fcab9cce9fdd",
+        "title": "Hardware Design Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797272642,
+        "date_posted": 1792382400,
+        "url": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4201",
+        "locations": [
+            "Cambridge, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Eclipse-Automation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Vontier",
+        "id": "8c952c4a-3497-4331-8654-9cef8cffa142",
+        "title": "Product Owner Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797272806,
+        "date_posted": 1796965200,
+        "url": "https://jobs.dayforcehcm.com/en-US/vontier/CANDIDATEPORTAL/jobs/987",
+        "locations": [
+            "Raleigh, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Vontier",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Eclipse Automation",
+        "id": "79fd56c3-6f40-461b-bfc7-d5f9ab05c0e0",
+        "title": "Automation Service Solutions Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797272642,
+        "date_posted": 1792468800,
+        "url": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4220",
+        "locations": [
+            "Cambridge, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Eclipse-Automation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NetJets",
+        "id": "34ff10fd-2e06-4f7c-8ed9-41ee2bc9966b",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797272795,
+        "date_posted": 1797272514,
+        "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/NetJets",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Eclipse Automation",
+        "id": "3330ab79-c285-4181-946c-e842e906cdfc",
+        "title": "Software Design Co-op - Nuclear",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797272642,
+        "date_posted": 1792209600,
+        "url": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4199",
+        "locations": [
+            "Cambridge, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Eclipse-Automation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Eclipse Automation",
+        "id": "02b60586-ca2f-4058-8a6c-9670ce211daf",
+        "title": "Software Developer Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797272642,
+        "date_posted": 1792123200,
+        "url": "https://jobs.dayforcehcm.com/en-US/eclipse/CANDIDATEPORTAL/jobs/4184",
+        "locations": [
+            "Cambridge, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Eclipse-Automation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Incomplete"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Eclipse Automation",
+        "id": "3b22b70a-c690-4f16-b30b-46fe3df25e7b",
+        "title": "Software Design Co-op - Nuclear",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797272642,
+        "date_posted": 1792468800,
+        "url": "https://jobs.dayforcehcm.com/en-US/eclipse/Studentportal/jobs/4245",
+        "locations": [
+            "Cambridge, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Eclipse-Automation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NetJets",
+        "id": "7ed400ec-9d78-440b-98cb-adab10610cdf",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797272764,
+        "date_posted": 1797272512,
+        "url": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426880100/?ats=successfactors",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/NetJets",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ArchWell Health",
+        "id": "1e6c4b95-4222-44bc-a5e3-dcdf14a96969",
+        "title": "Medical Economics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797272734,
+        "date_posted": 1796626800,
+        "url": "https://jobs.dayforcehcm.com/en-US/archwellhealth/CANDIDATEPORTAL/jobs/30583",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/ArchWell-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
