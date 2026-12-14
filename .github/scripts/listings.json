@@ -104481,7 +104481,7 @@
         "company_name": "Valstad",
         "id": "e1ae2c85-470c-4630-9b2d-c0fcd897ad01",
         "title": "Robotics Software Intern - Manipulation & Simulation",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -121114,7 +121114,7 @@
         "company_name": "Illinois Tool Works",
         "id": "f9344b8e-43cf-4dac-aef6-05e00717fd78",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
