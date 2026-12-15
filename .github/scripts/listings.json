@@ -163050,7 +163050,7 @@
         "company_name": "Tesla",
         "id": "6e3c0adb-d5a0-4338-84f4-8952eff0c717",
         "title": "Embedded Software Engineer Intern - High Voltage Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -196586,7 +196586,7 @@
         "company_name": "Insulet",
         "id": "15263e7f-505d-493b-9a92-35719d51ed83",
         "title": "Embedded Software Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -208034,7 +208034,7 @@
         "company_name": "Lowe's",
         "id": "16259630-05fe-40a2-bf93-dd529c139975",
         "title": "Exploratory Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -213408,7 +213408,7 @@
         "company_name": "APEX Analytix",
         "id": "00026218-6b9b-420f-a490-b3b29742cf17",
         "title": "Data Analyst Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -228603,7 +228603,7 @@
         "company_name": "Geneva Trading",
         "id": "1aced91a-6fa5-4f69-8d6c-d3036f8c30df",
         "title": "C++ Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -241925,7 +241925,7 @@
         "company_name": "BGE",
         "id": "128ee1a3-4234-414f-bf0e-253945bdc241",
         "title": "GIS Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -294672,7 +294672,7 @@
         "company_name": "Amplify",
         "id": "0e371048-09e7-4111-8768-bae91b1a2437",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -324268,7 +324268,7 @@
         "company_name": "Tesla",
         "id": "065e5232-bc79-44a9-ad83-20b9e3e240b2",
         "title": "Software Engineer Intern - Software Engineer - Infotainment Platforms Validation",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -377245,7 +377245,7 @@
         "company_name": "Walmart",
         "id": "060bdac5-8e6c-447e-ae09-d04ae31a8b25",
         "title": "MBA Product Manager Intern - MBA",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -378591,7 +378591,7 @@
         "company_name": "Artefact",
         "id": "06755e86-0080-4e43-becc-80047057a75d",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -396112,7 +396112,7 @@
         "company_name": "Vanguard",
         "id": "13c471f4-24cc-4666-8451-9e52a30263c1",
         "title": "Investment Management Fintech Strategies Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -408708,7 +408708,7 @@
         "company_name": "Madison International Realty",
         "id": "1e92bf04-c6d4-4c7a-8f8f-cbe8fedae96d",
         "title": "Business Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
