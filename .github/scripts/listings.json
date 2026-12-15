@@ -226092,7 +226092,7 @@
         "company_name": "Waymo",
         "id": "f42adf96-f242-4f29-8953-d237b9a04ad2",
         "title": "Learning-Based Behavior Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -369376,7 +369376,7 @@
         "company_name": "SSI",
         "id": "660c847a-60fb-4269-bd43-e9e2f7ef9f36",
         "title": "Software Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
