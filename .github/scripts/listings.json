@@ -131679,7 +131679,7 @@
         "company_name": "Monolithic Power Systems",
         "id": "5a92381f-f858-4847-a147-1dc9ffc07f92",
         "title": "AI Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -133148,7 +133148,7 @@
         "company_name": "Meridian Partners",
         "id": "7a0e26e4-7787-42a2-8128-e496212ae724",
         "title": "Full Stack Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -160595,7 +160595,7 @@
         "company_name": "Atlassian",
         "id": "7442c66e-fba5-4b94-bb79-4a94282768f2",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
@@ -195673,7 +195673,7 @@
         "company_name": "L3Harris Technologies",
         "id": "753a1642-50ef-4ddd-b3bd-e4f195ed2138",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -206435,7 +206435,7 @@
         "company_name": "ExodusPoint",
         "id": "62c3b982-db7b-4ad1-a538-560067cf4279",
         "title": "Quantitative Intern - Credit",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -255813,7 +255813,7 @@
         "company_name": "Arc",
         "id": "6e2de8e6-b0dd-45d3-915d-9fc952cc4a7f",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -280140,7 +280140,7 @@
         "company_name": "ExxonMobil",
         "id": "a4ae447e-82f6-4766-8124-560bad4f5c26",
         "title": "Global Trading Intern - Quantitative Analyst",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -374895,7 +374895,7 @@
         "company_name": "AFL",
         "id": "9b4ba210-85a2-47f2-ac76-c01df9d9b748",
         "title": "Web Design/Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -378221,7 +378221,7 @@
         "company_name": "Draper",
         "id": "5d9cf1d9-cbae-4dab-b874-4482a9c1b0af",
         "title": "Operational Analysis Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412229,7 +412229,7 @@
         "company_name": "Leidos",
         "id": "51a08e1f-0ee9-40d9-b528-55a2a522758d",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -423404,7 +423404,7 @@
         "company_name": "Intel",
         "id": "7c3ce95f-d675-44af-8659-18c3612a66b3",
         "title": "Firmware Development Undergraduate Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -424916,7 +424916,7 @@
         "company_name": "Ribbon",
         "id": "6f831f52-a5ac-43fe-b38d-6166d083ead1",
         "title": "Software Engineering Co-op - Cloud SaaS Applications",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
