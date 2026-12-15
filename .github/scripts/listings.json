@@ -125253,7 +125253,7 @@
         "company_name": "Fannie Mae",
         "id": "09e061cd-a5e8-4059-bb6d-a0672a475328",
         "title": "Data Science Intern - Analytics & Modeling Program",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -254736,7 +254736,7 @@
         "company_name": "Marvell",
         "id": "e58ec8c1-6859-41aa-af05-4d0267eca597",
         "title": "Firmware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -348931,7 +348931,7 @@
         "company_name": "Brave",
         "id": "faad46fb-4a38-4d46-bb1e-b33eec2a1bfa",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -381854,7 +381854,7 @@
         "company_name": "Artefact",
         "id": "e7ea3145-19cf-49b6-bc9f-cb292a69e0c9",
         "title": "AI Builder Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -381878,7 +381878,7 @@
         "company_name": "Artefact",
         "id": "fa1ceab1-caea-4ea3-9d07-2e5efa622f5a",
         "title": "AI Builder Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -386287,7 +386287,7 @@
         "company_name": "McKesson",
         "id": "f28aedd1-22b4-4a36-90d1-229abb4d2321",
         "title": "CMM Technology Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -401850,7 +401850,7 @@
         "company_name": "First Financial Bank",
         "id": "1bfa7089-c40d-47eb-9d3b-26036b03d2c0",
         "title": "Advanced Analytics & Product Delivery Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -415304,7 +415304,7 @@
         "company_name": "Leidos",
         "id": "fd796764-caba-4461-b900-ff1167ab9655",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420059,7 +420059,7 @@
         "company_name": "Quest Analytics",
         "id": "466f3c40-f664-49de-8a48-8549eb34eb63",
         "title": "Data Engineer Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -425203,5 +425203,201 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Scotiabank",
+        "id": "6c20b20c-144c-45dc-9bab-e5546b386766",
+        "title": "GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797362662,
+        "date_posted": 1797362465,
+        "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Scotiabank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Silna Health",
+        "id": "87e38f04-df38-4ddd-85d6-829828cda7fa",
+        "title": "Applied AI Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797362462,
+        "date_posted": 1797292800,
+        "url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Silna-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "PricewaterhouseCoopers (PwC)",
+        "id": "cc8ced05-c150-4083-9a2b-5c205d0fa6a1",
+        "title": "Tax Technology Enabled Delivery Co-op - Non-Cpa",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797362126,
+        "date_posted": 1797292800,
+        "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/PwC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Vantage MedTech",
+        "id": "6e705d5e-d9df-4543-bc6e-7a0dce7aa0eb",
+        "title": "Medical Device Electrical Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_updated": 1797362104,
+        "date_posted": 1797361931,
+        "url": "https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS",
+        "locations": [
+            "Olathe, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Vantage-MedTech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lactalis",
+        "id": "b62054bb-d54a-4c86-aa85-7ba825641c48",
+        "title": "Digital Assets Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797361980,
+        "date_posted": 1797361909,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735679",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Lactalis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "GE Vernova",
+        "id": "18db25fc-c237-4ebb-aa0f-2257998db021",
+        "title": "Product Management Leadership Program Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797361891,
+        "date_posted": 1797292800,
+        "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3",
+        "locations": [
+            "Schenectady, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/GE-Vernova",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Meta",
+        "id": "d1ce89b6-8753-424e-9133-0256a822e657",
+        "title": "Research Science Intern - Optimization and ML",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797361845,
+        "date_posted": 1797361631,
+        "url": "https://www.metacareers.com/jobs/1209043004893414",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Meta",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Meta",
+        "id": "3c5a00a9-c557-474e-b553-5026464a29a4",
+        "title": "Optical Engineer Intern - AR Display Engines",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797361833,
+        "date_posted": 1797361634,
+        "url": "https://www.metacareers.com/jobs/3579602805553049",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Meta",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Meta",
+        "id": "b69d4efb-d4e7-4d62-89ed-fb226e9b1284",
+        "title": "Research Scientist Intern - Physical Foundational Model",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797361750,
+        "date_posted": 1797361633,
+        "url": "https://www.metacareers.com/jobs/2220426085498247",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Meta",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
