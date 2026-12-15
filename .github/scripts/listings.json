@@ -75282,7 +75282,7 @@
         "company_name": "Jane Street",
         "id": "33b81d4d-2080-4016-b2af-33d8a690356f",
         "title": "Quantitative Trader",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -208970,7 +208970,7 @@
         "company_name": "North Atlantic Industries",
         "id": "0c894f36-0b46-44e0-a2f3-ffe86146935f",
         "title": "Electrical Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -268006,7 +268006,7 @@
         "company_name": "Paccar",
         "id": "181ea72a-d756-49f3-86a6-3bd4b8657651",
         "title": "Summer Intern - Customer Experience Analytics - Vehicle Support Center",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -414448,7 +414448,7 @@
         "company_name": "Basecamp Research",
         "id": "1cf44b0c-c143-4947-bd84-fbd79815e2a0",
         "title": "AI for Biology Fellow",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027"
