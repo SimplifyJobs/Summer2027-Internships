@@ -93814,7 +93814,7 @@
         "company_name": "Savannah River National Laboratory",
         "id": "b71d71f5-3279-48fe-9484-0e2755e9f21b",
         "title": "Software Developer Undergraduate Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -402312,7 +402312,7 @@
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "id": "d97fdebd-ff83-49bc-be7c-ef097c4ef136",
         "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -425063,6 +425063,122 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Microsoft",
+        "id": "4869624f-5128-424d-9ea8-ce6f1d84c14b",
+        "title": "Applied Scientist Intern - Robust Multi-Person Detection",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797350970,
+        "date_posted": 1797350782,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138162",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Microsoft",
+        "id": "42dbd7a1-2ce9-49d2-ad4a-9465ef0d9ae1",
+        "title": "Applied Scientist Intern - Spoken-Language Text Generation",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797350988,
+        "date_posted": 1797350783,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138179",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "165e9fb7-c7e4-415b-9a02-b8e47102f235",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797350986,
+        "date_posted": 1797292800,
+        "url": "https://careers-gdms.icims.com/jobs/90612/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Dedham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Cartesian Systems",
+        "id": "a2970ac2-61f4-4a91-b0e5-1afbe742a17b",
+        "title": "Applied Machine Learning/Computer Science PhD Intern",
+        "active": true,
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_updated": 1797350988,
+        "date_posted": 1797345424,
+        "url": "https://job-boards.greenhouse.io/cartesiansystems/jobs/4525981009",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Cartesian-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lands' End",
+        "id": "245eb5c5-6cf1-41d3-a119-bf68736a8883",
+        "title": "Master's Level Intern - Data Science & AI",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797350819,
+        "date_posted": 1797350728,
+        "url": "https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e",
+        "locations": [
+            "Dodgeville, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Lands-End",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
         ]
     }
 ]
