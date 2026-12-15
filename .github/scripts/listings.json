@@ -205110,7 +205110,7 @@
         "company_name": "Robinhood",
         "id": "1db1012e-71c6-49b5-9a0e-3399dce55cea",
         "title": "Software Engineer Intern - Android - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -231782,7 +231782,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -242022,7 +242022,7 @@
         "company_name": "Red Ventures",
         "id": "1f8a0413-c78d-4d89-a614-ceba126efdf8",
         "title": "Data Science Intern - Launch Program",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -253016,7 +253016,7 @@
         "company_name": "The Home Depot",
         "id": "e16ac71f-72f4-4100-b277-2a92a88c6d05",
         "title": "AI Machine Learning Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -310595,7 +310595,7 @@
         "company_name": "KLA Corporation",
         "id": "0da57b70-03cc-4f7d-a381-5927888dcf79",
         "title": "Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -373661,7 +373661,7 @@
         "company_name": "AI Security Institute",
         "id": "11ea2e35-1022-4acb-968a-8d8381dcc2f5",
         "title": "Red Team Researcher Resident - Red Team",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -387539,7 +387539,7 @@
         "company_name": "Baker Hughes",
         "id": "7c30e152-1b89-423e-b498-8589336ee8e5",
         "title": "Software Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -423259,5 +423259,443 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lilly USA",
+        "id": "9f1f2489-9422-4cc4-9d8c-3edc8f2f35e1",
+        "title": "AI PhD Discovery Data Science Intern - AI&R PhD Discovery Data Science Internship",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797293703,
+        "date_posted": 1796688000,
+        "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Discovery-Data-Science-Intern-_R-115761",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Lilly-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lilly USA",
+        "id": "7c1a2291-ed8d-4623-96b1-aadaf7824929",
+        "title": "AI PhD ML Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797293793,
+        "date_posted": 1796601600,
+        "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-ML-Engineering-Intern_R-110863",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Lilly-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lilly USA",
+        "id": "3067b407-5e81-4ecb-9305-1c72371525a5",
+        "title": "Advanced Intelligence PhD Agentic AI for Manufacturing Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797293794,
+        "date_posted": 1796601600,
+        "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Agentic-AI-for-Manufacturing-Internship_R-116772",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Lilly-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lilly USA",
+        "id": "9bf6390c-6ee8-41d6-aca7-e47494d5f1d0",
+        "title": "Embodied AI Engineer Intern - Advanced Intelligence - Real-World Manufacturing",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797293797,
+        "date_posted": 1796601600,
+        "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Embodied-AI-for-Real-World-Manufacturing-Internship_R-116771",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Lilly-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lilly USA",
+        "id": "a14194e7-35a6-4a9b-9e6d-dad0310a22e3",
+        "title": "AI PhD Foundation Model for Clinical Imaging Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797293793,
+        "date_posted": 1796342400,
+        "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Foundation-Model-for-Clinical-Imaging-Internship_R-110849",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Lilly-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lilly USA",
+        "id": "60a0afe0-2c68-4d5f-937f-21da567e05a9",
+        "title": "PhD Visual Analytics PhD Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797293820,
+        "date_posted": 1796342400,
+        "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/AI-PhD-Visual-Analytics-PhD-Intern_R-115758",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Lilly-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lilly USA",
+        "id": "2fef827c-c7dc-4627-9551-f20996d2fc19",
+        "title": "Advanced Intelligence PhD Quantum Computing Internship",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797293807,
+        "date_posted": 1796601600,
+        "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Quantum-Computing-Simulation-Internship_R-116775",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Lilly-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Intel",
+        "id": "7c3ce95f-d675-44af-8659-18c3612a66b3",
+        "title": "Firmware Development Undergraduate Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797293026,
+        "date_posted": 1797206400,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066",
+        "locations": [
+            "Santa Clara, CA",
+            "Hillsboro, OR",
+            "Folsom, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intel",
+        "id": "2ff02aed-e396-45bd-b2a4-31572a11d300",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797293026,
+        "date_posted": 1797206400,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009",
+        "locations": [
+            "Hillsboro, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Panasonic Holdings",
+        "id": "f318c7ae-005b-4286-a465-f34c659dde23",
+        "title": "Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797293026,
+        "date_posted": 1797274380,
+        "url": "https://careers.na.panasonic.com/jobs/56139?icims=1&lang=en-us",
+        "locations": [
+            "Newark, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Panasonic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "KLA",
+        "id": "4047db65-e62e-42cf-9e92-81a4b261f778",
+        "title": "Software Engineer Intern - Tooling Analytics & Automation",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797293027,
+        "date_posted": 1797206400,
+        "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517",
+        "locations": [
+            "Ann Arbor, MI",
+            "Phoenix, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Panasonic Holdings",
+        "id": "a05dbd29-9e06-416f-bc97-ad6445207aaa",
+        "title": "Legal Technology & AI Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797292985,
+        "date_posted": 1797270960,
+        "url": "https://careers.na.panasonic.com/jobs/56136?icims=1&lang=en-us",
+        "locations": [
+            "New Jersey"
+        ],
+        "company_url": "https://simplify.jobs/c/Panasonic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Workday",
+        "id": "fbce5260-2c6c-443e-bfe8-a28e03ebccf1",
+        "title": "Data Scientist Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797292802,
+        "date_posted": 1797206400,
+        "url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Data-Scientist-Intern_JR-0112541",
+        "locations": [
+            "Pleasanton, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Workday",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Commonwealth of Massachusetts",
+        "id": "f42a04b4-86d7-44b3-aede-0a697e875245",
+        "title": "Environmental, Social, and Governance Co-op - Social",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797292846,
+        "date_posted": 1797292778,
+        "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TY",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Commonwealth-Of-Massachusetts",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Commonwealth of Massachusetts",
+        "id": "e54dc9ef-c9f9-4322-8da8-613beba3a559",
+        "title": "IT Application Business Analyst Developer Co-op",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797292847,
+        "date_posted": 1797292777,
+        "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U0",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Commonwealth-Of-Massachusetts",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Figure",
+        "id": "fb9ad5c4-26b6-4357-81ca-5513bc847c9b",
+        "title": "Systems Integration Engineer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797292802,
+        "date_posted": 1797274977,
+        "url": "https://job-boards.greenhouse.io/figureai/jobs/4736285006",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Figure-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Commonwealth of Massachusetts",
+        "id": "42ee00e4-6af6-47bc-82dd-8ef22607dde8",
+        "title": "GIS AI Data Engineer Co-op",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797292845,
+        "date_posted": 1797292777,
+        "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TM",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Commonwealth-Of-Massachusetts",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Commonwealth of Massachusetts",
+        "id": "6dea9d74-c7f2-4ab8-801c-1e0f81ec16ba",
+        "title": "GIS Data Analyst Co-op",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797292844,
+        "date_posted": 1797292777,
+        "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007TQ",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Commonwealth-Of-Massachusetts",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Commonwealth of Massachusetts",
+        "id": "41c6050c-2983-41d4-96ce-856156d0e766",
+        "title": "AI Engineering Co-op Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797292847,
+        "date_posted": 1797292777,
+        "url": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Commonwealth-Of-Massachusetts",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
