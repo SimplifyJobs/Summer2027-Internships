@@ -78283,7 +78283,7 @@
         "company_name": "Pika",
         "id": "99cfa529-cdea-4b33-896c-40df0577187c",
         "title": "Research Intern - BS/MS/PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -140558,7 +140558,7 @@
         "company_name": "Tesla",
         "id": "8b74bc73-21bb-499c-a67a-d34845246a91",
         "title": "Backend Engineer Intern - Infrastructure Engineering",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -208154,7 +208154,7 @@
         "company_name": "MBDA",
         "id": "8c99415f-da68-4a3b-b2eb-ba83bc24e6dc",
         "title": "Weapon System Simulation & Experimentation Engineer - Undergraduate Placement",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -230092,7 +230092,7 @@
         "company_name": "Marvell",
         "id": "8d331a2d-b001-4caa-8b4b-d156010085c0",
         "title": "Digital IC Design Intern - BS",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -231759,7 +231759,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -249598,7 +249598,7 @@
         "company_name": "Intel",
         "id": "8d699dd6-89fb-4c17-8319-47d01a7f9bf3",
         "title": "Research Scientist Intern - Graphics - ML",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -288884,7 +288884,7 @@
         "company_name": "Live Nation Entertainment",
         "id": "965788be-07b4-4640-984c-ea792247b602",
         "title": "Venue Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -303272,7 +303272,7 @@
         "company_name": "Insperity",
         "id": "863b9318-7dc6-4e18-822b-2b7d47e49c64",
         "title": "Rotational Technology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -366140,7 +366140,7 @@
         "company_name": "Ralliant",
         "id": "727e38b8-6d35-4125-a4de-e549c42874ec",
         "title": "Hardware Verification Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -382270,7 +382270,7 @@
         "company_name": "Harvard Companies",
         "id": "712ebe2f-ad58-4cd9-9b74-44b35f09a100",
         "title": "AI Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -415946,7 +415946,7 @@
         "company_name": "Planet Labs",
         "id": "fddb03c4-5ab3-4b23-9752-167fada38094",
         "title": "Software Engineer Intern - Enterprise AI",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -417880,7 +417880,7 @@
         "company_name": "Motorola Solutions",
         "id": "606ffa6b-cd23-4a70-a88e-dfee1837832f",
         "title": "Software Engineer Cybersecurity Services Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -423692,6 +423692,100 @@
             "Orlando, FL"
         ],
         "company_url": "https://simplify.jobs/c/OneDigital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Airbus",
+        "id": "c5469abf-d473-4838-abe5-418cf42238c6",
+        "title": "Engineering Applications Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797301104,
+        "date_posted": 1797206400,
+        "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337",
+        "locations": [
+            "Wichita, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Airbus",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Skydio",
+        "id": "c51b1349-db9b-4254-ad29-b6824205d853",
+        "title": "Camera Systems Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797300723,
+        "date_posted": 1797292800,
+        "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Skydio",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Carnival Corporation",
+        "id": "6d70cd7e-6bc5-41d4-bafa-21b6a0ca620a",
+        "title": "Ecommerce Product Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797300150,
+        "date_posted": 1797299873,
+        "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404",
+        "locations": [
+            "Fort Lauderdale, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Carnival-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Carnival Corporation",
+        "id": "08c52f5e-b5a7-49ac-b1df-fb4a54a4b700",
+        "title": "Casino Marketing Analytics & AI Automation Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797300092,
+        "date_posted": 1797299845,
+        "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624",
+        "locations": [
+            "Seattle, WA",
+            "Miami, FL",
+            "Doral, FL",
+            "Fort Lauderdale, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Carnival-Corporation",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
