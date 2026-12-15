@@ -117885,7 +117885,7 @@
         "company_name": "Google",
         "id": "7e2511aa-764b-4960-9904-c05775bf9bce",
         "title": "Data Science PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -278935,7 +278935,7 @@
         "company_name": "KLA",
         "id": "6b312831-205c-40b2-bb44-e02ee5c53de8",
         "title": "AI/ML Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -414753,7 +414753,7 @@
         "company_name": "Amazon",
         "id": "df226923-4497-4c73-a072-c750cebc6585",
         "title": "Applied Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -423841,7 +423841,7 @@
         "company_name": "Celestica",
         "id": "6d94baea-2775-4813-aa04-5d513d0d42d4",
         "title": "Supply Chain Management Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -424885,5 +424885,184 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Mackenzie Investments",
+        "id": "1dec050c-73b4-4cb1-bdb1-d8f939eca3ae",
+        "title": "Investment Management Intern - AI Fixed Income",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797350130,
+        "date_posted": 1797292800,
+        "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Mackenzie-Investments",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ribbon",
+        "id": "6f831f52-a5ac-43fe-b38d-6166d083ead1",
+        "title": "Software Engineering Co-op - Cloud SaaS Applications",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797349514,
+        "date_posted": 1797292800,
+        "url": "https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/USA-MA-Westford/Software-Engineering-Co-op---Cloud-SaaS-Applications_REQ-2026-3090",
+        "locations": [
+            "Westford, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Ribbon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Avis Budget Group",
+        "id": "6ebd2729-e0dd-4f3c-9f29-606be4f2b919",
+        "title": "Ecommerce Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797349197,
+        "date_posted": 1797292800,
+        "url": "https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1",
+        "locations": [
+            "Parsippany-Troy Hills, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Avis-Budget-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bloomberg",
+        "id": "8739b241-8ce3-4fc1-afef-73116ba8b954",
+        "title": "Digital Technology Solutions Level 6 Apprentice - Software Engineering",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1797348986,
+        "date_posted": 1797348842,
+        "url": "https://bloomberg.avature.net/careers/JobDetail/46587",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Bloomberg",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Acumatica",
+        "id": "1ea2543c-14cb-4fba-afc1-0597c23918f7",
+        "title": "Developer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797348997,
+        "date_posted": 1797347539,
+        "url": "https://jobs.smartrecruiters.com/Acumatica/744000167242234",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Acumatica",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "University of Arkansas",
+        "id": "5a3dea70-9ab1-4ecc-b166-9d9f8319ba5d",
+        "title": "Student Cloud Data Integration and Infrastructure Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797349001,
+        "date_posted": 1797292800,
+        "url": "https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1",
+        "locations": [
+            "Fayetteville, AR"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-Arkansas",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Motorola Solutions",
+        "id": "e5af8d1c-0a94-4c5a-a9eb-e9ba4107e46f",
+        "title": "Software Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797348647,
+        "date_posted": 1797292800,
+        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446",
+        "locations": [
+            "Utah"
+        ],
+        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Renesas Electronics",
+        "id": "cb86a398-9e56-4644-8297-ccaa439a8c5e",
+        "title": "Embedded Electronics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797348631,
+        "date_posted": 1797340729,
+        "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530",
+        "locations": [
+            "Bourne End, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Renesas-Electronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
