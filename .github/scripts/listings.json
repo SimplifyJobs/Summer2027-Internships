@@ -79589,7 +79589,7 @@
         "company_name": "Akuna Capital University",
         "id": "d6690f5c-9890-48da-a03e-38cc3e89d071",
         "title": "Quantitative Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -294462,7 +294462,7 @@
         "company_name": "Amplify",
         "id": "d8ede2e6-c1f3-40fb-a435-9772d2aabf18",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -309739,7 +309739,7 @@
         "company_name": "SOTI",
         "id": "c0597cd9-98b8-4c2b-9095-fb705a7fed10",
         "title": "Associate Product Manager Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -327538,7 +327538,7 @@
         "company_name": "Great American Insurance Company",
         "id": "c1ba6f20-fc24-4161-a598-49b44171c273",
         "title": "IT Data Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -357215,7 +357215,7 @@
         "company_name": "RTX",
         "id": "d337ad61-4c1c-4053-bb47-f4ad059d81c8",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -402312,7 +402312,7 @@
         "company_name": "Johns Hopkins Applied Physics Laboratory",
         "id": "d97fdebd-ff83-49bc-be7c-ef097c4ef136",
         "title": "Distributed Tactical Awareness & Decision-Making Group Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -425179,6 +425179,29 @@
         "sponsorship": "Other",
         "degrees": [
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RAVE Aerospace",
+        "id": "dc198cf7-c338-4cf7-9262-b76278e61aa2",
+        "title": "Manufacturing Software Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797360055,
+        "date_posted": 1797359808,
+        "url": "https://apply.workable.com/raveaerospace/j/D583C1C288/apply",
+        "locations": [
+            "Brea, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/RAVE-Aerospace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
