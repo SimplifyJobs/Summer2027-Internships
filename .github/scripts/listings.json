@@ -424216,5 +424216,84 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infleqtion",
+        "id": "e9014c8d-c8f6-4711-85e7-e93bb3c39779",
+        "title": "Embedded Systems Intern - Hardware Acceleration for QEC",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797309228,
+        "date_posted": 1797309060,
+        "url": "https://apply.workable.com/coldquanta/j/588EF5FDD7/apply",
+        "locations": [
+            "Madison, WI",
+            "Chicago, IL",
+            "Louisville, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Infleqtion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infleqtion",
+        "id": "d3af9d37-c58d-48d3-86a3-016288595b85",
+        "title": "Embedded Systems Intern - Time-Sensitive Networks",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797309225,
+        "date_posted": 1797309058,
+        "url": "https://apply.workable.com/coldquanta/j/08C5925B21/apply",
+        "locations": [
+            "Madison, WI",
+            "Chicago, IL",
+            "Louisville, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Infleqtion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infleqtion",
+        "id": "2d5d2857-38b6-4593-a92d-e5aca87eac88",
+        "title": "Embedded Systems Intern - Distributed Online Decoders",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797309228,
+        "date_posted": 1797309071,
+        "url": "https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply",
+        "locations": [
+            "Madison, WI",
+            "Chicago, IL",
+            "Louisville, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Infleqtion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
     }
 ]
