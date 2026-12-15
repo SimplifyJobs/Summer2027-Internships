@@ -409171,7 +409171,7 @@
         "company_name": "Trimble",
         "id": "0c63352c-64ec-4381-8d0e-e6ce89b018ad",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -410237,7 +410237,7 @@
         "company_name": "T-Mobile",
         "id": "1f4532b7-e752-421a-b3d7-e6730be2f4c4",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
