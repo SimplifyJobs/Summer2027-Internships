@@ -297821,7 +297821,7 @@
         "company_name": "Hitachi",
         "id": "a6cdd443-4fea-4b43-b34b-25e736cc3f0a",
         "title": "AI Intern Supply Chain",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -341709,7 +341709,7 @@
         "company_name": "Meta",
         "id": "b18ff132-aa14-44b4-be12-11abaa64b110",
         "title": "Research Scientist Intern - Generative AI & Computational Photography",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -351028,7 +351028,7 @@
         "company_name": "Uhaul",
         "id": "e132b273-7dfe-4812-ba0e-d9c50fbfaaaa",
         "title": "Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -387163,7 +387163,7 @@
         "company_name": "Citi",
         "id": "9128f079-81ee-4606-84df-146be42a2b85",
         "title": "Markets Analyst Intern - Quantitative Analysis",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -402585,7 +402585,7 @@
         "company_name": "Texas Instruments",
         "id": "9a0917ba-9e36-48af-9ee3-a77523dac5df",
         "title": "Magnetics Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -407193,7 +407193,7 @@
         "company_name": "GRVTY",
         "id": "8adc349b-716d-4bb4-8254-f61dc378f8c4",
         "title": "AI Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
