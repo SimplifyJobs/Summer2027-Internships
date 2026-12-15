@@ -75282,7 +75282,7 @@
         "company_name": "Jane Street",
         "id": "33b81d4d-2080-4016-b2af-33d8a690356f",
         "title": "Quantitative Trader",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -101195,7 +101195,7 @@
         "company_name": "TikTok",
         "id": "04b480ff-ebb0-42e4-b8b2-91fc9a145fe2",
         "title": "Research Scientist Intern - Monetization Technology - Business Integrity",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -378633,7 +378633,7 @@
         "company_name": "Red Bull",
         "id": "5a0d7972-1370-47d6-bacf-3777c937018d",
         "title": "RBII Team Analysis Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -400472,7 +400472,7 @@
         "company_name": "RTX",
         "id": "2472978d-ee5c-4534-8ed1-1c8ec9bbeaf7",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -424633,5 +424633,29 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Judi Health",
+        "id": "5e81a85a-92fb-4a58-8c19-201f3218a793",
+        "title": "AI Solutions Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797328088,
+        "date_posted": 1794340580,
+        "url": "https://job-boards.greenhouse.io/judihealth/jobs/5477146008",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Judi-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
