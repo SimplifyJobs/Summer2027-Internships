@@ -139757,7 +139757,7 @@
         "company_name": "Tesla",
         "id": "615b2214-ffde-44ff-b1af-d08cea6fe865",
         "title": "Software Engineer Intern - Information Security - Spring 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Fall 2027"
@@ -315151,7 +315151,7 @@
         "company_name": "Booz Allen",
         "id": "21c18eb8-3afc-47cf-8cb6-7ee1838386b5",
         "title": "Software Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -367478,7 +367478,7 @@
         "company_name": "SecurityMetrics",
         "id": "c5774094-54c2-4d78-bb91-86ec4d8cb4a7",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -368881,7 +368881,7 @@
         "company_name": "SRI International",
         "id": "441a79ab-2aca-4ab8-899e-8cc4f757947d",
         "title": "Electrical Engineering Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -397067,7 +397067,7 @@
         "company_name": "Moog",
         "id": "8893717c-3cd0-4364-9d25-c81f93e53561",
         "title": "Computer Science Intern - Data Analytics",
-        "active": false,
+        "active": true,
         "terms": [
             "Spring 2027"
         ],
@@ -425603,5 +425603,256 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Aerospace Corporation",
+        "id": "d4b6f834-b7ea-4ff0-9522-043f0ace788f",
+        "title": "Sensor Modeling and Simulation Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797365574,
+        "date_posted": 1797292800,
+        "url": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482",
+        "locations": [
+            "Chantilly, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Aerospace-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oregon State University",
+        "id": "018eea80-b4cc-44da-b961-8afd807ee3a2",
+        "title": "EECS Graduate Student Web Developer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797365560,
+        "date_posted": 1797292800,
+        "url": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/EECS-Graduate-Student-Web-Developer_JR0002215",
+        "locations": [
+            "Corvallis, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Oregon-State-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "APEX Analytix",
+        "id": "afd4987e-9c53-4de1-940b-7d8976f8ad68",
+        "title": "AI Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797365386,
+        "date_posted": 1797365272,
+        "url": "https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7",
+        "locations": [
+            "Greensboro, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/APEX-Analytix",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Microsoft",
+        "id": "ab39c9c0-e505-404f-ac2f-2ce222169004",
+        "title": "Applied Scientist Intern - Conversational Agents",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797365196,
+        "date_posted": 1797365032,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138158",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "onsemi",
+        "id": "6ce57eb9-1031-4e7b-bf89-f80b2e3f63c9",
+        "title": "Mask Design Automation Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797365190,
+        "date_posted": 1797364989,
+        "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474",
+        "locations": [
+            "Allen, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Onsemi",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Microsoft",
+        "id": "603ff757-d0e7-46fc-a15d-c9b8f2e0d12b",
+        "title": "Research Intern - AI GPU Optimization for Inference",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797365201,
+        "date_posted": 1797365030,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "AbbVie",
+        "id": "8297e0c6-6043-4aec-9bde-190b6d01bcae",
+        "title": "Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797364887,
+        "date_posted": 1797363008,
+        "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017463056",
+        "locations": [
+            "North Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/AbbVie",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Akamai Technologies",
+        "id": "05479c06-e870-40a1-a45d-6a3f736a79d6",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797364869,
+        "date_posted": 1797364677,
+        "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Akamai",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "General Dynamics Information Technology",
+        "id": "bd6ec78b-2eac-4b39-9630-8f19dde11f7b",
+        "title": "Technical Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797364823,
+        "date_posted": 1797292800,
+        "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/GDIT",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CACI",
+        "id": "95b7f218-fa35-4905-ae6a-8a69f61dcfd2",
+        "title": "Application Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797364823,
+        "date_posted": 1797292800,
+        "url": "https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149",
+        "locations": [
+            "King George, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/CACI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tesla",
+        "id": "9ea51fdb-7d74-4415-a43a-fec1a0118789",
+        "title": "Software Engineer Intern - SI Infrastructure",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797364855,
+        "date_posted": 1797364642,
+        "url": "https://www.tesla.com/careers/search/job/293013",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
