@@ -2,29 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Zoox",
-        "id": "72ebfd2f-c6d5-4867-b8cc-d6d310494d30",
-        "title": "PhD Research Intern - Offline Driving Intelligence",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776561481,
-        "date_posted": 1776560831,
-        "url": "https://jobs.lever.co/zoox/07681120-7f8d-4431-a293-daf2485244fa/apply",
-        "locations": [
-            "San Mateo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Zoox",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "Scout Motors",
         "id": "44f52781-97a9-4fcd-82a0-7565b92f25e5",
         "title": "Quality Systems Intern",
@@ -226426,7 +226403,7 @@
         "company_name": "Flex",
         "id": "1ce187ae-c250-4b22-8bee-28e3422d6cba",
         "title": "Manufacturing Data & Analytics Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -311648,7 +311625,7 @@
         "company_name": "Flagship Pioneering",
         "id": "10347b2a-79ed-4cbc-991c-51a991fedf60",
         "title": "Bioinformatics Data Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -367298,7 +367275,7 @@
         "company_name": "ECM Tek",
         "id": "23e36426-bb74-4b8d-9baa-51a102571c69",
         "title": "Developer Intern - Python Development",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411913,7 +411890,7 @@
         "company_name": "Stifel",
         "id": "1cfa42f2-8398-4025-9522-9d0d9bac7934",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412158,7 +412135,7 @@
         "company_name": "Callaway Golf",
         "id": "2247704b-93b0-4876-ad62-d4f545683157",
         "title": "Business Data Reporting and Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
