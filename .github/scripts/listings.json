@@ -257844,7 +257844,7 @@
         "company_name": "Navy Federal",
         "id": "5773dae6-6dd2-413f-bc6c-434b5835a11f",
         "title": "Summer Associate Internship - Technical Product Analyst",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -350558,7 +350558,7 @@
         "company_name": "Zoetis Services",
         "id": "8d56b883-ad20-4375-bb8e-bc6f1460e609",
         "title": "AI Assistant Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -390042,7 +390042,7 @@
         "company_name": "Carpenter Technology",
         "id": "74c2343c-e85c-4478-a5ff-027869c23b0d",
         "title": "Business Continuity Data Analyst & Reporting Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
