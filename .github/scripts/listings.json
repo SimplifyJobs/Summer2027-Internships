@@ -292420,7 +292420,7 @@
         "company_name": "Leonardo",
         "id": "3b980755-8a95-43af-a208-b5bb7cdd90bc",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -395607,7 +395607,7 @@
         "company_name": "Engelhart",
         "id": "2934ddc8-7aba-45e4-a893-11655358fe29",
         "title": "AI & Agentic Platform Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
