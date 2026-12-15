@@ -186781,7 +186781,7 @@
         "company_name": "RTX",
         "id": "c57e2c6f-2938-4b78-bfba-117161231118",
         "title": "Software Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Spring 2027"
@@ -328453,7 +328453,7 @@
         "company_name": "New York ISO",
         "id": "a44afb95-ee20-423c-be43-f22e3bffb5de",
         "title": "Market Mitigation & Analysis Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -413481,7 +413481,7 @@
         "company_name": "Johnson Controls",
         "id": "aafa0877-37da-4e61-aae8-7c27a11f8f83",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
