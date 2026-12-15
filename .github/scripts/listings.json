@@ -219379,7 +219379,7 @@
         "company_name": "Smith+Nephew",
         "id": "e89448c1-21ee-450a-85e8-84ad429d6f3e",
         "title": "Robotics Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -369651,7 +369651,7 @@
         "company_name": "Toyota Research Institute",
         "id": "d9d64ad1-bfcf-465d-90e1-bad73dcb61da",
         "title": "Robotics Intern - Prototyping and Robotics Operations",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -379496,7 +379496,7 @@
         "company_name": "Workstream",
         "id": "be2051f8-a2d6-43b6-b1fb-1c07cd506c24",
         "title": "Wearable Devices Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -410097,7 +410097,7 @@
         "company_name": "T-Mobile",
         "id": "918eeed3-726a-4b94-9ff7-6bf65eae0840",
         "title": "Product Owner Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -424675,6 +424675,27 @@
             "Prescott, AZ"
         ],
         "company_url": "https://simplify.jobs/c/Canyon-AeroConnect",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Red Bull",
+        "id": "69b3138b-10dd-42af-92ec-ce6a76f52cae",
+        "title": "Data Science Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797330644,
+        "date_posted": 1797314874,
+        "url": "https://jobs.smartrecruiters.com/RedBull/744000167090889",
+        "locations": [
+            "Morristown, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Red-Bull",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
