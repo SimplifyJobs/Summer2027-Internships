@@ -104133,7 +104133,7 @@
         "company_name": "DV Trading",
         "id": "0fcced78-d86d-400f-922d-576be4853376",
         "title": "Quantitative Risk Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -109108,7 +109108,7 @@
         "company_name": "Marshall Wace",
         "id": "0a45c012-edc2-4b79-bd41-d7c92f3689ba",
         "title": "AI Placement - Imperial 6 month placement",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -279006,7 +279006,7 @@
         "company_name": "Watts Water",
         "id": "168c78d4-794a-45ac-8bfa-f51ece09f018",
         "title": "Product Management Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -313612,7 +313612,7 @@
         "company_name": "Highmark Health",
         "id": "0e75cae4-e315-4886-9c81-87bc9f671a74",
         "title": "Software Engineer Graduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -353416,7 +353416,7 @@
         "company_name": "Tesla",
         "id": "e6830c63-857b-4f03-83ac-bb0149515d2d",
         "title": "Mobile Application Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
