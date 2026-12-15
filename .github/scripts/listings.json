@@ -169647,7 +169647,7 @@
         "company_name": "Google",
         "id": "98b66b52-3f02-4bcb-8687-eca76f3ecd9f",
         "title": "Software Engineering or Site Reliability Engineering PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -231759,7 +231759,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -288741,7 +288741,7 @@
         "company_name": "Leonardo",
         "id": "6f73fe1a-d713-4bee-9fe2-8fa5b8c37548",
         "title": "Electronics Engineering Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -304508,7 +304508,7 @@
         "company_name": "CVS Health",
         "id": "e6f687d4-8b6f-4d74-ac4d-6c6844ea1c93",
         "title": "Innovation & Technology Internship - Product & Agile Delivery",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -372061,7 +372061,7 @@
         "company_name": "Cartesian Systems",
         "id": "8e3d3b72-2402-4196-badd-1a8e2e39f38a",
         "title": "Applied ML/CS PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -424723,5 +424723,167 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Barclays",
+        "id": "fa9eb8f0-f20d-4bf1-824d-f369142c73a7",
+        "title": "Customer and Digital Data Science Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797348447,
+        "date_posted": 1797292800,
+        "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-London_JR-0000129301",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Barclays",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "M&T Bank",
+        "id": "9c9db715-d847-4d94-8546-bc1f4d0b408e",
+        "title": "Corporate Summer Internship Program - Mortgage Servicing Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797348109,
+        "date_posted": 1797292800,
+        "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326",
+        "locations": [
+            "Amherst, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/M-And-T-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Whisker",
+        "id": "78d9e657-2b31-4bd4-8979-c81a3f30000f",
+        "title": "Machine Learning Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797347748,
+        "date_posted": 1797347689,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206",
+        "locations": [
+            "Auburn Hills, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Whisker",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Siemens",
+        "id": "1240b9a1-b20a-474c-93b3-bc805dd50529",
+        "title": "Graduate Research and Software Development Intern - Ops-Sw",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797347744,
+        "date_posted": 1797347529,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/533027",
+        "locations": [
+            "Livonia, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Canadian Strategic Missions",
+        "id": "014a0753-8367-4357-9e47-3b0b76e3cc97",
+        "title": "Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797347548,
+        "date_posted": 1797347456,
+        "url": "https://csmc.bamboohr.com/careers/66/",
+        "locations": [
+            "Waterloo, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Canadian-Strategic-Missions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "RFA Engineering",
+        "id": "e3b4edb3-1567-41cb-a6a5-4eef063bf850",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797347395,
+        "date_posted": 1797347196,
+        "url": "https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc",
+        "locations": [
+            "Dubuque, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/RFA-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CACI",
+        "id": "7da58a7a-c917-40b7-8ace-58c86f1c5a19",
+        "title": "Software Development/Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797347164,
+        "date_posted": 1797292800,
+        "url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/CACI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
