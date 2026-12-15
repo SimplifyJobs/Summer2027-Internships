@@ -101195,7 +101195,7 @@
         "company_name": "TikTok",
         "id": "04b480ff-ebb0-42e4-b8b2-91fc9a145fe2",
         "title": "Research Scientist Intern - Monetization Technology - Business Integrity",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -424657,5 +424657,26 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Canyon AeroConnect",
+        "id": "75831707-c748-4e1f-97d3-7f91a9f9ec02",
+        "title": "Electronics Service Technician Intern - Electronics",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797329019,
+        "date_posted": 1794912345,
+        "url": "https://canyonaeroconnect.bamboohr.com/careers/175/",
+        "locations": [
+            "Prescott, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Canyon-AeroConnect",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
