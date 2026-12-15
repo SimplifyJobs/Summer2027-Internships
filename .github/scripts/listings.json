@@ -292466,7 +292466,7 @@
         "company_name": "Leonardo",
         "id": "f6d28670-0f41-488f-98a2-647a3dff7849",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
