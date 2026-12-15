@@ -311577,7 +311577,7 @@
         "company_name": "Flagship Pioneering",
         "id": "4a9c560a-71b3-4d43-9fa2-b6bac7524628",
         "title": "AI/ML Engineering Co-op - SAGE Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -349202,7 +349202,7 @@
         "company_name": "Keysight Technologies",
         "id": "4b21b691-3465-4007-add7-aeb6cdb3ba00",
         "title": "Agentic AI PhD Intern - Modeling Agent",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -391667,7 +391667,7 @@
         "company_name": "Intuitive Surgical",
         "id": "97313dbe-1dd3-42dd-9223-022a2318d726",
         "title": "AI/ML Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420014,7 +420014,7 @@
         "company_name": "GAI Consultants",
         "id": "44bbc1d3-8c83-49c5-8e38-bef2899510b6",
         "title": "Project Analyst Intern - Data and Research",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
