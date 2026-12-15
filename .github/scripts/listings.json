@@ -203427,7 +203427,7 @@
         "company_name": "Draper",
         "id": "54015f6b-c5f8-4381-97e0-d1d98f7f69e0",
         "title": "Systems Engineering Co-op - Spring 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
