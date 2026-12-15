@@ -109222,7 +109222,7 @@
         "company_name": "Vertiv",
         "id": "8fdae942-cdba-4211-9277-dd563870610d",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -185160,7 +185160,7 @@
         "company_name": "Danaher",
         "id": "c9eab661-9431-472e-8adb-7c66f724ae81",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -229845,7 +229845,7 @@
         "company_name": "Commerce Bank",
         "id": "c191a9d6-9b36-4a73-8c8d-003126f28df7",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -330419,7 +330419,7 @@
         "company_name": "Synopsys",
         "id": "f3ea53ba-e5c9-4206-8d4c-5aa29ea06ebd",
         "title": "Technical Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -351173,7 +351173,7 @@
         "company_name": "Integration Innovation (i3)",
         "id": "8fb9267e-435a-4e02-86a7-7ef1fbfe494f",
         "title": "Data Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -363375,7 +363375,7 @@
         "company_name": "Pennsylvania State University",
         "id": "8daf03b5-e8f4-406c-b376-92657de28640",
         "title": "Energy Savings Program Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027"
@@ -377806,7 +377806,7 @@
         "company_name": "Allegion",
         "id": "e56bb330-9e8e-4e5e-99c1-e672a0a01031",
         "title": "Digital Manufacturing Intern - Digital Manufacturing",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -379308,7 +379308,7 @@
         "company_name": "Shield AI",
         "id": "cea3cf41-7e95-4fed-a73b-125fa23ce04c",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -400680,7 +400680,7 @@
         "company_name": "Cambridge Associates",
         "id": "2319d4da-2427-470b-8a60-d20b403641b7",
         "title": "Data Science & AI Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -425768,7 +425768,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "bd6ec78b-2eac-4b39-9630-8f19dde11f7b",
         "title": "Technical Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -425831,5 +425831,166 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ohio State University",
+        "id": "9af9f101-d759-4f64-89fa-36cd06dacc3c",
+        "title": "Student Assistant 2 Intern - Agricultural, Environmental and Development Economics",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797377256,
+        "date_posted": 1797292800,
+        "url": "https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Student-Assistant-2---AEDE_R164388-1",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Ohio-State-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Nokia",
+        "id": "cefe88a3-ffe6-49bd-90c6-8f3c1e5a3b1b",
+        "title": "TRX Engineer Co-op",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797377222,
+        "date_posted": 1797377121,
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Nokia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Instacart",
+        "id": "0d7a47da-2c4c-45ce-b467-b7d966517506",
+        "title": "Machine Learning Engineer PhD Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797377268,
+        "date_posted": 1797370126,
+        "url": "https://instacart.careers/job/?gh_jid=8487902",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Instacart",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Ralliant",
+        "id": "8ad3016c-5558-496d-9205-71f3bcd6555e",
+        "title": "AI Product Quality & Innovation Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797376505,
+        "date_posted": 1797376395,
+        "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333",
+        "locations": [
+            "Beaverton, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Ralliant",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ORAU",
+        "id": "3523d2e7-4eb0-41b7-8e15-8a8f24c51b0a",
+        "title": "Applied Super Intelligence Intern - SI",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797376538,
+        "date_posted": 1797292800,
+        "url": "https://careers-oraucareers.icims.com/jobs/4189/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Oak Ridge, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/ORAU",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Marvell",
+        "id": "40cff3d0-2464-4d84-a55c-c675fede997a",
+        "title": "Switch Architecture Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797375962,
+        "date_posted": 1797292800,
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Marvell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Pacific Northwest National Laboratory",
+        "id": "49998826-c462-4dbb-9373-b2cc2cfd77d6",
+        "title": "NSIP Undergraduate Intern - Physical Detection Systems & Deployment",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797375825,
+        "date_posted": 1797371700,
+        "url": "https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us",
+        "locations": [
+            "Seattle, WA",
+            "Richland, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Pacific-Northwest-National-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
