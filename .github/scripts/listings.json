@@ -251739,7 +251739,7 @@
         "company_name": "Varda Space",
         "id": "892a9689-16bc-4820-974a-056fab823d5f",
         "title": "Mission Operations Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -400215,7 +400215,7 @@
         "company_name": "Life Time",
         "id": "7611c125-a5f0-4261-9d93-689cee0f804b",
         "title": "Digital Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -410030,7 +410030,7 @@
         "company_name": "T-Mobile",
         "id": "7e9e8b87-0fde-4f29-9cc6-fe864d7ce501",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410189,7 +410189,7 @@
         "company_name": "T-Mobile",
         "id": "5b886f7c-08b3-4429-93f8-9cb0480fe658",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
