@@ -2,29 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Scout Motors",
-        "id": "44f52781-97a9-4fcd-82a0-7565b92f25e5",
-        "title": "Quality Systems Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776637135,
-        "date_posted": 1776636903,
-        "url": "https://job-boards.greenhouse.io/scoutmotors/jobs/5113354007",
-        "locations": [
-            "Columbia, SC"
-        ],
-        "company_url": "https://simplify.jobs/c/Scout-Motors",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "Royal Bank of Canada",
         "id": "bee4f634-b066-4b67-85a0-3b61ae09c376",
         "title": "Insurance Business and Data Analyst Intern",
@@ -133324,7 +133301,7 @@
         "company_name": "Meridian Partners",
         "id": "850ae44b-e26e-426b-a045-99d7bb70e509",
         "title": "Full Stack Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -207988,7 +207965,7 @@
         "company_name": "Lowe's",
         "id": "6be172ec-d3a7-445d-8218-d442e9c6dd1c",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -288255,7 +288232,7 @@
         "company_name": "General Motors",
         "id": "6be326d4-b4e5-4d1a-9440-abd55d5a377d",
         "title": "AI/ML Engineer Intern - Mapping - Masters",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -294509,7 +294486,7 @@
         "company_name": "Amplify",
         "id": "8380f6f8-d9af-4411-9bf0-e340bc47df59",
         "title": "AI Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -339549,7 +339526,7 @@
         "company_name": "Itron",
         "id": "563a912d-6959-424f-a0d4-5647249b9904",
         "title": "Data Analytics and Automation Intern - Finance",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -363037,7 +363014,7 @@
         "company_name": "Valeo",
         "id": "72b5942c-9dc6-4ec1-9a0c-c84205825459",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -364949,7 +364926,7 @@
         "company_name": "Watts Water",
         "id": "7c480571-b438-4123-bc21-a130e8090831",
         "title": "Product Management Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027",
@@ -366371,7 +366348,7 @@
         "company_name": "SRI International",
         "id": "5f58a0fb-d141-428a-9d07-2aaafd67354e",
         "title": "Software Engineering/Full Stack Development Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -367048,7 +367025,7 @@
         "company_name": "JMP Statistical Discovery",
         "id": "698a8027-ed89-4816-bcfc-8203e67f5131",
         "title": "JMP Core User Interface Team R&D Intern - Master's/PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -375709,7 +375686,7 @@
         "company_name": "SAS",
         "id": "5f7a3d6d-babb-4928-a79d-fadbab9c4dbb",
         "title": "Quantum Research & Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -403462,7 +403439,7 @@
         "company_name": "TerraPower",
         "id": "66afd4ab-a475-440c-aac5-f0942d381b46",
         "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
