@@ -424192,5 +424192,29 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Seaman Corporation",
+        "id": "1564c6b4-4e31-4f3b-8331-7be1d61961b1",
+        "title": "Product Management & Pricing Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797306851,
+        "date_posted": 1796792400,
+        "url": "https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207",
+        "locations": [
+            "Wooster, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Seaman-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
