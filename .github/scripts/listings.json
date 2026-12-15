@@ -174691,7 +174691,7 @@
         "company_name": "Sun Life",
         "id": "a9482871-d257-4ca0-8f13-7420ba68250d",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -407329,7 +407329,7 @@
         "company_name": "Boston Scientific",
         "id": "dd1c4a71-23ca-46d2-b51f-7336af3b291d",
         "title": "R&D Research Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416739,7 +416739,7 @@
         "company_name": "Northrop Grumman",
         "id": "d39beb77-3c15-49b6-8a52-40a711874804",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -422921,7 +422921,7 @@
         "company_name": "Heron Power",
         "id": "ef7bd04c-37a0-4a34-98bf-2f24c8fe1fbf",
         "title": "Software Engineer Intern - Connected Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
