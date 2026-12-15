@@ -139040,7 +139040,7 @@
         "company_name": "Booz Allen",
         "id": "8a398659-4aa5-4cf4-a9d1-222302c48e50",
         "title": "Software Developer Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -172178,7 +172178,7 @@
         "company_name": "Wonder",
         "id": "b81b2217-a688-46b8-83b5-2249cb117104",
         "title": "Process and Data Analysis Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -296724,7 +296724,7 @@
         "company_name": "Cigna Group",
         "id": "aaac9d8b-db6b-4050-ad94-8cb5584c0bbd",
         "title": "Business Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -300634,7 +300634,7 @@
         "company_name": "KeyBank",
         "id": "a1713031-4b7f-4d1b-969c-fbfcee4f1a57",
         "title": "Marketing Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -372204,7 +372204,7 @@
         "company_name": "Amperity",
         "id": "9899cc5e-cd33-4e2f-bb15-2a840111ad55",
         "title": "Software Development Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -396851,7 +396851,7 @@
         "company_name": "Red Bull",
         "id": "e4c91584-a7b7-425d-8e3d-905bb4d7e7ce",
         "title": "Data Analytics & CRM Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -409775,7 +409775,7 @@
         "company_name": "Amentum",
         "id": "cadd828d-df7f-40a4-861d-864cb6528cec",
         "title": "Digital & Logic Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -422347,7 +422347,7 @@
         "company_name": "CVS Health",
         "id": "a0bdfddc-2a81-40ef-8447-c934606b4bce",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
