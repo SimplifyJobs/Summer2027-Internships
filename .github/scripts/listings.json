@@ -426625,5 +426625,29 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Crane Co.",
+        "id": "b7b883ca-ced4-4511-b84b-fcafbe262aab",
+        "title": "Test Engineer Intern - Electrical Test",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797425303,
+        "date_posted": 1797379200,
+        "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012",
+        "locations": [
+            "Burbank, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Crane-Co",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
