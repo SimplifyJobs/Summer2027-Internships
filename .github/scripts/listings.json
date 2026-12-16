@@ -216708,7 +216708,7 @@
         "company_name": "Clockwork Systems",
         "id": "87678940-271f-408b-bde3-11378558b132",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -262861,7 +262861,7 @@
         "company_name": "Astera Labs",
         "id": "73c27fd9-ebbf-4db8-a79a-2cc3cc9c43b2",
         "title": "Applied AI Intern - Non-Silicon",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -415301,7 +415301,7 @@
         "company_name": "LabCorp",
         "id": "78ec8b36-0d01-44ea-b4ae-bcf63611b705",
         "title": "Tax, Treasury & Risk Management Data Science & Analytics Intern - Treasury & Risk Management - Data Science & Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -417157,7 +417157,7 @@
         "company_name": "ViaSat",
         "id": "e1c01f6a-e6c1-4029-a64a-aeb15c5bf506",
         "title": "Market Intelligence AI Research Fellow",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -417267,7 +417267,7 @@
         "company_name": "KLA",
         "id": "e230a3a3-8725-4cd1-ba3b-ec5cd80fddba",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417431,7 +417431,7 @@
         "company_name": "KLA",
         "id": "d3767f24-ca4e-48a7-89da-5acfb8ce2436",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417908,7 +417908,7 @@
         "company_name": "Zebra Technologies",
         "id": "a470dd9d-2503-4210-b9bc-14130164d144",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418966,7 +418966,7 @@
         "company_name": "Invenergy",
         "id": "8912f875-586b-4416-9d66-bf20d4607d35",
         "title": "Data Engineer Intern - Operations Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418989,7 +418989,7 @@
         "company_name": "Invenergy",
         "id": "6ebfbc0e-b927-485a-a78e-033f9f5e92bf",
         "title": "Applied AI Intern - Enterprise Analytics & AI",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
