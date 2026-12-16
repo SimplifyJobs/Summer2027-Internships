@@ -231169,7 +231169,7 @@
         "company_name": "Waymo",
         "id": "e88effb2-7748-41ae-9be2-407af5870c56",
         "title": "Software Engineer Intern - Simulation Evaluation ML Model",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -339098,7 +339098,7 @@
         "company_name": "Roku",
         "id": "cd0aaf62-2542-475a-9c3f-b1c5f03f0ad4",
         "title": "AI Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -339121,7 +339121,7 @@
         "company_name": "Roku",
         "id": "3c3b3366-cadb-4c09-be76-10099a6168e7",
         "title": "AI Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -339356,7 +339356,7 @@
         "company_name": "Roku",
         "id": "2a48b4e4-b815-484d-ba1f-6a52419c38d8",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -339379,7 +339379,7 @@
         "company_name": "Roku",
         "id": "50c5c42d-bfc3-4f63-905a-abf16bd78c02",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -426407,6 +426407,29 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bloomberg Industry Group",
+        "id": "24451540-973e-4777-9834-52e526326255",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797434642,
+        "date_posted": 1797379200,
+        "url": "https://bloomberg.wd1.myworkdayjobs.com/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Data-Analyst-Intern_145487",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bloomberg-Industry-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
