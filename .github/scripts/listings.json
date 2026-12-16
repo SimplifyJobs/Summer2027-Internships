@@ -140535,7 +140535,7 @@
         "company_name": "Tesla",
         "id": "8b74bc73-21bb-499c-a67a-d34845246a91",
         "title": "Backend Engineer Intern - Infrastructure Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -191758,7 +191758,7 @@
         "company_name": "Tesla",
         "id": "50162e18-1bb9-44c1-94a0-0922daf6f38b",
         "title": "Software Engineer Intern - IT Apps",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -329900,7 +329900,7 @@
         "company_name": "HP Inc.",
         "id": "0435983e-c01e-4314-9870-b4aa77e8456a",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -412726,7 +412726,7 @@
         "company_name": "Redapt",
         "id": "05654401-22bf-44b7-bf82-f9d2eecd9544",
         "title": "Artificial Intelligence Intern - AI",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
