@@ -277576,7 +277576,7 @@
         "company_name": "Aptiv",
         "id": "728bca38-c0a6-4b60-baa5-ecc12a0cb932",
         "title": "Cloud Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -278180,7 +278180,7 @@
         "company_name": "Expedia Group",
         "id": "f0f60486-393d-4f30-aa74-6049aa747fc3",
         "title": "Applied Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -398474,7 +398474,7 @@
         "company_name": "Genentech",
         "id": "fffb6316-7e52-49fb-a4d3-871c62db7ace",
         "title": "Summer Intern - AI for Drug Discovery",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410925,7 +410925,7 @@
         "company_name": "Sanofi",
         "id": "64fc9e4f-45be-4e8b-96fc-534ec549c7dd",
         "title": "Operational Excellence Digital Analytics Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
