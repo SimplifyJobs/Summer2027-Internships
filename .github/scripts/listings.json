@@ -231049,7 +231049,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -364143,7 +364143,7 @@
         "company_name": "Camping World",
         "id": "2d609f21-b04d-4102-a341-b7fc2585a162",
         "title": "Data Analyst Intern - AI & Machine Learning Focus",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -408527,7 +408527,7 @@
         "company_name": "ViaSat",
         "id": "fb29c2a6-6892-4df6-bd29-adeec9fd0e44",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -426760,6 +426760,239 @@
         "degrees": [
             "Bachelor's",
             "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Synopsys",
+        "id": "2b25bc66-c236-4ad6-a4aa-04f781a6f467",
+        "title": "R&D Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797449045,
+        "date_posted": 1797449009,
+        "url": "https://synopsys.avature.net/careers/JobDetail/20028",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Synopsys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Salesforce",
+        "id": "4c6b3b34-74f3-4c1a-96db-30b39473699a",
+        "title": "Finance Intern - Finance Operations Associate",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797449059,
+        "date_posted": 1797448867,
+        "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1",
+        "locations": [
+            "Indianapolis, IN",
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Salesforce",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Cummins",
+        "id": "4f893a73-5067-40de-b21e-95ef7eb16aa6",
+        "title": "Data Analytics Apprentice - Level 6",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797448884,
+        "date_posted": 1797448744,
+        "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441189",
+        "locations": [
+            "Huddersfield, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Cummins",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nightwing Intelligence Solutions",
+        "id": "e6fa612c-5903-4e1e-af59-1557f694218e",
+        "title": "Software Developer Intern/Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797448559,
+        "date_posted": 1797379200,
+        "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Nightwing-Intelligence-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amtrak",
+        "id": "5e1f07d2-7613-4242-90ca-dde27158dde3",
+        "title": "System Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797448554,
+        "date_posted": 1797448444,
+        "url": "https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors",
+        "locations": [
+            "Wilmington, DE"
+        ],
+        "company_url": "https://simplify.jobs/c/Amtrak",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Equinix",
+        "id": "05a35c69-15dd-4ae3-9211-bd14b8de6b01",
+        "title": "Forward Deployment Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797448516,
+        "date_posted": 1797379200,
+        "url": "https://equinix.wd1.myworkdayjobs.com/External/job/Redwood-City/Forward-Deployment-Engineering-Intern_JR-165052-1",
+        "locations": [
+            "Redwood City, CA",
+            "Amsterdam, Netherlands",
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Equinix",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "PHI Air Medical",
+        "id": "9bb00230-34b2-4a7d-b9d2-c3d2869f9acf",
+        "title": "Safety (HSEQ) Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797448381,
+        "date_posted": 1797379200,
+        "url": "https://phigroup.wd12.myworkdayjobs.com/phihealthcareers/job/Tempe-AZ/Safety-Intern_REQ002619",
+        "locations": [
+            "Phoenix, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/PHI-Air-Medical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Superhuman",
+        "id": "2867802e-39c2-4901-8fbf-db5ecb9edf66",
+        "title": "Machine Learning Research Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797448329,
+        "date_posted": 1797379200,
+        "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true",
+        "locations": [
+            "Toronto, ON, Canada",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Superhuman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Meta",
+        "id": "e76e74a0-9ae8-4e87-b583-d6915f02d0c1",
+        "title": "Robotics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797448278,
+        "date_posted": 1797448130,
+        "url": "https://www.metacareers.com/jobs/1019098644606906",
+        "locations": [
+            "Menlo Park, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Meta",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Genentech",
+        "id": "087352c6-4937-4958-8ccc-f98aff7aa91e",
+        "title": "2027 Summer Intern - AI Biology & Translation",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797448204,
+        "date_posted": 1797379200,
+        "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999",
+        "locations": [
+            "South SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Genentech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
             "PhD"
         ]
     }
