@@ -346464,7 +346464,7 @@
         "company_name": "Amazon",
         "id": "bb1b5428-f0ef-4b5c-af37-6b28e35d359c",
         "title": "Software Development Engineer Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -348827,7 +348827,7 @@
         "company_name": "TikTok",
         "id": "b21b1dd0-f3e1-498f-b48e-8ca16e2503a8",
         "title": "Data Operations Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -354284,7 +354284,7 @@
         "company_name": "Addepar",
         "id": "40777e16-e8c0-49d2-9b63-a8911984fcc1",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -366108,7 +366108,7 @@
         "company_name": "Atalanta",
         "id": "d351a269-c79d-416c-8fab-f91ef363ddee",
         "title": "Forward Deployed Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -388763,7 +388763,7 @@
         "company_name": "CVS Health",
         "id": "a67555c6-f59e-4950-833b-08c923e8a03f",
         "title": "Store Brands Corporate Internship",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408075,7 +408075,7 @@
         "company_name": "Wayve",
         "id": "b76294ab-9e28-4ca6-abbb-20c351eabfb6",
         "title": "Research Scientist Intern - Reward Models & Reinforcement Learning",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -426500,6 +426500,58 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Philo Labs",
+        "id": "4369dfb3-d3ae-4686-b93d-79a09bcc5057",
+        "title": "Member of Technical Staff Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797418480,
+        "date_posted": 1796688000,
+        "url": "https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Philo-Labs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Helsing",
+        "id": "b442d190-af22-4387-b1a2-a09304a92d4c",
+        "title": "AI Research Intern - 3D Computer Vision - Spatial Intelligence Team",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797417541,
+        "date_posted": 1785369600,
+        "url": "https://jobs.ashbyhq.com/282fac21-5bf2-4821-b2e2-c3b80daa375d/6fc5dcac-5449-493b-af25-2dfd90646c60/application?embed=true",
+        "locations": [
+            "London, UK",
+            "Barcelona, Spain",
+            "Paris, France",
+            "Berlin, Germany",
+            "Munich, Germany"
+        ],
+        "company_url": "https://simplify.jobs/c/Helsing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
