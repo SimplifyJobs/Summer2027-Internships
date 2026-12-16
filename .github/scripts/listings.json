@@ -242492,7 +242492,7 @@
         "company_name": "Rockwell Automation",
         "id": "b5399343-6879-4858-98ed-d087567c8913",
         "title": "AI Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -295736,7 +295736,7 @@
         "company_name": "Textron",
         "id": "a60efa9b-43c1-4b1c-bc8f-a61640fe4c3d",
         "title": "Industrial Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -332711,7 +332711,7 @@
         "company_name": "KnowBe4",
         "id": "bf1ec0ef-494e-419c-abea-be20337732b0",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
