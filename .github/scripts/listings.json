@@ -401720,7 +401720,7 @@
         "company_name": "Parsons",
         "id": "c7579e78-6287-4eb5-83d1-2fc8dcb2519e",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -406619,7 +406619,7 @@
         "company_name": "Boston Scientific",
         "id": "dd1c4a71-23ca-46d2-b51f-7336af3b291d",
         "title": "R&D Research Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -426995,5 +426995,516 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Intel",
+        "id": "dc6fd4a9-f8d7-461e-9eb6-6b49fe1ec187",
+        "title": "High Speed Serdes Post-Silicon Validation PEY Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797450895,
+        "date_posted": 1797379200,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Post-Silicon-Validation-PEY_JR0290125",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Dynamics Mission Systems",
+        "id": "f27e8c63-ab67-479b-af77-973c1e800640",
+        "title": "Electrical Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797450874,
+        "date_posted": 1797379200,
+        "url": "https://careers-gdms.icims.com/jobs/75676/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Scottsdale, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Alexion",
+        "id": "1f1dd372-48ef-4a26-81ce-775ea1a89a99",
+        "title": "Statistical Programming Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797450704,
+        "date_posted": 1797379200,
+        "url": "https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---Boston---MA/Summer-2027-Statistical-Programming-Intern_R-266761",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Alexion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SAAZ Micro",
+        "id": "f73c85c4-ae49-4e55-92aa-1e7465fd69b2",
+        "title": "Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797450698,
+        "date_posted": 1797450619,
+        "url": "https://saaz.bamboohr.com/careers/56/",
+        "locations": [
+            "Camarillo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SAAZ-Micro",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Microsoft",
+        "id": "eb269ccd-8fc0-4ce5-ae95-0665ca6ce468",
+        "title": "Research Intern - Efficient AI",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797450342,
+        "date_posted": 1797450187,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
+        "locations": [
+            "Redmond, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Roche",
+        "id": "5ba747ea-ca4e-4461-ad60-fbaf626aabe4",
+        "title": "Digital Pathology Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797450357,
+        "date_posted": 1797379200,
+        "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Roche",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Salesforce",
+        "id": "0bcd1553-be4e-462f-af10-239ed6c8ebe9",
+        "title": "Finance Intern - Finance Operations Associate",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797450324,
+        "date_posted": 1797450185,
+        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2",
+        "locations": [
+            "Indianapolis, IN",
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Salesforce",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Microsoft",
+        "id": "a3f39c0a-5346-4293-aad6-46493b609ac7",
+        "title": "Research Intern - Multiple Teams",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797450339,
+        "date_posted": 1797450188,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138809",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Samsung Research America",
+        "id": "a072a212-42d7-42df-b6ef-da090edda8bd",
+        "title": "Speech Research Intern - ASR Interpretability",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797450359,
+        "date_posted": 1797448611,
+        "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Samsung-Research-America",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Microsoft",
+        "id": "0946307b-1ad5-475c-b2c6-1dc4b2fba5c5",
+        "title": "Applied Scientist Intern - AI Agent Safety",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797450345,
+        "date_posted": 1797450188,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557138802",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CrowdStrike",
+        "id": "4f01b4cb-bec6-4a9c-a5d4-b1585f100e04",
+        "title": "Marketing and Analytics Launch Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797450132,
+        "date_posted": 1797379200,
+        "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600",
+        "locations": [
+            "Redmond, WA",
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Crowdstrike",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Port Authority NY NJ",
+        "id": "45da6521-aa8f-45c9-9b7b-488927638d7f",
+        "title": "Summer Intern - Data Analytics & Digital Products",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797450132,
+        "date_posted": 1797449946,
+        "url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Port-Authority-NY-NJ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Royal Bank of Canada",
+        "id": "f920e814-514e-44e6-bb74-9609e664623b",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797449967,
+        "date_posted": 1797379200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Royal Bank of Canada",
+        "id": "bf509bba-fb9c-49b6-bb7b-5554cd10c3bc",
+        "title": "Technical Systems Analyst Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797449960,
+        "date_posted": 1797379200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Renesas Electronics",
+        "id": "202ef8f6-2bb8-41ca-9eaf-8f92316d97b1",
+        "title": "Design Verification Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797449941,
+        "date_posted": 1797447712,
+        "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167507959",
+        "locations": [
+            "Duluth, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Renesas-Electronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Royal Bank of Canada",
+        "id": "0bfe648d-d88a-4a63-8c4f-393f87e86351",
+        "title": "2027 Capital Markets Intern - COO Group - Data Analyst",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797449971,
+        "date_posted": 1797379200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Royal Bank of Canada",
+        "id": "8725c58c-e6d1-4d8c-8be8-6af3b7e9f478",
+        "title": "Capital Markets Data Analyst Co-op - COO Group",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797449969,
+        "date_posted": 1797379200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Capital-Markets--COO-Group--Data-Analyst--8-months-_R-0000195403-1",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Royal Bank of Canada",
+        "id": "82fc8b32-4b52-4090-9e1e-1375efc42390",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797449970,
+        "date_posted": 1797379200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Insurance--Summer-Data-Analyst--4-months-_R-0000195187",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Royal Bank of Canada",
+        "id": "5095f6a7-b426-492a-9279-978c88cb87ae",
+        "title": "Technical Systems Analyst Co-op - Technology & Operations",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797449972,
+        "date_posted": 1797379200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-3",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "TikTok",
+        "id": "48e64078-f24e-4d8b-94db-fc473ecd3e35",
+        "title": "Software Engineer Intern - Video-on-Demand Algorithm",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797449582,
+        "date_posted": 1797449436,
+        "url": "https://lifeattiktok.com/search/7670281449669790005",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "UTA",
+        "id": "2a0f7303-8fd6-4e3f-873b-71f6039ed350",
+        "title": "Data Reporting and Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797449615,
+        "date_posted": 1797379200,
+        "url": "https://rideuta.wd12.myworkdayjobs.com/uta/job/Salt-Lake-City-UT/Data-Reporting-and-Analytics-Intern_26-820",
+        "locations": [
+            "Salt Lake City, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/UTA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Wonderful Company",
+        "id": "048f06f7-cfb7-4d36-a4ed-f717dd172112",
+        "title": "Corporate Social Responsibility Intern - Health and Wellness Data and Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797449436,
+        "date_posted": 1797445586,
+        "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518",
+        "locations": [
+            "Shafter, CA",
+            "LA"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Wonderful-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
