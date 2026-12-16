@@ -384444,7 +384444,7 @@
         "company_name": "State Street",
         "id": "f1261251-8510-4ae7-9b97-a5e245799187",
         "title": "Agentic AI Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -384811,7 +384811,7 @@
         "company_name": "State Street",
         "id": "6c7b43f4-b15e-4ae1-8489-6a0258f733c5",
         "title": "Data Engineering & Product Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -384860,7 +384860,7 @@
         "company_name": "State Street",
         "id": "8fe31177-83d4-4a22-8933-38b9e57d0314",
         "title": "Agentic AI Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -427506,5 +427506,100 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CoServ",
+        "id": "dd640091-f202-4fb0-b0d7-e98cb2c3fe47",
+        "title": "GIS Real Estate Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797451561,
+        "date_posted": 1797451409,
+        "url": "https://recruiting2.ultipro.com/DEN1011DCEC/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=05a8a005-97ff-4cff-90f6-91941ecb6bdd",
+        "locations": [
+            "Corinth, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/CoServ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Ulteig",
+        "id": "9c31e718-abfb-4e7f-9e46-bc6ab62ae0a4",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797451561,
+        "date_posted": 1797451492,
+        "url": "https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9",
+        "locations": [
+            "San Diego, CA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Ulteig",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Nokia",
+        "id": "f00d58ab-c709-4e09-ab98-8728737e9f8b",
+        "title": "Machine Learning & AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797451236,
+        "date_posted": 1797451027,
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732",
+        "locations": [
+            "New Providence, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Nokia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Barracuda Networks",
+        "id": "9a819415-9ae8-48b6-9f55-a2e29f9b264c",
+        "title": "Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797451220,
+        "date_posted": 1797451035,
+        "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false",
+        "locations": [
+            "Campbell, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/BarracudaNetworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
