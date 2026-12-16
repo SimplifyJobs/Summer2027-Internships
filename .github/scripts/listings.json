@@ -76487,7 +76487,7 @@
         "company_name": "Rakuten International",
         "id": "4dc5f31e-e744-4c5c-ac98-baeb6b6f17f3",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -354284,7 +354284,7 @@
         "company_name": "Addepar",
         "id": "40777e16-e8c0-49d2-9b63-a8911984fcc1",
         "title": "Data Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -398240,7 +398240,7 @@
         "company_name": "Roche",
         "id": "6f6febf6-fe27-448c-ac9e-cd92c1a3c72d",
         "title": "Product Definition Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407831,7 +407831,7 @@
         "company_name": "Wayve",
         "id": "ff657a88-b620-4eb7-ab4d-c7ec92fada51",
         "title": "Research Scientist Intern - GAIA World Models",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -426552,6 +426552,78 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Twenty-Six Defense",
+        "id": "cec7d9d3-36df-4897-bc6d-17553405e2fc",
+        "title": "Electrical Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797420453,
+        "date_posted": 1797310800,
+        "url": "https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753",
+        "locations": [
+            "Roanoke, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Twenty-Six-Defense",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "HUD",
+        "id": "bd255125-acbb-4157-9c7f-2c033888fa9e",
+        "title": "Research Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797420241,
+        "date_posted": 1797379200,
+        "url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true",
+        "locations": [
+            "SF",
+            "Singapore"
+        ],
+        "company_url": "https://simplify.jobs/c/HUD",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Keyfactor",
+        "id": "739ce7ec-5c96-4160-adaf-15327740f727",
+        "title": "Software Development Intern - Analytics & AI",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797418801,
+        "date_posted": 1797280865,
+        "url": "https://job-boards.greenhouse.io/keyfactorinccampusrecruiting/jobs/6290647004",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Keyfactor",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
