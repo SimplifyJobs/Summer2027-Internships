@@ -132663,7 +132663,7 @@
         "company_name": "Meridian Partners",
         "id": "279f47da-651d-4b99-be89-f25aaa8768d1",
         "title": "Data Scientist Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -191188,7 +191188,7 @@
         "company_name": "Saronic",
         "id": "36ded0a7-bb49-4395-ad3a-32a1fa86b8b2",
         "title": "Forward Deployed Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -317459,7 +317459,7 @@
         "company_name": "JP Morgan Chase",
         "id": "28d0195c-1d74-4ea8-af4b-8d6f20cb117c",
         "title": "Machine Learning Center of Excellence Summer Associate Intern - Time Series and Reinforcement Learning - Tsrl",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420940,7 +420940,7 @@
         "company_name": "Xscape Photonics",
         "id": "27733f15-412c-424d-8939-b4d23438c6d4",
         "title": "Firmware Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -421733,7 +421733,7 @@
         "company_name": "Crocs",
         "id": "3f8e24b6-587a-426e-b009-62779ddbf3be",
         "title": "Business Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
