@@ -276539,7 +276539,7 @@
         "company_name": "Zipline",
         "id": "6a5dea7a-04ac-43d4-955c-19c1a4a2436f",
         "title": "Firmware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -333398,7 +333398,7 @@
         "company_name": "KnowBe4",
         "id": "bf1ec0ef-494e-419c-abea-be20337732b0",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -373944,7 +373944,7 @@
         "company_name": "Axon",
         "id": "efc72886-e937-4357-bace-5a8e13b884b8",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
