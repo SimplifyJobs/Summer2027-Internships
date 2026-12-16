@@ -77985,7 +77985,7 @@
         "company_name": "Arrowstreet Capital",
         "id": "cee814d5-6814-4bea-b567-0b0b7460e127",
         "title": "Quantitative Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -235585,7 +235585,7 @@
         "company_name": "Franklin Electric",
         "id": "d71cc21f-dabe-4071-b07e-81c42007e03e",
         "title": "Global Business Strategy Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -236734,7 +236734,7 @@
         "company_name": "Ramp",
         "id": "f0d9dc74-c470-46ea-ab22-7301f693cf34",
         "title": "iOS Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -339825,7 +339825,7 @@
         "company_name": "Keysight Technologies",
         "id": "e1ad677a-d83e-4d6d-95ba-90e99410ce44",
         "title": "R&D DSP/FPGA Design Automation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
