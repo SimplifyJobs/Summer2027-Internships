@@ -101704,7 +101704,7 @@
         "company_name": "Samsara",
         "id": "43a2a7c2-28cb-4d16-9914-b1e324a8c4a5",
         "title": "Software Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2028"
         ],
@@ -238309,7 +238309,7 @@
         "company_name": "Ameren",
         "id": "47ef5abc-2878-4502-b445-bf173df908ab",
         "title": "Robotics Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -348827,7 +348827,7 @@
         "company_name": "TikTok",
         "id": "b21b1dd0-f3e1-498f-b48e-8ca16e2503a8",
         "title": "Data Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -399556,7 +399556,7 @@
         "company_name": "Roche",
         "id": "48c464ec-268b-4fbe-a765-3941fb86f1d5",
         "title": "Systems & Hardware Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -426423,6 +426423,76 @@
         "url": "https://amazon.jobs/en/jobs/10535149/system-dev-engineer-internship-2027",
         "locations": [
             "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Nokia",
+        "id": "ba4f832a-682d-460b-ae2a-26f783f1d630",
+        "title": "Summer Research Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797415566,
+        "date_posted": 1797415489,
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42875",
+        "locations": [
+            "United Kingdom"
+        ],
+        "company_url": "https://simplify.jobs/c/Nokia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "AMETEK",
+        "id": "7314e3a4-2f76-471a-8f89-b2a9c0ee35f1",
+        "title": "Electronics Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797415238,
+        "date_posted": 1797330894,
+        "url": "https://jobs.ametek.com/job/Leicester-Student-Placement-Electronics-Engineer-LEC-LE49JD/1458666800/?ats=successfactors",
+        "locations": [
+            "Leicester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/AMETEK",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amazon",
+        "id": "a0a3bca0-4377-4112-a099-a6e7b2676790",
+        "title": "Associate Delivery Consultant Intern - Professional Services A2C Delivery",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797416461,
+        "date_posted": 1795016709,
+        "url": "https://amazon.jobs/en/jobs/10572959/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027",
+        "locations": [
+            "London, UK"
         ],
         "company_url": "https://simplify.jobs/c/Amazon",
         "is_visible": true,
