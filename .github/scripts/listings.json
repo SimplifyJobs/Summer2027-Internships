@@ -1,51 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "TikTok",
-        "id": "8e3d641a-8bc6-43f8-9fc3-16e49711a6d9",
-        "title": "Software Engineer Project Intern - Recommendation Infrastructure",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776676501,
-        "date_posted": 1776676329,
-        "url": "https://lifeattiktok.com/search/7629500062003218741",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Royal Bank of Canada",
-        "id": "f638db09-500b-4ede-9493-96b5f440cab6",
-        "title": "Wealth Management \u2013 Distribution Product Management Intern",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1776676566,
-        "date_posted": 1776676479,
-        "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2026-Wealth-Management--Fall-Distribution-Product-Management-Intern--12-months-_R-0000167778",
-        "locations": [
-            "Vancouver, BC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Fermilab",
         "id": "ce736bd3-58e6-4bc6-8cfe-e85dc1620ec3",
@@ -326621,7 +326576,7 @@
         "company_name": "Garda Capital Partners",
         "id": "1099db4b-84db-44c0-abbd-4f3675aaf6e0",
         "title": "Software Engineer Intern - C#",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -391826,7 +391781,7 @@
         "company_name": "Signet Jewelers",
         "id": "05ba4f72-d516-407f-b16e-f3ebd51a6c1d",
         "title": "AWS Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414743,7 +414698,7 @@
         "company_name": "Texas Instruments",
         "id": "19488feb-4c66-4103-b998-32cad9552369",
         "title": "Analog IC Design Engineer Intern - AI/ML",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -426408,5 +426363,26 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Formlabs",
+        "id": "2d2f7e33-f9fc-4dce-b050-563ad16c370a",
+        "title": "Electrical Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797413252,
+        "date_posted": 1789353881,
+        "url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
+        "locations": [
+            "Somerville, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Formlabs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
