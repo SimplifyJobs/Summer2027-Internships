@@ -94655,7 +94655,7 @@
         "company_name": "Tesla",
         "id": "0fe46774-0c06-4ab5-94e3-f5f8af293290",
         "title": "Software Engineer Intern - Software Engineer - AI Infrastructure",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -195537,7 +195537,7 @@
         "company_name": "SCOR",
         "id": "08f1e49a-46a6-497b-886c-20ec77b565b4",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -208039,7 +208039,7 @@
         "company_name": "Tesla",
         "id": "2316ee23-75b8-4147-a14b-ad5d1ec67ede",
         "title": "Product Engineer Intern - Applications Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -237268,7 +237268,7 @@
         "company_name": "Tesla",
         "id": "a16efc0d-108f-4ae3-81a2-aaf96195f8ce",
         "title": "Solar Hardware Engineer Intern - PV Cell - Energy Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -237292,7 +237292,7 @@
         "company_name": "Tesla",
         "id": "d0f85828-c8e8-42fb-a47d-3f46e18db9d1",
         "title": "Software Engineer Industrial Firmware Intern - Energy Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -242679,7 +242679,7 @@
         "company_name": "Tesla",
         "id": "cf5aad4b-cc25-4bd4-92c7-0ac99a58245e",
         "title": "Mobile Application Software Engineer Intern - Energy Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -353047,7 +353047,7 @@
         "company_name": "Formlabs",
         "id": "16de1161-64a8-451a-95e2-0dffe1134a4d",
         "title": "Build Team Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -364331,7 +364331,7 @@
         "company_name": "General Dynamics Mission Systems",
         "id": "1d492c0a-bc47-4f2a-8c32-70e6c7ad909d",
         "title": "Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -422971,7 +422971,7 @@
         "company_name": "OneDigital",
         "id": "0fef4d64-cf8c-4fa8-8869-f54f1676d314",
         "title": "Retirement Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -424879,7 +424879,7 @@
         "company_name": "Businessolver",
         "id": "101315f9-c27d-4ab2-8bf4-111bda2aa65d",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
