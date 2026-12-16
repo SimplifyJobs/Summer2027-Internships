@@ -422960,7 +422960,7 @@
         "company_name": "Intel",
         "id": "2ff02aed-e396-45bd-b2a4-31572a11d300",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
