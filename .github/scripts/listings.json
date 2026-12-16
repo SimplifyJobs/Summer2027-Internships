@@ -132587,7 +132587,7 @@
         "company_name": "Meridian Partners",
         "id": "bc77c289-ab13-4062-adf6-da8e0aa72034",
         "title": "Machine Learning Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -416347,7 +416347,7 @@
         "company_name": "Torch Technologies",
         "id": "4f581d78-9ab3-414b-abb0-d45d624f338e",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
