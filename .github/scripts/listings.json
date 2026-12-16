@@ -157323,7 +157323,7 @@
         "company_name": "Fenwick & West",
         "id": "20193c4f-2bf1-4b30-a574-750d8d917d92",
         "title": "Forward Deployed Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Winter 2027"
@@ -385693,7 +385693,7 @@
         "company_name": "SOTI",
         "id": "3b8e12ef-7800-46f4-9b96-eb81c02bc76f",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411509,7 +411509,7 @@
         "company_name": "CHAOS Industries",
         "id": "46c98540-54be-4bf5-9c45-6f256b92b0fb",
         "title": "Hardware Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
