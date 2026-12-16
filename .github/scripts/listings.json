@@ -359673,7 +359673,7 @@
         "company_name": "Multimatic",
         "id": "2fedec52-542e-439e-8763-27df0941a48b",
         "title": "Application Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -369002,7 +369002,7 @@
         "company_name": "Fanatics",
         "id": "382e68bd-7f9a-433c-a906-cf3b15984178",
         "title": "Product Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -378325,7 +378325,7 @@
         "company_name": "APEX Analytix",
         "id": "44661bd9-b43c-446d-a232-8a1d4bd6d3c6",
         "title": "Software Engineer Intern - Platform Tooling",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -389125,7 +389125,7 @@
         "company_name": "PTC",
         "id": "41c3cffe-8ff9-457d-bfd4-3c494f137fa8",
         "title": "Performance Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -419499,7 +419499,7 @@
         "company_name": "Royal Bank of Canada",
         "id": "4b4c78f3-193b-4171-972d-3d7dfec8a032",
         "title": "Data Analyst Intern - Personal Banking",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
