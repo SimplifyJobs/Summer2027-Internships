@@ -172115,7 +172115,7 @@
         "company_name": "DriveTime",
         "id": "db1e4fb4-a7e7-4c57-ae1c-7ffdab053208",
         "title": "Software Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -219405,7 +219405,7 @@
         "company_name": "Lennox International",
         "id": "e93487a3-6a04-4449-a6f6-eb2616b57c63",
         "title": "Full-Stack Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -342476,7 +342476,7 @@
         "company_name": "Cintas",
         "id": "93fee1f3-52c2-4e39-b47d-88c9185693aa",
         "title": "IT Intern \u2013 Engineer - Customer Channels",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -371373,7 +371373,7 @@
         "company_name": "Symbotic",
         "id": "aebb523a-9619-4c64-9e37-32778713a349",
         "title": "Software Engineer Intern - Front-End",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -382870,7 +382870,7 @@
         "company_name": "State Street",
         "id": "9eedabd2-5065-42a7-85b6-681f7d4d0dc9",
         "title": "AI Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -382895,7 +382895,7 @@
         "company_name": "State Street",
         "id": "0020fd6d-343e-4c17-ab41-a9d3d7c6c648",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -382942,7 +382942,7 @@
         "company_name": "State Street",
         "id": "a91bd85b-9b89-48e4-862e-f62215b42537",
         "title": "Software Engineer Intern - Jan - June 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -383013,7 +383013,7 @@
         "company_name": "State Street",
         "id": "3e811bdb-1ce3-43d7-a618-e245b46faddf",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -383037,7 +383037,7 @@
         "company_name": "State Street",
         "id": "2af4ca94-a7c2-4090-808d-1cdb480ca83b",
         "title": "Data Engineering & Product Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -383188,7 +383188,7 @@
         "company_name": "State Street",
         "id": "75561522-d04f-4b4c-a0a7-667fef0736ba",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -383212,7 +383212,7 @@
         "company_name": "State Street",
         "id": "467d5f13-7617-4683-a767-6f2732f8a20b",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -412848,7 +412848,7 @@
         "company_name": "Genentech",
         "id": "91957e74-b889-4406-90ee-39b9d34fab61",
         "title": "Clinical AI Intern - AI for Biology & Translation - AIBT",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -425901,6 +425901,146 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NetraDyne",
+        "id": "c1632ebd-2b48-48d5-8772-9068b62530b0",
+        "title": "AI Research & Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797462967,
+        "date_posted": 1797450981,
+        "url": "https://www.netradyne.com/company/careers?gh_jid=4763270005",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/NetraDyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Schneider Electric",
+        "id": "061e91a2-19f4-4bba-9b9c-3d9e41f5d9b8",
+        "title": "AI/ML Engineer PhD Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797462901,
+        "date_posted": 1797453360,
+        "url": "https://se.jibeapply.com/jobs/159201?icims=1&lang=en-us",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Schneider-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hewlett Packard Enterprise",
+        "id": "d91a80b0-60b3-441c-b22c-6d4f74a62a9c",
+        "title": "Quantum Computing Research Associate Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797462953,
+        "date_posted": 1797379200,
+        "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Hewlett-Packard-Enterprise",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Schneider Electric",
+        "id": "33a5759f-4527-4fff-87cf-23875e1f3df5",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797462901,
+        "date_posted": 1797456240,
+        "url": "https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Schneider-Electric",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Airbus",
+        "id": "bca3e661-dd1a-4337-b7b0-92ab2aee4413",
+        "title": "Data Analyst Intern - Support & Services",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797462746,
+        "date_posted": 1797379200,
+        "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376",
+        "locations": [
+            "Grand Prairie, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Airbus",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Planet Labs",
+        "id": "46cd2b6c-4b14-4586-bd23-2daa2053932c",
+        "title": "Machine Learning & AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797462577,
+        "date_posted": 1797459725,
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Planet-Labs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
