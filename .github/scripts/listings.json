@@ -220189,7 +220189,7 @@
         "company_name": "Zurn Elkay Water Solutions",
         "id": "4bde8bc5-067e-4676-9a52-d07891e1cb78",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -285237,7 +285237,7 @@
         "company_name": "Nissan Global",
         "id": "43017a06-b9f9-4532-8b07-8be259177470",
         "title": "Machine Learning Research Prediction and Planning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -348728,7 +348728,7 @@
         "company_name": "Category Labs",
         "id": "482492ee-a5b2-4831-a3e9-65a37b6c1a46",
         "title": "Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -391493,7 +391493,7 @@
         "company_name": "Signet Jewelers",
         "id": "423e873b-759f-43e5-a329-b9daf5763c5c",
         "title": "Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -415112,7 +415112,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "31aa0388-e49e-4e33-b255-0fbf1bc521f5",
         "title": "Artificial Intelligence/Machine Learning Associate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -426556,7 +426556,7 @@
         "company_name": "Intel",
         "id": "3c839d4f-be08-47c8-89c4-882ae06e4405",
         "title": "CPU Physical Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
