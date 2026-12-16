@@ -1,167 +1,5 @@
 [
     {
-        "date_updated": 1780659649,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://www.chargepoint.com/about/opportunities/software-qa-engineering-intern?gh_jid=8505201002",
-        "company_name": "ChargePoint",
-        "title": "Software QA Engineering - Intern",
-        "locations": [
-            "Campbell, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "99ce35ce-28f1-40bf-acb9-d113d74b66f6",
-        "date_posted": 1776666777,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1778157806,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://careers-gdms.icims.com/jobs/72071/intern-engineer---systems%2c-software%2c-electrical%2c-test/job",
-        "company_name": "General Dynamics Mission Systems",
-        "title": "Intern Engineer - Systems, Software, Electrical, Test",
-        "locations": [
-            "Scottsdale, AZ"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "062119b2-e397-4099-91d2-6c9f6e774d07",
-        "date_posted": 1776666856,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1776943643,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.ashbyhq.com/poshmark/062b84e6-1633-43ae-870b-83cb62893caa",
-        "company_name": "Poshmark",
-        "title": "Cloud Platform Engineer Intern",
-        "locations": [
-            "Redwood, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "6303fb7b-67f3-497f-8f84-7658ce0a557e",
-        "date_posted": 1776666965,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1776943643,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://spacedynamicslaboratory.applytojob.com/apply/wdcyiwF6Sv/Software-Engineer-Intern",
-        "company_name": "Space Dynamics Laboratory",
-        "title": "Software Engineer Intern",
-        "locations": [
-            "Ogden, UT"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "41b2c75b-baec-4256-a428-3c40c7c466b9",
-        "date_posted": 1776667051,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1778157806,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Master's"
-        ],
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/4b4e8d9d-bb9c-46e5-b617-1274806096f3",
-        "company_name": "Bosch Group",
-        "title": "Automated Driving Machine Learning Intern",
-        "locations": [
-            "Sunnyvale, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "02c6d3cb-bcc7-4b0a-b2a9-066f9f7fedf3",
-        "date_posted": 1776667215,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1776943643,
-        "sponsorship": "Does Not Offer Sponsorship",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://apply.workable.com/kestra-medical-technologies-inc/j/A96D24A022/",
-        "company_name": "Kestra",
-        "title": "AI Enablement Intern",
-        "locations": [
-            "Kirkland, WA"
-        ],
-        "terms": [
-            "Spring 2026",
-            "Fall 2026"
-        ],
-        "category": "Software Engineering",
-        "source": "AlmondCroffle",
-        "id": "6a5c1180-21a1-4e90-b57d-51dfdc247e8d",
-        "date_posted": 1776667339,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1776943643,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs.ashbyhq.com/poshmark/0eee9939-6306-47a2-9b24-8cb7bf1dec71",
-        "company_name": "Poshmark",
-        "title": "AI/ML Engineering Intern",
-        "locations": [
-            "Redwood, CA"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "dced3456-cbc5-4552-9731-48c08e3d0daf",
-        "date_posted": 1776667462,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "source": "Simplify",
         "category": "Software",
         "company_name": "TikTok",
@@ -276681,7 +276519,7 @@
         "company_name": "Waymo",
         "id": "90fc898a-0084-4663-aec5-a815133f8492",
         "title": "Research Intern - AV Planning",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409628,7 +409466,7 @@
         "company_name": "L3Harris Technologies",
         "id": "a30f01c4-f28a-48d9-9623-a6924ab2376e",
         "title": "Software/Cloud Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -418248,7 +418086,7 @@
         "company_name": "KLA",
         "id": "beb182f3-0886-4bea-86d9-4fbe83594db4",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
