@@ -114018,7 +114018,7 @@
         "company_name": "Vendelux",
         "id": "a4823558-f23b-4556-adac-d9b6d5e3f8cf",
         "title": "Data Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -376848,7 +376848,7 @@
         "company_name": "Workstream",
         "id": "be2051f8-a2d6-43b6-b1fb-1c07cd506c24",
         "title": "Wearable Devices Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -378241,7 +378241,7 @@
         "company_name": "Sparksoft",
         "id": "fd035325-c111-46c9-b277-51698b00fed9",
         "title": "Business / Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -396887,7 +396887,7 @@
         "company_name": "4AG Robotics",
         "id": "a1cce1e8-815e-4d33-b41d-d412ffd281b3",
         "title": "Robotics Software Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -428268,5 +428268,47 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Q-Block Computing",
+        "id": "b7f3dbd5-0708-4492-a111-ae3130edcc45",
+        "title": "Embedded Systems Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797505029,
+        "date_posted": 1797504967,
+        "url": "https://q-block-computing.breezy.hr/p/6d13d3d6cc7e/apply",
+        "locations": [
+            "Ottawa, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Q-Block-Computing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Paccar",
+        "id": "f918b7cf-2884-453c-9695-5130844682b6",
+        "title": "Product & Market Intelligence Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797505050,
+        "date_posted": 1796772479,
+        "url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors",
+        "locations": [
+            "Renton, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Paccar",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
