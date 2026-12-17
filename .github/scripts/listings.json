@@ -157276,7 +157276,7 @@
         "company_name": "Microsoft",
         "id": "549cf0cc-9150-4b08-9120-b87fc4510590",
         "title": "Applied Science Intern - PhD",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2026"
         ],
@@ -228977,7 +228977,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -258059,7 +258059,7 @@
         "company_name": "Mercor",
         "id": "41056107-e942-4486-b971-bd3f27fbf814",
         "title": "Research Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -393308,7 +393308,7 @@
         "company_name": "Vanguard",
         "id": "13c471f4-24cc-4666-8451-9e52a30263c1",
         "title": "Investment Management Fintech Strategies Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -400703,7 +400703,7 @@
         "company_name": "TerraPower",
         "id": "b3ddfe2a-6c3c-4af3-a41f-84b7188f6f29",
         "title": "AI Developer Intern - Finance",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -428898,5 +428898,239 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Resources for the Future",
+        "id": "8ee96a2f-fc3f-4a44-8437-768ac410726f",
+        "title": "Summer Research Intern - Building a Climate-Related Financial Risk Dashboard",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797537086,
+        "date_posted": 1797536992,
+        "url": "https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/Resources-For-The-Future",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Man Group",
+        "id": "8cd254e1-9099-4af8-a331-a9475b7f7884",
+        "title": "Systematic Quant Researcher Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797536730,
+        "date_posted": 1797529717,
+        "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Man-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kontoor Brands",
+        "id": "b5087396-d94a-46f5-a870-f6ee2ae9c2ac",
+        "title": "Data Science Intern - Demand Planning",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797536576,
+        "date_posted": 1797465600,
+        "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011",
+        "locations": [
+            "Greensboro, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/Kontoor-Brands",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Planet Labs",
+        "id": "79d950d9-cc26-47c8-87b5-27ce92cb0ae5",
+        "title": "Radiometry Software Engineering Intern - Calibration & Validation",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797536547,
+        "date_posted": 1797530524,
+        "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Planet-Labs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "VELCO",
+        "id": "e82c5659-e5c8-46fe-91d2-57693d4a4f90",
+        "title": "GIS Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797536370,
+        "date_posted": 1797465600,
+        "url": "https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77",
+        "locations": [
+            "Rutland, VT"
+        ],
+        "company_url": "https://simplify.jobs/c/VELCO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Major League Baseball",
+        "id": "84519d19-3157-4efb-a9bf-2d59bb337021",
+        "title": "Baseball Operations Intern - Development & Analysis",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797536183,
+        "date_posted": 1797352139,
+        "url": "https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002",
+        "locations": [
+            "Cleveland, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/MLB",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Centene",
+        "id": "df00e9ea-e17d-4516-9f06-35d603c7cb19",
+        "title": "Data Analytics Intern - Specialty Pharmacy, Undergraduate",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797536008,
+        "date_posted": 1797465600,
+        "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852",
+        "locations": [
+            "Missouri"
+        ],
+        "company_url": "https://simplify.jobs/c/Centene",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "PharmD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Boston Dynamics",
+        "id": "b8cf1007-c333-43a8-af10-7202b9e0c798",
+        "title": "Systems Test Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797535981,
+        "date_posted": 1797465600,
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Intern_R3543",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Boston-Dynamics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Centene",
+        "id": "d684e79e-2892-4925-a7ec-a8c0b87c0e5f",
+        "title": "Health Equity Data Analyst Intern - Undergraduate",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797536001,
+        "date_posted": 1797465600,
+        "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592",
+        "locations": [
+            "Missouri"
+        ],
+        "company_url": "https://simplify.jobs/c/Centene",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Intuitive Surgical",
+        "id": "2dac3902-ab3f-4775-960e-cc8997e15bc2",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797536014,
+        "date_posted": 1797534285,
+        "url": "https://jobs.smartrecruiters.com/Intuitive/744000167742699",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Intuitive-Surgical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
