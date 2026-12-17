@@ -240765,7 +240765,7 @@
         "company_name": "Tesla",
         "id": "2e0213a1-7000-4405-b12c-fcc9b0f4ccec",
         "title": "Silicon Validation Engineer Intern - AI Hardware",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -243545,7 +243545,7 @@
         "company_name": "Tesla",
         "id": "fbc605f2-1c14-4f86-b047-d9e7c04be13a",
         "title": "AI Hardware Signal & Power Integrity Engineer Intern - AI Hardware",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -407934,7 +407934,7 @@
         "company_name": "GEICO",
         "id": "d14b5b14-0f14-471d-a7f2-84f89afe4ccd",
         "title": "TDP Software and AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
