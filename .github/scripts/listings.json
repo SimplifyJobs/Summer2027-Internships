@@ -384868,7 +384868,7 @@
         "company_name": "Baker Hughes",
         "id": "7c30e152-1b89-423e-b498-8589336ee8e5",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -398542,7 +398542,7 @@
         "company_name": "KLA",
         "id": "efb3d9f4-6a9d-43c4-92a7-d364afa37488",
         "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -406179,7 +406179,7 @@
         "company_name": "Marmon Holdings",
         "id": "cc17add4-62e6-4e8e-9cda-57b5b7f0f02d",
         "title": "ERP Data Reporting Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -407150,7 +407150,7 @@
         "company_name": "Baxter International",
         "id": "34c3e163-4f55-4740-b4d7-42f6d824a310",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411756,7 +411756,7 @@
         "company_name": "Rockwell Automation",
         "id": "c5f509d1-3152-4be2-8460-e02142bbc96b",
         "title": "Robotics Research Co-op - Computer Vision",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
