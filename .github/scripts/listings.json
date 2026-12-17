@@ -105419,7 +105419,7 @@
         "company_name": "Epic Games",
         "id": "9d04080d-0ad1-42fe-b047-599eef0c1fd7",
         "title": "Machine Learning Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026",
             "Summer 2027"
@@ -114018,7 +114018,7 @@
         "company_name": "Vendelux",
         "id": "a4823558-f23b-4556-adac-d9b6d5e3f8cf",
         "title": "Data Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -360319,7 +360319,7 @@
         "company_name": "DraftKings",
         "id": "5e3ec9de-8cd9-4e62-bd37-bb937a73dc1d",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -380053,7 +380053,7 @@
         "company_name": "SambaNova Systems",
         "id": "70dc9d9a-6f1d-45da-b109-ba366d16c2f7",
         "title": "Design Verification Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -396887,7 +396887,7 @@
         "company_name": "4AG Robotics",
         "id": "a1cce1e8-815e-4d33-b41d-d412ffd281b3",
         "title": "Robotics Software Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -428245,5 +428245,28 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "GreenLancer",
+        "id": "be6d6df3-6aff-4361-abb0-d7524155295d",
+        "title": "Software Engineer Intern - Summer 2027 Internship",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797503078,
+        "date_posted": 1797502910,
+        "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+        "locations": [
+            "Detroit, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/GreenLancer",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
