@@ -133853,7 +133853,7 @@
         "company_name": "Auto-Owners Insurance",
         "id": "23f42855-d656-4288-b470-cbc2fb8f3bbd",
         "title": "Data Engineering Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -349763,7 +349763,7 @@
         "company_name": "Hewlett Packard Enterprise",
         "id": "21b279c6-a6f7-4a27-9383-57ebba097fdf",
         "title": "Wireless Hardware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -351436,7 +351436,7 @@
         "company_name": "Altice USA",
         "id": "2ebd3798-d01b-4942-8ef2-ac23a6ae5f6f",
         "title": "Product Management Customer Management App Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027",
