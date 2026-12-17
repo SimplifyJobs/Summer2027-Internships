@@ -275568,7 +275568,7 @@
         "company_name": "Aptiv",
         "id": "35a95991-96d0-490a-a3c5-6a80496b8aa1",
         "title": "Cloud Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -283994,7 +283994,7 @@
         "company_name": "Figure",
         "id": "2acdcd90-8b9e-4836-9f89-88b79316d9ec",
         "title": "Embedded Software Engineer Intern - Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -343520,7 +343520,7 @@
         "company_name": "Eversource Energy",
         "id": "3cf86e15-c45a-4a95-b5cf-55e5af0e518a",
         "title": "Electric Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -384523,7 +384523,7 @@
         "company_name": "Analog Devices",
         "id": "46c59920-f06b-46d9-8365-a87b274fc68b",
         "title": "Analog Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -426663,6 +426663,29 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ByteDance",
+        "id": "13994ae1-e484-4b8d-857a-36fdc5cddde3",
+        "title": "Research Scientist Intern - LLM Training System as a Service",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1792743599,
+        "date_posted": 1780438056,
+        "url": "https://jobs.bytedance.com/en/position/7629483617265289525/detail",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ByteDance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
