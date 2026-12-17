@@ -334770,7 +334770,7 @@
         "company_name": "Mosaic",
         "id": "0fafd493-8e5a-4e86-87ae-617311283122",
         "title": "Artificial Intelligence Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -352814,7 +352814,7 @@
         "company_name": "Eversource Energy",
         "id": "1fc7609f-1901-43d7-b514-6dfcc545d605",
         "title": "GIS Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
