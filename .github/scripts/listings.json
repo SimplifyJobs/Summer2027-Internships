@@ -136374,7 +136374,7 @@
         "company_name": "Vertiv",
         "id": "866b5ae1-c965-4d4e-a084-e215e7a05ebb",
         "title": "Innovation Lab Engineering Intern 2",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -309466,7 +309466,7 @@
         "company_name": "Aptiv",
         "id": "c44cf4ec-db1b-4ee1-9dc0-aefd474d61f6",
         "title": "Cloud Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -426686,6 +426686,169 @@
         "sponsorship": "Other",
         "degrees": [
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Smartsheet",
+        "id": "239ceb8f-5634-4723-b9f3-14df2d753a9b",
+        "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797474261,
+        "date_posted": 1797462934,
+        "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Smartsheet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Johnson & Johnson",
+        "id": "2d530cf6-fd18-4b0f-9174-844a8558e292",
+        "title": "Postdoctoral Scientist Post Doc Intern - Real-World Evidence",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797474091,
+        "date_posted": 1797379200,
+        "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cambridge-Massachusetts-United-States-of-America/Post-Doc--Real-World-Evidence_R-114867-1",
+        "locations": [
+            "Cambridge, MA",
+            "Spring House, PA",
+            "Raritan, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Johnson-Johnson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Royal Bank of Canada",
+        "id": "a1b59a0c-a92c-4250-ac78-df897f85ed4a",
+        "title": "Capital Markets Intern - Quantitative Technology Services, Software Developer",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797473893,
+        "date_posted": 1797379200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037",
+        "locations": [
+            "Bedford, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "d40a2fdf-63c8-44e0-8dc3-7a251d2b85ae",
+        "title": "Embedded Software Engineer Intern - Silicon Development",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797473405,
+        "date_posted": 1797473334,
+        "url": "https://www.tesla.com/careers/search/job/289496",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tesla",
+        "id": "8a8235b9-0209-4902-835b-e388fcb5d70a",
+        "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797473383,
+        "date_posted": 1797473241,
+        "url": "https://www.tesla.com/careers/search/job/293239",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tesla",
+        "id": "7534dbba-8a29-424c-abf0-67e8176eca9f",
+        "title": "Machine Learning Software Engineer Intern - Information Security",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797473386,
+        "date_posted": 1797473240,
+        "url": "https://www.tesla.com/careers/search/job/293242",
+        "locations": [
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Royal Bank of Canada",
+        "id": "42f71950-206a-4ea6-af9e-bf17c0e6ceb5",
+        "title": "Capital Markets Co-op - QTS, Software Developer",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797473369,
+        "date_posted": 1797379200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1",
+        "locations": [
+            "Bedford, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
