@@ -380023,7 +380023,7 @@
         "company_name": "SambaNova Systems",
         "id": "497858e5-5e3c-4444-83e7-09be20bc7f06",
         "title": "RTL Design Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -382399,7 +382399,7 @@
         "company_name": "State Street",
         "id": "d0993388-3885-4832-906b-e548b1224d09",
         "title": "Software Engineer Intern - Integration Services",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -382616,7 +382616,7 @@
         "company_name": "State Street",
         "id": "4697bb13-acc9-434d-91d4-4787cc82510c",
         "title": "Full Stack Development Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
