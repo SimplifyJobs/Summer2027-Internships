@@ -406179,7 +406179,7 @@
         "company_name": "Marmon Holdings",
         "id": "cc17add4-62e6-4e8e-9cda-57b5b7f0f02d",
         "title": "ERP Data Reporting Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411756,7 +411756,7 @@
         "company_name": "Rockwell Automation",
         "id": "c5f509d1-3152-4be2-8460-e02142bbc96b",
         "title": "Robotics Research Co-op - Computer Vision",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
