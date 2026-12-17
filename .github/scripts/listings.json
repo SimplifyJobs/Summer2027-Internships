@@ -1,102 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Johnson & Johnson",
-        "id": "be4ea7de-eb75-4670-951c-a997825e29b7",
-        "title": "Post Doc Scientist Data Science AI/ML Intern",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1776751971,
-        "date_posted": 1776751690,
-        "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Zug-Switzerland/Post-Doc-Scientist-Data-Science-AI-ML_R-071095-1",
-        "locations": [
-            "Cambridge, MA",
-            "New Hope, PA",
-            "Ambler, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Johnson-Johnson",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "NVIDIA",
-        "id": "674ef367-e33f-4289-b2c5-cbaf0ed7f53a",
-        "title": "Software Engineering Intern - Robot Learning Platform",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1776752027,
-        "date_posted": 1776751661,
-        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Robot-Learning-Platform---Fall-2026_JR2015575",
-        "locations": [
-            "California",
-            "Santa Clara, CA",
-            "United States"
-        ],
-        "company_url": "https://simplify.jobs/c/NVIDIA",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Zoox",
-        "id": "65d2f7c5-bd84-43d5-ac0d-207793327798",
-        "title": "PhD Research Intern - Multi-Modal Foundation Encoder for Perception",
-        "active": false,
-        "terms": [
-            "Summer 2026",
-            "Fall 2026"
-        ],
-        "date_updated": 1776751741,
-        "date_posted": 1776751615,
-        "url": "https://jobs.lever.co/zoox/44721ec7-87ce-4b24-95a1-b949c6d9b17c/apply",
-        "locations": [
-            "San Mateo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Zoox",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "S&P Global ",
-        "id": "16d8aa4f-5c2d-48e3-9ea2-4c8cba0e7881",
-        "title": "ETF Analyst Intern - Business & Product Analysis",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776751741,
-        "date_posted": 1776751607,
-        "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/ETF-Analyst-Intern---Business---Product-Analysis_321942-1",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/SP-Global",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "TikTok",
         "id": "029427e5-d571-423d-84ca-6f3bcf7502ac",
@@ -298048,7 +297952,7 @@
         "company_name": "Analytic Partners",
         "id": "8407551b-e762-4498-847b-1a8708e0bde4",
         "title": "Data Science Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -412992,7 +412896,7 @@
         "company_name": "Genentech",
         "id": "76bbdb58-c61c-4024-b210-734b06e7f1ec",
         "title": "AI for Drug Discovery Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
