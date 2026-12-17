@@ -292475,7 +292475,7 @@
         "company_name": "Leonardo",
         "id": "e1ea5b8d-6e80-475e-9760-7cf18814dbfb",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -355563,7 +355563,7 @@
         "company_name": "Vizient",
         "id": "e0eaa7f8-aae0-4a96-b1f6-10ad994f4751",
         "title": "Contract Operations Intern - Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -403542,7 +403542,7 @@
         "company_name": "Smartsheet",
         "id": "e82a2ebc-8e93-4555-af7a-c311c1ad3b6f",
         "title": "Software Engineering Intern - Table Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -424741,7 +424741,7 @@
         "company_name": "Clorox",
         "id": "e2b00591-45ca-47cb-bb7d-a04d1803b374",
         "title": "Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -427988,5 +427988,97 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Susquehanna International Group",
+        "id": "4f46a01a-d152-4a18-9cf9-ff106eede269",
+        "title": "Quantitative Research Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795513332,
+        "date_posted": 1793865150,
+        "url": "https://careers-sig.icims.com/jobs/10817/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Bala Cynwyd, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Susquehanna",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Susquehanna International Group",
+        "id": "1eeacbc8-6f20-4cf6-b5a2-0a2578151236",
+        "title": "Quantitative Systematic Trading Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796116696,
+        "date_posted": 1793865153,
+        "url": "https://careers-sig.icims.com/jobs/10823/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Bala Cynwyd, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Susquehanna",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Susquehanna International Group",
+        "id": "04690200-00da-4592-b697-fc3f8a39af9c",
+        "title": "Quantitative Systematic Trading Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796116157,
+        "date_posted": 1793865150,
+        "url": "https://careers-sig.icims.com/jobs/10821/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Bala Cynwyd, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Susquehanna",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Susquehanna International Group",
+        "id": "214fe12f-0a66-495e-bbeb-de7c8d78fdf8",
+        "title": "Quantitative Research Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1795512074,
+        "date_posted": 1793865154,
+        "url": "https://careers-sig.icims.com/jobs/10819/job?mobile=true&needsRedirect=false",
+        "locations": [
+            "Bala Cynwyd, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Susquehanna",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
     }
 ]
