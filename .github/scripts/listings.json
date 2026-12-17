@@ -206,29 +206,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Jefferson Health",
-        "id": "9bd7eacc-2e48-4cd7-8e7e-7d940d80bfba",
-        "title": "Enterprise Analytics Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776808981,
-        "date_posted": 1776808907,
-        "url": "https://jeffersonhealth.wd5.myworkdayjobs.com/ThomasJeffersonExternal/job/Montgomery-County-PA/Enterprise-Analytics-Intern_REQ-0028229-1",
-        "locations": [
-            "Ambler, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Jefferson-Health",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Nutanix",
         "id": "fff5b4f8-848e-4981-8659-549614a7adfe",
@@ -66728,7 +66705,7 @@
         "company_name": "PsiQuantum",
         "id": "6b3ff2a0-0ae4-4f6b-8e17-0a87442dd4e8",
         "title": "System Architecture Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -149838,7 +149815,7 @@
         "company_name": "Pella",
         "id": "f5d4fc37-b9d9-4b0b-95b0-38f06170c861",
         "title": "Data Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -306225,7 +306202,7 @@
         "company_name": "Lawrence Livermore National Laboratory (LLNL)",
         "id": "50b3ec02-ca2b-49f4-9192-5699b1f14158",
         "title": "Astronomy & Astrophysics Intern - Postdoctoral Researcher",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -342106,7 +342083,7 @@
         "company_name": "Lightmatter",
         "id": "b902c791-736e-4a85-aca0-4e7636502de4",
         "title": "Photonics Characterization Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -401653,7 +401630,7 @@
         "company_name": "Skyworks",
         "id": "c9782e85-3d6b-4a04-8f15-7067ae86c35d",
         "title": "RFIC Design Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
