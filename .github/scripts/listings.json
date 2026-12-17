@@ -197628,7 +197628,7 @@
         "company_name": "Momentive",
         "id": "03022a61-b516-4ee6-87d5-7cee0f290ac2",
         "title": "Product Management Intern - Specialty Additives",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -319274,28 +319274,6 @@
         "source": "Simplify",
         "category": "Quant",
         "company_name": "CCLIM - Quantitative Equity",
-        "id": "976d1054-4095-44ee-a846-ab09cbf5a0ad",
-        "title": "Quantitative Equity Alpha Research Intern",
-        "active": true,
-        "terms": [
-            "Winter 2027",
-            "Spring 2027"
-        ],
-        "date_updated": 1793225342,
-        "date_posted": 1776794029,
-        "url": "https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4223842009",
-        "locations": [
-            "Vancouver, BC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/CCLIM-Quantitative-Equity",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "CCLIM - Quantitative Equity",
         "id": "1c85b5f5-e2fb-490d-a5fa-9d9e6fcb6a3a",
         "title": "Quantitative Equity Analyst Intern",
         "active": true,
@@ -378107,7 +378085,7 @@
         "company_name": "Sparksoft",
         "id": "fd035325-c111-46c9-b277-51698b00fed9",
         "title": "Business / Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -421700,7 +421678,7 @@
         "company_name": "Infleqtion",
         "id": "01621fc8-7548-4424-b9ad-9317028540a5",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
