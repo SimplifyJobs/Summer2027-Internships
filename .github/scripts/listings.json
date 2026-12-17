@@ -1,55 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "TikTok",
-        "id": "029427e5-d571-423d-84ca-6f3bcf7502ac",
-        "title": "Product Operations Project Intern - Advertising - Creative",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776762722,
-        "date_posted": 1776762694,
-        "url": "https://lifeattiktok.com/search/7630838458010241333",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "DiDi Global",
-        "id": "e8769219-2e33-415f-a4e4-eaee86c1c533",
-        "title": "Software Engineer \u2013 Intern - Simulation",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776762254,
-        "date_posted": 1776762122,
-        "url": "https://job-boards.greenhouse.io/didi/jobs/7835330",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/DiDi-Global",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Lumentum",
         "id": "03c99f54-2456-40e5-9542-860a3d2f1c60",
@@ -105495,7 +105446,7 @@
         "company_name": "Epic Games",
         "id": "31ab487e-bda7-4337-94b7-bda1786f13f2",
         "title": "Machine Learning Intern - Special Projects - Epic Research Group",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026",
             "Winter 2027",
@@ -122152,7 +122103,7 @@
         "company_name": "StudyFetch",
         "id": "179e11a1-a541-4256-a6c3-e36544663802",
         "title": "AI Research Assistant - Machine Learning & AI",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -166266,29 +166217,6 @@
             "SF"
         ],
         "company_url": "https://simplify.jobs/c/Astranis",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Shield AI",
-        "id": "cb7e6796-dfe5-4b78-aca6-9dce64107ce4",
-        "title": "Electrical Engineer Co-op",
-        "active": false,
-        "terms": [
-            "Winter 2027"
-        ],
-        "date_updated": 1788261310,
-        "date_posted": 1776762498,
-        "url": "https://jobs.lever.co/shieldai/87d982f2-8b2b-4c73-9a19-71e461c7b724/apply",
-        "locations": [
-            "Dallas, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Shield-AI",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
@@ -230909,7 +230837,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -295289,7 +295217,7 @@
         "company_name": "CommonAI C.I.C.",
         "id": "15541ad0-6422-49de-b84d-968855e502c2",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -380099,7 +380027,7 @@
         "company_name": "SambaNova Systems",
         "id": "22cb20f7-3ffa-407e-b57b-85ff52fd59b5",
         "title": "DFT Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -415735,7 +415663,7 @@
         "company_name": "Asana",
         "id": "13b25bb9-c043-488d-bf92-dee6acd1ef7a",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -428243,6 +428171,31 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "WSP",
+        "id": "0bd6b639-e650-429c-b3cd-128c427e9cef",
+        "title": "Safety Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797498722,
+        "date_posted": 1797302523,
+        "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27084",
+        "locations": [
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/WSP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "Associate's"
         ]
     }
 ]
