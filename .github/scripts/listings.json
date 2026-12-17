@@ -105446,7 +105446,7 @@
         "company_name": "Epic Games",
         "id": "31ab487e-bda7-4337-94b7-bda1786f13f2",
         "title": "Machine Learning Intern - Special Projects - Epic Research Group",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026",
             "Winter 2027",
@@ -230837,7 +230837,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -380053,7 +380053,7 @@
         "company_name": "SambaNova Systems",
         "id": "70dc9d9a-6f1d-45da-b109-ba366d16c2f7",
         "title": "Design Verification Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -380131,7 +380131,7 @@
         "company_name": "SambaNova Systems",
         "id": "649d2c8c-a463-47e4-a52b-2245098c3b47",
         "title": "Physical Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -380157,7 +380157,7 @@
         "company_name": "SambaNova Systems",
         "id": "497858e5-5e3c-4444-83e7-09be20bc7f06",
         "title": "RTL Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -428197,5 +428197,53 @@
             "Master's",
             "Associate's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "WSP",
+        "id": "66ff78e1-6e04-483e-bd87-5c4bf9e0db39",
+        "title": "Intelligent Grid Solutions Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797501241,
+        "date_posted": 1797302524,
+        "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-27043",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/WSP",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Exponential Security Labs",
+        "id": "3177b3ca-3997-415c-aa7a-fd900c499c3d",
+        "title": "Research Intern - AI Security",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797499801,
+        "date_posted": 1791158400,
+        "url": "https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074/application?embed=true",
+        "locations": [
+            "London, UK",
+            "T\u00fcbingen, Germany",
+            "Z\u00fcrich, Switzerland"
+        ],
+        "company_url": "https://simplify.jobs/c/Exponential-Security-Labs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
