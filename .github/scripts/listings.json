@@ -216803,7 +216803,7 @@
         "company_name": "Smith+Nephew",
         "id": "e89448c1-21ee-450a-85e8-84ad429d6f3e",
         "title": "Robotics Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -397382,7 +397382,7 @@
         "company_name": "Canadian Tire",
         "id": "b3f5a21d-34d7-4d12-821a-8ef064219bdc",
         "title": "Business Analyst Student Intern - Months",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -413537,7 +413537,7 @@
         "company_name": "Synopsys",
         "id": "d9789bac-0821-4e2b-b4b0-2396260a8401",
         "title": "Technical Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
