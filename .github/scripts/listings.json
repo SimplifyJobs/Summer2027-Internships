@@ -229279,7 +229279,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -275401,7 +275401,7 @@
         "company_name": "Aptiv",
         "id": "df01158a-2a3d-46c9-958c-e5d8e5bfb2cd",
         "title": "HVP/Cert Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -275448,7 +275448,7 @@
         "company_name": "Aptiv",
         "id": "dc78c7a3-5592-41b8-b935-e8e751b16131",
         "title": "HVP/Cert Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -275472,7 +275472,7 @@
         "company_name": "Aptiv",
         "id": "dc082ede-bdc2-4400-aa88-dd395f092ae7",
         "title": "HVP/Certification Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -309581,7 +309581,7 @@
         "company_name": "Aptiv",
         "id": "f570d423-3da4-4901-87e5-b9f11c62a689",
         "title": "Cloud Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -309602,7 +309602,7 @@
         "company_name": "Aptiv",
         "id": "eaac03b9-dbe1-4fce-9684-c867fc860bdf",
         "title": "Cloud Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -406251,7 +406251,7 @@
         "company_name": "Innovative Defense Technologies",
         "id": "f251118b-b435-4771-8b8d-36e6a60e6b39",
         "title": "AI Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -426849,6 +426849,238 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Apple",
+        "id": "d77a5d10-a5a4-49df-9701-7e019c69b4ec",
+        "title": "AIML Resident - Applied Sensing & Health",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797476042,
+        "date_posted": 1797475878,
+        "url": "https://jobs.apple.com/en-us/details/200700419",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Apple",
+        "id": "c54fb2a9-d765-4bca-af78-7370ae7da11f",
+        "title": "AI/ML Resident - Human Centered Machine Learning",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797476079,
+        "date_posted": 1797475878,
+        "url": "https://jobs.apple.com/en-us/details/200700397",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Apple",
+        "id": "91a26100-c8a0-4a7e-8cb4-b3dee25b0072",
+        "title": "AIML Resident - Proactive AI",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797476042,
+        "date_posted": 1797475876,
+        "url": "https://jobs.apple.com/en-us/details/200700423",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Apple",
+        "id": "365a4f58-ffb0-4533-8501-02efceeec941",
+        "title": "AI/ML Resident - Machine Intelligence Neural Design",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797476082,
+        "date_posted": 1797475880,
+        "url": "https://jobs.apple.com/en-us/details/200700015",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Apple",
+        "id": "31e0d081-3906-480a-a65e-2cf895b3d906",
+        "title": "AI/ML Resident - Multimodal Intelligence",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797476075,
+        "date_posted": 1797475878,
+        "url": "https://jobs.apple.com/en-us/details/200700448",
+        "locations": [
+            "Cupertino, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Apple",
+        "id": "22bf44ad-49d4-4d00-9a94-a72ce3a22464",
+        "title": "AIML Resident - Audio Algorithms",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797476042,
+        "date_posted": 1797475878,
+        "url": "https://jobs.apple.com/en-us/details/200700404",
+        "locations": [
+            "Cambridge, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Apple",
+        "id": "10fe903b-be71-4e62-97bf-cb2843b15f07",
+        "title": "AIML Resident - Cellular Software AIML",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797476042,
+        "date_posted": 1797475880,
+        "url": "https://jobs.apple.com/en-us/details/200700440",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Apple",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Handshake",
+        "id": "b6d632d9-d720-428f-b6e4-599f9905ce5f",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797475504,
+        "date_posted": 1797465600,
+        "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Handshake",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Amazon",
+        "id": "b8e605ac-68f2-4e38-a7b3-6e9049c8c977",
+        "title": "Data Scientist Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797475362,
+        "date_posted": 1797474308,
+        "url": "https://amazon.jobs/en/jobs/10631567/data-scientist",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Applied Materials",
+        "id": "6f564b4e-3141-47e6-a262-28e6621b7f97",
+        "title": "AI/Machine Learning Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797475344,
+        "date_posted": 1797379200,
+        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Applied-Materials",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
