@@ -1,77 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Togetherwork",
-        "id": "625e369f-4225-466f-9c5e-13e522f4c7ef",
-        "title": "AI Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776733937,
-        "date_posted": 1776733833,
-        "url": "https://togetherwork.com/application/?gh_jid=8515267002",
-        "locations": [
-            "Austin, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Togetherwork",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Western Alliance",
-        "id": "71ec3c51-197b-4bb4-a055-ddd746c432e7",
-        "title": "Intern - Computer Science Majors",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776733968,
-        "date_posted": 1776733659,
-        "url": "https://wd5.myworkdaysite.com/recruiting/westernalliancebank/WAB/job/Dallas-TX/Summer-2026-Internship---Computer-Science-Majors_R12241",
-        "locations": [
-            "Dallas, TX",
-            "Phoenix, AZ",
-            "Irving, TX"
-        ],
-        "company_url": "https://simplify.jobs/c/Western-Alliance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "ByteDance",
-        "id": "13994ae1-e484-4b8d-857a-36fdc5cddde3",
-        "title": "Research Scientist Intern - Multiple Teams",
-        "active": true,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1776733928,
-        "date_posted": 1776733679,
-        "url": "https://jobs.bytedance.com/en/position/7629483617265289525/detail",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/ByteDance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Johnson & Johnson",
         "id": "be4ea7de-eb75-4670-951c-a997825e29b7",
@@ -137348,7 +137277,7 @@
         "company_name": "Tesla",
         "id": "615b2214-ffde-44ff-b1af-d08cea6fe865",
         "title": "Software Engineer Intern - Information Security - Spring 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Fall 2027"
@@ -170049,7 +169978,7 @@
         "company_name": "Tesla",
         "id": "596dd9f7-ec11-4d3b-99e8-bcce4bd4a605",
         "title": "Embedded Software Engineer Intern - Optimus",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027"
@@ -244802,7 +244731,7 @@
         "company_name": "Tesla",
         "id": "4cfc6f1c-ae9e-447d-8980-a90e98153e86",
         "title": "Software Developer Intern - Integration Tools",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -376855,7 +376784,7 @@
         "company_name": "Seasats",
         "id": "3c53fcff-20c6-413f-a5dc-2c5080cdf728",
         "title": "Electronics Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -384522,7 +384451,7 @@
         "company_name": "Analog Devices",
         "id": "08505e6e-b7a1-4868-a4ad-c0e7fa1769de",
         "title": "Research Science Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -394111,7 +394040,7 @@
         "company_name": "Tesla",
         "id": "587fdaaa-ae51-41b4-838d-74d3631f8601",
         "title": "Hardware Validation Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407736,7 +407665,7 @@
         "company_name": "Tesla",
         "id": "010e6455-86be-4519-b8c5-1333cb629853",
         "title": "Automated Diagnostics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
