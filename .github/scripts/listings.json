@@ -137264,7 +137264,7 @@
         "company_name": "Booz Allen",
         "id": "ab6cb65d-01c3-421d-bc8b-48584e8d4cba",
         "title": "Data Scientist Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -159957,7 +159957,7 @@
         "company_name": "Texas Instruments",
         "id": "a8c72548-3b4a-47dd-aafb-2bd8ec5524d5",
         "title": "Design Verification Engineer Intern - Bachelors",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -159982,7 +159982,7 @@
         "company_name": "Texas Instruments",
         "id": "a4885be4-c0d8-4714-bec6-11f1d0d763de",
         "title": "Analog IC Design Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -160008,7 +160008,7 @@
         "company_name": "Texas Instruments",
         "id": "9b863925-a24a-403b-982f-18403d027333",
         "title": "Analog IC Design Engineer Intern - Bachelors",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -197827,7 +197827,7 @@
         "company_name": "Microsoft",
         "id": "b1f436d0-d239-4a06-ac5f-7643c6643563",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -247320,7 +247320,7 @@
         "company_name": "L3Harris Technologies",
         "id": "bf8be986-22cc-4025-8ba2-b65dce7f97c3",
         "title": "Image Processing Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -285807,7 +285807,7 @@
         "company_name": "SRC, Inc",
         "id": "c1e9b2e6-28da-405e-ae31-2d67bc34dcae",
         "title": "Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -286789,7 +286789,7 @@
         "company_name": "Meta",
         "id": "c72ef85b-a00c-46b0-86b5-08d0b3e8e75d",
         "title": "Production Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
