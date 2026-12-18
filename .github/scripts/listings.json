@@ -147729,7 +147729,7 @@
         "company_name": "Clarios",
         "id": "4dff0c49-74a7-40e9-96c9-96f7fd798e08",
         "title": "IT Digital/AI Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -181072,7 +181072,7 @@
         "company_name": "C.H. Robinson",
         "id": "391c6a07-d7ad-4fb2-acb2-cffeb02a8a12",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -286926,7 +286926,7 @@
         "company_name": "Meta",
         "id": "5193d72a-8b4e-4cfd-95b5-73e63926cacd",
         "title": "Signal Integrity Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -311959,7 +311959,7 @@
         "company_name": "HP IQ",
         "id": "45b56cbb-a489-4ae6-a25a-52e4a70820f9",
         "title": "Electrical Engineer Intern - Hardware",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -373878,7 +373878,7 @@
         "company_name": "Allegion",
         "id": "4ff108bb-7aa5-46ee-ba47-689ea522977e",
         "title": "Product Data Intern - Product Data",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -407261,7 +407261,7 @@
         "company_name": "Cerebras",
         "id": "5f5d0d45-6f9e-48a9-950b-5b1df2aed5ce",
         "title": "System Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
