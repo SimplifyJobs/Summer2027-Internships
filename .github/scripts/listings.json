@@ -202441,7 +202441,7 @@
         "company_name": "Intel",
         "id": "00477c84-78f9-450f-a8d3-9a9d51505a67",
         "title": "System Technology Research Engineer Intern - Foundry System Technology",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -287182,7 +287182,7 @@
         "company_name": "Qualcomm",
         "id": "6128a4f5-8798-47fb-a46b-e553d79e7c09",
         "title": "Automotive Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -380180,7 +380180,7 @@
         "company_name": "City Utilities of Springfield",
         "id": "4382c46c-8445-40f8-8a5f-d05738ce3bc0",
         "title": "Power Station CMMS Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
