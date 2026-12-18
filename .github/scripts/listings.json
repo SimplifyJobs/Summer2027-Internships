@@ -102393,7 +102393,7 @@
         "company_name": "The Nuclear Company",
         "id": "becc9f50-d65f-4749-b064-6d3e221e83da",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -267550,7 +267550,7 @@
         "company_name": "GenBio AI",
         "id": "dbf01b2f-d897-4bab-ab27-783e4710eb4e",
         "title": "Research Scientist Intern - AI Molecular Design",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -292752,7 +292752,7 @@
         "company_name": "Sony",
         "id": "cdf32eb8-9cf1-4a82-9118-d6ce6021c24e",
         "title": "Research Engineer Intern - Ethical Creative and Protective AI Lab",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -344087,7 +344087,7 @@
         "company_name": "CesiumAstro",
         "id": "c6c7ce2d-57b9-45d9-9087-85b502f4c265",
         "title": "Electrical Engineering Intern - Hardware",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Spring 2027"
@@ -364844,7 +364844,7 @@
         "company_name": "Crystal Dynamics",
         "id": "ae65cb8b-ec6b-48b7-a221-afec9b7f068d",
         "title": "Game Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -425329,7 +425329,7 @@
         "company_name": "GE Aerospace",
         "id": "abdb3b1a-cea1-4a8a-a847-0881d06d77a2",
         "title": "Programming Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -429463,5 +429463,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Evolve Technology",
+        "id": "d86007a2-41a4-4d02-a8bf-9ae9bc9a63f8",
+        "title": "Front-End Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797633261,
+        "date_posted": 1797633146,
+        "url": "https://apply.workable.com/evolv-technology/j/164E81E772/apply",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Evolve-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
