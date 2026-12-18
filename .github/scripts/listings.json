@@ -345686,7 +345686,7 @@
         "company_name": "CesiumAstro",
         "id": "27b9ae7c-3c39-4571-b244-8bd46c4974f5",
         "title": "Electrical Engineering Intern - FPGA",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -387671,7 +387671,7 @@
         "company_name": "Rockwell Automation",
         "id": "1e40d42b-78af-4ade-9855-6808a15b3996",
         "title": "Hardware Engineer Intern - Power Motion",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -398684,7 +398684,7 @@
         "company_name": "Rivian and Volkswagen Group Technologies",
         "id": "08b77727-ec34-4ef2-84fb-becb7b69ef11",
         "title": "Mechanical Lab Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
@@ -420662,7 +420662,7 @@
         "company_name": "Acumatica",
         "id": "1ea2543c-14cb-4fba-afc1-0597c23918f7",
         "title": "Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
