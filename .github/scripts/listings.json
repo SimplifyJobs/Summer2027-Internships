@@ -372178,7 +372178,7 @@
         "company_name": "Calamos Investments",
         "id": "fcad26d5-da99-4a4a-afb0-bff921831aec",
         "title": "Data Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -414170,7 +414170,7 @@
         "company_name": "McGill University",
         "id": "cf673e2e-0be8-4ce1-a80f-88c03f1f3b52",
         "title": "IT Assistant C \u2013 Web Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
