@@ -300404,7 +300404,7 @@
         "company_name": "CVS Health",
         "id": "752e7b9a-ef6d-4bb0-883b-ec5cc4e3207c",
         "title": "Innovation & Technology Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -360845,7 +360845,7 @@
         "company_name": "Blizzard Entertainment",
         "id": "a66d16d8-304f-49d6-ae57-3f9db2d9042c",
         "title": "Animation & Cinematic Tools Engineering Intern - Animation & Cinematic Tools Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -388484,7 +388484,7 @@
         "company_name": "ASML",
         "id": "a0e15362-1362-49ad-8197-c9b8bb9060bd",
         "title": "AI & Computational Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -399510,7 +399510,7 @@
         "company_name": "Roche",
         "id": "d3e4e5ce-da04-4b63-8271-001ce4b0123c",
         "title": "Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413891,7 +413891,7 @@
         "company_name": "Bristol Myers Squibb",
         "id": "963a736d-97df-4647-b481-0256fa9e397c",
         "title": "Data Science Intern - MS/PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414152,7 +414152,7 @@
         "company_name": "Royal Bank of Canada",
         "id": "dcf16908-e66c-4f4c-b085-9891a9fe7a09",
         "title": "Creditor Insurance Product Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429463,5 +429463,26 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ohiohealth",
+        "id": "3fd7253d-2183-4a1a-be02-d0335201c3de",
+        "title": "Customer Insights Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797600253,
+        "date_posted": 1797379200,
+        "url": "https://ohiohealth.wd5.myworkdayjobs.com/ohiohealthjobs/job/HYBRID---BLOM-ADMINISTRATIVE-CAMPUS/Customer-Insights-Intern_JR159438",
+        "locations": [
+            "Ohio"
+        ],
+        "company_url": "https://simplify.jobs/c/Ohiohealth",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
