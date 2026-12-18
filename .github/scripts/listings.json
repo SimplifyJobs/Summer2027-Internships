@@ -2,53 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "RTX",
-        "id": "df3e5115-f1d2-477f-b7e8-20a275bf2d04",
-        "title": "Software Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776867270,
-        "date_posted": 1776866891,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-807--1151-E-Hermans-Rd--BLDG-807/XMLNAME-2026-Raytheon-Summer-Intern--Software-Engineer--Onsite-_01840066",
-        "locations": [
-            "Tucson, AZ"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Leidos",
-        "id": "c35d1b43-249a-4765-8cf5-ae533ce5aaa6",
-        "title": "Internal Audit Data Analytics & Automation Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776867416,
-        "date_posted": 1776867126,
-        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Reston-VA/Internal-Audit-Data-Analytics---Automation-Intern_R-00181457",
-        "locations": [
-            "Reston, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/Leidos",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Axway",
         "id": "3447febd-f5d6-499f-9370-527f2e0dd2ad",
         "title": "Software Engineering Intern",
@@ -202587,7 +202540,7 @@
         "company_name": "Definity Financial",
         "id": "b83d94c7-7ca2-4da6-a521-6e5cabc072e7",
         "title": "Technology Business Administration Co-op Intern - IT Business Management",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -253007,7 +252960,7 @@
         "company_name": "Jump Trading",
         "id": "95b7110e-12cf-466a-8c11-28c72de75408",
         "title": "Campus Quantitative Researcher Intern - Trading Team PhD/Postdoc",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -305163,7 +305116,7 @@
         "company_name": "Citi",
         "id": "dc4fde37-ff4b-4326-ad59-9a80cfc0019f",
         "title": "Technology Placement Analyst Intern - Application Development",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -347938,7 +347891,7 @@
         "company_name": "Vizient",
         "id": "8fb17759-1a28-45b3-b121-6e6307c1666c",
         "title": "Data Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -352389,7 +352342,7 @@
         "company_name": "Rockwell Automation",
         "id": "c61918bd-5ada-4656-a323-df5bf5b467a8",
         "title": "Software Developer/Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
