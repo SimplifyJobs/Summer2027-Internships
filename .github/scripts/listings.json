@@ -173966,7 +173966,7 @@
         "company_name": "CIBC",
         "id": "f087940e-a5b0-4548-a6bc-e189b1848910",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -227204,7 +227204,7 @@
         "company_name": "The Aerospace Corporation",
         "id": "e9e5a7ad-e923-47e1-9db6-284c1cb7744f",
         "title": "Machine Learning Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -373856,7 +373856,7 @@
         "company_name": "Allegion",
         "id": "c3da2a5d-e097-4292-8ebf-894247eac700",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -382938,7 +382938,7 @@
         "company_name": "Moderna",
         "id": "ef9b6fb5-d879-4284-8f7a-e3bdc6e94b37",
         "title": "mRNA Design Co-op - mRNA Design Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -385438,7 +385438,7 @@
         "company_name": "Trimble",
         "id": "ce4a6b21-c387-4c6e-93d8-ae85c664d8f5",
         "title": "Workplace Experience Data and Automation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
