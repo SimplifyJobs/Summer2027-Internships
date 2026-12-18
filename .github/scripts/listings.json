@@ -173943,7 +173943,7 @@
         "company_name": "CIBC",
         "id": "5824240e-2adc-4a7c-9e37-ff62114f248e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -190126,7 +190126,7 @@
         "company_name": "The Aerospace Corporation",
         "id": "d4635072-e119-4baf-b36e-a727b1f20c52",
         "title": "Machine Learning Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -373809,7 +373809,7 @@
         "company_name": "First Bank & Trust",
         "id": "c19ddb09-a366-491b-8f74-c4e088f343a8",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -389516,7 +389516,7 @@
         "company_name": "State Street",
         "id": "c7fba807-5093-4c31-8530-a4f7cc173e57",
         "title": "Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410085,7 +410085,7 @@
         "company_name": "Rockwell Automation",
         "id": "49213335-4138-4e8d-9660-958315bf5f91",
         "title": "Robotics Integration & Development Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -411080,7 +411080,7 @@
         "company_name": "Rockwell Automation",
         "id": "975ebef6-6af1-4cc0-b9a5-c65fceec5173",
         "title": "Robotics Integration & Development Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -427626,7 +427626,7 @@
         "company_name": "Centene",
         "id": "d684e79e-2892-4925-a7ec-a8c0b87c0e5f",
         "title": "Health Equity Data Analyst Intern - Undergraduate",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429439,5 +429439,29 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Northrop Grumman",
+        "id": "fceead39-b0e5-4b02-8d4e-6728dbd1e602",
+        "title": "Hardware Electronics Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797598647,
+        "date_posted": 1797552000,
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
