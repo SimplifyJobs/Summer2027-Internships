@@ -140122,7 +140122,7 @@
         "company_name": "Medline",
         "id": "d3e9acbe-429c-41ea-ad4b-0536beab6782",
         "title": "Product Management Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -197709,7 +197709,7 @@
         "company_name": "Microsoft",
         "id": "ebc7d1a1-b5b8-4837-b209-d99b4aa18795",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -263316,7 +263316,7 @@
         "company_name": "GE Healthcare",
         "id": "dc82a841-9a85-4033-ac1d-61f15f22a355",
         "title": "Electrical Engineering Technician Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -286768,7 +286768,7 @@
         "company_name": "Meta",
         "id": "d406eb27-7b16-48d4-a6b9-5dc91655644c",
         "title": "Research Scientist Intern - Multimodal Behavioral Modeling - Hearing Science",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -306298,7 +306298,7 @@
         "company_name": "KLA",
         "id": "d9ee51f7-9dad-45c1-88c3-e43a8f0b3182",
         "title": "Product Development Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -320584,7 +320584,7 @@
         "company_name": "Quantiq",
         "id": "fef80be2-32b2-45c7-8fd7-acdeba3b2295",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -335162,7 +335162,7 @@
         "company_name": "Zurn Elkay Water Solutions",
         "id": "d56d3b77-c61d-40dc-9b97-f80a57775765",
         "title": "Electrical & Electronics Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -381968,7 +381968,7 @@
         "company_name": "McKesson",
         "id": "f28aedd1-22b4-4a36-90d1-229abb4d2321",
         "title": "CMM Technology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -390104,7 +390104,7 @@
         "company_name": "United Educators",
         "id": "fbeedce7-3f15-4e82-8eb5-14b234263cb7",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -395173,7 +395173,7 @@
         "company_name": "Meta",
         "id": "f2c9a375-f900-495f-8a2e-dce3d651f746",
         "title": "Research Scientist Intern - Agentic Robot Policy",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -412120,7 +412120,7 @@
         "company_name": "Allianz",
         "id": "eea8be04-2efd-449f-a4cf-c568e500fdf4",
         "title": "Performance Analyst Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -428230,7 +428230,7 @@
         "company_name": "Rocket Companies",
         "id": "d6ae1c65-3f4b-4166-b260-10f074529239",
         "title": "Marketing Application Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429278,7 +429278,7 @@
         "company_name": "Infleqtion",
         "id": "e20e9dce-e688-4dcb-827c-18655c84d614",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429856,6 +429856,245 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Biogen",
+        "id": "e5217e17-90e2-41dc-82d1-4ece15675868",
+        "title": "Real World Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797622040,
+        "date_posted": 1797552000,
+        "url": "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Biogen",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Synopsys",
+        "id": "378ad903-eedd-421e-96b0-5179809b1c42",
+        "title": "S&A Mechanical Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797621872,
+        "date_posted": 1797621737,
+        "url": "https://synopsys.avature.net/careers/JobDetail/20122",
+        "locations": [
+            "Canonsburg, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Synopsys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Micron Technology",
+        "id": "f9216fe2-3894-4730-a76a-0483aad08b1d",
+        "title": "SSD Firmware Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797621705,
+        "date_posted": 1797552000,
+        "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Micron-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Elevance Health",
+        "id": "fcc7fdf1-9e08-456e-b23b-eaf30b709838",
+        "title": "Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797621344,
+        "date_posted": 1797552000,
+        "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Elevance-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Proofpoint",
+        "id": "d9d9aaa0-2bff-4f98-ae91-b78911822151",
+        "title": "AI Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797621301,
+        "date_posted": 1797552000,
+        "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
+        "locations": [
+            "Washington",
+            "Toronto, ON, Canada",
+            "California",
+            "Texas",
+            "Florida",
+            "NYC",
+            "Illinois"
+        ],
+        "company_url": "https://simplify.jobs/c/Proofpoint",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Nokia",
+        "id": "0a131b9d-dbf2-483f-a235-c9a140b80920",
+        "title": "RFIC Design Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797621339,
+        "date_posted": 1797621159,
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011",
+        "locations": [
+            "New Providence, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Nokia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Oil-Dri Corporation of America",
+        "id": "c248b9ca-7a06-4ade-8f6b-15c2a6b79435",
+        "title": "Application Delivery Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797621121,
+        "date_posted": 1797573600,
+        "url": "https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Oil-Dri",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lucid Motors",
+        "id": "61a42d62-3b68-4c6a-935a-1575709d088c",
+        "title": "Advanced Manufacturing Technology Intern - Tech Development",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797620901,
+        "date_posted": 1797615789,
+        "url": "https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007",
+        "locations": [
+            "Phoenix, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Lucid-Motors",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Rubrik",
+        "id": "251f68af-63ba-4d6f-a160-def79c0f4874",
+        "title": "Product Management Intern - MBA",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797620912,
+        "date_posted": 1797620169,
+        "url": "https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rubrik",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "MBA",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Rubrik",
+        "id": "fe5c4fdb-f07a-4286-a1fd-add3580079f2",
+        "title": "Product Management Intern - MBA",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797620850,
+        "date_posted": 1797619500,
+        "url": "https://www.rubrik.com/company/careers/departments/job.8306451?gh_jid=8306451",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Rubrik",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "MBA",
+            "PhD"
         ]
     }
 ]
