@@ -292336,7 +292336,7 @@
         "company_name": "Leonardo",
         "id": "28838c9c-1d54-4f35-ba17-e5543e9cbdeb",
         "title": "Analytics Engineer Industrial Placement Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -400111,7 +400111,7 @@
         "company_name": "Skyworks",
         "id": "e32db610-407f-4227-8414-30ed8774fabd",
         "title": "RFIC Design Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
