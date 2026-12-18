@@ -189982,7 +189982,7 @@
         "company_name": "Garmin",
         "id": "81f5a173-5b4c-444a-ad18-56f5e832b4ce",
         "title": "Cartography Technician Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -236277,7 +236277,7 @@
         "company_name": "Marvell",
         "id": "6f7bf192-fce8-4fd8-b5b2-80bea38e4c1e",
         "title": "Data Center Silicon Hardware Engineering Intern Co-op - BS",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -362584,7 +362584,7 @@
         "company_name": "GM Financial",
         "id": "246b7e44-d669-439e-b813-5ac37fd15240",
         "title": "Product Owner Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -371743,7 +371743,7 @@
         "company_name": "Milliman",
         "id": "4592cc0c-9bc7-4dac-906c-98fd4fc8f71d",
         "title": "AI Product Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -390057,7 +390057,7 @@
         "company_name": "Garmin",
         "id": "958517a5-2a86-403b-b4db-36ff11665b4a",
         "title": "Technician Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
