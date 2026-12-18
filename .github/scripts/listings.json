@@ -189960,7 +189960,7 @@
         "company_name": "Garmin",
         "id": "e8d536f6-1407-4e2e-9a66-49ce1606fdf5",
         "title": "Cartography Technician Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -288624,7 +288624,7 @@
         "company_name": "Johnson & Johnson",
         "id": "c9f2736c-ca54-46f8-98a1-81570a3bd159",
         "title": "Quality Data Science Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -325859,7 +325859,7 @@
         "company_name": "Cartesian Systems",
         "id": "a10f6985-4ead-4559-a478-0bdbae54544d",
         "title": "Research Assistant Micro-Intern - IAP - Alumni Host",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
