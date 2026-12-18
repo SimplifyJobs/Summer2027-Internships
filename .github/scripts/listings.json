@@ -292947,7 +292947,7 @@
         "company_name": "Intel",
         "id": "3a9db7a0-7d9e-4ab8-bf19-e02a354de08f",
         "title": "AI Data Science / Software Engineering PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -325545,7 +325545,7 @@
         "company_name": "Itron",
         "id": "13f44310-92f3-43a5-bc53-fd9a9ef15ca8",
         "title": "Systems Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Spring 2027"
         ],
@@ -428682,6 +428682,169 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Corsair",
+        "id": "e42934fc-6381-4fe3-b31f-e223022616d5",
+        "title": "Data Scientist Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797561904,
+        "date_posted": 1797561767,
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Corsair",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Barracuda Networks",
+        "id": "6ade82f1-dc04-4dff-bdcf-3b7e470348c9",
+        "title": "Marketing Data Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797561904,
+        "date_posted": 1797561752,
+        "url": "https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false",
+        "locations": [
+            "Campbell, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/BarracudaNetworks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tesla",
+        "id": "f0fecf84-d1b5-486a-98d3-f14ec0c10b3d",
+        "title": "Mobile Applications Intern - Automated Diagnostics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797561750,
+        "date_posted": 1797561659,
+        "url": "https://www.tesla.com/careers/search/job/292512",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tesla",
+        "id": "bd56bba8-0e52-4875-842d-95672f25f4b6",
+        "title": "Software Engineer Intern - Module Infrastructure, Terafab",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797561575,
+        "date_posted": 1797561497,
+        "url": "https://www.tesla.com/careers/search/job/293401",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The State Bar of California",
+        "id": "8da2e2ad-a304-40bd-a173-2f3a020dd8da",
+        "title": "Tech Internship - Office of Chief Trial Counsel",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797561550,
+        "date_posted": 1797561417,
+        "url": "https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155",
+        "locations": [
+            "LA"
+        ],
+        "company_url": "https://simplify.jobs/c/The-State-Bar-Of-California",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tesla",
+        "id": "6ed3c38b-bd29-4731-a694-c33a7d299610",
+        "title": "Software Engineer Intern - Cell Data Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797561566,
+        "date_posted": 1797561536,
+        "url": "https://www.tesla.com/careers/search/job/293227",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Netflix",
+        "id": "8ed8ac9b-b854-457c-aff3-e780b1a73184",
+        "title": "Video Algorithms & Media Systems Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1797561439,
+        "date_posted": 1797561252,
+        "url": "https://explore.jobs.netflix.net/careers/job/790320138886",
+        "locations": [
+            "LA",
+            "Los Gatos, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Netflix",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
