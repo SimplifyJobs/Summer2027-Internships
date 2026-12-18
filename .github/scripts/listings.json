@@ -159494,7 +159494,7 @@
         "company_name": "John Deere",
         "id": "7a0bdcf4-53bf-4783-b4b4-4c79dd8fa54a",
         "title": "Application Engineering Intern - JDPS Application Engineering - Product Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -159932,7 +159932,7 @@
         "company_name": "Texas Instruments",
         "id": "7a74c2ea-0373-4933-9cde-8b4f1a84218e",
         "title": "Design Verification Engineer Intern - MS/PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -207051,7 +207051,7 @@
         "company_name": "Texas Instruments",
         "id": "696cf536-6f27-475f-9d1f-b08d4cfc909a",
         "title": "Information Technology Intern - Data Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -298040,7 +298040,7 @@
         "company_name": "L3Harris Technologies",
         "id": "95d0fbdb-14f6-4eaf-a46b-3f06591a562b",
         "title": "Image Processing Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -299505,7 +299505,7 @@
         "company_name": "Meta",
         "id": "8b599158-a049-4b75-ae8c-b77507baaa9a",
         "title": "Research Scientist Intern - Multi-Agent Systems and Memory",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -306227,7 +306227,7 @@
         "company_name": "KLA Corporation",
         "id": "7214eb70-898d-47c5-a40b-c7d29bea42dd",
         "title": "Product Development Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -368809,7 +368809,7 @@
         "company_name": "Marias Technology",
         "id": "7a1cd48c-673b-4540-99e2-41bf53c586d4",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -422923,7 +422923,7 @@
         "company_name": "Sony",
         "id": "8f5e0302-a070-4063-82ec-08e78cf2c79f",
         "title": "Research Intern - Self-evolving Multimodal Foundation Models",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -427041,7 +427041,7 @@
         "company_name": "The Home Depot",
         "id": "6d802e7f-6e60-429d-a194-23349be895fb",
         "title": "Business Operations & Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
