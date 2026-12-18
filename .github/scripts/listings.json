@@ -371126,7 +371126,7 @@
         "company_name": "Garmin",
         "id": "2df361ca-7087-4c24-832b-d8036876c7c3",
         "title": "Software Engineer Intern - Web/Mobile",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -387578,7 +387578,7 @@
         "company_name": "Garmin",
         "id": "2e24c2d3-b300-4ad1-b52e-865a4ec23112",
         "title": "Embedded Software Engineer Intern - Audio Products",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -429437,5 +429437,215 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "AECOM",
+        "id": "e0ad8478-b785-4968-ab4c-425735d53999",
+        "title": "Project Support Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797607622,
+        "date_posted": 1797603917,
+        "url": "https://jobs.smartrecruiters.com/AECOM2/744000167898229",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/AECOM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Marvell",
+        "id": "bc5d2300-26b1-426c-af27-2cc2e84031e0",
+        "title": "Digital IC Design Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797607082,
+        "date_posted": 1797552000,
+        "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853-1",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Marvell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Continental Properties",
+        "id": "3702cd33-dca4-4e23-a238-8762d262c374",
+        "title": "Data Governance Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797607094,
+        "date_posted": 1797606927,
+        "url": "https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699",
+        "locations": [
+            "Menomonee Falls, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Continental-Properties",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Copart",
+        "id": "c0e32206-7044-4342-9623-9b10a5010afe",
+        "title": "Software Engineer Intern - ERP",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797606980,
+        "date_posted": 1797552000,
+        "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Copart",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Teknor Apex Company",
+        "id": "e40eaa6d-9a49-4239-9e7f-ab2270d280bc",
+        "title": "Customer Service Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797606953,
+        "date_posted": 1797606805,
+        "url": "https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=51631550-1015-420c-a009-8941f4f7761b",
+        "locations": [
+            "Pawtucket, RI"
+        ],
+        "company_url": "https://simplify.jobs/c/TeknorApexCompany",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Teknor Apex Company",
+        "id": "a790b0e1-b6ef-47fa-a757-2ecacc35bee3",
+        "title": "Analytics Engineer Co-op",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797606961,
+        "date_posted": 1797606804,
+        "url": "https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=71156a2f-bdb2-4df6-940a-3692230c6a17",
+        "locations": [
+            "Pawtucket, RI"
+        ],
+        "company_url": "https://simplify.jobs/c/TeknorApexCompany",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Learfield",
+        "id": "343de1ba-e106-4e1f-abba-f593e61b4a7e",
+        "title": "Partner Intelligence Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797606544,
+        "date_posted": 1797552000,
+        "url": "https://learfield.wd5.myworkdayjobs.com/Learfield/job/Dallas-TX/Partner-Intelligence-Intern_R101680-1",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Learfield",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SIDEARM Sports",
+        "id": "fbb66c28-510c-4fd7-8b33-73f6d61839ad",
+        "title": "Partner Intelligence Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797606365,
+        "date_posted": 1797552000,
+        "url": "https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SIDEARM-Sports",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Shell",
+        "id": "aa46dad2-95d5-4c36-8a29-e3bd34d0a2fa",
+        "title": "Digital Technology Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797606221,
+        "date_posted": 1797552000,
+        "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Shell",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
     }
 ]
