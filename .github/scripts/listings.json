@@ -257114,7 +257114,7 @@
         "company_name": "General Motors",
         "id": "a251a7a4-2be2-4567-8c27-fe56f705f40e",
         "title": "Machine Learning Intern - Autonomous Vehicles - Software Validation",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -282364,7 +282364,7 @@
         "company_name": "General Motors",
         "id": "8efc5434-3c49-410a-90f6-5f6124037e2b",
         "title": "Product Management Intern - Vehicle Autonomy",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -340004,7 +340004,7 @@
         "company_name": "NASA Jet Propulsion Laboratory",
         "id": "e04d6353-4982-4bf4-ac14-0b166b6ecaaa",
         "title": "Electrical & Computer Engineering Intern - Flight Communications and Tracking Section - GNSS, Radiometric & Gravity Sensing Instruments Group",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
