@@ -179568,7 +179568,7 @@
         "company_name": "Dick's Sporting Goods",
         "id": "1ab411c4-7013-4eeb-8835-d8bb9baa3f39",
         "title": "Product Management Intern - Corporate Internship",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -275486,7 +275486,7 @@
         "company_name": "Meta",
         "id": "64637111-fb7f-4295-8b83-7b7151491131",
         "title": "Research Scientist Intern - Robotics",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -362958,7 +362958,7 @@
         "company_name": "Punchcut",
         "id": "909a8be2-be56-4b49-afc5-12397e8e0576",
         "title": "Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -393144,7 +393144,7 @@
         "company_name": "Garmin",
         "id": "9cfa9844-5aa1-4ef4-ab64-634600a09544",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -423557,7 +423557,7 @@
         "company_name": "SAAZ Micro",
         "id": "f73c85c4-ae49-4e55-92aa-1e7465fd69b2",
         "title": "Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
