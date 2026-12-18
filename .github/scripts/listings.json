@@ -429647,5 +429647,100 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Sompo International Holdings",
+        "id": "5c2bad72-fc3a-4540-aa57-7b2708fefd21",
+        "title": "Data Governance Intern - Insurance Operations Team",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797608705,
+        "date_posted": 1797552000,
+        "url": "https://endurance.wd103.myworkdayjobs.com/SompoInternational/job/New-York-City-New-York/Data-Governance-Intern_R4820",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Sompo-International-Holdings",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Brookhaven Lab",
+        "id": "be8e45d9-c138-4be0-a22a-6742391ff4eb",
+        "title": "Student Assistant Intern - High-Frequency ASIC Design",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797607837,
+        "date_posted": 1797552000,
+        "url": "https://bnl.wd1.myworkdayjobs.com/externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849",
+        "locations": [
+            "Upton, Brookhaven, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Brookhaven-Lab",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Envita Solutions",
+        "id": "65a0d4c0-4089-4637-8174-d95fc4813de1",
+        "title": "Data Analyst Intern - Operations",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797607845,
+        "date_posted": 1797552000,
+        "url": "https://thgrp.wd12.myworkdayjobs.com/envita/job/Remote/Data-Analyst-Operations-Intern_R-1938",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Envita-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "PODS",
+        "id": "ab8ca9fd-72c4-49c4-a7a7-ba613d25b7f4",
+        "title": "Marketing Analytics/Business Intelligence Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797607842,
+        "date_posted": 1797607734,
+        "url": "https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a",
+        "locations": [
+            "Clearwater, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/PODS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
