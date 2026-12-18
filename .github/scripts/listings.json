@@ -244508,7 +244508,7 @@
         "company_name": "Marvell",
         "id": "b7f5b1b5-57c0-4ea9-9a41-caf94e3e5ad8",
         "title": "Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -315440,7 +315440,7 @@
         "company_name": "Bridge Neurotech",
         "id": "b4f29a88-6c81-4e77-b066-260acc9ce202",
         "title": "Machine Learning Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -346286,7 +346286,7 @@
         "company_name": "Schweitzer Engineering Laboratories",
         "id": "e46db8b4-5fd0-4667-a875-cfb503bd75ac",
         "title": "Hardware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -353106,7 +353106,7 @@
         "company_name": "Rockwell Automation",
         "id": "fce71d08-ec97-468e-aa90-37ca3597e43f",
         "title": "Software Developer/Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
