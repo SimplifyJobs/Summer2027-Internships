@@ -180453,7 +180453,7 @@
         "company_name": "Vertiv",
         "id": "ee26f84b-8716-4224-b62a-7396f372fe1c",
         "title": "Design Engineer Intern - Graduate-Level - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -284610,7 +284610,7 @@
         "company_name": "Duolingo",
         "id": "ff059d9c-66eb-461f-8f3f-dce895cbbcff",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -362469,7 +362469,7 @@
         "company_name": "GM Financial",
         "id": "d95747a2-4b74-4eea-a69c-5530f6a261a7",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -381575,7 +381575,7 @@
         "company_name": "Micron Technology",
         "id": "921bc19c-70f5-495e-be4e-0b4468575ae3",
         "title": "DRAM Customer Enablement Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -389540,7 +389540,7 @@
         "company_name": "State Street",
         "id": "8aa16404-864c-42f8-981e-dee25f5c4307",
         "title": "Enterprise Risk Management \u2013 Interest Rate Risk Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -395730,7 +395730,7 @@
         "company_name": "Manulife Financial",
         "id": "a546b2ab-0555-4844-9e84-1c4f4697ccb5",
         "title": "Business Intelligence Analyst Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -412947,7 +412947,7 @@
         "company_name": "Synopsys",
         "id": "ae5814c4-9128-403f-b1e8-c419e986235f",
         "title": "Agentic AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413261,7 +413261,7 @@
         "company_name": "T-Mobile",
         "id": "906cc64b-3a32-451e-b081-5cded6da415b",
         "title": "Fintech Platforms Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429223,6 +429223,219 @@
             "Philadelphia, PA"
         ],
         "company_url": "https://simplify.jobs/c/City-Of-Philadelphia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Northrop Grumman",
+        "id": "824818a5-4410-4f46-b9e2-5c1ac74ea90c",
+        "title": "Embedded Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797591323,
+        "date_posted": 1797552000,
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Northrop Grumman",
+        "id": "2fb8216a-906a-4b5f-a731-81778b96edfe",
+        "title": "Software Digital Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797591316,
+        "date_posted": 1797552000,
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Northrop-Grumman",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Veolia",
+        "id": "1c0b3a83-e4a4-411d-b934-aa145c6d33c9",
+        "title": "Manufacturing Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797591242,
+        "date_posted": 1797520984,
+        "url": "https://jobs.smartrecruiters.com/Veolia/744000167701749",
+        "locations": [
+            "Boulder, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Veolia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infleqtion",
+        "id": "f2c170d2-4a72-45cf-bdb0-2f4a6bcc56ff",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797590589,
+        "date_posted": 1797590415,
+        "url": "https://apply.workable.com/infleqtion/j/C9C9A6A200/apply",
+        "locations": [
+            "Boulder, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Infleqtion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infleqtion",
+        "id": "e20e9dce-e688-4dcb-827c-18655c84d614",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797590591,
+        "date_posted": 1797590416,
+        "url": "https://apply.workable.com/infleqtion/j/762CA7A812/apply",
+        "locations": [
+            "Madison, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Infleqtion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infleqtion",
+        "id": "da9d9471-8b37-4378-8e09-fba3a159599b",
+        "title": "Embedded Systems Intern - Hardware Acceleration for QEC",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797590589,
+        "date_posted": 1797590414,
+        "url": "https://apply.workable.com/infleqtion/j/588EF5FDD7/apply",
+        "locations": [
+            "Madison, WI",
+            "Chicago, IL",
+            "Louisville, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Infleqtion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infleqtion",
+        "id": "6757830f-f771-47fc-9d9a-df816bca557d",
+        "title": "Embedded Systems Intern - Distributed Online Decoders",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797590590,
+        "date_posted": 1797590415,
+        "url": "https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply",
+        "locations": [
+            "Madison, WI",
+            "Chicago, IL",
+            "Louisville, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Infleqtion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infleqtion",
+        "id": "0f71552f-e4ed-419c-b53b-7f05cfde40df",
+        "title": "Embedded Systems Intern - Time-Sensitive Networks",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797590599,
+        "date_posted": 1797590415,
+        "url": "https://apply.workable.com/infleqtion/j/08C5925B21/apply",
+        "locations": [
+            "Madison, WI",
+            "Chicago, IL",
+            "Louisville, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Infleqtion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Infleqtion",
+        "id": "3d27c960-8e56-4eca-a1ae-3a8959a96c98",
+        "title": "QGG Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797590595,
+        "date_posted": 1797590415,
+        "url": "https://apply.workable.com/infleqtion/j/7AB448C2A1/apply",
+        "locations": [
+            "Louisville, KY"
+        ],
+        "company_url": "https://simplify.jobs/c/Infleqtion",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
