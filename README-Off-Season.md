@@ -20503,7 +20503,7 @@ We're back! Use this repo to share and keep track of software, tech, CS, PM, qua
 <tr>
 <td><strong><a href="https://simplify.jobs/c/Garmin?utm_source=GHList&utm_medium=company">Garmin</a></strong></td>
 <td>Cartography Technician Intern</td>
-<td>Yarmouth, ME</td>
+<td>Olathe, KS</td>
 <td>Winter 2026</td>
 <td>🔒</td>
 <td>3mo</td>
@@ -20511,7 +20511,7 @@ We're back! Use this repo to share and keep track of software, tech, CS, PM, qua
 <tr>
 <td>↳</td>
 <td>Cartography Technician Intern</td>
-<td>Olathe, KS</td>
+<td>Yarmouth, ME</td>
 <td>Winter 2026</td>
 <td>🔒</td>
 <td>3mo</td>
