@@ -1,29 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "80da4b08-dbef-443a-8cb9-63547e51becf",
-        "title": "Data Analyst Project Intern - TikTok Shop - Data Science",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776849121,
-        "date_posted": 1776849038,
-        "url": "https://lifeattiktok.com/search/7630767896739154229",
-        "locations": [
-            "London, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "RTX",
         "id": "df3e5115-f1d2-477f-b7e8-20a275bf2d04",
@@ -88247,7 +88224,7 @@
         "company_name": "Squarepoint Capital",
         "id": "2c334a12-438c-49bb-8cf8-53a3ebc22b33",
         "title": "Intern Quant Researcher",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -165581,7 +165558,7 @@
         "company_name": "Composio",
         "id": "2aabd5c0-f81b-4d9c-9139-941364641e32",
         "title": "Forward Deployed Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Winter 2027"
@@ -166564,29 +166541,6 @@
         "date_updated": 1788459682,
         "date_posted": 1777425028,
         "url": "https://lifeattiktok.com/search/7633670871815670069",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "TikTok",
-        "id": "4d6f0e26-8466-48bb-bb61-829dede5babb",
-        "title": "Applied Scientist Intern - Business Integrity - Global Frontier Tech Recruitment Program",
-        "active": true,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1788459682,
-        "date_posted": 1776849038,
-        "url": "https://lifeattiktok.com/search/7631063087262419205",
         "locations": [
             "San Jose, CA"
         ],
@@ -392912,7 +392866,7 @@
         "company_name": "Synopsys",
         "id": "049e71f8-3beb-4b14-8569-e8b0ff0394a6",
         "title": "Computational Mechanics & Meshing Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410222,7 +410176,7 @@
         "company_name": "Basecamp Research",
         "id": "1cf44b0c-c143-4947-bd84-fbd79815e2a0",
         "title": "AI for Biology Fellow",
-        "active": false,
+        "active": true,
         "terms": [
             "Spring 2027",
             "Summer 2027"
@@ -413421,7 +413375,7 @@
         "company_name": "T-Mobile",
         "id": "121bdbde-b703-4178-82fe-b3c1ba1023b6",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -419870,7 +419824,7 @@
         "company_name": "WSP",
         "id": "1413bde4-80fe-442c-b37e-eaf80c3b797e",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -424396,7 +424350,7 @@
         "company_name": "TerraPower",
         "id": "0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3",
         "title": "AI Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
