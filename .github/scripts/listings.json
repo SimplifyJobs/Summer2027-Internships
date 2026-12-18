@@ -111248,7 +111248,7 @@
         "company_name": "Composio",
         "id": "4c0cebd4-5e15-474e-8493-34860927bdfb",
         "title": "Fullstack Engineer Intern - Product Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026",
             "Winter 2027"
@@ -140283,7 +140283,7 @@
         "company_name": "The Home Depot",
         "id": "344cba34-8972-4eb0-b47d-64f9893987bc",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -194614,7 +194614,7 @@
         "company_name": "Vertiv",
         "id": "571e7550-1637-482e-9a38-7d49957afb03",
         "title": "Innovation Lab Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -196281,7 +196281,7 @@
         "company_name": "Emerson Electric",
         "id": "3e5d828e-8ac8-4e89-a534-9174541b21e0",
         "title": "Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -200652,7 +200652,7 @@
         "company_name": "Dell Technologies",
         "id": "56507840-b0ca-4031-86ae-cf5561db3a62",
         "title": "Hardware Engineering Intern - Infrastructure Solutions Group",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -330350,7 +330350,7 @@
         "company_name": "Texas Instruments",
         "id": "454f5cb6-0407-45a2-9b83-68b623649ee9",
         "title": "Layout Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -350297,7 +350297,7 @@
         "company_name": "Meta",
         "id": "626d4952-bced-472c-a267-7aaf06e5a54f",
         "title": "Research Scientist Intern - Foundation Model Optimization",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -401066,7 +401066,7 @@
         "company_name": "Skyworks",
         "id": "3c3ac0a5-ac41-403f-9ed3-18a908145939",
         "title": "Bulk and Surface Acoustic Filter Design Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -403150,7 +403150,7 @@
         "company_name": "ASML",
         "id": "211b58dc-9583-41b0-b9d1-8c227427969e",
         "title": "Data Engineer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -407863,7 +407863,7 @@
         "company_name": "Callaway Golf",
         "id": "2247704b-93b0-4876-ad62-d4f545683157",
         "title": "Business Data Reporting and Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -422853,7 +422853,7 @@
         "company_name": "Bloomberg Industry Group",
         "id": "24451540-973e-4777-9834-52e526326255",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -428822,6 +428822,30 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Netflix",
+        "id": "5b8f718b-3ea3-4d5e-ab10-cbb4d63bb461",
+        "title": "Internet Measurement Research Intern - Openconnect Edge & Traffic Control",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797587330,
+        "date_posted": 1797552404,
+        "url": "https://explore.jobs.netflix.net/careers/job/790320171999",
+        "locations": [
+            "LA",
+            "Los Gatos, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Netflix",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
