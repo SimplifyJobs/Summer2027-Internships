@@ -253826,7 +253826,7 @@
         "company_name": "Garmin",
         "id": "29cc1917-c9cb-4752-93da-a7dcf67711dd",
         "title": "Electronics Technician Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -296824,7 +296824,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "ca54c597-62db-4da0-94dc-586e386ef525",
         "title": "AI and Estimation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -330329,7 +330329,7 @@
         "company_name": "Aries Global",
         "id": "5f5e08f2-71d3-4ae2-b01c-1c9c38deb834",
         "title": "Data Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -385984,7 +385984,7 @@
         "company_name": "Intel",
         "id": "67871974-bf66-4af8-bea9-b49556179f85",
         "title": "Semiconductor Device Modeling PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -389606,7 +389606,7 @@
         "company_name": "ASML",
         "id": "e58b2d10-3f41-485d-99f7-465da01af38c",
         "title": "Test Bench Automation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
