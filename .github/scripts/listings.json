@@ -228565,7 +228565,7 @@
         "company_name": "Waymo",
         "id": "e9282391-e76d-43c0-99fe-824b03704b2c",
         "title": "Machine Learning Engineer Intern - MS/PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -261667,7 +261667,7 @@
         "company_name": "Garmin",
         "id": "f87f1cf8-6161-4a20-b5d3-f7447b03011f",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -395920,7 +395920,7 @@
         "company_name": "Vertiv",
         "id": "935dd2f8-3dd7-4e0e-a3f2-cede89f4a6bc",
         "title": "Software Engineering Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -427648,7 +427648,7 @@
         "company_name": "Boston Dynamics",
         "id": "b8cf1007-c333-43a8-af10-7202b9e0c798",
         "title": "Systems Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
