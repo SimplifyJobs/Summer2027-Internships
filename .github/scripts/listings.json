@@ -180528,7 +180528,7 @@
         "company_name": "Capital One",
         "id": "4ba115ac-a103-4581-a244-f76fc0921727",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -180813,7 +180813,7 @@
         "company_name": "Texas Instruments",
         "id": "4541a435-1ca3-46a8-bee0-4dfed42c0785",
         "title": "Product Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -184159,7 +184159,7 @@
         "company_name": "Coinbase",
         "id": "52c6c00b-0538-4eae-ba83-7a32198496a7",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -229188,7 +229188,7 @@
         "company_name": "Rippling",
         "id": "2d6b647d-ac44-4539-b4ac-403a696b90b1",
         "title": "Data Science Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -246538,7 +246538,7 @@
         "company_name": "Marvell",
         "id": "600e8939-a252-4ab1-830d-2aaf90c3306f",
         "title": "IC Validation Engineer Intern Co-op - BS/MS",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -276343,7 +276343,7 @@
         "company_name": "SOTI",
         "id": "5a9c248b-5634-44dd-9b96-6ded37b08405",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -387623,7 +387623,7 @@
         "company_name": "Rockwell Automation",
         "id": "4f090630-c6e8-4544-b9c1-3de27aef2355",
         "title": "Hardware Engineer Intern - Power Motion",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -402195,7 +402195,7 @@
         "company_name": "Smartsheet",
         "id": "5fc816b7-d437-4439-b4a8-5994740d3a6d",
         "title": "Software Engineering Intern - Subscriptions Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -403242,7 +403242,7 @@
         "company_name": "Smartsheet",
         "id": "4f4c81e3-a2cb-4366-9461-dbdbe0d9527b",
         "title": "Product Management Intern - AI Experiences Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
