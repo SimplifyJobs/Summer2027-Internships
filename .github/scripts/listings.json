@@ -175466,7 +175466,7 @@
         "company_name": "Scale AI",
         "id": "58cf8fe8-1a98-42de-92d9-2a915d02739d",
         "title": "Software Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -195027,7 +195027,7 @@
         "company_name": "Garmin",
         "id": "5322aece-0e58-4f57-8a8a-26a75fa8f783",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -356517,7 +356517,7 @@
         "company_name": "Moderna",
         "id": "48ddcede-c790-46a9-878d-5e906722c469",
         "title": "Investigator Site Budgets & Contracts Co-op - Data Integration & Reporting",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
