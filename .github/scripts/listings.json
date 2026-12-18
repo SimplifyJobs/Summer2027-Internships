@@ -227509,7 +227509,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -284610,7 +284610,7 @@
         "company_name": "Duolingo",
         "id": "ff059d9c-66eb-461f-8f3f-dce895cbbcff",
         "title": "Data Scientist Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -372152,7 +372152,7 @@
         "company_name": "Calamos Investments",
         "id": "eb5a0fb6-8e03-4923-bdf3-46ea4a7a17ae",
         "title": "Information Technology Research Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -372225,7 +372225,7 @@
         "company_name": "Calamos Investments",
         "id": "fcad26d5-da99-4a4a-afb0-bff921831aec",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -385582,7 +385582,7 @@
         "company_name": "Camping World",
         "id": "d7f49d9d-c256-435c-90cc-13a2113ea090",
         "title": "BI & AI Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409620,7 +409620,7 @@
         "company_name": "RTX",
         "id": "58b5a69c-0384-49c5-89c0-c53ded070263",
         "title": "Networking Research Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410333,7 +410333,7 @@
         "company_name": "CrowdStrike",
         "id": "b5173c54-fcf1-43ed-9097-333a19a3a8ed",
         "title": "IT Launch Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413330,7 +413330,7 @@
         "company_name": "T-Mobile",
         "id": "94cc829e-89ec-46d2-b39a-3c7032fe7fef",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
