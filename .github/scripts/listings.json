@@ -430407,5 +430407,30 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Astera Labs",
+        "id": "cd733658-4163-47e0-b14d-0574aa81bb28",
+        "title": "Signal Integrity Engineer Intern",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1797710052,
+        "date_posted": 1797709935,
+        "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/AsteraLabs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
     }
 ]
