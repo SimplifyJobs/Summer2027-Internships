@@ -1,99 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "RTX",
-        "id": "7a9007b5-0d51-454b-8705-556a660e58e2",
-        "title": "Analyst Business Systems and Transformation Intern - Analyst Business Systems & Transformation",
-        "active": false,
-        "terms": [
-            "Fall 2026",
-            "Summer 2026",
-            "Winter 2026"
-        ],
-        "date_updated": 1776906688,
-        "date_posted": 1776906467,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Stage---Automne-2026---Analyste-systmes-d-affaires-et-transformation---Internship-Fall-2026---Analyst-Business-Systems---Transformation_01837757",
-        "locations": [
-            "Longueuil, QC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "TikTok",
-        "id": "1ed2eb99-0aad-44c5-a7ec-2987bd71cfc3",
-        "title": "Data Product Manager Project Intern - Monetization",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776906721,
-        "date_posted": 1776906606,
-        "url": "https://lifeattiktok.com/search/7631277919231625525",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Anduril",
-        "id": "a5a74a79-9e57-4bc6-b89d-a5635316f006",
-        "title": "Software Engineer Intern - Warfighter Systems",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1776906974,
-        "date_posted": 1776906621,
-        "url": "https://boards.greenhouse.io/andurilindustries/jobs/5117558007",
-        "locations": [
-            "Bellevue, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Anduril",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "RTX",
-        "id": "14d22aac-7a5a-42f8-8940-de8c54d85d29",
-        "title": "Engine Controls & Accessories Technical Services Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026",
-            "Fall 2026"
-        ],
-        "date_updated": 1776906834,
-        "date_posted": 1776906468,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Stage-Automne-2026---Service-Technique-des-Accessoires-Moteurs---Internship-Fall-2026---Engine-Controls---Accessories-Technical-Services_01839788",
-        "locations": [
-            "Longueuil, QC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "General Dynamics Mission Systems",
         "id": "9430a201-fe3c-436a-9cb4-361fb296ee24",
@@ -119659,7 +119566,7 @@
         "company_name": "Tesla",
         "id": "7e502eb4-3d9c-4f91-8e83-a471504d8a4b",
         "title": "Internship - Fullstack Engineer - Applications Engineering - Winter/Spring 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -158606,7 +158513,7 @@
         "company_name": "Texas Instruments",
         "id": "0eb42ce5-1545-42e1-b143-30809529deb0",
         "title": "Packaging Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -166661,7 +166568,7 @@
         "company_name": "Tesla",
         "id": "da56c477-505d-47e8-8a53-536887f0784e",
         "title": "Software Integration Engineer Intern - Optimus",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Spring 2027"
@@ -244944,7 +244851,7 @@
         "company_name": "Rubrik",
         "id": "1b6f6beb-1306-4f97-9f9c-00aec3c4fb68",
         "title": "Product Growth Intern - MBA",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412973,7 +412880,7 @@
         "company_name": "Tiffany & Co.",
         "id": "28fed68d-e21d-4f19-a42a-b2a0147da2bc",
         "title": "Product Marketing Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -427686,7 +427593,7 @@
         "company_name": "Veolia",
         "id": "1c0b3a83-e4a4-411d-b934-aa145c6d33c9",
         "title": "Manufacturing Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
