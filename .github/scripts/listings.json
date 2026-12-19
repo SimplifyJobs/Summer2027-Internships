@@ -81080,7 +81080,7 @@
         "company_name": "Phonic",
         "id": "dad82669-969e-46be-b826-6a55e2428723",
         "title": "Machine Learning Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -82659,7 +82659,7 @@
         "company_name": "Optiver",
         "id": "a547349d-335a-4ac3-97e7-5f3616c53eae",
         "title": "FPGA Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -225821,7 +225821,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -376402,7 +376402,7 @@
         "company_name": "Texas Instruments",
         "id": "a5c7cf18-e98f-4038-b97a-b2892fc5e469",
         "title": "Web Marketing Intern - Digital Experience Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -408444,7 +408444,7 @@
         "company_name": "Rockwell Automation",
         "id": "c5f509d1-3152-4be2-8460-e02142bbc96b",
         "title": "Robotics Research Co-op - Computer Vision",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420315,7 +420315,7 @@
         "company_name": "CSL",
         "id": "c6e640d6-f2a5-4ee2-81d9-19a79f24acab",
         "title": "Data Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -430445,5 +430445,47 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Redwood Research",
+        "id": "860eb396-9db2-4e40-bdff-8096c0e54d00",
+        "title": "Empirical Research Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797648848,
+        "date_posted": 1797638400,
+        "url": "https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true",
+        "locations": [
+            "Berkeley, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Redwood-Research",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Revolution Medicines",
+        "id": "8644fc48-aafa-4fcc-a209-9ed31d507c60",
+        "title": "R&D Information Operations Intern - Research Informatics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797648521,
+        "date_posted": 1797639428,
+        "url": "https://www.revmed.com/careers-list/?gh_jid=8238215003",
+        "locations": [
+            "Redwood City, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/RevMed",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
