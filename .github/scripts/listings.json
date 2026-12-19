@@ -430381,5 +430381,31 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Exowatt",
+        "id": "7ff96ed3-be01-4f9c-8a9a-a08acf9f9411",
+        "title": "Physical Systems & AI Intern - Austin",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797693709,
+        "date_posted": 1797693631,
+        "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply",
+        "locations": [
+            "Austin, TX",
+            "Miami, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Exowatt",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
     }
 ]
