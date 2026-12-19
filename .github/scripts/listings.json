@@ -2,123 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "9430a201-fe3c-436a-9cb4-361fb296ee24",
-        "title": "Intern Software Engineer",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776924721,
-        "date_posted": 1776924586,
-        "url": "https://careers-gdms.icims.com/jobs/72207/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Orlando, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "2d1c65d4-0d7c-4c1e-99ac-ab19b5c598da",
-        "title": "Intern Software Engineer",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776924721,
-        "date_posted": 1776924586,
-        "url": "https://careers-gdms.icims.com/jobs/72206/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Orlando, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "fb93c5fe-e189-43a9-a31a-f841ecf9743e",
-        "title": "Intern Software Engineer",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776924721,
-        "date_posted": 1776924586,
-        "url": "https://careers-gdms.icims.com/jobs/72208/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Orlando, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Halliburton",
-        "id": "75d6263f-2c21-46a5-90cc-31fedebf6aba",
-        "title": "Data Scientist Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776924536,
-        "date_posted": 1776924325,
-        "url": "https://jobs.halliburton.com/job/Abingdon-Abingdon_Data-Scientist-Internship-OXF-OX14-4RW/1384809800/?ats=successfactors",
-        "locations": [
-            "Oxford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Halliburton",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "b4ef0828-000a-44a9-9143-7dd2b1c62d1b",
-        "title": "Intern Software Engineer",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1776924721,
-        "date_posted": 1776924586,
-        "url": "https://careers-gdms.icims.com/jobs/72205/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Orlando, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "ACI Worldwide ",
         "id": "e5d9d0bf-62a7-48bd-9f57-187b91238e3a",
         "title": "Software Engineering Intern",
@@ -310093,7 +309976,7 @@
         "company_name": "Saviynt",
         "id": "aa777b1a-9c23-48b4-8c56-23f0944caa64",
         "title": "Research Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -399874,7 +399757,7 @@
         "company_name": "OCLC",
         "id": "98c52b10-5a18-475e-8099-dddfecd2b2ba",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418036,7 +417919,7 @@
         "company_name": "AMETEK",
         "id": "c6a8cfa9-cef9-4b3c-adcb-3af64beb10db",
         "title": "AI & Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
