@@ -280982,7 +280982,7 @@
         "company_name": "Microsoft",
         "id": "2f809092-b7fc-460f-a4e3-0bb90bdac60b",
         "title": "Researcher Intern - Coreai",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -415272,7 +415272,7 @@
         "company_name": "Propio Language Services",
         "id": "23c7dbdd-a16e-40ea-8165-066ff81c658f",
         "title": "Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -424727,7 +424727,7 @@
         "company_name": "HP Inc.",
         "id": "08af6cf6-3326-4417-aebc-798c1bbd541b",
         "title": "Software and Engineering Intern - Imaging and Print",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
