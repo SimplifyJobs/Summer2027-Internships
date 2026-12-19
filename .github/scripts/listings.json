@@ -82586,7 +82586,7 @@
         "company_name": "Optiver",
         "id": "48263b7f-c07b-458b-99a8-4af5e13edd67",
         "title": "FPGA Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -161183,7 +161183,7 @@
         "company_name": "Foundation ",
         "id": "3fdba607-c52a-4da8-96b4-ad0933b78280",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -358018,7 +358018,7 @@
         "company_name": "Texas Instruments",
         "id": "31ab742c-419d-487a-a7db-05afa0bf3014",
         "title": "Analog Design Engineer Intern - GaN Device",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -395184,7 +395184,7 @@
         "company_name": "Sunday Robotics",
         "id": "4cd81082-8d61-4caa-8c93-17619bd07af0",
         "title": "Robotics Systems Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -409416,7 +409416,7 @@
         "company_name": "Rockwell Automation",
         "id": "5aab5318-e814-4aa2-bbfc-a3ed397d3b67",
         "title": "Robotics Research Co-op - Computer Vision",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
