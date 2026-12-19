@@ -64589,7 +64589,7 @@
         "company_name": "Netflix",
         "id": "dee128c9-ea09-43a7-b1c8-6ab36d14287e",
         "title": "AI/ML Scientist Intern - AIMS AI Foundations",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -417565,7 +417565,7 @@
         "company_name": "Workday",
         "id": "fbce5260-2c6c-443e-bfe8-a28e03ebccf1",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429282,7 +429282,7 @@
         "company_name": "CSL",
         "id": "f59a4be5-2d91-40c6-b89a-6400aa8cc3b9",
         "title": "Data Science / Analytics Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -430484,6 +430484,29 @@
             "Redwood City, CA"
         ],
         "company_url": "https://simplify.jobs/c/RevMed",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Uber",
+        "id": "283d8903-1e6c-4f2a-b30a-604085849933",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797649397,
+        "date_posted": 1797649263,
+        "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243",
+        "locations": [
+            "Seattle, WA",
+            "SF",
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Uber",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
