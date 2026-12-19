@@ -202815,7 +202815,7 @@
         "company_name": "North Atlantic Industries",
         "id": "681ee3a4-4960-4e5f-a52d-e808a1eb414a",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -367419,7 +367419,7 @@
         "company_name": "North Atlantic Industries",
         "id": "33919652-9bd9-484e-a9f6-0e54a5e8dcc6",
         "title": "Electrical Engineer Power Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409962,7 +409962,7 @@
         "company_name": "Hologic",
         "id": "5790dda3-bf43-4374-8285-0e489f257cc6",
         "title": "Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -430393,5 +430393,53 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Nokia",
+        "id": "4b1ac9bf-c179-484a-9d8e-e3a0944754dd",
+        "title": "Opto-Electronic Integration Research Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797673012,
+        "date_posted": 1797435166,
+        "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824",
+        "locations": [
+            "New Providence, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Nokia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "GE Vernova",
+        "id": "27f7972c-6c75-4105-bd5b-ad5e7966c324",
+        "title": "Decarbonization Analyst Intern - Scope 3 Category, SBTi",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797674043,
+        "date_posted": 1796774400,
+        "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2",
+        "locations": [
+            "Washington, DC",
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/GE-Vernova",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
