@@ -430489,5 +430489,30 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "GE Vernova",
+        "id": "7fceecb7-8049-4f56-b545-8ac2de8c8235",
+        "title": "Decarbonization Analyst Intern - Scope 3 Category, SBTi",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797681601,
+        "date_posted": 1796774400,
+        "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-1",
+        "locations": [
+            "Washington, DC",
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/GE-Vernova",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
