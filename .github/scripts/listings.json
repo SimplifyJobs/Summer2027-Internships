@@ -177647,7 +177647,7 @@
         "company_name": "Dick's Sporting Goods",
         "id": "81ff5e49-75e0-4fad-9011-3c8dc942fe8a",
         "title": "Retail Analytics Intern - Corporate Internship",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -407743,7 +407743,7 @@
         "company_name": "Samsung Research America",
         "id": "cdf8d952-5c7b-4c80-9f6c-60e3b4c9010c",
         "title": "Software Engineer Intern - Knox Security",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
