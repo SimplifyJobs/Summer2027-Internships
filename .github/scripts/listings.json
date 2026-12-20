@@ -1,29 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Nutanix",
-        "id": "a21bc663-d021-4a02-9d89-34b384c25c5d",
-        "title": "Software Engineering Intern - Python - SDN",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777010949,
-        "date_posted": 1777010891,
-        "url": "https://jobs.jobvite.com/nutanix/job/oFskyfwJ?nl=1&nl=1&fr=false",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Nutanix",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Stifel",
         "id": "22115bc7-24f2-41c3-bde2-365c65e14eb0",
@@ -1389,29 +1366,6 @@
             "Solihull, UK"
         ],
         "company_url": "https://simplify.jobs/c/Air-Liquide",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Anthropic",
-        "id": "e017280c-734c-4023-945e-28d06b72676c",
-        "title": "Anthropic Fellows Program Intern - Economics",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1777269342,
-        "date_posted": 1777010708,
-        "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008",
-        "locations": [
-            "London, UK",
-            "SF",
-            "Ontario, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Anthropic",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
