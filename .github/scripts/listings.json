@@ -368872,7 +368872,7 @@
         "company_name": "Calamos Investments",
         "id": "eb5a0fb6-8e03-4923-bdf3-46ea4a7a17ae",
         "title": "Information Technology Research Development Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -368968,7 +368968,7 @@
         "company_name": "Calamos Investments",
         "id": "84967d4b-ab14-49cd-85fd-8c8673edc612",
         "title": "IT Architecture & Sales Systems Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -375123,7 +375123,7 @@
         "company_name": "SambaNova Systems",
         "id": "22cb20f7-3ffa-407e-b57b-85ff52fd59b5",
         "title": "DFT Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -375227,7 +375227,7 @@
         "company_name": "SambaNova Systems",
         "id": "649d2c8c-a463-47e4-a52b-2245098c3b47",
         "title": "Physical Design Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -416544,7 +416544,7 @@
         "company_name": "WSP",
         "id": "1413bde4-80fe-442c-b37e-eaf80c3b797e",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -416724,7 +416724,7 @@
         "company_name": "Infleqtion",
         "id": "2d5d2857-38b6-4593-a92d-e5aca87eac88",
         "title": "Embedded Systems Intern - Distributed Online Decoders",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421070,7 +421070,7 @@
         "company_name": "TerraPower",
         "id": "0790a4f5-ca92-4aa6-8eb4-c89aae19c2f3",
         "title": "AI Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
