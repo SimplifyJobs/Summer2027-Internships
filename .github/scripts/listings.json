@@ -319493,7 +319493,7 @@
         "company_name": "Garda Capital Partners",
         "id": "1099db4b-84db-44c0-abbd-4f3675aaf6e0",
         "title": "Software Engineer Intern - C#",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -359025,7 +359025,7 @@
         "company_name": "Atalanta",
         "id": "d351a269-c79d-416c-8fab-f91ef363ddee",
         "title": "Forward Deployed Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -410759,7 +410759,7 @@
         "company_name": "Asana",
         "id": "13b25bb9-c043-488d-bf92-dee6acd1ef7a",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -416798,7 +416798,7 @@
         "company_name": "Infleqtion",
         "id": "3110c179-5239-40a6-a1e8-ba315e63e819",
         "title": "QGG Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -428646,7 +428646,7 @@
         "company_name": "Cisco",
         "id": "424007a8-1e92-408d-be25-6e8e99672fb8",
         "title": "Software Engineer Full Stack / Backend 1 Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
