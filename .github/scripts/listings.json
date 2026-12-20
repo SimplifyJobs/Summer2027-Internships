@@ -428059,5 +428059,28 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "AbbVie",
+        "id": "1ebf7262-59a4-436a-b566-852705123aaa",
+        "title": "Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797808522,
+        "date_posted": 1797802437,
+        "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
+        "locations": [
+            "North Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/AbbVie",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
