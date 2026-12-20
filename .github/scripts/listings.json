@@ -68517,7 +68517,7 @@
         "company_name": "1X",
         "id": "cce4a124-68d8-4941-9fff-ddbee5dfc0b3",
         "title": "AI Residency Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -416671,7 +416671,7 @@
         "company_name": "Infleqtion",
         "id": "e9014c8d-c8f6-4711-85e7-e93bb3c39779",
         "title": "Embedded Systems Intern - Hardware Acceleration for QEC",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416697,7 +416697,7 @@
         "company_name": "Infleqtion",
         "id": "d3af9d37-c58d-48d3-86a3-016288595b85",
         "title": "Embedded Systems Intern - Time-Sensitive Networks",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416840,7 +416840,7 @@
         "company_name": "Infleqtion",
         "id": "db5993e3-db90-4772-a60b-484a327a7631",
         "title": "Test Automation Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
