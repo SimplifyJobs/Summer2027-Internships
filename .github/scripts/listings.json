@@ -416819,7 +416819,7 @@
         "company_name": "Infleqtion",
         "id": "0b8e2309-9c13-43ee-a9b6-83e5e78b800e",
         "title": "Quantum Physicist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -427878,7 +427878,7 @@
         "company_name": "Cisco",
         "id": "05e075e7-e84c-49bb-8e54-71628fe366b4",
         "title": "Software Engineer Full Stack / Backend 1 Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
