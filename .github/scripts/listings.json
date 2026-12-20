@@ -325589,29 +325589,6 @@
     },
     {
         "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Stifel",
-        "id": "d3e3302c-314b-4f84-aa21-6fa5e88e2bb8",
-        "title": "Data Analyst Intern",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1793428202,
-        "date_posted": 1777037340,
-        "url": "https://stifel.jibeapply.com/jobs/9137?icims=1",
-        "locations": [
-            "St. Louis, MO"
-        ],
-        "company_url": "https://simplify.jobs/c/Stifel",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Peraton",
         "id": "abdd970b-9c82-4b36-8726-8b1974f2ab7e",
@@ -393271,7 +393248,7 @@
         "company_name": "KLA",
         "id": "86799902-d631-4976-b3cf-b9a18945c02e",
         "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
