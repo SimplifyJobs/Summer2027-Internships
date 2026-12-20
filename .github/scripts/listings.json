@@ -417946,7 +417946,7 @@
         "company_name": "Metropolitan Transportation Authority",
         "id": "ceac94ba-0df2-496e-ad3c-b3d76650ae87",
         "title": "Open Data Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -423597,7 +423597,7 @@
         "company_name": "Intel",
         "id": "fe13ac52-d8a3-4789-b368-16f276c11269",
         "title": "High Speed SerDes Logic Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
