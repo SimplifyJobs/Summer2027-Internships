@@ -138444,7 +138444,7 @@
         "company_name": "HP IQ",
         "id": "0520e2cb-e59c-4d5a-a2a8-9dbd3e17a76a",
         "title": "Software Engineer Intern - Product & Developer Productivity - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -196357,7 +196357,7 @@
         "company_name": "Robinhood",
         "id": "1db1012e-71c6-49b5-9a0e-3399dce55cea",
         "title": "Software Engineer Intern - Android - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410685,7 +410685,7 @@
         "company_name": "Rockwell Automation",
         "id": "0dcd1de2-ecb0-45cf-83be-529b11218188",
         "title": "Robotics Research Co-op - Physical AI",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
