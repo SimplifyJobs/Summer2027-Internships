@@ -244263,7 +244263,7 @@
         "company_name": "The Home Depot",
         "id": "e16ac71f-72f4-4100-b277-2a92a88c6d05",
         "title": "AI Machine Learning Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -368426,7 +368426,7 @@
         "company_name": "Rolls-Royce",
         "id": "e02d7030-30ac-407a-9855-1a49d83479e1",
         "title": "FPGA Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -398922,7 +398922,7 @@
         "company_name": "Synopsys",
         "id": "d969f4a7-068d-48ad-a4f3-0fcf14f0f5c3",
         "title": "R&D Intern - AI-Driven FPGA",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -403731,7 +403731,7 @@
         "company_name": "Caterpillar",
         "id": "f3605420-1abe-4a36-9a71-adf4c1d8f364",
         "title": "Corporate Intern - Autonomy & Intelligent Systems Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410592,7 +410592,7 @@
         "company_name": "Rockwell Automation",
         "id": "f561e207-adf4-4bdd-9e17-d79ae42e8b7d",
         "title": "Robotics Research Co-op - Physical AI",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -424943,7 +424943,7 @@
         "company_name": "Northrop Grumman",
         "id": "fceead39-b0e5-4b02-8d4e-6728dbd1e602",
         "title": "Hardware Electronics Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
