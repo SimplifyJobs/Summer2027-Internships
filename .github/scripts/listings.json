@@ -132017,7 +132017,7 @@
         "company_name": "Fab2",
         "id": "302e7185-9863-49b6-a674-0842c67a4158",
         "title": "Software Engineering Intern - Winter",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -226013,7 +226013,7 @@
         "company_name": "Astranis",
         "id": "5b597914-e71c-489d-b3ad-77a3e48f7c58",
         "title": "Software Engineer Enterprise Systems Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -325983,7 +325983,7 @@
         "company_name": "Divergent Technologies",
         "id": "5d80b793-a83d-4b0f-abd7-0869dda444b9",
         "title": "Production Business Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -353533,7 +353533,7 @@
         "company_name": "Huawei",
         "id": "58ca9177-7b2c-4472-8fe2-05c124cca7dd",
         "title": "Researcher Intern - Multimodal AI & Interaction",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -366053,7 +366053,7 @@
         "company_name": "AFL",
         "id": "4980de46-5cd9-441b-a730-90fda15b31b5",
         "title": "Business Intelligence Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -371407,7 +371407,7 @@
         "company_name": "Quantinuum",
         "id": "41e56d1f-dcce-4cdc-8be3-79cfda8b8ca7",
         "title": "Metasurface Resonant Photonic Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -391673,7 +391673,7 @@
         "company_name": "Blue Cross Blue Shield of Massachusetts",
         "id": "4d983fc4-cb1d-4620-8477-d1ebed7446d2",
         "title": "Healthcare Data Analytics & Cost Reporting Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -411284,7 +411284,7 @@
         "company_name": "Quest Analytics",
         "id": "466f3c40-f664-49de-8a48-8549eb34eb63",
         "title": "Data Engineer Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417386,7 +417386,7 @@
         "company_name": "nLIGHT",
         "id": "3dd56665-531f-44ad-abc4-56a93b2d9f2f",
         "title": "Electrical Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
