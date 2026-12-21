@@ -196928,7 +196928,7 @@
         "company_name": "Waymo",
         "id": "1cc5a15c-471f-4ae7-8c32-bbed52f939f6",
         "title": "Software Engineer Intern - BS/MS",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -223029,7 +223029,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -428758,5 +428758,397 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kelvion",
+        "id": "fa3ce49f-ef89-46cd-8204-bb9c672ef46d",
+        "title": "People Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797883021,
+        "date_posted": 1797868413,
+        "url": "https://jobs.smartrecruiters.com/KelvionHoldingGmbH/744000168265949",
+        "locations": [
+            "Catoosa, OK"
+        ],
+        "company_url": "https://simplify.jobs/c/Kelvion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ASML",
+        "id": "912f8dfd-8fee-4a12-8ff3-cae7718ecec5",
+        "title": "Algorithm Apps Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797883060,
+        "date_posted": 1797811200,
+        "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ASML",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Centerfield",
+        "id": "308e63b6-4816-44e6-888d-d9ce68fabdef",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797883021,
+        "date_posted": 1797811200,
+        "url": "https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb/application?embed=true",
+        "locations": [
+            "LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Centerfield",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Santander",
+        "id": "ec8f1998-d05d-44ab-b189-9a32593a651a",
+        "title": "Digital Product Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797882705,
+        "date_posted": 1797811200,
+        "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Digital-Product-Management-Summer-Intern_Req1643005",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Santander",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Santander",
+        "id": "962d93b8-178b-45c1-bf3a-0855ed093a4f",
+        "title": "Risk Model Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797882703,
+        "date_posted": 1797811200,
+        "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Risk-Model-Development-Summer-Intern_Req1643055",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Santander",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "6ba2912d-8625-48b9-ae53-ac85fd6a6d59",
+        "title": "Embedded Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797882339,
+        "date_posted": 1797882271,
+        "url": "https://www.tesla.com/careers/search/job/293546",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SportsMed Physical Therapy",
+        "id": "edfda659-124a-4204-9b83-4520d98dc2ba",
+        "title": "Data & Reporting Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797882172,
+        "date_posted": 1797882097,
+        "url": "https://jobs.lever.co/spineandsportsmed/7f4d702f-2ac0-4a54-b376-7d7d5211fa8d/apply",
+        "locations": [
+            "Glen Rock, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/SportsMed-Physical-Therapy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Henry Ford Health",
+        "id": "a166b813-81bc-4e1d-ac14-cb827b65978b",
+        "title": "College Intern Data Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797882150,
+        "date_posted": 1797876726,
+        "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686",
+        "locations": [
+            "Troy, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Henry-Ford-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Equipment & Controls",
+        "id": "809d703b-57c0-4ab2-ae25-0639c494bebe",
+        "title": "Data & AI Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797882171,
+        "date_posted": 1790028755,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522062",
+        "locations": [
+            "Lawrence, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/EquipmentAndControls",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Henry Ford Health",
+        "id": "faf608e8-3f9e-446c-94c5-aeb8a6db9995",
+        "title": "Product Operations Intern - Government Products",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797882149,
+        "date_posted": 1797874386,
+        "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436",
+        "locations": [
+            "Remote in USA",
+            "Troy, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Henry-Ford-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Motional",
+        "id": "e0ff5862-b160-46ea-8cdb-e5fc573f532c",
+        "title": "Research Engineer Intern - PhD, Infrastructure",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797881987,
+        "date_posted": 1797874828,
+        "url": "https://motional.com/open-positions/?gh_jid=8240747003#/8240747003",
+        "locations": [
+            "Boston, MA",
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Motional",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Motional",
+        "id": "401b8778-b65a-4b91-a0dd-a26190244dad",
+        "title": "2027 Engineer Intern - Infrastructure, Onboard Operating System",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797881988,
+        "date_posted": 1797872097,
+        "url": "https://motional.com/open-positions/?gh_jid=8240616003#/8240616003",
+        "locations": [
+            "Boston, MA",
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Motional",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Motional",
+        "id": "2aba2316-7c4a-4d8f-95c6-ee2b4f428f93",
+        "title": "Research Engineering Intern - Actions, Motion Planning",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797881989,
+        "date_posted": 1797868202,
+        "url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003",
+        "locations": [
+            "Boston, MA",
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Motional",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Booz Allen",
+        "id": "45de1337-764e-4872-a702-770dfe1e4a04",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2028"
+        ],
+        "date_updated": 1797881950,
+        "date_posted": 1797811200,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712",
+        "locations": [
+            "McLean, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Wonderful Company",
+        "id": "b4f52e3b-9a54-4ce0-bbb1-d59d075d0962",
+        "title": "CSR Intern - Health and Wellness Data and Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797881806,
+        "date_posted": 1797881446,
+        "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968",
+        "locations": [
+            "Shafter, CA",
+            "LA"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Wonderful-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Jonas Software",
+        "id": "f060c63e-ef9c-48b0-8255-783d27279ad9",
+        "title": "AI Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797881598,
+        "date_posted": 1797811200,
+        "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
+        "locations": [
+            "Markham, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Jonas-Software",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Royal Bank of Canada",
+        "id": "8e62e238-1dff-487c-b792-5ab6cac7b99a",
+        "title": "Credit Modeling Intern - Credit Modeling & Methodology",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797881432,
+        "date_posted": 1797811200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Credit-Modeling---Methodology--Intern--4-Months-_R-0000195582-1",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
