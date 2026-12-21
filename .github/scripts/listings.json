@@ -268044,7 +268044,7 @@
         "company_name": "Micron Technology",
         "id": "cedb1575-2b84-471a-8de3-e8f8bb3be3ce",
         "title": "IT Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -376721,7 +376721,7 @@
         "company_name": "State Street",
         "id": "a2c45241-3c90-4ea6-8fe0-afb15cc64580",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -428548,7 +428548,7 @@
         "company_name": "Centific",
         "id": "a9f06011-99a1-4ea3-b264-dc79fce2ba87",
         "title": "Technical Intern - Masters or PhD",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
