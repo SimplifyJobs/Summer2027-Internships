@@ -428059,5 +428059,32 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ManTech",
+        "id": "5c436905-eef2-422f-b464-40076e102e17",
+        "title": "Computer Network Operations Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797846687,
+        "date_posted": 1789597443,
+        "url": "https://mantech.avature.net/en_US/careers/JobDetail/66031",
+        "locations": [
+            "Aurora, CO",
+            "San Antonio, TX",
+            "Hanover, MD",
+            "Herndon, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/ManTech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
