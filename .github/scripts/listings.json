@@ -90531,7 +90531,7 @@
         "company_name": "Stellar Science",
         "id": "ca23e8c8-d634-4b67-96ce-647e34eb388b",
         "title": "Scientific Software Developer Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -124223,7 +124223,7 @@
         "company_name": "Meridian Partners",
         "id": "ce5ce805-2b7c-460d-a010-28c5e413b7f6",
         "title": "Flight Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -124514,7 +124514,7 @@
         "company_name": "Meridian Partners",
         "id": "c27d16b6-b660-4fb5-b2f8-825ddf9072f7",
         "title": "Cloud Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -124538,7 +124538,7 @@
         "company_name": "Meridian Partners",
         "id": "d7b507c0-bb45-40b2-97e2-575198d7b5c7",
         "title": "Front End Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -124665,7 +124665,7 @@
         "company_name": "Meridian Partners",
         "id": "b6132ac2-9368-4e6a-aa27-567060ba3f3f",
         "title": "Front End Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -124714,7 +124714,7 @@
         "company_name": "Meridian Partners",
         "id": "d4337bc3-9805-4025-bbb6-1871543e465f",
         "title": "Embedded Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -131828,7 +131828,7 @@
         "company_name": "Fab2",
         "id": "dd9872ea-6a55-4724-9b58-908b225567fd",
         "title": "Automation Software Engineer Intern - Winter",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -264852,7 +264852,7 @@
         "company_name": "Equitable Bank",
         "id": "bb8f20e6-5a47-4e46-96b8-2a5c1e09d831",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -315748,7 +315748,7 @@
         "company_name": "KLA",
         "id": "e2a5cc10-9c89-4d98-a6f5-862cad47dd47",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -342182,7 +342182,7 @@
         "company_name": "7-Eleven",
         "id": "c7ab76aa-55a7-4283-bba4-e4f368c17bd5",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -356717,7 +356717,7 @@
         "company_name": "Philips",
         "id": "cb801eef-3df8-4694-8f76-f34099190836",
         "title": "Upstream Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -397218,7 +397218,7 @@
         "company_name": "RAVE Aerospace",
         "id": "c751ffe5-8fde-4dba-b733-68eb474d0e66",
         "title": "Engineering Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -398068,7 +398068,7 @@
         "company_name": "RAVE Aerospace",
         "id": "c1f7b36b-b147-403c-8dd8-ca6a1c1c8bce",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -405069,7 +405069,7 @@
         "company_name": "Menasha",
         "id": "cc258de9-07c9-46c3-bf22-59d8a3ef0d34",
         "title": "Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -408375,7 +408375,7 @@
         "company_name": "Smartsheet",
         "id": "cd4aa004-b8d9-4360-b2ab-fc2f4aef187c",
         "title": "Software Engineer Intern - AI Experience Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -419959,7 +419959,7 @@
         "company_name": "FanDuel",
         "id": "b0d2486a-524f-4ad0-b5b7-ccdc23e2a5bb",
         "title": "Research & Insights Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -424280,7 +424280,7 @@
         "company_name": "Lux Aeterna",
         "id": "ccdddf21-e63b-47b2-9b27-10fffabb6a4d",
         "title": "Software Engineer Intern - Ground & Operations",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
