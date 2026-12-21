@@ -304689,7 +304689,7 @@
         "company_name": "ABB",
         "id": "82e2e686-f027-4e15-b25f-40f40510937e",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -311956,7 +311956,7 @@
         "company_name": "HP IQ",
         "id": "88e69973-8eee-44d0-91fe-a0c3dce55ece",
         "title": "Product Design Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -404861,7 +404861,7 @@
         "company_name": "Royal Bank of Canada",
         "id": "76fb01b5-3efd-46dc-9a74-2111ad2b30b1",
         "title": "Wealth Management Technology/Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -424730,7 +424730,7 @@
         "company_name": "Northrop Grumman",
         "id": "824818a5-4410-4f46-b9e2-5c1ac74ea90c",
         "title": "Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
