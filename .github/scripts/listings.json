@@ -364863,7 +364863,7 @@
         "company_name": "AI Security Institute",
         "id": "11ea2e35-1022-4acb-968a-8d8381dcc2f5",
         "title": "Red Team Researcher Resident - Red Team",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -396804,7 +396804,7 @@
         "company_name": "UK Atomic Energy Authority",
         "id": "317260ae-8aee-4ce2-a46a-8210ff04f4a0",
         "title": "Mechatronics Intern - Race",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411057,7 +411057,7 @@
         "company_name": "Parsons",
         "id": "09b36260-b58c-4582-850d-9ee04409b99d",
         "title": "Electrical Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
