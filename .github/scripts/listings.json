@@ -138606,7 +138606,7 @@
         "company_name": "Aerotech",
         "id": "2f9629e6-d596-4732-b145-84c6123660ec",
         "title": "Electrical/Computer Engineering Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -144824,7 +144824,7 @@
         "company_name": "Philips",
         "id": "4e99677c-bec3-4cc5-9350-7245db4ba63a",
         "title": "Data Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -179933,7 +179933,7 @@
         "company_name": "Coinbase",
         "id": "3bb1cef5-cd4d-4c81-afd9-b4770557e5b1",
         "title": "Analytics Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -315816,7 +315816,7 @@
         "company_name": "KLA Corporation",
         "id": "4c771974-b2f4-4181-8fca-dc0284874d28",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -341933,7 +341933,7 @@
         "company_name": "KLA Corporation",
         "id": "4c976905-4876-48ed-8c5e-7cc71c1dbbe8",
         "title": "Electrical Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -357619,7 +357619,7 @@
         "company_name": "BGE",
         "id": "3a39e8ab-e09d-4a73-899a-1b7ef8a9bbaf",
         "title": "GIS Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -358929,7 +358929,7 @@
         "company_name": "Terranova",
         "id": "41612ff8-92f1-4246-90fb-49193cf5ca38",
         "title": "AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -361063,7 +361063,7 @@
         "company_name": "Lightmatter",
         "id": "54de568b-e42f-497c-b9c2-77927e5e338f",
         "title": "Photonics Circuit Simulation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -363778,7 +363778,7 @@
         "company_name": "Amii",
         "id": "30a91fba-b828-4176-a249-7439c077b383",
         "title": "Machine Learning Resident",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -366143,7 +366143,7 @@
         "company_name": "SIG SAUER",
         "id": "3a6c3acd-6adc-4247-921d-1542972ff15f",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -392073,7 +392073,7 @@
         "company_name": "Pacific Defense",
         "id": "30183857-b7a3-4985-b6f2-d8db104f0ae1",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -393562,7 +393562,7 @@
         "company_name": "North Carolina's Electric Cooperatives",
         "id": "5d78fec5-505e-45bf-9cfd-a4487d68b865",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -428233,7 +428233,7 @@
         "company_name": "Danaher",
         "id": "5c2257a2-a80e-4563-ae01-c16324fca5ce",
         "title": "Hardware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
