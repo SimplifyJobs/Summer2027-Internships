@@ -291971,7 +291971,7 @@
         "company_name": "Meta",
         "id": "250b02be-a1c4-4629-937c-bcba947df550",
         "title": "Research Intern - Audio Hardware",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -305633,7 +305633,7 @@
         "company_name": "Parallel Systems",
         "id": "0aca0586-50f8-43e9-91ec-40151024c17f",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -342324,7 +342324,7 @@
         "company_name": "KLA Corporation",
         "id": "2403ca03-ad7b-4b50-b012-73dfb808e2f8",
         "title": "Electrical Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -376671,7 +376671,7 @@
         "company_name": "State Street",
         "id": "2af4ca94-a7c2-4090-808d-1cdb480ca83b",
         "title": "Data Engineering & Product Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -405093,7 +405093,7 @@
         "company_name": "Menasha",
         "id": "03bfadc3-faae-4852-b6ac-694b1e535ce6",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -419426,7 +419426,7 @@
         "company_name": "The Wonderful Company",
         "id": "048f06f7-cfb7-4d36-a4ed-f717dd172112",
         "title": "Corporate Social Responsibility Intern - Health and Wellness Data and Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420399,7 +420399,7 @@
         "company_name": "Smartsheet",
         "id": "239ceb8f-5634-4723-b9f3-14df2d753a9b",
         "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -423144,7 +423144,7 @@
         "company_name": "Intuitive Surgical",
         "id": "2dac3902-ab3f-4775-960e-cc8997e15bc2",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
