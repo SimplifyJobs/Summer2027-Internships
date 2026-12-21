@@ -223029,7 +223029,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -428086,5 +428086,50 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SPAICE Technology",
+        "id": "bf3a9d5a-4f0d-43a5-96ee-75a9bb708b03",
+        "title": "Computer Vision Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797852061,
+        "date_posted": 1797811200,
+        "url": "https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b/application?embed=true",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/SPAICE-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Metrea",
+        "id": "e9a8f513-6327-4416-ae11-b2b31976ce2d",
+        "title": "Engineer Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797852095,
+        "date_posted": 1795200979,
+        "url": "https://www.metrea.aero/careers/jobs/apply?gh_jid=4488685009",
+        "locations": [
+            "Victor, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Metrea",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
