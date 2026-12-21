@@ -124440,7 +124440,7 @@
         "company_name": "Meridian Partners",
         "id": "2b427c48-848f-4f28-b666-9136b44ba757",
         "title": "Embedded Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -124588,7 +124588,7 @@
         "company_name": "Meridian Partners",
         "id": "1e31d74f-0f5b-482c-9140-d0be0ff9eeeb",
         "title": "Python Software Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -131852,7 +131852,7 @@
         "company_name": "Fab2",
         "id": "0859ff2b-28b7-4854-90bb-9147bf5be674",
         "title": "Rust Software Engineer Intern - Chip Design Tools - Winter",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -204395,7 +204395,7 @@
         "company_name": "Nelnet",
         "id": "0c1f3584-5544-4498-90f5-5e78dbaaa86b",
         "title": "Software Engineer Intern - .NET/Web",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -217531,7 +217531,7 @@
         "company_name": "United Parcel Service",
         "id": "0198141b-bbd1-4584-9152-523efb2cd1c8",
         "title": "Industrial Engineering Intern - Americas Region",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -308658,7 +308658,7 @@
         "company_name": "OneMain Financial",
         "id": "2b5c4fa6-dba4-4a25-8f49-5396ddd7f07d",
         "title": "Data Science Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026",
             "Spring 2027"
@@ -385740,7 +385740,7 @@
         "company_name": "State of Wisconsin Investment Board",
         "id": "1de88da3-9849-47b8-b2bf-7ca023a49967",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -391928,7 +391928,7 @@
         "company_name": "Cambridge Associates",
         "id": "2319d4da-2427-470b-8a60-d20b403641b7",
         "title": "Data Science & AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -422309,7 +422309,7 @@
         "company_name": "Canada Rocket Company",
         "id": "01ce7f88-56bc-4b03-a1be-e09a93c6f5df",
         "title": "Avionics Intern - Avionics",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -422444,7 +422444,7 @@
         "company_name": "Humana",
         "id": "155c542e-420c-466c-a1bf-bc04efdf38ef",
         "title": "Supply Chain & Business Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
