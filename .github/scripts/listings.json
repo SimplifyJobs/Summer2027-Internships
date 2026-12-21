@@ -77752,7 +77752,7 @@
         "company_name": "NeoCognition",
         "id": "6c0ab4e5-360b-4ac9-870b-63679e2b79d0",
         "title": "Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -267761,7 +267761,7 @@
         "company_name": "Intel",
         "id": "827e615a-db98-431b-849f-68a2ee50ad9e",
         "title": "AI-Driven Physical Design Engineering PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -281800,7 +281800,7 @@
         "company_name": "Impulse Space",
         "id": "6d5015af-faac-4bea-9f05-f7226b20c046",
         "title": "Enterprise Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -297957,7 +297957,7 @@
         "company_name": "Fab2",
         "id": "9394c884-c394-4dd6-aa66-f6123cbfe0c9",
         "title": "Process Engineer Intern - Winter",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -357482,7 +357482,7 @@
         "company_name": "BGE",
         "id": "7463809a-409b-4ae8-925c-bc370d1626ed",
         "title": "GIS Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -365914,7 +365914,7 @@
         "company_name": "Jewelers Mutual Group",
         "id": "96b2db8f-93b3-48a1-bebe-b449840817c8",
         "title": "Business Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -376599,7 +376599,7 @@
         "company_name": "State Street",
         "id": "88be1e49-fd4a-47e7-b619-2ae077b5a9b4",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -404295,7 +404295,7 @@
         "company_name": "Smartsheet",
         "id": "96b5f520-8a78-452a-862e-1f113301e835",
         "title": "Software Engineer Intern - Agent Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -427327,7 +427327,7 @@
         "company_name": "CCC Intelligent Solutions",
         "id": "8ad9ad72-47ea-4d3e-9f1a-0b226df77db1",
         "title": "R&D & Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
