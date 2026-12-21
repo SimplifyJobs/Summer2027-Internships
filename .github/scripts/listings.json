@@ -99279,7 +99279,7 @@
         "company_name": "Axon",
         "id": "6eff9788-f38e-4357-8646-cd6f5984f3cb",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -176309,7 +176309,7 @@
         "company_name": "Texas Instruments",
         "id": "f6d10d87-ab10-4f98-b1a9-e46995966545",
         "title": "Test or Validation Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -257211,7 +257211,7 @@
         "company_name": "AeroVironment",
         "id": "b2f853e1-3a69-4b5e-a66e-51596c031a7c",
         "title": "Hypersonic RF Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -270696,7 +270696,7 @@
         "company_name": "Cboe",
         "id": "dd3566b3-ae9b-41bd-8cdf-29ccbfe6d891",
         "title": "Software Engineer Intern - C++",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -339619,7 +339619,7 @@
         "company_name": "Moog",
         "id": "141dbf1a-3431-4425-9d88-1a10fb649f64",
         "title": "Electrical Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -373011,7 +373011,7 @@
         "company_name": "Davidson Kempner",
         "id": "fe91cc53-5153-42e5-95af-0792a1afc894",
         "title": "Quantitative Investment Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -391812,7 +391812,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "f5f6995d-0014-4e7e-b50b-036fa14d0631",
         "title": "Technical Writer / Data Analytics Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417567,7 +417567,7 @@
         "company_name": "Intel",
         "id": "de7d18db-afb8-4e69-8417-27f1e7e0b274",
         "title": "Agentic AI Graduate Intern - Data Science & Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -425408,7 +425408,7 @@
         "company_name": "Biogen",
         "id": "e5217e17-90e2-41dc-82d1-4ece15675868",
         "title": "Real World Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429431,6 +429431,238 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Pennon",
+        "id": "00e996c2-3ff2-4ab7-865c-cc7b7670f628",
+        "title": "Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797895622,
+        "date_posted": 1797037179,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709683",
+        "locations": [
+            "Harrisburg, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Pennon-Org",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Entergy",
+        "id": "b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
+        "title": "Student Intern - Data Scientist/Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797894810,
+        "date_posted": 1797894705,
+        "url": "https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors",
+        "locations": [
+            "New Orleans, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Entergy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Nissan",
+        "id": "2b9700b2-e8ee-4140-84a2-fcc1d7e866d4",
+        "title": "Customer Loyalty Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797894723,
+        "date_posted": 1797811200,
+        "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433",
+        "locations": [
+            "Franklin, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Nissan",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Motional",
+        "id": "9b7ee9d8-1305-4afa-a4c4-581bb5097e21",
+        "title": "Research Engineer Intern - Infrastructure, ML Evaluation",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797894583,
+        "date_posted": 1797892591,
+        "url": "https://motional.com/open-positions/?gh_jid=8241034003#/8241034003",
+        "locations": [
+            "Boston, MA",
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Motional",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Corbion",
+        "id": "c40ec364-8064-4f13-a84e-daa57dbf68c2",
+        "title": "Data Lab Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797894363,
+        "date_posted": 1797894280,
+        "url": "https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors",
+        "locations": [
+            "Lenexa, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Corbion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Synopsys",
+        "id": "24c0fc9e-c4e3-43da-a0da-dcc8e6f86c71",
+        "title": "AI for Power and Ground Design Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797894363,
+        "date_posted": 1797894328,
+        "url": "https://synopsys.avature.net/careers/JobDetail/20154",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Synopsys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Royal Bank of Canada",
+        "id": "7d191815-7db6-4de2-b45f-c91f3f346eb9",
+        "title": "GenAI Engineer Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797894433,
+        "date_posted": 1797811200,
+        "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Gauss Management Research & Engineering",
+        "id": "f5c33d66-895d-4911-89f6-3c6e190a633b",
+        "title": "Web Application Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797894251,
+        "date_posted": 1796963265,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4621147",
+        "locations": [
+            "South Ogden, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/Gauss-Management-Research-And-Engineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "WEG",
+        "id": "6ca9d1d2-59ba-49cb-ab8a-3c67ffea68d8",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797894251,
+        "date_posted": 1797547869,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741273",
+        "locations": [
+            "Duluth, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/WEG",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "WEG",
+        "id": "076ac96c-a10e-4b8c-ac2d-574cc254aa3c",
+        "title": "Application Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797894412,
+        "date_posted": 1797544925,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741106",
+        "locations": [
+            "Duluth, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/WEG",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
