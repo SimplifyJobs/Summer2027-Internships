@@ -228592,7 +228592,7 @@
         "company_name": "Booz Allen",
         "id": "c0f5bb29-73b3-4d6d-ae4a-8630ce8569e6",
         "title": "Quantum Research Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -336110,7 +336110,7 @@
         "company_name": "Cintas",
         "id": "93fee1f3-52c2-4e39-b47d-88c9185693aa",
         "title": "IT Intern \u2013 Engineer - Customer Channels",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -413218,7 +413218,7 @@
         "company_name": "Salesforce",
         "id": "a48677cd-fbfb-468a-9d71-5f2db7309c9e",
         "title": "AI Builder Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -419800,7 +419800,7 @@
         "company_name": "Synopsys",
         "id": "b58e9869-58c1-41a3-9bb0-d192835a5a06",
         "title": "S&D Design Intern - Computational Geometry",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
