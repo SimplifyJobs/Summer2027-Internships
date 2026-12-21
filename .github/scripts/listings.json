@@ -406881,7 +406881,7 @@
         "company_name": "Royal Bank of Canada",
         "id": "3a86732d-0760-4bd6-87f0-0f63ecff786f",
         "title": "Wealth Management Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413790,7 +413790,7 @@
         "company_name": "Salesforce",
         "id": "2bd67d45-bd9b-41eb-b554-ba1f192e4e4a",
         "title": "AI Builder Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -424754,7 +424754,7 @@
         "company_name": "Northrop Grumman",
         "id": "2fb8216a-906a-4b5f-a731-81778b96edfe",
         "title": "Software Digital Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
