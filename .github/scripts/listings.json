@@ -282855,7 +282855,7 @@
         "company_name": "AeroVironment",
         "id": "1138a140-4370-4e0e-8224-e7099e30ae01",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -298810,7 +298810,7 @@
         "company_name": "HP Inc.",
         "id": "1d4ee67a-8393-4129-a473-660742fc87d8",
         "title": "Business Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -375693,7 +375693,7 @@
         "company_name": "First PREMIER Bank",
         "id": "256b1ade-b5cb-4c2e-a3e7-3212d1b09239",
         "title": "Marketing Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
