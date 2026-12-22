@@ -114309,7 +114309,7 @@
         "company_name": "Tencent",
         "id": "eb14174f-2e4d-4c27-90c6-67df2ddef557",
         "title": "Multimodal Algorithm Researcher Intern - Omni-Modal",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -223029,7 +223029,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -324510,7 +324510,7 @@
         "company_name": "Tencent",
         "id": "f682356d-55da-4f90-987d-77f140cc652d",
         "title": "Multimodal Algorithm Researcher Intern - Omni-Modal",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -425824,7 +425824,7 @@
         "company_name": "Monarch Quantum",
         "id": "f9e45ed5-346c-4083-9908-22fe3994130c",
         "title": "Technology Track Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
