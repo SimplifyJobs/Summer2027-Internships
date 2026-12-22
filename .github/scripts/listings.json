@@ -431174,5 +431174,28 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Wawa",
+        "id": "924f239e-146a-437f-9fcc-d80a84a03c7e",
+        "title": "Business Insights and Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797941355,
+        "date_posted": 1795826809,
+        "url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357",
+        "locations": [
+            "Media, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Wawa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
