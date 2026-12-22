@@ -115036,7 +115036,7 @@
         "company_name": "Flagright",
         "id": "b5555ab8-6ef3-4ef5-9be9-74a2dfd8311f",
         "title": "Product Operations Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -240243,7 +240243,7 @@
         "company_name": "Waymo",
         "id": "d275435a-21ef-455d-80a8-3d9afd93c8a9",
         "title": "Software Engineer Intern - MS/PhD - Onboard Developer Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409876,7 +409876,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "e2d9331b-94d6-4d62-a797-0db5b3525e96",
         "title": "Artificial Intelligence/Machine Learning Associate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -409924,7 +409924,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "b6f63e9c-9f87-4184-b8e2-d69657339474",
         "title": "Artificial Intelligence/Machine Learning Associate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -431076,6 +431076,52 @@
             "Sunnyvale, CA"
         ],
         "company_url": "https://simplify.jobs/c/Bosch-Home-Comfort",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tesla",
+        "id": "43c4cc87-35f9-450e-8475-809343c44a05",
+        "title": "Software Engineer Intern - Integration Tools",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797908262,
+        "date_posted": 1797908130,
+        "url": "https://www.tesla.com/careers/search/job/293543",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Verkada",
+        "id": "19f3e5d5-4b4a-4bad-9abe-5e8ffef24256",
+        "title": "Hardware Engineer Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797908257,
+        "date_posted": 1797895714,
+        "url": "https://job-boards.greenhouse.io/verkada/jobs/5331186007",
+        "locations": [
+            "San Mateo, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Verkada",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
