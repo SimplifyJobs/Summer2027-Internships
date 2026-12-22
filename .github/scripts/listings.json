@@ -202642,7 +202642,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "3b8a1e9c-95f0-48a6-9240-24d3f59f6835",
         "title": "Software Development Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -223029,7 +223029,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -383428,7 +383428,7 @@
         "company_name": "Signet Jewelers",
         "id": "423e873b-759f-43e5-a329-b9daf5763c5c",
         "title": "Developer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -419008,7 +419008,7 @@
         "company_name": "SAAZ Micro",
         "id": "f73c85c4-ae49-4e55-92aa-1e7465fd69b2",
         "title": "Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -432139,6 +432139,280 @@
             "Markham, ON, Canada"
         ],
         "company_url": "https://simplify.jobs/c/Huawei-Tech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Samsung Research America",
+        "id": "86220783-be21-483f-882a-bd679d3f2528",
+        "title": "SoC Modeling Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797981892,
+        "date_posted": 1797980487,
+        "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Samsung-Research-America",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Tapestry",
+        "id": "2a7d3b7c-58c2-4ab0-a7d5-eff7af6fa264",
+        "title": "Software Engineer Intern - Backend",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797981505,
+        "date_posted": 1797976675,
+        "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Tapestryenergy-Com",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "CYLNDR Studios",
+        "id": "656714f0-d110-4133-a1f4-b721d30da10e",
+        "title": "Junior Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797981340,
+        "date_posted": 1797976162,
+        "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+        "locations": [
+            "Durham, NC",
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CYLNDR-Studios",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Faith Technologies",
+        "id": "fe0db99d-61fa-402c-8cf8-e0d2df0d44d3",
+        "title": "Data Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797981142,
+        "date_posted": 1797897600,
+        "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513",
+        "locations": [
+            "Menasha, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Faith-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Faith Technologies",
+        "id": "d436c6e6-d816-44ff-bbdc-3ac270816638",
+        "title": "AI Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797981141,
+        "date_posted": 1797897600,
+        "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516",
+        "locations": [
+            "Menasha, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Faith-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tesla",
+        "id": "c2fb55ff-d001-4192-84fd-a1c80a26bfa5",
+        "title": "Cell Engineer Intern - Cell Qualification, Fleet Analysis",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797981153,
+        "date_posted": 1797981103,
+        "url": "https://www.tesla.com/careers/search/job/293429",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Faith Technologies",
+        "id": "79149403-796b-4740-82cb-c6bdfe62e985",
+        "title": "Digital Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797981123,
+        "date_posted": 1797897600,
+        "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1",
+        "locations": [
+            "Menasha, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Faith-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Amentum",
+        "id": "2f738a0e-23c8-4541-b02d-a7e3c225935e",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797980976,
+        "date_posted": 1797897600,
+        "url": "https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Amentum",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Crane Co.",
+        "id": "f865983d-c272-4cf2-a8bb-45bb67716c6e",
+        "title": "Operations Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797980766,
+        "date_posted": 1797897600,
+        "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198",
+        "locations": [
+            "Lynnwood, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Crane-Co",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Encepta",
+        "id": "e1da9810-5117-41b1-81bf-dd2f0e047f7e",
+        "title": "Software Developer Co-op",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797980905,
+        "date_posted": 1797980691,
+        "url": "https://encepta.bamboohr.com/careers/189/",
+        "locations": [
+            "Burnaby, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Encepta",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Port Authority NY NJ",
+        "id": "c52b003a-c9e4-4cae-a7b4-f7392ce90339",
+        "title": "Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797980766,
+        "date_posted": 1797980702,
+        "url": "https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Port-Authority-NY-NJ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Encepta",
+        "id": "4d6c2314-1f23-44a3-b29f-cf0031fbc575",
+        "title": "Data Architecture Co-op",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1797980766,
+        "date_posted": 1797980692,
+        "url": "https://encepta.bamboohr.com/careers/190/",
+        "locations": [
+            "Burnaby, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Encepta",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
