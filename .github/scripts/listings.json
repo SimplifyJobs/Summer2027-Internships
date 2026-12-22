@@ -223029,7 +223029,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -377417,7 +377417,7 @@
         "company_name": "ASML",
         "id": "dccc0222-fd1f-4685-ad7e-b91848041b66",
         "title": "Optical Imaging Product Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -429664,5 +429664,343 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Vertosoft",
+        "id": "c50f04e4-d3c6-4102-9f31-b65723d68720",
+        "title": "Development Intern - AI",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797897466,
+        "date_posted": 1790748995,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4522761",
+        "locations": [
+            "Leesburg, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Vertosoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Carlsberg Britvic",
+        "id": "ffb5f4c1-c21a-4f99-b941-d2f19392cbf5",
+        "title": "Supply Chain Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797897264,
+        "date_posted": 1797897128,
+        "url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733/?ats=successfactors",
+        "locations": [
+            "Hemel Hempstead, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Carlsberg-Britvic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tapestry",
+        "id": "be4070d4-4387-478a-a80d-3d457cd4ac9a",
+        "title": "AI PhD Resident - Grid Planning & Expansion",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797897281,
+        "date_posted": 1797880969,
+        "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8994308002",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tapestryenergy-Com",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Echo Neurotechnologies",
+        "id": "4ce4d785-aeb3-4ca0-b3ad-be632b6869f8",
+        "title": "Machine Learning Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797897273,
+        "date_posted": 1797893733,
+        "url": "https://job-boards.greenhouse.io/echo/jobs/4552580009",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Echo-Neurotechnologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Western Midstream",
+        "id": "866e02a8-25f1-48a2-9839-3b74e13960aa",
+        "title": "Operations Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797896887,
+        "date_posted": 1797896839,
+        "url": "https://careers.westernmidstream.com/job/Longmont-Operations-Intern-CO-80504/1454725100/?ats=successfactors",
+        "locations": [
+            "Longmont, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Western-Midstream",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Microchip Technology",
+        "id": "25049dcf-d5f8-4ce9-bf36-efd5807a7c8f",
+        "title": "Engineering Intern - Product Validation",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797896741,
+        "date_posted": 1797811200,
+        "url": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26",
+        "locations": [
+            "Chandler, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Microchip-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Amii",
+        "id": "1583afcd-ad28-41a8-9759-846dde28bf0c",
+        "title": "Machine Learning Resident",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797896342,
+        "date_posted": 1797896295,
+        "url": "https://amii.bamboohr.com/careers/261/",
+        "locations": [
+            "Edmonton, AB, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Amii",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ryder System",
+        "id": "896fdb2b-3da3-4863-9612-3c371efdc580",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797896342,
+        "date_posted": 1797811200,
+        "url": "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Remote-FL/AI-Intern_R192323",
+        "locations": [
+            "Florida"
+        ],
+        "company_url": "https://simplify.jobs/c/Ryder-System",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ManTech",
+        "id": "2d6f7f8c-b1c6-4413-a298-81aaa7f4a14b",
+        "title": "C/C++ Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797896393,
+        "date_posted": 1797896296,
+        "url": "https://mantech.avature.net/en_US/careers/JobDetail/67703",
+        "locations": [
+            "Lexington Park, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/ManTech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Centific",
+        "id": "fa966e79-e537-49b5-b3a2-7f3ad2552f3b",
+        "title": "Technical Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797896169,
+        "date_posted": 1797811200,
+        "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/Technical-Intern--Masters-or-PhD--20_JR108789-1",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Centific",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bessemer Trust",
+        "id": "7892f7af-6ba3-4020-966b-f205da662447",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797896201,
+        "date_posted": 1797896139,
+        "url": "https://myjobs.adp.com/bessemer/job/5001244571500",
+        "locations": [
+            "Woodbridge Township, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Bessemer-Trust",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Element Biosciences",
+        "id": "f86f7e91-c53b-4d47-bfae-2ce5ce9424ad",
+        "title": "Software Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797895811,
+        "date_posted": 1797882710,
+        "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ElementBiosciences",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "AMETEK",
+        "id": "af918ecd-69c1-420e-b7dd-9b3086a6000c",
+        "title": "Integrated Production Services Design Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797895831,
+        "date_posted": 1797895737,
+        "url": "https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/?ats=successfactors",
+        "locations": [
+            "Pasadena, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/AMETEK",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "AMETEK",
+        "id": "766789b7-c11a-48d7-8995-d5acb984fc67",
+        "title": "Electrical Engineer Intern - Power Electronics",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797895811,
+        "date_posted": 1797895737,
+        "url": "https://jobs.ametek.com/job/San-Diego-Electrical-Engineer-Intern,-Power-Electronics-CA-92121/1460551600/?ats=successfactors",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/AMETEK",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "AMETEK",
+        "id": "2dcad6f3-2e23-4372-b889-614ca06346b7",
+        "title": "Artificial Intelligence Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797895832,
+        "date_posted": 1797895740,
+        "url": "https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors",
+        "locations": [
+            "Rochester, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/AMETEK",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
