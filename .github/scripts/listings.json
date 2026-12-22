@@ -41838,7 +41838,7 @@
         "company_name": "Instead",
         "id": "ba8c4dd2-2dd5-48f2-a9c4-0c716b61b1db",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -192614,7 +192614,7 @@
         "company_name": "TTP",
         "id": "e813b95f-a978-4386-adfb-a10dfb72b6c5",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -392048,7 +392048,7 @@
         "company_name": "KLA",
         "id": "86799902-d631-4976-b3cf-b9a18945c02e",
         "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -423702,7 +423702,7 @@
         "company_name": "Prophet",
         "id": "cdceba50-89bc-49e7-a733-0b49d10964ba",
         "title": "Software Engineer Intern - AI Foundry & Digital Growth",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -425269,7 +425269,7 @@
         "company_name": "PODS",
         "id": "ab8ca9fd-72c4-49c4-a7a7-ba613d25b7f4",
         "title": "Marketing Analytics/Business Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
