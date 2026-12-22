@@ -431296,5 +431296,29 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bosch Home Comfort",
+        "id": "6394e734-b8c7-4b0c-a130-8ae9f99b46b1",
+        "title": "Software Engineer Intern - Agentic AI Platform",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797955224,
+        "date_posted": 1797948077,
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168532854",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bosch-Home-Comfort",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
