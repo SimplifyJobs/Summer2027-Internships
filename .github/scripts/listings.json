@@ -152697,7 +152697,7 @@
         "company_name": "HD Supply",
         "id": "09cac698-c1c9-40d2-92e8-212671869939",
         "title": "Artificial Intelligence and Data Science Intern - Artificial Intelligence & Data Science",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -430724,7 +430724,7 @@
         "company_name": "Seagate Technology",
         "id": "bf82462d-93d3-4773-a8e1-16b976d11f21",
         "title": "Hardware Engineering Design Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -431314,6 +431314,216 @@
             "Sunnyvale, CA"
         ],
         "company_url": "https://simplify.jobs/c/Bosch-Home-Comfort",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "National Laboratory of the Rockies",
+        "id": "d5f30220-b304-4b9f-9abf-1eb6b6a41770",
+        "title": "Graduate Intern: Quantum Computing Emulation for Optimization",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797967117,
+        "date_posted": 1797897600,
+        "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727",
+        "locations": [
+            "Golden, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/National-Laboratory-Of-The-Rockies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Techo-Bloc",
+        "id": "2b9356fc-646a-46f2-adb4-902f5fcdd4dd",
+        "title": "Data Management Intern - Operations",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1797966944,
+        "date_posted": 1797955285,
+        "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168564360",
+        "locations": [
+            "Saint-Hubert, Longueuil, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Techo-Bloc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Techo-Bloc",
+        "id": "27dc29bf-351a-49fc-8501-50357483955f",
+        "title": "Data Engineering Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797966953,
+        "date_posted": 1797953511,
+        "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168556881",
+        "locations": [
+            "Saint-Hubert, Longueuil, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Techo-Bloc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Techo-Bloc",
+        "id": "0d012835-39cd-4fc3-a7d4-075718e1c64d",
+        "title": "Data Engineering Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1797966915,
+        "date_posted": 1797953430,
+        "url": "https://jobs.smartrecruiters.com/techo-bloc/744000168557576",
+        "locations": [
+            "Saint-Hubert, Longueuil, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Techo-Bloc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Genentech",
+        "id": "cbcf3241-1e3a-4183-a257-b3dc437e9d00",
+        "title": "Bioanalytical Sciences Intern - RBIO Project Management & AI Operations",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797966741,
+        "date_posted": 1797897600,
+        "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1",
+        "locations": [
+            "South SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Genentech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Eaton",
+        "id": "ae4e610c-7c28-465c-a2c9-138d18c8e2cf",
+        "title": "Electronics Hardware Engineer Intern - Research & Development Engineering",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797966722,
+        "date_posted": 1797966719,
+        "url": "https://eaton.eightfold.ai/careers/job/687240985494",
+        "locations": [
+            "Moon Twp, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Eaton-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Illinois Tool Works",
+        "id": "89284ad4-64a5-4511-8de6-b7f81fabba79",
+        "title": "Software Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797966762,
+        "date_posted": 1797966686,
+        "url": "https://careers.itw.com/global/en/job/JR11781",
+        "locations": [
+            "Florida"
+        ],
+        "company_url": "https://simplify.jobs/c/Illinois-Tool-Works",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Leidos",
+        "id": "24fb4ac0-dc76-485b-8995-3655af4dd6e2",
+        "title": "AI/Automation Development Intern - Assessment & Authorization",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797966623,
+        "date_posted": 1797897600,
+        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Leidos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Phoenix Contact",
+        "id": "2eb3705f-a33e-4d5b-878b-0b1bd882c4bc",
+        "title": "Business Intelligence Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797966366,
+        "date_posted": 1797958559,
+        "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003",
+        "locations": [
+            "Harrisburg, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Phoenix-Contact",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
