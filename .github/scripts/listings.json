@@ -169463,7 +169463,7 @@
         "company_name": "CIBC",
         "id": "5824240e-2adc-4a7c-9e37-ff62114f248e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -403853,7 +403853,7 @@
         "company_name": "Renesas Electronics",
         "id": "889c7ca1-a7ab-42f9-a788-4731571ff285",
         "title": "Failure Analysis Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -428138,7 +428138,7 @@
         "company_name": "Motorola Solutions",
         "id": "a925781c-dc29-4ffc-8233-480e75567885",
         "title": "Front End Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429855,7 +429855,7 @@
         "company_name": "ManTech",
         "id": "2d6f7f8c-b1c6-4413-a298-81aaa7f4a14b",
         "title": "C/C++ Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429879,7 +429879,7 @@
         "company_name": "Centific",
         "id": "fa966e79-e537-49b5-b3a2-7f3ad2552f3b",
         "title": "Technical Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
