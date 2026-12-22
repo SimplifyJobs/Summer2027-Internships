@@ -128673,7 +128673,7 @@
         "company_name": "Ancestry",
         "id": "ee03f6e5-4ee4-4045-9664-e38ffc7617bd",
         "title": "Software Engineer Co-op - Observability",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -147616,7 +147616,7 @@
         "company_name": "AeroVironment",
         "id": "e23b6362-0fdf-49d6-ac3b-1c51d3febced",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -150542,7 +150542,7 @@
         "company_name": "AeroVironment",
         "id": "fa72707f-4823-4764-8588-290af3f65bee",
         "title": "Systems Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -304487,7 +304487,7 @@
         "company_name": "Highmark Health",
         "id": "f096f832-5a90-40c5-b282-60a82886331e",
         "title": "Enterprise Data Governance Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -364892,7 +364892,7 @@
         "company_name": "Avnan",
         "id": "eec7def1-2dd9-4afc-b912-c52ea1034c4c",
         "title": "Electronics Engineering Technologist Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -396708,7 +396708,7 @@
         "company_name": "Solventum",
         "id": "d399c341-4a3c-4c0f-96e3-69859255bb3e",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -397811,7 +397811,7 @@
         "company_name": "Intuitive Surgical",
         "id": "fae94d30-b7ab-4cfa-8d3d-c4bf40d0ad55",
         "title": "Computer Vision Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408564,7 +408564,7 @@
         "company_name": "Genentech",
         "id": "e4f884a6-b679-43b9-8afc-670a2c8ad37c",
         "title": "Technical Development Intern - Pharma - Engineering and Computer Science Focus",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
