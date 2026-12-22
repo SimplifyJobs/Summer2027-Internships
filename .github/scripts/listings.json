@@ -263621,7 +263621,7 @@
         "company_name": "Lowe's",
         "id": "6ef197b4-1ae6-4a42-a81e-80e6283959fd",
         "title": "PRO Services Reporting Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -392048,7 +392048,7 @@
         "company_name": "KLA",
         "id": "86799902-d631-4976-b3cf-b9a18945c02e",
         "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -403829,7 +403829,7 @@
         "company_name": "Renesas Electronics",
         "id": "b6e0a35c-d777-4e22-8f5f-3dad52729f18",
         "title": "Reliability Stress Lab Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -428138,7 +428138,7 @@
         "company_name": "Motorola Solutions",
         "id": "a925781c-dc29-4ffc-8233-480e75567885",
         "title": "Front End Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -429832,7 +429832,7 @@
         "company_name": "Ryder System",
         "id": "896fdb2b-3da3-4863-9612-3c371efdc580",
         "title": "AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -431196,6 +431196,29 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KLA",
+        "id": "aeb278db-c03d-4278-ac94-31ab8c662a7d",
+        "title": "Research Intern - High-Voltage Conditioning & Testing",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797948182,
+        "date_posted": 1796083200,
+        "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1",
+        "locations": [
+            "Milpitas, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/KLA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
         ]
     }
 ]
