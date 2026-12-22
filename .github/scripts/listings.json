@@ -165961,7 +165961,7 @@
         "company_name": "Sun Life",
         "id": "a9482871-d257-4ca0-8f13-7420ba68250d",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -422773,7 +422773,7 @@
         "company_name": "RTX",
         "id": "a026ff30-a5ad-47ea-af68-2534019944e3",
         "title": "Networking and Machine Learning Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
