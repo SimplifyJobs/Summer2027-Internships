@@ -169608,7 +169608,7 @@
         "company_name": "Marvell",
         "id": "4d5f11db-f4d3-45a0-aaa1-9a429091be83",
         "title": "Design for Test Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -305426,7 +305426,7 @@
         "company_name": "Meta",
         "id": "2cec1cec-b0bf-46a3-9d1b-24fd23b3e0f1",
         "title": "Battery Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -338570,7 +338570,7 @@
         "company_name": "SharkNinja",
         "id": "2db81630-834e-4417-80c9-b873195cb9e0",
         "title": "Applied AI & Analytics Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -393879,7 +393879,7 @@
         "company_name": "Hammond Power Solutions",
         "id": "2f3d6073-f309-4fdb-9856-2d6401ad7f2c",
         "title": "Software Developer \u2013 AI Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
