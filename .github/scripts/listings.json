@@ -411671,7 +411671,7 @@
         "company_name": "T-Mobile",
         "id": "94a953c3-a4e1-41c6-99fa-9281fa6b932f",
         "title": "AI Engineering Intern - IntentCX AI Agents Team",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413503,7 +413503,7 @@
         "company_name": "Baxter International",
         "id": "35a690dd-9ebe-4e5f-9d90-01d57d7d17fd",
         "title": "Commercial Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
