@@ -433186,5 +433186,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Evolve Technology",
+        "id": "9a564d45-4eea-446b-9617-97c5d9f2be15",
+        "title": "Electrical Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798058396,
+        "date_posted": 1798058278,
+        "url": "https://apply.workable.com/evolv-technology/j/0419C27B80/apply",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Evolve-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
