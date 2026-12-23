@@ -165616,7 +165616,7 @@
         "company_name": "Sun Life",
         "id": "a9482871-d257-4ca0-8f13-7420ba68250d",
         "title": "Associate Software Engineer",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -418073,7 +418073,7 @@
         "company_name": "T-Mobile",
         "id": "d0202b6d-7061-4904-82ea-2dc5301607f0",
         "title": "AI Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
