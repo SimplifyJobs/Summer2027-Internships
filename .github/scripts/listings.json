@@ -381792,7 +381792,7 @@
         "company_name": "Robert Bosch Venture Capital",
         "id": "24d524be-bf1d-44de-b60f-6ed39a4ecb68",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -417958,7 +417958,7 @@
         "company_name": "Crane Co.",
         "id": "b7b883ca-ced4-4511-b84b-fcafbe262aab",
         "title": "Test Engineer Intern - Electrical Test",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418172,7 +418172,7 @@
         "company_name": "T-Mobile",
         "id": "4c94b2c6-6332-42f1-92ba-db927a9b4f20",
         "title": "AI Product Innovation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
