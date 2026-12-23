@@ -1,78 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "TikTok",
-        "id": "f9409f79-48bb-4a2c-9236-57425948e3e6",
-        "title": "Creative Product Operations Project Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777270501,
-        "date_posted": 1777270245,
-        "url": "https://lifeattiktok.com/search/7632363492922034485",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "TikTok",
-        "id": "ae87d528-23ff-4841-8c2c-6834b05e0f5c",
-        "title": "AI/ML Software Engineer Intern - Data Platform",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777270321,
-        "date_posted": 1777270246,
-        "url": "https://lifeattiktok.com/search/7499689149813950727",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/TikTok",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Figure",
-        "id": "532365aa-763e-4acf-8311-f08981d4c8b0",
-        "title": "Electrical Interconnect Engineering Intern",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777270141,
-        "date_posted": 1777269962,
-        "url": "https://job-boards.greenhouse.io/figureai/jobs/4676468006",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Figure-AI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Magna",
         "id": "c028a8b9-94b1-413e-8119-37e4aa83f76e",
@@ -18420,7 +18348,7 @@
         "company_name": "Heron Power",
         "id": "73ceaf56-0208-4efc-ab70-3dea4246f067",
         "title": "Hardware Test Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -225458,29 +225386,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Figure",
-        "id": "74c6f147-4883-4604-aff2-061d1669fc6b",
-        "title": "Electrical Engineer Intern",
-        "active": false,
-        "terms": [
-            "Winter 2027"
-        ],
-        "date_updated": 1790117226,
-        "date_posted": 1777269962,
-        "url": "https://job-boards.greenhouse.io/figureai/jobs/4676467006",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Figure-AI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Quant",
         "company_name": "AQR Capital Management",
         "id": "070b4427-8ef3-41a7-95a5-fdb0b312a355",
@@ -304960,7 +304865,7 @@
         "company_name": "Meta",
         "id": "609c95ed-2d34-4a6b-906b-7d3b006d4c2b",
         "title": "Research Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -317950,7 +317855,7 @@
         "company_name": "Toyota Research Institute",
         "id": "7f61dfdd-f708-4cc6-9b60-e611d259033f",
         "title": "Human Interactive Driving Research Intern - Decision-Making for Driving at the Limits",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -321780,7 +321685,7 @@
         "company_name": "Elucid",
         "id": "663a7c79-649c-400d-b91b-5c791e4bae7e",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -389708,7 +389613,7 @@
         "company_name": "Revelyst",
         "id": "82acafcd-20ce-4601-8a04-ab8517a52d71",
         "title": "Marketing Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -390279,7 +390184,7 @@
         "company_name": "Johnson Controls",
         "id": "7bba44fc-29f8-4cbe-8b36-2735184c82cf",
         "title": "Digital Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -428652,7 +428557,7 @@
         "company_name": "Henry Ford Health",
         "id": "a166b813-81bc-4e1d-ac14-cb827b65978b",
         "title": "College Intern Data Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
