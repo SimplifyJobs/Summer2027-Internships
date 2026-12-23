@@ -298594,7 +298594,7 @@
         "company_name": "Panasonic Holdings",
         "id": "77d3a898-3115-43a0-a5c8-6bc7f55d1cae",
         "title": "Panasonic Transformation Group Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -298642,7 +298642,7 @@
         "company_name": "GlobalFoundries",
         "id": "37d0ad5e-0c6f-4e98-bc4f-aad3ad9c18b7",
         "title": "Circuit Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -351282,7 +351282,7 @@
         "company_name": "North Atlantic Industries",
         "id": "2b94607b-1a38-495e-a48c-3a753cda40d5",
         "title": "Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -397475,7 +397475,7 @@
         "company_name": "Austin Sensing Company",
         "id": "411b17b7-3c4a-4f73-9564-323d83776e76",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -404782,7 +404782,7 @@
         "company_name": "Hitachi",
         "id": "3a3221f2-8e49-4dd5-b77f-95716939efea",
         "title": "Software Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -431831,7 +431831,7 @@
         "company_name": "Kepler Communications",
         "id": "300e0479-d9e4-4c27-b902-647afef87bfd",
         "title": "Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -432579,5 +432579,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "tarte cosmetics",
+        "id": "ad2aba28-9bc1-4430-b7fc-1632a3fe6710",
+        "title": "Product Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798047640,
+        "date_posted": 1798047474,
+        "url": "https://apply.workable.com/tarte-inc/j/5A398C1AC3/apply",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Tarte-Cosmetics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
