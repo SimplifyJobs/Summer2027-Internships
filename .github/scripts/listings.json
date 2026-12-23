@@ -432885,5 +432885,213 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Engelhart",
+        "id": "0f5e376c-ff1e-4488-b82a-9b1f4bcf8727",
+        "title": "Quantitative Research Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798055856,
+        "date_posted": 1798042096,
+        "url": "https://job-boards.greenhouse.io/engelhart/jobs/8267059",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Engelhart",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Engelhart",
+        "id": "02199b52-2244-4984-99a7-6c52a7bae5c3",
+        "title": "Power & Gas Research Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798055856,
+        "date_posted": 1798039984,
+        "url": "https://job-boards.greenhouse.io/engelhart/jobs/8511545",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Engelhart",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "INTERA",
+        "id": "8257cf1b-2473-42ee-aa5b-dfa758cf818d",
+        "title": "Environmental Science Intern - Data Management & Technology",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798055102,
+        "date_posted": 1798054994,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187",
+        "locations": [
+            "Richland, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/INTERA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Booz Allen",
+        "id": "f38f8dc7-ad1c-4351-a368-0aa6cb58b03e",
+        "title": "Hardware Test Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798054930,
+        "date_posted": 1797984000,
+        "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869",
+        "locations": [
+            "Rome, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Booz-Allen",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Amii",
+        "id": "b50f4d26-841a-476a-98d8-75cb0a0627d4",
+        "title": "Machine Learning Resident",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798054930,
+        "date_posted": 1798054811,
+        "url": "https://amii.bamboohr.com/careers/263/",
+        "locations": [
+            "Calgary, AB, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Amii",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Port Authority NY NJ",
+        "id": "4ef5dfb0-d8f5-42fd-ad59-9dc26d895627",
+        "title": "Roadside Tolling and Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798054946,
+        "date_posted": 1798054765,
+        "url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Port-Authority-NY-NJ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Analog Devices",
+        "id": "52e50909-9634-45f1-8f4e-a04058fd78ec",
+        "title": "Analog Design Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798054744,
+        "date_posted": 1797984000,
+        "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180",
+        "locations": [
+            "Chandler, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Analog-Devices",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "NetApp",
+        "id": "742cb2a2-cfbc-486f-910b-74be16dc86bc",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798054383,
+        "date_posted": 1798054354,
+        "url": "https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?ats=successfactors",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/NetApp",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "LEGO",
+        "id": "7bfec511-0e21-42b5-9f2b-79e7d9b36bd2",
+        "title": "Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798054216,
+        "date_posted": 1797984000,
+        "url": "https://lego.wd103.myworkdayjobs.com/LEGO_External/job/London/Analytics-Intern_0000040842",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/LEGO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
