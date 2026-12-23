@@ -204299,7 +204299,7 @@
         "company_name": "Baxter International",
         "id": "a4f155d6-42c5-4340-8b45-953fbb332d21",
         "title": "Associate Data Scientist Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2026"
         ],
@@ -432553,6 +432553,74 @@
             "Chicago, IL"
         ],
         "company_url": "https://simplify.jobs/c/Infleqtion",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Chubb",
+        "id": "2f69dbba-b8cc-452e-aff5-5b9d0857d3cc",
+        "title": "Summer Intern - Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797984182,
+        "date_posted": 1797984090,
+        "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746",
+        "locations": [
+            "Markham, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Chubb",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Rio Tinto",
+        "id": "7befe349-be7c-4b78-b42d-f6d92a0f8b03",
+        "title": "Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797984207,
+        "date_posted": 1797897600,
+        "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Labrador City, NL, Canada",
+            "Sept-Iles, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Rio-Tinto",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Meta",
+        "id": "13c14bb4-75a9-4378-adf9-a0023ded3f94",
+        "title": "Research Intern - Machine Perception for Input and Interaction, PhD",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797984002,
+        "date_posted": 1797983976,
+        "url": "https://www.metacareers.com/jobs/954075164459022",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Meta",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
