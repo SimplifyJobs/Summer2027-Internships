@@ -203681,7 +203681,7 @@
         "company_name": "Baxter International",
         "id": "a4f155d6-42c5-4340-8b45-953fbb332d21",
         "title": "Associate Data Scientist Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -306287,7 +306287,7 @@
         "company_name": "Highmark Health",
         "id": "bfbf3ca8-38df-48d8-9039-e1b886870dca",
         "title": "Enterprise Master Data Management Analyst Graduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -352492,7 +352492,7 @@
         "company_name": "Huawei",
         "id": "a73caa08-a120-4dbc-9b79-976602108991",
         "title": "Researcher Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -356541,7 +356541,7 @@
         "company_name": "Qualcomm",
         "id": "9f33eb65-3c19-47fa-b0ca-d0101c113023",
         "title": "GPU Compiler Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -360355,7 +360355,7 @@
         "company_name": "Qualcomm",
         "id": "9c26f843-81f4-492b-a081-bac4109fe966",
         "title": "Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -408300,7 +408300,7 @@
         "company_name": "Mastercard",
         "id": "a8d2e913-938f-4b09-baae-92c8faa89a91",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414037,7 +414037,7 @@
         "company_name": "Panasonic Holdings",
         "id": "f318c7ae-005b-4286-a465-f34c659dde23",
         "title": "Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -423710,7 +423710,7 @@
         "company_name": "Arup",
         "id": "9aec578b-eede-428d-a791-ff33f1a26e1a",
         "title": "Geospatial Digital Consulting Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
