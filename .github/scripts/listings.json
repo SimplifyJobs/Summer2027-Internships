@@ -237471,7 +237471,7 @@
         "company_name": "Royal Bank of Canada",
         "id": "e8fda496-e9f1-4644-a3fb-c4b72895a3dc",
         "title": "Capital Markets AidenEdge Program Winter Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -271327,7 +271327,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "477479e1-4853-4810-823b-f0882a016745",
         "title": "Technical Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
