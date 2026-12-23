@@ -1,29 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "Signet Jewelers",
-        "id": "b016e33e-8187-45a7-b8f2-90d031def58b",
-        "title": "Intern - Market Research and Product Development",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777331800,
-        "date_posted": 1777330849,
-        "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/00099---Diamonds-Direct-New-York-NY/Internship---Market-Research-and-Product-Development_REQ_80060-1",
-        "locations": [
-            "NYC"
-        ],
-        "company_url": "https://simplify.jobs/c/Signet-Jewelers",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Horace Mann",
         "id": "0b3ed28d-0edf-4137-8e5b-28ac02329ad3",
@@ -76272,7 +76249,7 @@
         "company_name": "Mistral AI",
         "id": "aecef2e9-da18-4866-9323-61bd88a7681b",
         "title": "Applied Scientist / Research Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -90576,7 +90553,7 @@
         "company_name": "Prospect Equities",
         "id": "96f11f30-fe78-4db5-81f2-699789c49f91",
         "title": "Backend / Frontend Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -178661,7 +178638,7 @@
         "company_name": "Coinbase",
         "id": "c588f748-c6d2-459d-90b6-c43d81d4522b",
         "title": "Associate Product Manager Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -233198,7 +233175,7 @@
         "company_name": "Rockwell Automation",
         "id": "b5399343-6879-4858-98ed-d087567c8913",
         "title": "AI Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -262621,7 +262598,7 @@
         "company_name": "Microsoft",
         "id": "b217e2af-9105-4579-b5e6-4e5e7a8bd904",
         "title": "Research Intern - Brain-Computer Interfaces",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -284551,7 +284528,7 @@
         "company_name": "Heron Power",
         "id": "bae92d91-3c07-4aed-a6b7-d47d4f6673e0",
         "title": "Firmware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
