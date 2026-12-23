@@ -99722,7 +99722,7 @@
         "company_name": "Capula",
         "id": "eaa01856-85b6-42f8-97ab-deedc1304759",
         "title": "Trading and Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -316216,7 +316216,7 @@
         "company_name": "Keyrock",
         "id": "b069173a-ffd5-4344-b3f1-7efd22920318",
         "title": "DeFi Quant Trader Intern - Credit",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -318667,7 +318667,7 @@
         "company_name": "Overland AI",
         "id": "e6698a06-642e-483b-8dfb-1d1b5ec9299c",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -381465,7 +381465,7 @@
         "company_name": "Micron Technology",
         "id": "8d74a4e0-6d9b-40bf-b64e-16d6d5ecc516",
         "title": "Product Development AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -432368,6 +432368,139 @@
             "Palo Alto, CA"
         ],
         "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tencent",
+        "id": "2a67fd79-f2d6-4631-b700-19f70e2cba65",
+        "title": "Researcher Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798023421,
+        "date_posted": 1797897600,
+        "url": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Researcher-Intern_R108545",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tencent",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Government of Nova Scotia",
+        "id": "d33b301b-2b58-406b-91df-e83c25f6ec22",
+        "title": "Agricultural Data Solutions Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798022593,
+        "date_posted": 1798022411,
+        "url": "https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors",
+        "locations": [
+            "Bible Hill, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/GovernmentOfNovaScotia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Nowadays",
+        "id": "e679ba09-13c0-4f48-846f-6f96bfa4b872",
+        "title": "Product Engineer Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798022412,
+        "date_posted": 1797984000,
+        "url": "https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Nowadays",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Accenture",
+        "id": "b7cd143c-9ae1-402e-9747-1158b475d3c2",
+        "title": "Technology Apprentice",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1798022007,
+        "date_posted": 1795537092,
+        "url": "https://accenture.pinpointhq.com/en/postings/3128cd06-a384-437f-b9d4-0621f65ab28f?ats=pinpointhq",
+        "locations": [
+            "Manchester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Accenture-FS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Accenture",
+        "id": "c89eb3ca-bd92-42a4-b24b-5ffe309b0502",
+        "title": "Technology Apprentice",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1798022570,
+        "date_posted": 1795519726,
+        "url": "https://accenture.pinpointhq.com/en/postings/ba12d56d-e651-4a3c-8b47-06a2cdc5bff2?ats=pinpointhq",
+        "locations": [
+            "Leeds, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Accenture-FS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "AeroVironment",
+        "id": "737b7699-4cd3-419d-a8af-c0e9835eca3e",
+        "title": "Electrical Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798022183,
+        "date_posted": 1792454400,
+        "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/San-Diego-CA/Electrical-Engineering-Intern_9143",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/AeroVironment",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
