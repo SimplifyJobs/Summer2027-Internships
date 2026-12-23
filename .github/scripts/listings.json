@@ -216720,7 +216720,7 @@
         "company_name": "NERv Technology Inc. D.B.A. FluidAI Medical",
         "id": "73aba348-3766-42da-95f5-af2bf255384f",
         "title": "Data and AI Engineering Associate",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -316216,7 +316216,7 @@
         "company_name": "Keyrock",
         "id": "b069173a-ffd5-4344-b3f1-7efd22920318",
         "title": "DeFi Quant Trader Intern - Credit",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -368491,7 +368491,7 @@
         "company_name": "Lumentum",
         "id": "2d4366bb-aa7e-4018-877a-29d631e3f8b6",
         "title": "SW Developer Support Intern - Program Management Office",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -415859,7 +415859,7 @@
         "company_name": "University of Arkansas",
         "id": "5a3dea70-9ab1-4ecc-b166-9d9f8319ba5d",
         "title": "Student Cloud Data Integration and Infrastructure Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -432326,6 +432326,52 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "EQT Corporation",
+        "id": "7c27acfa-500e-4243-8cb8-7573204264a0",
+        "title": "Production Services Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798020219,
+        "date_posted": 1790893973,
+        "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5424754008",
+        "locations": [
+            "Canonsburg, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/EQT-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Tesla",
+        "id": "88826c3c-80b7-4861-9c92-4e14376065c6",
+        "title": "Robotics Electronic Design Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798020595,
+        "date_posted": 1795592156,
+        "url": "https://www.tesla.com/careers/search/job/291226",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Tesla",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
