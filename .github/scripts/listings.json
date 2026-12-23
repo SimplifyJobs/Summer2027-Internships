@@ -235683,7 +235683,7 @@
         "company_name": "CACI",
         "id": "02f8a929-c160-48c2-818b-cebd23779a18",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -397337,7 +397337,7 @@
         "company_name": "Austin Sensing Company",
         "id": "10734ebe-2f6c-497e-8174-13917077b008",
         "title": "R&D Special Projects Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -430759,7 +430759,7 @@
         "company_name": "Techo-Bloc",
         "id": "0d012835-39cd-4fc3-a7d4-075718e1c64d",
         "title": "Data Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
