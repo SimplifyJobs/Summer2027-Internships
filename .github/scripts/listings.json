@@ -197623,7 +197623,7 @@
         "company_name": "BDO Canada",
         "id": "aac6f4d7-096c-4de7-b7cf-9bc0e9bd4343",
         "title": "Full-Stack Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -300042,7 +300042,7 @@
         "company_name": "Citi",
         "id": "dc4fde37-ff4b-4326-ad59-9a80cfc0019f",
         "title": "Technology Placement Analyst Intern - Application Development",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -399011,7 +399011,7 @@
         "company_name": "Axcelis Technologies",
         "id": "b57fc923-168f-42b1-96e8-25859a07796c",
         "title": "Data Scientist Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417992,7 +417992,7 @@
         "company_name": "Cencora",
         "id": "c984c8b9-20d3-4bcf-903a-d67c3ef4e1cf",
         "title": "IT Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
