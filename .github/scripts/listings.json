@@ -222411,7 +222411,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -432528,6 +432528,52 @@
             "Saint-Hubert, Longueuil, QC, Canada"
         ],
         "company_url": "https://simplify.jobs/c/Techo-Bloc",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Pirelli",
+        "id": "9e3e2b90-6056-4a4f-a114-d3b7e500d02d",
+        "title": "Software Development Assistant Intern - Undergraduate Placement",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798041695,
+        "date_posted": 1798041543,
+        "url": "https://jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933/?ats=successfactors",
+        "locations": [
+            "Carlisle, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Pirelli",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Qube Research & Technologies",
+        "id": "cbe4b108-d548-4bce-8180-4b936c2294b5",
+        "title": "Quantitative Research Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798041640,
+        "date_posted": 1798040704,
+        "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Qube-Research-Technologies",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
