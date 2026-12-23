@@ -120589,7 +120589,7 @@
         "company_name": "Analog Devices",
         "id": "13cc39f8-a256-4d21-866f-4cf8cb77d4ef",
         "title": "Product Engineer Intern - Product Development",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -292942,7 +292942,7 @@
         "company_name": "Qualcomm",
         "id": "060c5b3e-72e6-4565-8196-5327e4baf243",
         "title": "Applied AI Engineering Intern - Hardware Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -348472,7 +348472,7 @@
         "company_name": "Lightmatter",
         "id": "1607449e-91a8-4737-b02c-6986597b098d",
         "title": "Photonics Layout Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -432037,7 +432037,7 @@
         "company_name": "Heron Power",
         "id": "07331665-4451-4c87-940f-80b663a37460",
         "title": "Electronics Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2028"
         ],
