@@ -147295,7 +147295,7 @@
         "company_name": "AeroVironment",
         "id": "34237b64-67e9-4cd9-be04-b033bc4dfe90",
         "title": "Machine Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -277041,7 +277041,7 @@
         "company_name": "Nissan Global",
         "id": "58a7d235-fdc2-41b7-ba89-7924c32fc3f6",
         "title": "People Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -327846,7 +327846,7 @@
         "company_name": "Micron Technology",
         "id": "30d5ee82-f9e5-43e2-907b-56d37014983a",
         "title": "System Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -387258,7 +387258,7 @@
         "company_name": "Intuitive Surgical",
         "id": "48ec7114-260c-4931-8181-1e80872d7e1e",
         "title": "Medical Imaging Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -399402,7 +399402,7 @@
         "company_name": "National Life",
         "id": "4682a951-aa3a-4995-b3ec-2054fa633b00",
         "title": "Data Science Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -402370,7 +402370,7 @@
         "company_name": "Genentech",
         "id": "48eb745f-b1c5-47eb-b2db-ee393fff34ef",
         "title": "2027 Fall Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -407251,7 +407251,7 @@
         "company_name": "Atlas Copco Group",
         "id": "521dca87-5b35-4077-9bcb-82ffe7104757",
         "title": "Business Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417206,7 +417206,7 @@
         "company_name": "Meta",
         "id": "2c5628e3-a42b-432b-9324-fa1d9e2db827",
         "title": "Research Intern - Machine Perception for Input and Interaction",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -418383,7 +418383,7 @@
         "company_name": "Arthrex",
         "id": "452ac267-74ff-4744-b436-9697adac9e2b",
         "title": "3D Application Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420289,7 +420289,7 @@
         "company_name": "Apple",
         "id": "d77a5d10-a5a4-49df-9701-7e019c69b4ec",
         "title": "AIML Resident - Applied Sensing & Health",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -429280,7 +429280,7 @@
         "company_name": "Synopsys",
         "id": "24c0fc9e-c4e3-43da-a0da-dcc8e6f86c71",
         "title": "AI for Power and Ground Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
