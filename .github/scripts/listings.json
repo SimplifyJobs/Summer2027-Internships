@@ -222684,7 +222684,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -318667,7 +318667,7 @@
         "company_name": "Overland AI",
         "id": "e6698a06-642e-483b-8dfb-1d1b5ec9299c",
         "title": "Software Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -418806,7 +418806,7 @@
         "company_name": "CrowdStrike",
         "id": "4f01b4cb-bec6-4a9c-a5d4-b1585f100e04",
         "title": "Marketing and Analytics Launch Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
