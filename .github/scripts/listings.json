@@ -1,143 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Horace Mann",
-        "id": "0b3ed28d-0edf-4137-8e5b-28ac02329ad3",
-        "title": "Software Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777331161,
-        "date_posted": 1777331030,
-        "url": "https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/5982339004",
-        "locations": [
-            "Springfield, IL"
-        ],
-        "company_url": "https://simplify.jobs/c/Horace-Mann",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Box",
-        "id": "034eaedc-b857-45dd-93b4-36ca39ccfeee",
-        "title": "Product Management Intern",
-        "active": false,
-        "terms": [
-            "Winter 2027",
-            "Spring 2027",
-            "Summer 2027"
-        ],
-        "date_updated": 1777331701,
-        "date_posted": 1777331683,
-        "url": "https://job-boards.greenhouse.io/boxinc/jobs/7851783",
-        "locations": [
-            "San Carlos, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Box",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Royal Bank of Canada",
-        "id": "04d53088-843c-42c2-a307-0e681d1a57bc",
-        "title": "Enterprise Data Management Solutions Intern - Data Analyst",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777331824,
-        "date_posted": 1777331077,
-        "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2026-Fall---CDO--Data-Analyst---Enterprise-Data-Management-Solutions-Intern--4-Months---Bedford--NS-_R-0000169788",
-        "locations": [
-            "Nova Scotia, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Sanofi",
-        "id": "bac17122-72f7-45cc-a027-3a7f5ff4f441",
-        "title": "Apprenticeship Intern - Quality Data Insight",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777331800,
-        "date_posted": 1777330954,
-        "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gentilly/apprenticeship-12-months---quality-data-insight_R2855150",
-        "locations": [
-            "New Orleans, LA"
-        ],
-        "company_url": "https://simplify.jobs/c/Sanofi",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Flagship Pioneering",
-        "id": "ac7f146a-cf81-4a62-8ef7-0d137f0813e7",
-        "title": "Pioneering Intelligence Machine Learning Co-Op",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777331341,
-        "date_posted": 1777331263,
-        "url": "https://job-boards.greenhouse.io/fspco-op012325/jobs/8524868002",
-        "locations": [
-            "Cambridge, MA"
-        ],
-        "company_url": "https://simplify.jobs/c/FlagshipPioneering",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Dark Wolf Solutions",
-        "id": "519e5f56-ef59-4937-bceb-825f6fdbb760",
-        "title": "Data and AI Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777332105,
-        "date_posted": 1777331711,
-        "url": "https://job-boards.greenhouse.io/darkwolfsolutions/jobs/7714939003",
-        "locations": [
-            "Reston, VA"
-        ],
-        "company_url": "https://simplify.jobs/c/Dark-Wolf-Solutions",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Sallie Mae",
         "id": "7f9da155-0a18-4277-b64a-8ee5adec5782",
@@ -119838,7 +119701,7 @@
         "company_name": "Analog Devices",
         "id": "e4bccefd-5b5e-42ca-8b87-17256893d663",
         "title": "Digital Design Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -178496,7 +178359,7 @@
         "company_name": "Coinbase",
         "id": "fc37e578-b9e2-475c-8b6a-2fcf313f6d7c",
         "title": "People Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -278435,7 +278298,7 @@
         "company_name": "TechInsights",
         "id": "d66f9778-04a8-4c2b-ab69-50d0282f8f9e",
         "title": "Software Development Co-op Student",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -382248,7 +382111,7 @@
         "company_name": "Jonas Software",
         "id": "db8fd6dd-e6c4-4c68-9a74-6e9a8d97dbf3",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -432551,5 +432414,170 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Intel",
+        "id": "85cd0700-34a1-4071-841a-7af06408139f",
+        "title": "High Speed Serdes Analog Physical Design Layout PEY Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798068279,
+        "date_posted": 1797984000,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Analog-Physical-Design-Layout-PEY_JR0290101",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Evolve Technology",
+        "id": "356b3ff2-59b5-4d06-a6c4-be249e8c1f65",
+        "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798067907,
+        "date_posted": 1798067843,
+        "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Evolve-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Weave",
+        "id": "cd7da83f-0f09-44d6-91ba-b5499a87e76b",
+        "title": "Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798067522,
+        "date_posted": 1797984000,
+        "url": "https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8/application?embed=true",
+        "locations": [
+            "Lehi, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/Weave-Bio",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Adobe",
+        "id": "8e28e7ab-85a0-482c-a679-022f6da78df9",
+        "title": "GTM AI Product Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798067538,
+        "date_posted": 1797984000,
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Adobe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Adobe",
+        "id": "803ab087-6387-4851-9ff5-2027fd0ec429",
+        "title": "GTM AI Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798067553,
+        "date_posted": 1797984000,
+        "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Adobe",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "KIPP DC",
+        "id": "9b295b4b-dd58-47ac-82fa-12caef992663",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798067329,
+        "date_posted": 1798067158,
+        "url": "https://kippdc.applytojob.com/apply/csK8mLL5er/Data-Analysis-Intern-Summer-2027",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/KIPP-DC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mistral AI",
+        "id": "7f156bfa-3e0c-4c24-8227-8e791b3cd474",
+        "title": "Applied Scientist Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798067292,
+        "date_posted": 1797984000,
+        "url": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c/application?embed=true",
+        "locations": [
+            "London, UK",
+            "\u00cele-de-France, France"
+        ],
+        "company_url": "https://simplify.jobs/c/Mistral-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
     }
 ]
