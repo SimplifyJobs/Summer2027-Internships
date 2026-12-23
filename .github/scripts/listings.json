@@ -156326,7 +156326,7 @@
         "company_name": "Axon",
         "id": "2fe280fe-5031-4477-ba75-3261ae5e81fe",
         "title": "2027 US Electrical Engineering Internship",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
