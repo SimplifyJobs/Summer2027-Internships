@@ -277335,7 +277335,7 @@
         "company_name": "Atom Computing",
         "id": "f720e544-0a87-4ef0-abb7-449a568af42d",
         "title": "Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -319891,7 +319891,7 @@
         "company_name": "Nissan",
         "id": "e85773e5-be39-450d-a53f-459b77948b4d",
         "title": "Procurement Transformation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -332360,7 +332360,7 @@
         "company_name": "Meta",
         "id": "df8b9abb-bf4b-429e-bea4-1f4446146ba3",
         "title": "Research Scientist Intern - Generative AI & Computational Photography",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -376591,7 +376591,7 @@
         "company_name": "Interdigital",
         "id": "e10b7b7e-5281-479d-a854-b437e0491318",
         "title": "Ph.D. Intern - Wireless - AI/ML",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -378380,7 +378380,7 @@
         "company_name": "Motorola Solutions",
         "id": "de9353f8-ecea-4256-bbfc-b3c2d5db2fcf",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -382904,7 +382904,7 @@
         "company_name": "Jonas Software",
         "id": "db8fd6dd-e6c4-4c68-9a74-6e9a8d97dbf3",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -385007,7 +385007,7 @@
         "company_name": "United Educators",
         "id": "fbeedce7-3f15-4e82-8eb5-14b234263cb7",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -406623,7 +406623,7 @@
         "company_name": "Hologic",
         "id": "5790dda3-bf43-4374-8285-0e489f257cc6",
         "title": "Software Engineer Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Spring 2027"
         ],
@@ -424859,7 +424859,7 @@
         "company_name": "Proofpoint",
         "id": "d9d9aaa0-2bff-4f98-ae91-b78911822151",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -432310,7 +432310,7 @@
         "company_name": "United Educators",
         "id": "ed86cfbf-d3f7-485a-bdf2-6e86427d28d3",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -432403,7 +432403,7 @@
         "company_name": "Kepler Communications",
         "id": "efb06d2b-54cb-46c5-a299-4988c52d1eed",
         "title": "Flight Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -432600,5 +432600,290 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Viavi Solutions",
+        "id": "f6792dea-a439-40a4-aa08-d61abb2e9288",
+        "title": "Software Engineering Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798054051,
+        "date_posted": 1797984000,
+        "url": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457",
+        "locations": [
+            "Bothell, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Viavi-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Neurocrine Biosciences",
+        "id": "d4529ce3-ca7e-4ad1-bcec-0b22c5095bf6",
+        "title": "Omnichannel Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798053843,
+        "date_posted": 1797984000,
+        "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Neurocrine-Biosciences",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Neurocrine Biosciences",
+        "id": "c35cde84-173e-47f1-8cb1-cc1a3860686c",
+        "title": "R&D IT Analyst & Applied AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798053843,
+        "date_posted": 1797984000,
+        "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Neurocrine-Biosciences",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Neurocrine Biosciences",
+        "id": "de1abc5c-c906-484c-8bd5-84c8c6405386",
+        "title": "Clinical Solutions Data Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798053843,
+        "date_posted": 1797984000,
+        "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Neurocrine-Biosciences",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "TE Connectivity",
+        "id": "2d1156d0-a12b-4d60-a227-cb33669c2fa9",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798053853,
+        "date_posted": 1798053663,
+        "url": "https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors",
+        "locations": [
+            "Middletown, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/TE-Connectivity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BDO Canada",
+        "id": "f317928d-d840-4656-9f49-bd05e31ea766",
+        "title": "Technical Consulting Co-op Intern - Multiple Teams",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798053695,
+        "date_posted": 1797984000,
+        "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558",
+        "locations": [
+            "Toronto, ON, Canada",
+            "Calgary, AB, Canada",
+            "Oakville, ON, Canada",
+            "Ottawa, ON, Canada",
+            "Vancouver, BC, Canada",
+            "Halifax Regional Municipality, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BDO-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Overview Energy",
+        "id": "c90f79fc-ce94-4063-8c9f-88e950cc8027",
+        "title": "Electrical Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798053481,
+        "date_posted": 1797984000,
+        "url": "https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true",
+        "locations": [
+            "Ashburn, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Overview-Energy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Overview Energy",
+        "id": "2151049f-aaa2-4070-8a2e-f2cfa13df313",
+        "title": "Embedded Systems Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798053481,
+        "date_posted": 1797984000,
+        "url": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true",
+        "locations": [
+            "Ashburn, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Overview-Energy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CTP",
+        "id": "24b07de5-2d72-435b-861b-cdf0315644aa",
+        "title": "Analytics Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798053121,
+        "date_posted": 1798053111,
+        "url": "https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/CTP-Boston",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Motorola Solutions",
+        "id": "2ccb7bdb-eb42-41b3-b45b-e051645a4a6b",
+        "title": "Data Scientist Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798053067,
+        "date_posted": 1797984000,
+        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914",
+        "locations": [
+            "Schaumburg, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/MotorolaSolutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Thomson Reuters",
+        "id": "5016b58f-e28c-4dd6-8cdb-aad8b7a6778b",
+        "title": "Research Engineer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798052943,
+        "date_posted": 1797984000,
+        "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Thomson-Reuters",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Veolia",
+        "id": "0e10f751-04c0-4a44-a927-ae68435243ed",
+        "title": "Manufacturing Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798052764,
+        "date_posted": 1798040673,
+        "url": "https://jobs.smartrecruiters.com/Veolia/744000168774989",
+        "locations": [
+            "Boulder, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Veolia",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
