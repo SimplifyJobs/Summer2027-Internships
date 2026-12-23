@@ -165961,7 +165961,7 @@
         "company_name": "Sun Life",
         "id": "a9482871-d257-4ca0-8f13-7420ba68250d",
         "title": "Associate Software Engineer",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -401184,7 +401184,7 @@
         "company_name": "Synopsys",
         "id": "0858e5e0-a1c9-426b-b27f-8cbcd6a9e53d",
         "title": "DME Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -432413,6 +432413,146 @@
             "Burnaby, BC, Canada"
         ],
         "company_url": "https://simplify.jobs/c/Encepta",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Element Biosciences",
+        "id": "60857604-d7da-41fe-8e35-b3a28deaff9a",
+        "title": "Embedded Systems Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797983853,
+        "date_posted": 1797973284,
+        "url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ElementBiosciences",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Bloom Energy",
+        "id": "f082c9e2-00a0-4f14-8c76-7e7e380d2a6e",
+        "title": "System Test Engineering Software Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797983282,
+        "date_posted": 1797897600,
+        "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Bloom-Energy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Kepler Communications",
+        "id": "300e0479-d9e4-4c27-b902-647afef87bfd",
+        "title": "Embedded Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1797982402,
+        "date_posted": 1797982298,
+        "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Kepler-Communications",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Synopsys",
+        "id": "2e322a6c-537f-4016-9608-459bbd4c7b5b",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797982220,
+        "date_posted": 1797982218,
+        "url": "https://synopsys.avature.net/careers/JobDetail/20168",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Synopsys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Synopsys",
+        "id": "0fd5bfbf-d53e-4873-af7a-7be43d878916",
+        "title": "Agentic AI for Digital Implementation Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797982220,
+        "date_posted": 1797982220,
+        "url": "https://synopsys.avature.net/careers/JobDetail/20153",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Synopsys",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Infleqtion",
+        "id": "e2813b69-1675-4ff4-b2d0-936fc8f99612",
+        "title": "Quantum Software Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797982259,
+        "date_posted": 1797982070,
+        "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Infleqtion",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
