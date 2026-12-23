@@ -193096,7 +193096,7 @@
         "company_name": "Texas Instruments",
         "id": "21433e01-e0cf-4ab4-be1a-9dd70f54f85b",
         "title": "Systems Marketing Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -193602,7 +193602,7 @@
         "company_name": "Texas Instruments",
         "id": "1220a95c-61c7-48a6-bcfd-965d9c18c997",
         "title": "Systems Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -285246,7 +285246,7 @@
         "company_name": "Citco",
         "id": "2016c8e0-5c76-4879-97e8-90fecbc6eb8f",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -382641,7 +382641,7 @@
         "company_name": "Paccar",
         "id": "12d162e2-a244-4568-82a1-54fa5c56d19a",
         "title": "Summer Internship - Advanced Controls - Automated Vehicle Diagnostics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
