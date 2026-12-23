@@ -90531,7 +90531,7 @@
         "company_name": "Stellar Science",
         "id": "ca23e8c8-d634-4b67-96ce-647e34eb388b",
         "title": "Scientific Software Developer Intern Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Fall 2026"
         ],
@@ -408916,7 +408916,7 @@
         "company_name": "KLA",
         "id": "e230a3a3-8725-4cd1-ba3b-ec5cd80fddba",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -417016,7 +417016,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "bd6ec78b-2eac-4b39-9630-8f19dde11f7b",
         "title": "Technical Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -432624,5 +432624,76 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Sierra Nevada Corporation",
+        "id": "6a77ab97-fc80-4343-a702-94ab9a23dbb4",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1797993736,
+        "date_posted": 1797897600,
+        "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254",
+        "locations": [
+            "Lone Tree, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Sierra-Nevada-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Heron Power",
+        "id": "4394f2b2-b072-4aad-bea7-fef2e91ed40b",
+        "title": "Electronics Design Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1797993195,
+        "date_posted": 1797984000,
+        "url": "http://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48/application?embed=true",
+        "locations": [
+            "Scotts Valley, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Heron-Power",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Heron Power",
+        "id": "07331665-4451-4c87-940f-80b663a37460",
+        "title": "Electronics Design Engineer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2028"
+        ],
+        "date_updated": 1797993197,
+        "date_posted": 1797984000,
+        "url": "http://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1/application?embed=true",
+        "locations": [
+            "Scotts Valley, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Heron-Power",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
