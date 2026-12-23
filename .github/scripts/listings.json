@@ -262141,7 +262141,7 @@
         "company_name": "KLA",
         "id": "d6839a2c-d741-43a7-9dd1-16c93a091e96",
         "title": "Applications Development Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -411051,7 +411051,7 @@
         "company_name": "Mastercard",
         "id": "dcf17323-0656-475d-9893-e4d37fbd3720",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -415607,7 +415607,7 @@
         "company_name": "Motorola Solutions",
         "id": "e5af8d1c-0a94-4c5a-a9eb-e9ba4107e46f",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -428049,7 +428049,7 @@
         "company_name": "New Western Acquisitions",
         "id": "f4567877-4701-4e50-8d76-012ac49d7942",
         "title": "Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -432279,6 +432279,122 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Intel",
+        "id": "3df0226b-2670-492e-93a0-7322a04323b6",
+        "title": "High Speed Serdes Design Validation PEY Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798039494,
+        "date_posted": 1797984000,
+        "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Design-Validation-PEY_JR0290102",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Intel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "United Educators",
+        "id": "ed86cfbf-d3f7-485a-bdf2-6e86427d28d3",
+        "title": "Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798038741,
+        "date_posted": 1798033489,
+        "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007",
+        "locations": [
+            "Bethesda, MD"
+        ],
+        "company_url": "https://simplify.jobs/c/United-Educators",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "HCompany",
+        "id": "1da11692-f148-4811-84a0-5cc9dae28767",
+        "title": "Research Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798038552,
+        "date_posted": 1797984000,
+        "url": "https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application?embed=true",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/HCompany",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "HCompany",
+        "id": "5de84d81-dd34-4d08-9c7a-a7c40037e8dc",
+        "title": "Research Intern - PhD, Reinforcement Learning Team",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798038552,
+        "date_posted": 1797984000,
+        "url": "https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f/application?embed=true",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/HCompany",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Honda",
+        "id": "31e30d79-8c4b-404d-8446-479d9c7ef258",
+        "title": "Information Technology/Data Analytics Co-op Intern",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1798038231,
+        "date_posted": 1798038014,
+        "url": "https://careers.honda.com/us/en/job/13758",
+        "locations": [
+            "Alpharetta, GA",
+            "Marysville, OH",
+            "Alabama"
+        ],
+        "company_url": "https://simplify.jobs/c/Honda",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
