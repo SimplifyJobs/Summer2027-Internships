@@ -261117,7 +261117,7 @@
         "company_name": "Amazon",
         "id": "2ffedaf1-5e57-4490-b50b-d2db5c9c049c",
         "title": "Data Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027",
@@ -294660,7 +294660,7 @@
         "company_name": "Amazon",
         "id": "2c21f399-8e2e-449c-84e9-1d5eb6369068",
         "title": "Economics Intern - Structural IO",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -295056,7 +295056,7 @@
         "company_name": "Amazon",
         "id": "69c078e8-a7a7-4519-9d6f-fd315814d6bb",
         "title": "Applied Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -295182,7 +295182,7 @@
         "company_name": "Amazon",
         "id": "4c1e849b-6ed3-4fc8-a84b-1f9dd177b17a",
         "title": "Associate Delivery Consultant Intern - AWS Professional Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -315796,7 +315796,7 @@
         "company_name": "Meta",
         "id": "2fca6415-3647-4392-83e0-0848058f855b",
         "title": "Research Scientist Intern - AI Core Machine Learning",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -357512,7 +357512,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -363804,7 +363804,7 @@
         "company_name": "Amazon",
         "id": "6c7a89cf-644c-4f35-aa42-f275bd7c31a7",
         "title": "Design Technologist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -369507,7 +369507,7 @@
         "company_name": "Amazon",
         "id": "2dcc58d5-e980-425f-8373-76d26b5546c2",
         "title": "Business Analyst Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -381314,7 +381314,7 @@
         "company_name": "Amazon",
         "id": "5d7a36c9-6915-469a-9e0d-5d9f20713b84",
         "title": "Software Developer Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -432601,6 +432601,29 @@
             "Bachelor's",
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Shield AI",
+        "id": "3896a5d8-3c0f-4f45-a540-98509898a240",
+        "title": "X-BAT Engineering Avionics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798105004,
+        "date_posted": 1795564800,
+        "url": "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application?embed=true",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Shield-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
