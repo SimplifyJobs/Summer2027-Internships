@@ -262202,7 +262202,7 @@
         "company_name": "Microsoft",
         "id": "b217e2af-9105-4579-b5e6-4e5e7a8bd904",
         "title": "Research Intern - Brain-Computer Interfaces",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -293536,7 +293536,7 @@
         "company_name": "Microsoft",
         "id": "6fd97bab-5b56-4ecc-bdb4-b88b61b70ede",
         "title": "Research Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -319973,7 +319973,7 @@
         "company_name": "Microsoft",
         "id": "65c35c20-efcf-4c73-8b69-84bf4f90577b",
         "title": "Research Intern - Office of Applied Research",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
