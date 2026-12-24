@@ -175648,7 +175648,7 @@
         "company_name": "Meijer",
         "id": "0e443d9f-684b-4ad6-9e92-c3345bc5332d",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
