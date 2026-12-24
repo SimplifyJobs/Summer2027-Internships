@@ -2,148 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "76de1d57-7c93-4833-89f9-17604295e2f3",
-        "title": "Software Engineer \u2013 Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777356541,
-        "date_posted": 1777356386,
-        "url": "https://careers-gdms.icims.com/jobs/72240/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Fort Wayne, IN"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "445a828a-9a5b-4684-b60b-26f94095ef39",
-        "title": "Intern Engineer \u2013 Co-Op",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777356541,
-        "date_posted": 1777356386,
-        "url": "https://careers-gdms.icims.com/jobs/72243/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Colorado Springs, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "General Dynamics Mission Systems",
-        "id": "23dfd13f-ecf3-41ea-b250-b3321a94cc0d",
-        "title": "Engineer Co-op Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777356645,
-        "date_posted": 1777356386,
-        "url": "https://careers-gdms.icims.com/jobs/72242/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Colorado Springs, CO"
-        ],
-        "company_url": "https://simplify.jobs/c/General-Dynamics-Mission-Systems",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Becton Dickinson",
-        "id": "0718fecc-0b61-46aa-a33c-44fa02cce82a",
-        "title": "Business Data Analytics Intern - Channel Coverage",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777356740,
-        "date_posted": 1777356420,
-        "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-MD---Sparks---7-Loveton-Circle/Business-Data-Analytics-Intern--Channel-Coverage_R-544035",
-        "locations": [
-            "New Mexico",
-            "Washington",
-            "Kansas",
-            "Pennsylvania",
-            "North Dakota",
-            "Oregon",
-            "Delaware",
-            "Iowa",
-            "California",
-            "Washington, DC",
-            "Vermont",
-            "Wyoming",
-            "Texas",
-            "Montana",
-            "Jackson Township, NJ",
-            "Sparks, MD",
-            "Florida",
-            "Waterbury, CT",
-            "Nevada",
-            "South Carolina",
-            "South Dakota",
-            "Georgia",
-            "Concord, NH",
-            "Mississippi",
-            "Tennessee",
-            "Virginia",
-            "Arkansas",
-            "Minnesota",
-            "Colorado",
-            "Nebraska",
-            "Rhode Island",
-            "Utah",
-            "Hawaii, United States",
-            "Kentucky",
-            "West Virginia",
-            "NYC",
-            "Maryland",
-            "Wisconsin",
-            "Maine",
-            "Massachusetts",
-            "North Carolina",
-            "Oklahoma",
-            "Missouri",
-            "Ohio",
-            "Indiana",
-            "Louisiana",
-            "Alaska",
-            "Michigan",
-            "Illinois",
-            "Idaho"
-        ],
-        "company_url": "https://simplify.jobs/c/Becton-Dickinson",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Master's",
-            "MBA"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Sieve",
         "id": "fe2090ae-0404-47d2-89f2-e46316098fcd",
         "title": "Software Engineering Intern",
@@ -378183,7 +378041,7 @@
         "company_name": "RTX",
         "id": "8e244c2a-10fd-404a-89ce-22136a00bce1",
         "title": "Systems Engineer Co-op - Summer/Fall 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
@@ -386599,7 +386457,7 @@
         "company_name": "Moog",
         "id": "8893717c-3cd0-4364-9d25-c81f93e53561",
         "title": "Computer Science Intern - Data Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -416917,7 +416775,7 @@
         "company_name": "Synopsys",
         "id": "93be7dbd-8e23-4a31-9929-c0e21ad1e52d",
         "title": "AI Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -423016,7 +422874,7 @@
         "company_name": "City of Philadelphia",
         "id": "97adb757-c9f9-4355-b1c3-3b6c0ec35092",
         "title": "Mixed Income Housing Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
