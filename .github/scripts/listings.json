@@ -221175,7 +221175,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -294754,7 +294754,7 @@
         "company_name": "Amazon",
         "id": "8878ddd1-1e49-42ed-bfb2-82a00cd15970",
         "title": "ASIC Engineer Early Career Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -295056,7 +295056,7 @@
         "company_name": "Amazon",
         "id": "69c078e8-a7a7-4519-9d6f-fd315814d6bb",
         "title": "Applied Scientist Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -357512,7 +357512,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -388883,7 +388883,7 @@
         "company_name": "4AG Robotics",
         "id": "a1cce1e8-815e-4d33-b41d-d412ffd281b3",
         "title": "Robotics Software Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -432624,6 +432624,56 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Shield AI",
+        "id": "6dd71018-be4f-4b4b-9a70-73db28cf8ee9",
+        "title": "Summer Intern - Human Machine Teaming",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798106643,
+        "date_posted": 1795132800,
+        "url": "https://jobs.ashbyhq.com/shield/52dfdcb9-e279-49de-97d0-08b7cc33179e/application?embed=true",
+        "locations": [
+            "Arlington County, Arlington, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Shield-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Amazon",
+        "id": "9854fe47-0376-4bed-8cf6-95291828f38f",
+        "title": "Quantum Science Intern - Masters, Quantum Technologies team",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798107697,
+        "date_posted": 1794008653,
+        "url": "https://amazon.jobs/en/jobs/10598841/2027-quantum-science-internship-masters-quantum-technologies-team",
+        "locations": [
+            "Boston, MA",
+            "SF",
+            "Pasadena, CA",
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
         ]
     }
 ]
