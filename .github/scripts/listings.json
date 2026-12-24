@@ -141143,7 +141143,7 @@
         "company_name": "Stoke Space",
         "id": "307102b6-7bde-45af-b161-e8eab5117a56",
         "title": "Software Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -385621,7 +385621,7 @@
         "company_name": "Grand Canyon Education",
         "id": "37c1cf6b-06e5-404a-a812-ed912cc90ed0",
         "title": "K12 Educational Development Intern - Data Analytics Student Worker",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
