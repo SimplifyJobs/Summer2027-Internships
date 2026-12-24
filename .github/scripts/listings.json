@@ -432788,5 +432788,99 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "GSMA",
+        "id": "6e22fce7-1aab-443d-bd28-3843b4941234",
+        "title": "Research Associate Intern - 6G & AI Systems",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1798127842,
+        "date_posted": 1798070400,
+        "url": "https://gsma.wd3.myworkdayjobs.com/External_Careers/job/London/Research-Associate---6G---AI-Systems_R-03437",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/GSMA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Microsoft",
+        "id": "015c2257-09f3-4cd6-89dc-95d8e1572df8",
+        "title": "Research Intern - Robotics and Control",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798127667,
+        "date_posted": 1798127605,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
+        "locations": [
+            "Cambridge, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Genentech",
+        "id": "49cef8db-eb43-4d6a-9cd4-42c264f37742",
+        "title": "Summer Intern - Functional Genomics, Automation",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798127484,
+        "date_posted": 1798070400,
+        "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071",
+        "locations": [
+            "South SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Genentech",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Evolve Technology",
+        "id": "8a941886-758f-4606-838c-624e65db1f94",
+        "title": "Applied Scientist Intern - CV & Sensor Fusion",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798126384,
+        "date_posted": 1798126276,
+        "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Evolve-Technology",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
     }
 ]
