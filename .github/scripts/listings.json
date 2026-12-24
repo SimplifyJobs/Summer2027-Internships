@@ -221047,7 +221047,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -377738,7 +377738,7 @@
         "company_name": "ZOLL Medical",
         "id": "f49fbeee-8f3c-4c12-9e7f-022d133abd73",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -432741,6 +432741,52 @@
         "degrees": [
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Summit Credit Union",
+        "id": "b1c3c16e-394b-437f-ba7d-f13b219bd1f1",
+        "title": "Software/Application Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798125863,
+        "date_posted": 1798125681,
+        "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6",
+        "locations": [
+            "Cottage Grove, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Summit-Credit-Union",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Summit Credit Union",
+        "id": "161a9267-b2da-49e0-b4f3-672b138d8505",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798125862,
+        "date_posted": 1798125681,
+        "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351",
+        "locations": [
+            "Cottage Grove, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Summit-Credit-Union",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
