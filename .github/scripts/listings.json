@@ -404676,7 +404676,7 @@
         "company_name": "Genentech",
         "id": "d26d835e-8acd-4cbd-aab5-66c48be7f1ec",
         "title": "2027 Summer Intern - Multimodal AI - Lab Automation",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -432739,6 +432739,51 @@
         "date_updated": 1798111982,
         "date_posted": 1798070400,
         "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Guardant-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Guardant Health",
+        "id": "cc611625-786c-44f1-968d-f9c2dcc1bb4a",
+        "title": "Web Applications Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798116661,
+        "date_posted": 1798070400,
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1",
+        "locations": [
+            "Palo Alto, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Guardant-Health",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Guardant Health",
+        "id": "8c47fcde-3861-41b1-bad1-d8c3e1331631",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798115762,
+        "date_posted": 1798070400,
+        "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
         "locations": [
             "Palo Alto, CA"
         ],
