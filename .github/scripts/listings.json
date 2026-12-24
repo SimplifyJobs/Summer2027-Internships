@@ -2,48 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "Sieve",
-        "id": "fe2090ae-0404-47d2-89f2-e46316098fcd",
-        "title": "Software Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777367161,
-        "date_posted": 1777367033,
-        "url": "https://jobs.ashbyhq.com/sieve/b319e35e-2455-4c63-ae3d-721bc7dbffc9/application",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Sieve",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Sieve",
-        "id": "2d7d81b9-60a2-461e-bc8b-a1e8d00a3b0e",
-        "title": "Applied Research Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777367161,
-        "date_posted": 1777367032,
-        "url": "https://jobs.ashbyhq.com/sieve/2298668b-f218-435a-a497-de4fc11c5ac6/application",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Sieve",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "Capital One",
         "id": "4dc3622a-7241-40a6-ae0f-a0393f5490c4",
         "title": "Backend Software Engineer Intern - Team Customer Acquisitions",
@@ -261159,7 +261117,7 @@
         "company_name": "Amazon",
         "id": "2ffedaf1-5e57-4490-b50b-d2db5c9c049c",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027",
@@ -294702,7 +294660,7 @@
         "company_name": "Amazon",
         "id": "2c21f399-8e2e-449c-84e9-1d5eb6369068",
         "title": "Economics Intern - Structural IO",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -315838,7 +315796,7 @@
         "company_name": "Meta",
         "id": "2fca6415-3647-4392-83e0-0848058f855b",
         "title": "Research Scientist Intern - AI Core Machine Learning",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -369549,7 +369507,7 @@
         "company_name": "Amazon",
         "id": "2dcc58d5-e980-425f-8373-76d26b5546c2",
         "title": "Business Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -432616,6 +432574,31 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Shield AI",
+        "id": "0c74a352-4296-467a-9bcb-81c9ed7c8465",
+        "title": "Software Integration Engineer 1 New Grad - Software Integration",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798103730,
+        "date_posted": 1796628357,
+        "url": "https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252/application?embed=true",
+        "locations": [
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Shield-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
             "Master's",
             "PhD"
         ]
