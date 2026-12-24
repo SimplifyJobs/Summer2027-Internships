@@ -163409,7 +163409,7 @@
         "company_name": "Amazon",
         "id": "ea127849-c2ce-48a3-8ef5-8024831dc02e",
         "title": "Software Development Engineer Intern - Robotics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Spring 2027",
@@ -221175,7 +221175,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -272604,7 +272604,7 @@
         "company_name": "Amazon",
         "id": "e7b41cd2-7f10-4102-bc1a-69240c07a403",
         "title": "Hardware Development Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027",
@@ -294880,7 +294880,7 @@
         "company_name": "Amazon",
         "id": "e91b16a1-3d02-4a4f-a1f4-9e894c60c881",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -346101,7 +346101,7 @@
         "company_name": "Amazon",
         "id": "ecd456af-8b03-4fd0-b20f-b91dee812d21",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -354105,7 +354105,7 @@
         "company_name": "Shield AI",
         "id": "dcad63ca-676a-4159-a102-8c42f2d872c5",
         "title": "Engineer 1 New Grad - Software",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -388883,7 +388883,7 @@
         "company_name": "4AG Robotics",
         "id": "a1cce1e8-815e-4d33-b41d-d412ffd281b3",
         "title": "Robotics Software Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -417666,7 +417666,7 @@
         "company_name": "NetraDyne",
         "id": "c1632ebd-2b48-48d5-8772-9068b62530b0",
         "title": "AI Research & Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -430939,7 +430939,7 @@
         "company_name": "Accenture",
         "id": "b7cd143c-9ae1-402e-9747-1158b475d3c2",
         "title": "Technology Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
