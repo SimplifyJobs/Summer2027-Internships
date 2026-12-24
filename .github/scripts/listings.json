@@ -163409,7 +163409,7 @@
         "company_name": "Amazon",
         "id": "ea127849-c2ce-48a3-8ef5-8024831dc02e",
         "title": "Software Development Engineer Intern - Robotics",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027",
             "Spring 2027",
@@ -272604,7 +272604,7 @@
         "company_name": "Amazon",
         "id": "e7b41cd2-7f10-4102-bc1a-69240c07a403",
         "title": "Hardware Development Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027",
@@ -294880,7 +294880,7 @@
         "company_name": "Amazon",
         "id": "e91b16a1-3d02-4a4f-a1f4-9e894c60c881",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -346101,7 +346101,7 @@
         "company_name": "Amazon",
         "id": "ecd456af-8b03-4fd0-b20f-b91dee812d21",
         "title": "Data Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -363755,7 +363755,7 @@
         "company_name": "Shield AI",
         "id": "ebfeb2eb-8fcc-4883-8688-30e1f57055e0",
         "title": "Operational Analysis Intern - Operational Analysis",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -432674,6 +432674,31 @@
         "sponsorship": "Other",
         "degrees": [
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Cummins",
+        "id": "343283d1-a695-442e-a975-9cfbf0c12604",
+        "title": "Electronic Systems Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798111123,
+        "date_posted": 1798111023,
+        "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383",
+        "locations": [
+            "Columbus, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Cummins",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
         ]
     }
 ]
