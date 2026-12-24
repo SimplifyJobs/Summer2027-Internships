@@ -400876,7 +400876,7 @@
         "company_name": "Westinghouse Electric Company",
         "id": "fd81afc7-2e8c-4ba3-bee3-64de0a2f57ba",
         "title": "Summer Intern - Reporting & Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -404814,7 +404814,7 @@
         "company_name": "Genentech",
         "id": "e220c5ce-e541-4205-b86d-413ac66c5f3a",
         "title": "Agentic AI Intern - AI for Drug Discovery",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
