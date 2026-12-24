@@ -432906,5 +432906,26 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lansing Board of Water & Light",
+        "id": "b114dbb3-8679-4c05-bee4-389317ac1e8b",
+        "title": "Geographical Information System Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798140252,
+        "date_posted": 1791331200,
+        "url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506",
+        "locations": [
+            "Lansing, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Lansing-Board-Of-Water-And-Light",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
