@@ -408335,7 +408335,7 @@
         "company_name": "ASRC Federal",
         "id": "0dd08472-8e6d-40b2-a603-f7ae829b72bd",
         "title": "Super Intelligence Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408608,7 +408608,7 @@
         "company_name": "Eclipse Automation",
         "id": "02b60586-ca2f-4058-8a6c-9670ce211daf",
         "title": "Software Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
