@@ -219425,7 +219425,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -426252,7 +426252,7 @@
         "company_name": "Bessemer Trust",
         "id": "7892f7af-6ba3-4020-966b-f205da662447",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -434792,5 +434792,296 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Stellantis",
+        "id": "70e76852-e8dc-4b5a-8600-a79974b5e303",
+        "title": "Brands Student Program Intern - Jeep",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2027",
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1798226680,
+        "date_posted": 1798226549,
+        "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500",
+        "locations": [
+            "Auburn Hills, MI",
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Stellantis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stellantis",
+        "id": "433f8fc1-2cb3-4583-a09d-b7a84e5a65e5",
+        "title": "Planning Student Program Intern - Data Analytics",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2027",
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1798226679,
+        "date_posted": 1798226550,
+        "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300",
+        "locations": [
+            "Auburn Hills, MI",
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Stellantis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stellantis",
+        "id": "72aecd9c-336f-48d7-92fa-9b6eff603910",
+        "title": "Value Creation Program Student Intern - VCP",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2027",
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1798226686,
+        "date_posted": 1798226535,
+        "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001240872200",
+        "locations": [
+            "Auburn Hills, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Stellantis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Stellantis",
+        "id": "500544a0-5e40-4c78-9e28-20241ad2b556",
+        "title": "Product Design Office \u2013 AI Design Intern - PDO",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798226680,
+        "date_posted": 1798226551,
+        "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206",
+        "locations": [
+            "Auburn Hills, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Stellantis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Stellantis",
+        "id": "3a7777ea-6929-45b1-99be-cdc60df5cc16",
+        "title": "North America Planning Student Program Intern - Feature Planning",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Spring 2027",
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1798226684,
+        "date_posted": 1798226548,
+        "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200",
+        "locations": [
+            "Auburn Hills, MI",
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Stellantis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SetPoint Medical",
+        "id": "e89c6f9b-262c-4356-aacc-a202a8505423",
+        "title": "Software/Firmware Engineer Intern/Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798226474,
+        "date_posted": 1797657348,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
+        "locations": [
+            "Valencia, Santa Clarita, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SetPoint-Medical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "WoodmenLife",
+        "id": "14940adb-94de-4cd6-a44e-3c170fdf7deb",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798226120,
+        "date_posted": 1796277600,
+        "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007",
+        "locations": [
+            "Omaha, NE"
+        ],
+        "company_url": "https://simplify.jobs/c/WoodmenLife",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "WoodmenLife",
+        "id": "6dd0e1c7-c889-489d-9967-65a935a4148e",
+        "title": "Product Owner Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798226117,
+        "date_posted": 1796277600,
+        "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009",
+        "locations": [
+            "Omaha, NE"
+        ],
+        "company_url": "https://simplify.jobs/c/WoodmenLife",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Zendar",
+        "id": "158ae302-e710-4f4f-9ccb-ca6574e71a19",
+        "title": "PhD Research Intern - Learned End-to-End Driving and Actuation",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798226102,
+        "date_posted": 1798225998,
+        "url": "https://zendar.breezy.hr/p/16cbc991ca25/apply",
+        "locations": [
+            "Berkeley, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Zendar",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "American National",
+        "id": "d5e7cfbe-794f-4002-9fd0-916dc28c8fe8",
+        "title": "Actuarial Intern - Annuity Earnings Analysis",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798225753,
+        "date_posted": 1789452000,
+        "url": "https://jobs.dayforcehcm.com/en-US/anico/CANDIDATEPORTAL/jobs/3448",
+        "locations": [
+            "Houston, TX",
+            "League City, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/American-National",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Vanderbilt Mortgage and Finance",
+        "id": "7e338437-78b5-4211-832e-6a623f57e18d",
+        "title": "Business Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798225836,
+        "date_posted": 1796342400,
+        "url": "https://claytonhomes.wd1.myworkdayjobs.com/Vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450",
+        "locations": [
+            "Maryville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Vanderbilt-Mortgage-And-Finance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lam Research",
+        "id": "53388657-0874-4904-999e-f019afd2287e",
+        "title": "Computational Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798225731,
+        "date_posted": 1798225501,
+        "url": "https://lamresearch.eightfold.ai/careers/job/1099557272232",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Lam-Research",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
     }
 ]
