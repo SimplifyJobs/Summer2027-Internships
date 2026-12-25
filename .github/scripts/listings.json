@@ -428965,7 +428965,7 @@
         "company_name": "Tapestry",
         "id": "2a7d3b7c-58c2-4ab0-a7d5-eff7af6fa264",
         "title": "Software Engineer Intern - Backend",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -432234,6 +432234,29 @@
         "sponsorship": "Other",
         "degrees": [
             "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TikTok",
+        "id": "810e50c9-00ba-458d-bdb0-89ae72adc9f9",
+        "title": "Research Scientist Intern - TikTok Recommendation, Nextgen LLM",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1796810942,
+        "date_posted": 1781503904,
+        "url": "https://lifeattiktok.com/search/7633668061979543813",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TikTok",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
             "PhD"
         ]
     }
