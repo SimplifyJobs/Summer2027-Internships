@@ -220028,7 +220028,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -432156,5 +432156,140 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Type One Energy",
+        "id": "9783a586-4c07-4968-855a-e85f8446064c",
+        "title": "Computational Physicist Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798156279,
+        "date_posted": 1798156258,
+        "url": "https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Type-One-Energy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tepa",
+        "id": "763325da-fbbb-4655-9d52-0f72a85cf68f",
+        "title": "Environmental Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798155902,
+        "date_posted": 1793664000,
+        "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274",
+        "locations": [
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Tepa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tepa",
+        "id": "47abd4cc-be14-4e83-85b4-5dbebb552c73",
+        "title": "Environmental GIS Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798155902,
+        "date_posted": 1793750400,
+        "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-GIS-Intern---Summer-2027_R-00277",
+        "locations": [
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Tepa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Amazon",
+        "id": "39be55e0-9109-4f8d-9be6-98bf771bdd33",
+        "title": "Technical Product Manager Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798155552,
+        "date_posted": 1798155497,
+        "url": "https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027",
+        "locations": [
+            "Vancouver, BC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Amazon",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Dedicated Computing",
+        "id": "ab82734f-e201-47a0-b8a1-c4e341c27456",
+        "title": "Component Engineering Intern - BOM Change and Lifecycle",
+        "active": true,
+        "terms": [
+            "Spring 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1798155396,
+        "date_posted": 1798155359,
+        "url": "https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9",
+        "locations": [
+            "Waukesha, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Dedicated-Computing",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lindt & Spr\u00fcngli",
+        "id": "e46599e7-0579-4720-81af-c6c14389a77b",
+        "title": "Environmental Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798155181,
+        "date_posted": 1793059200,
+        "url": "https://lindtspruengli.wd103.myworkdayjobs.com/lindtspruengligroupcareers/job/Stratham-New-Hampshire/Environmental-Intern_JR104131",
+        "locations": [
+            "Stratham, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/Lindt-And-Sprungli",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
