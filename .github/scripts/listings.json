@@ -307351,7 +307351,7 @@
         "company_name": "Build AI",
         "id": "30c6d297-23fb-4b7e-b20e-ac0db63e5600",
         "title": "Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
