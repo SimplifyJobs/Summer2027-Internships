@@ -218294,7 +218294,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -368256,7 +368256,7 @@
         "company_name": "ConnectPrep",
         "id": "13f8fdfe-080a-4a41-adff-6ed8dc535dcb",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -435748,5 +435748,110 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Klein Tools",
+        "id": "cd797ced-deca-40cd-9c0e-49e02e9722c6",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798240681,
+        "date_posted": 1796713200,
+        "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13549",
+        "locations": [
+            "Mansfield, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Klein-Tools",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Klein Tools",
+        "id": "bb3e311b-dcae-4eeb-b622-647a89359ada",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798240681,
+        "date_posted": 1797404400,
+        "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13506",
+        "locations": [
+            "Lincolnshire, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Klein-Tools",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Klein Tools",
+        "id": "75effa2f-3268-4071-8003-355fd9f91489",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798240681,
+        "date_posted": 1797231600,
+        "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13466",
+        "locations": [
+            "Mansfield, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Klein-Tools",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Klein Tools",
+        "id": "6872df1b-006d-4397-86f0-6907080a1ec1",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798240681,
+        "date_posted": 1796713200,
+        "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13503",
+        "locations": [
+            "Lincolnshire, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Klein-Tools",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "District Municipality of Muskoka",
+        "id": "58599130-ff62-4450-89ae-8c90f26136ac",
+        "title": "Summer Student - 911 Verification Intern - Verification",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798240149,
+        "date_posted": 1798240075,
+        "url": "https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62",
+        "locations": [
+            "Bracebridge, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/District-Municipality-Of-Muskoka",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
