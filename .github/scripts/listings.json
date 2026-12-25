@@ -1,122 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Product",
-        "company_name": "Bright Machines",
-        "id": "88723414-ed37-4e45-abcc-d3b6aa47b901",
-        "title": "Product Management Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777442761,
-        "date_posted": 1777442692,
-        "url": "https://jobs.lever.co/brightmachines/bf424506-0036-40cf-b5c5-82bdfcd0b513/apply",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Bright-Machines",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "MBA"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Philips",
-        "id": "4d9c094c-9f82-4e66-9dc0-411a3b1442ba",
-        "title": "Hardware Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777443354,
-        "date_posted": 1777442972,
-        "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern--Hardware-Engineer--Electrical-_580281",
-        "locations": [
-            "Bothell, WA"
-        ],
-        "company_url": "https://simplify.jobs/c/Philips",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Remedy Scientific",
-        "id": "1a5dbd12-01c4-459d-b489-dcbab5a3b0f8",
-        "title": "Software Engineering Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777442941,
-        "date_posted": 1777442901,
-        "url": "https://jobs.ashbyhq.com/Remedy%20Scientific/2e74c46f-cc91-487d-858d-62664f801efc/application",
-        "locations": [
-            "Oakland, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Remedy-Scientific",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Rakuten Advertising",
-        "id": "e9520654-7d2d-4da2-bbd2-153e088e9b7a",
-        "title": "Data Science Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777443203,
-        "date_posted": 1777442835,
-        "url": "https://rakuten.wd1.myworkdayjobs.com/RakutenAdvertising/job/San-Francisco-California/Intern---Data-Science_1031656",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Rakuten-Advertising",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "RTX",
-        "id": "d94c2b42-76f8-4265-879f-d90ca8557a75",
-        "title": "Raytheon Part Time Co-op-Java Software Engineer",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777443361,
-        "date_posted": 1777442854,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-PA-STATE-COLLEGE-5A--302-Science-Park-Rd--BLDG-5A/XMLNAME-2026-Raytheon-Part-Time-Co-op-Java-Software-Engineer--Remote-_01841272",
-        "locations": [
-            "State College, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Cooper University Health Care",
         "id": "40c69b1d-dfd2-4211-8e27-e839ba9157c2",
@@ -16503,30 +16387,6 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Product",
-        "company_name": "Fireworks AI",
-        "id": "6460dfb3-ab86-4757-b345-032cebc6e1a8",
-        "title": "Associate Product Manager",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1778707621,
-        "date_posted": 1777443286,
-        "url": "https://job-boards.greenhouse.io/fireworksai/jobs/4235059009",
-        "locations": [
-            "San Mateo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Fireworks-AI",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
         ]
     },
     {
@@ -103076,7 +102936,7 @@
         "company_name": "Crowe",
         "id": "8876789e-be2c-4a8f-9478-572e3f0085cb",
         "title": "AI Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -429673,7 +429533,7 @@
         "company_name": "Tencent",
         "id": "7054a4f7-debc-4bd9-90c1-4aa94588b98f",
         "title": "Researcher Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
