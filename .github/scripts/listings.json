@@ -434748,5 +434748,28 @@
             "Master's",
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Siemens",
+        "id": "441a9b87-7735-4f5a-b3c7-16ae78cfb445",
+        "title": "Research Intern - Machine Learning for Power Systems",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798216561,
+        "date_posted": 1798216431,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530521",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
     }
 ]
