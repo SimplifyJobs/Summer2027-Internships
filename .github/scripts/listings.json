@@ -432280,5 +432280,29 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Airborne Maintenance and Engineering Services",
+        "id": "a21ef6ca-cf2b-4e1e-839f-356225aecd9e",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798165850,
+        "date_posted": 1798165805,
+        "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1",
+        "locations": [
+            "Wilmington, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Airborne-Maintenance-And-Engineering-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
     }
 ]
