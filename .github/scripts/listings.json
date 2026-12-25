@@ -408585,7 +408585,7 @@
         "company_name": "Eclipse Automation",
         "id": "3330ab79-c285-4181-946c-e842e906cdfc",
         "title": "Software Design Co-op - Nuclear",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -408631,7 +408631,7 @@
         "company_name": "Eclipse Automation",
         "id": "3b22b70a-c690-4f16-b30b-46fe3df25e7b",
         "title": "Software Design Co-op - Nuclear",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -434771,5 +434771,26 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ConnectPrep",
+        "id": "8699d0b9-b532-4c20-9dc0-341d3a195d4d",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798219842,
+        "date_posted": 1798219808,
+        "url": "https://apply.workable.com/connectprep/j/620BFD5091/apply",
+        "locations": [
+            "Washington"
+        ],
+        "company_url": "https://simplify.jobs/c/ConnectPrep",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
