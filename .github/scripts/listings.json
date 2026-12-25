@@ -219425,7 +219425,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -432692,6 +432692,1846 @@
             "Suffolk, VA"
         ],
         "company_url": "https://simplify.jobs/c/TowneBank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "504498f0-35f9-4930-aa84-f09741c589ec",
+        "title": "Software Development Intern - EDA",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798214252,
+        "date_posted": 1798214124,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531926",
+        "locations": [
+            "Burlington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Siemens",
+        "id": "7dc87782-d2ba-4e26-87d8-d7c994c518f8",
+        "title": "Physical Design & Product Engineering Intern - EDA",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798214253,
+        "date_posted": 1798214124,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531573",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "cc146fb7-88fc-4dfd-b137-1ac27c314d0c",
+        "title": "3D Tech Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798214095,
+        "date_posted": 1798213881,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "McLaren",
+        "id": "37106ed9-def8-4553-a505-ee797d7b65b3",
+        "title": "Data Engineering Industrial Placement Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213949,
+        "date_posted": 1798213754,
+        "url": "https://mclaren.avature.net/careers/JobDetail/59976",
+        "locations": [
+            "Woking, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/McLaren",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ipsos",
+        "id": "190f0aa4-478d-4898-81df-f6ba5b44a4fa",
+        "title": "Research Analyst Co-op - Channel Performance",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798213973,
+        "date_posted": 1798213801,
+        "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Ipsos",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "23d12c11-28c4-4676-880b-197c39932640",
+        "title": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213950,
+        "date_posted": 1798213757,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "d4ae2a36-323b-405a-87a0-793ae2d4e550",
+        "title": "Software Engineer Intern - Product Engineering Software",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213737,
+        "date_posted": 1798213620,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917",
+        "locations": [
+            "Costa Mesa, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "9350526b-0742-4b72-9d94-5e5527d2171f",
+        "title": "AI Software Developer Intern - T&I",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213737,
+        "date_posted": 1798213621,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443",
+        "locations": [
+            "Mason, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "389bda62-0cc1-423a-86ec-af6294b5b6b7",
+        "title": "Software Development Intern - Simulation and Test Solutions",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213738,
+        "date_posted": 1798213622,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "9ac90417-29e5-4e4c-b507-887cee5d85bb",
+        "title": "Applied AI Specialist Intern - Front-End Development",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798213574,
+        "date_posted": 1798213370,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148056",
+        "locations": [
+            "Bedford, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "e8eee0eb-fa42-491d-97ca-47c81b2ad85b",
+        "title": "Data Engineer Intern - Data Services",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213582,
+        "date_posted": 1798213366,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824",
+        "locations": [
+            "Baton Rouge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "ba52095d-f1ac-4a65-ad4d-2e5e7c6172cf",
+        "title": "Infrastructure Lab Technician Apprentice",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798213508,
+        "date_posted": 1798213375,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142060",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "a4e372e3-e272-424f-9245-ec26e435bde7",
+        "title": "Hardware and Systems Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213585,
+        "date_posted": 1798213381,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "d5af6220-2a3d-40bf-a3c6-832a3be71a12",
+        "title": "Application Developer Intern - Contact Centre Solutions",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213570,
+        "date_posted": 1798213369,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354",
+        "locations": [
+            "Bedford, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "f47587ca-0e2f-4efe-91b0-175dd824d1ed",
+        "title": "AI Foundations Research Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798213571,
+        "date_posted": 1798213364,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138632",
+        "locations": [
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Siemens",
+        "id": "127c3479-03b7-43a6-93cf-e6a2e79ae1a0",
+        "title": "Cross-Domain Manufacturing Systems Engineering Intern - T&I",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213572,
+        "date_posted": 1798213369,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/519896",
+        "locations": [
+            "Detroit, MI",
+            "Wilsonville, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "ad453af9-b6c4-4ca8-9138-c01c990bf233",
+        "title": "Electronics Engineering Technician Apprentice - Thermal",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798213566,
+        "date_posted": 1798213365,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=140400",
+        "locations": [
+            "Hopewell Junction, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hendrickson",
+        "id": "56aa4008-3337-454e-a89c-08d6a2bea17f",
+        "title": "Machine Learning Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213592,
+        "date_posted": 1798213389,
+        "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106",
+        "locations": [
+            "Canton, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Hendrickson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "IBM",
+        "id": "073a70bf-f7ff-4209-8e75-0b199e79a39d",
+        "title": "Product Manager Co-op",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798213582,
+        "date_posted": 1798213378,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128508",
+        "locations": [
+            "Austin, TX",
+            "San Jose, CA",
+            "Durham, NC",
+            "Lowell, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "PennEngineering",
+        "id": "6b18f431-7f94-42a9-ae10-f06cbdd5cd4f",
+        "title": "AI & Data Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213594,
+        "date_posted": 1798213385,
+        "url": "https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406",
+        "locations": [
+            "Danboro, PA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/PennEngineering",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "5fed1fb8-6afd-459d-b2ee-5136f3273970",
+        "title": "Quantum Data Scientist Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213508,
+        "date_posted": 1798213381,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776",
+        "locations": [
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hendrickson",
+        "id": "401ad7a8-cab5-40b2-a491-d1b6fc3003fc",
+        "title": "Artificial Intelligence Engineering Intern Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798213592,
+        "date_posted": 1798213386,
+        "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906",
+        "locations": [
+            "Woodridge, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Hendrickson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Shape Corp",
+        "id": "1500289f-9f9a-446b-803c-3bd8a496a4f7",
+        "title": "Digital Transformation Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213608,
+        "date_posted": 1798213480,
+        "url": "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900",
+        "locations": [
+            "Grand Haven, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Shape-Corp",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "35db6aaf-29f0-4e83-becd-b410e6f031b1",
+        "title": "Power Firmware Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213508,
+        "date_posted": 1798213373,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788",
+        "locations": [
+            "Austin, TX",
+            "Rochester, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hendrickson",
+        "id": "2d0d9cb9-6b6b-494c-af94-56a19f79e05d",
+        "title": "Machine Learning Co-op",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1798213591,
+        "date_posted": 1798213387,
+        "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001228579406",
+        "locations": [
+            "Canton, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Hendrickson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hendrickson",
+        "id": "5cbae4a4-23cd-4dd3-a24e-5d75d3e2cdde",
+        "title": "Marketing Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798213508,
+        "date_posted": 1798213386,
+        "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001239970506",
+        "locations": [
+            "Canton, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Hendrickson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "5405ee06-dfe9-4eff-abe1-f3a4af1ca6f2",
+        "title": "AI-Native Hardware-Software Co-design Research Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213588,
+        "date_posted": 1798213382,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
+        "locations": [
+            "San Jose, CA",
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Shape Corp",
+        "id": "4eb18ce9-7c12-44ee-a3fb-e69bd2400fff",
+        "title": "Computer Science Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213608,
+        "date_posted": 1798213480,
+        "url": "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500",
+        "locations": [
+            "Grand Haven, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Shape-Corp",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Hendrickson",
+        "id": "1454a463-b495-46d0-adfc-072719b5df3d",
+        "title": "Machine Learning Co-op - Spring 2027",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798213590,
+        "date_posted": 1798213387,
+        "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001226973406",
+        "locations": [
+            "Canton, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Hendrickson",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "26d345e6-f0a5-4665-8f77-a562eea59e94",
+        "title": "Quantum Control Systems FPGA Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213565,
+        "date_posted": 1798213363,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140",
+        "locations": [
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "f2c2a028-1941-4930-b0b5-aa6f4d67e430",
+        "title": "Research Intern - Superconducting Circuit Design for Quantum Computing",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213523,
+        "date_posted": 1798213329,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129",
+        "locations": [
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "e25a7788-0092-4eb6-b9d2-0a979e232a8c",
+        "title": "Quantum Error Correction Theory Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213508,
+        "date_posted": 1798213338,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910",
+        "locations": [
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "5c2594d9-d523-48e4-908b-598df09eaeac",
+        "title": "Quantum Control Distributed Runtime Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213557,
+        "date_posted": 1798213360,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145",
+        "locations": [
+            "Cambridge, MA",
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "IBM",
+        "id": "fd71eada-338c-44d3-b34e-e5bf2d12f4b1",
+        "title": "Digital Product and Delivery Consultant Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213508,
+        "date_posted": 1798213361,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "ac6479f0-25c7-45fc-ade6-7f83ada10839",
+        "title": "Data Services Developer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798213508,
+        "date_posted": 1798213351,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148465",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "4c46b0d1-b141-4ec3-8fbf-bf8d19fe395c",
+        "title": "Microsoft Agentic AI Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213508,
+        "date_posted": 1798213331,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "2f2931fd-7994-4761-9130-2bd2b5c8d110",
+        "title": "Quantum Hardware Test Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213534,
+        "date_posted": 1798213341,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "IBM",
+        "id": "15f23e06-43f8-4d21-8f89-c4b4cc330694",
+        "title": "Product Manager Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213537,
+        "date_posted": 1798213345,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509",
+        "locations": [
+            "Austin, TX",
+            "San Jose, CA",
+            "Durham, NC",
+            "Lowell, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "4b547dc5-16f8-4577-a9c8-53493cad2971",
+        "title": "AI Foundations Research Intern - Software Engineer",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213544,
+        "date_posted": 1798213350,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307",
+        "locations": [
+            "Cambridge, MA",
+            "San Jose, CA",
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "604dbd05-7190-4735-9a9e-efeae26aaf3d",
+        "title": "Hardware Developer Intern - Supply Chain",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213530,
+        "date_posted": 1798213332,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135",
+        "locations": [
+            "Rochester, NY",
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "8c032098-5297-4a97-b4ab-9fe21d468972",
+        "title": "Quantum Algorithms and Quantum Machine Learning Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213534,
+        "date_posted": 1798213342,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "7e033411-77af-4e04-a912-be78b63d299a",
+        "title": "AI Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213551,
+        "date_posted": 1798213353,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
+        "locations": [
+            "San Jose, CA",
+            "Durham, NC",
+            "NYC",
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "6971d524-7d9e-4185-b786-f7f697366c90",
+        "title": "Application Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213554,
+        "date_posted": 1798213357,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797",
+        "locations": [
+            "Buffalo, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "09b5bee1-e167-4a3e-a60a-e452fa9686d3",
+        "title": "Application Developer Intern - Oracle",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213528,
+        "date_posted": 1798213332,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815",
+        "locations": [
+            "Baton Rouge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "f4911466-0473-4276-9842-09b31854e367",
+        "title": "Intern Applied AI Specialist - Cloud Full Stack Development",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213328,
+        "date_posted": 1798213327,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960",
+        "locations": [
+            "Bedford, NS, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "f47728e6-9778-409d-94f1-abf75132e40b",
+        "title": "Back End Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213328,
+        "date_posted": 1798213309,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "fe198d10-e692-42f5-a469-cbec1b64929c",
+        "title": "Back End Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798213328,
+        "date_posted": 1798213316,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137095",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "ba855387-2289-493d-9bfa-1d566cee8051",
+        "title": "AI Native Systems Research Scientist Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798213464,
+        "date_posted": 1798213328,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423",
+        "locations": [
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "bb89704f-7de6-47d1-8016-5142ea62a803",
+        "title": "Hardware Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213328,
+        "date_posted": 1798213304,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "b596f308-83de-45cb-91a0-991baecec197",
+        "title": "Digital & Technology Solutions Apprentice",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798213451,
+        "date_posted": 1798213314,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=140065",
+        "locations": [
+            "Leicester, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "a98b5051-9641-4c47-82ea-b6b57fdacd2b",
+        "title": "Quantum Hardware EDA & Circuit Design Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213328,
+        "date_posted": 1798213310,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901",
+        "locations": [
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "7493156a-6515-4937-973c-2acb3c23a46a",
+        "title": "Data Services Consultant Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213328,
+        "date_posted": 1798213309,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "210ba796-d5b4-4afe-ad54-0c88769e9479",
+        "title": "Data Engineer Intern - AI & Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213460,
+        "date_posted": 1798213321,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818",
+        "locations": [
+            "Baton Rouge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "19300c5b-34d6-48c0-87aa-17f7f5788b73",
+        "title": "AI Foundations Research Intern - Research Scientist",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213449,
+        "date_posted": 1798213310,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827",
+        "locations": [
+            "Cambridge, MA",
+            "San Jose, CA",
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "06c15868-53bc-4180-8c00-7c3c71743dd6",
+        "title": "Customer Experience Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213328,
+        "date_posted": 1798213319,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "eb07ae5a-6cae-49be-a660-217dd335b8bd",
+        "title": "AI & Automation Data Scientist Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213328,
+        "date_posted": 1798213278,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "f5adf16b-fd13-4168-8a0f-8329fa638d38",
+        "title": "Federal Software Engineer Intern - Software Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213439,
+        "date_posted": 1798213296,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558",
+        "locations": [
+            "Ottawa, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "fdea9f81-fb6b-4246-99fd-aefb472ffcf8",
+        "title": "Quantum Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213417,
+        "date_posted": 1798213259,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431",
+        "locations": [
+            "Cambridge, MA",
+            "San Jose, CA",
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "7f5cb897-7eb1-4785-aa82-3320ac8304a6",
+        "title": "Back End Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798213328,
+        "date_posted": 1798213289,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137086",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "831ae0d0-2efb-450d-be02-c7294771f31c",
+        "title": "Application Developer Intern - Oracle",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213419,
+        "date_posted": 1798213265,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790",
+        "locations": [
+            "Baton Rouge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "628f2209-f39d-4990-a98c-2c20db7cba43",
+        "title": "Printed Circuit Board Technician Apprentice",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798213328,
+        "date_posted": 1798213261,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=141710",
+        "locations": [
+            "Austin, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "4e43dc35-a5aa-4e80-b5f5-8b47f6bbd29f",
+        "title": "Application Modernization Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213428,
+        "date_posted": 1798213270,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "3bd68da7-347e-4e5e-b896-f73879fab7ac",
+        "title": "Software Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213442,
+        "date_posted": 1798213297,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497",
+        "locations": [
+            "Austin, TX",
+            "San Jose, CA",
+            "Durham, NC",
+            "Lowell, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "IBM",
+        "id": "740604a4-be76-4386-9915-100504948b4f",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798213417,
+        "date_posted": 1798213258,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=136426",
+        "locations": [
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "IBM",
+        "id": "656a5e50-802f-4874-b5fb-6ae7e1d4a050",
+        "title": "Back End Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798213328,
+        "date_posted": 1798213296,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137106",
+        "locations": [
+            "Poughkeepsie, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "2a9c09c1-58d5-49a2-8b2b-3525a9930975",
+        "title": "Data Engineer Intern - AI & Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213416,
+        "date_posted": 1798213259,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628",
+        "locations": [
+            "Monroe, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "0ddfe91e-8823-480a-8c23-7396dc2546b7",
+        "title": "Hardware Intern - Advanced Solder Processes",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798213444,
+        "date_posted": 1798213304,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=134618",
+        "locations": [
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "84004236-c78f-4507-aed7-708422a943f9",
+        "title": "Research Intern - AI and Quantum Algorithms for Optimization",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798213328,
+        "date_posted": 1798213207,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132434",
+        "locations": [
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "988f4376-0587-48cf-8f4a-c6b530522449",
+        "title": "Quantum Performance and Demonstrations Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213385,
+        "date_posted": 1798213214,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798",
+        "locations": [
+            "Cambridge, MA",
+            "San Jose, CA",
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "IBM",
+        "id": "8687b11c-e996-4759-a2e0-188343d27e84",
+        "title": "Microarchitecture / Software Intern - AI Accelerators Research",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213379,
+        "date_posted": 1798213201,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416",
+        "locations": [
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "d49de9c5-1dbb-4129-a6c5-e4dd4624ae56",
+        "title": "Software Development Intern - LCS",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213167,
+        "date_posted": 1798212994,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532095",
+        "locations": [
+            "Mason, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "cecf7676-8614-4d29-a144-bc3e5a9a3677",
+        "title": "Software Developer Intern - Lifecycle Collaboration Software",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213162,
+        "date_posted": 1798212995,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442",
+        "locations": [
+            "Mason, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "2a77c46c-e48c-4fc4-b7fe-2a92f58e8994",
+        "title": "Software Development Intern - LCS",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798213163,
+        "date_posted": 1798212995,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/526187",
+        "locations": [
+            "Mason, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Southern First Bank",
+        "id": "df129ce9-0001-4dac-97e7-f969c98bad79",
+        "title": "Information Technology Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798212996,
+        "date_posted": 1798212835,
+        "url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783",
+        "locations": [
+            "Greenville, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/Southern-First-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Association of Universities for Research in Astronomy",
+        "id": "f2637799-d566-402a-9b41-eb28dde082b2",
+        "title": "Post Bachelors Intern - Nggong",
+        "active": true,
+        "terms": [
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1798212968,
+        "date_posted": 1798212967,
+        "url": "https://recruiting2.ultipro.com/SPA1004AURA/JobBoard/57b96f30-6a4b-42cc-8f73-d417a17b54e9/OpportunityDetail?opportunityId=8f854687-a620-4411-bc5e-f6f670f61af3",
+        "locations": [
+            "Boulder, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Association-Of-Universities-For-Research-In-Astronomy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Southern First Bank",
+        "id": "a3300e46-4857-44d3-8449-101275dd3b98",
+        "title": "Development/Programming Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798212991,
+        "date_posted": 1798212835,
+        "url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321",
+        "locations": [
+            "Greenville, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/Southern-First-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "iA",
+        "id": "ef97ab8c-1e31-4d9f-b053-fd135f3ba46e",
+        "title": "Software Development Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798212649,
+        "date_posted": 1798212582,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1",
+        "locations": [
+            "Binghamton, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Iarx",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "iA",
+        "id": "ef1821f1-ff84-4c42-908e-885d23070024",
+        "title": "Software Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798212651,
+        "date_posted": 1798212582,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1",
+        "locations": [
+            "Indianapolis, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Iarx",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "iA",
+        "id": "65a7cad9-878e-455e-8345-bcad20cbb1bb",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798212648,
+        "date_posted": 1798212583,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1",
+        "locations": [
+            "Binghamton, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Iarx",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "iA",
+        "id": "489aec7e-79ee-4b50-b088-edb9d113b989",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798212647,
+        "date_posted": 1798212582,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1",
+        "locations": [
+            "Binghamton, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Iarx",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
