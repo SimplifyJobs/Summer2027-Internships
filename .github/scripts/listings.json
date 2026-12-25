@@ -87953,7 +87953,7 @@
         "company_name": "TikTok",
         "id": "c03b7a2c-d1b6-4e44-bfc8-e638eeb45dac",
         "title": "Software Engineer Intern - Social Friending",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -87978,7 +87978,7 @@
         "company_name": "TikTok",
         "id": "df848f9e-ca3e-4ea9-ac5c-e1e9596730ba",
         "title": "Machine Learning Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -99170,7 +99170,7 @@
         "company_name": "TikTok",
         "id": "b54ab32d-a9c1-471a-8365-6e0bdc0eaeb0",
         "title": "AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -293354,7 +293354,7 @@
         "company_name": "Amazon",
         "id": "f4933265-5ae6-420b-b9b2-7b0c2bb825af",
         "title": "Applied Science Intern - Master's Student Science",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -341515,7 +341515,7 @@
         "company_name": "TikTok",
         "id": "ca78c26f-9c4c-4ac1-bcd8-47239a01932d",
         "title": "Product Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -389892,7 +389892,7 @@
         "company_name": "ASML",
         "id": "6b8f7fe8-83f8-43d3-9fb5-f7c096675149",
         "title": "Repair and Reuse Database Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -431950,7 +431950,7 @@
         "company_name": "Dedicated Computing",
         "id": "ab82734f-e201-47a0-b8a1-c4e341c27456",
         "title": "Component Engineering Intern - BOM Change and Lifecycle",
-        "active": false,
+        "active": true,
         "terms": [
             "Spring 2027",
             "Summer 2027"
