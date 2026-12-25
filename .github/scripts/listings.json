@@ -434535,5 +434535,218 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Investment Company Institute",
+        "id": "d6cc9acf-c284-4e4b-9e02-1c45ca2c3932",
+        "title": "Software Development & CRM Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798215324,
+        "date_posted": 1798215219,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/Investment-Company-Institute",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Cornerstone",
+        "id": "d3ac34f0-753d-4bb9-977f-cd336fe82bcf",
+        "title": "AI and Automation Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798215302,
+        "date_posted": 1794182400,
+        "url": "https://cornerstonenetwork.wd107.myworkdayjobs.com/cornerstone/job/United-Kingdom-Office-Based/AI-and-Automation-Intern_VN1116-1",
+        "locations": [
+            "United Kingdom"
+        ],
+        "company_url": "https://simplify.jobs/c/Cornerstone-Network",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Siemens",
+        "id": "7ea3bd3f-fd42-4f03-8d4c-9e675231b4b7",
+        "title": "Scientific ML for Fluid Dynamics Simulations Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798215164,
+        "date_posted": 1798214998,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531764",
+        "locations": [
+            "Remote in USA",
+            "Princeton, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Siemens",
+        "id": "1ed6161a-ae2a-4f12-91a3-9861c97e8349",
+        "title": "System Simulation and AI-driven Design Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798215166,
+        "date_posted": 1798214998,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763",
+        "locations": [
+            "Remote in USA",
+            "Princeton, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "34487443-d46e-47ef-b171-66b3ea56e1a4",
+        "title": "Software Engineer Intern - Strategic Student Program",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798214943,
+        "date_posted": 1798214874,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531076",
+        "locations": [
+            "Altrincham, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Great West Casualty Company",
+        "id": "f619c168-45fa-4d3a-9a8a-fe4bb7b94244",
+        "title": "Systems Developer Intern - IT",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798215014,
+        "date_posted": 1798214821,
+        "url": "https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106",
+        "locations": [
+            "Iowa",
+            "South Dakota",
+            "Minnesota",
+            "Nebraska",
+            "South Sioux City, NE"
+        ],
+        "company_url": "https://simplify.jobs/c/Great-West-Casualty-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "b65fb518-d38c-4205-8ed8-0a3098335bd5",
+        "title": "Software Development Intern - Lifecycle Collaboration Software",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798214529,
+        "date_posted": 1798214374,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096",
+        "locations": [
+            "Troy, MI",
+            "Livonia, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "1f6994e4-cfef-43ec-baf8-45318248d228",
+        "title": "Software Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798214530,
+        "date_posted": 1798214374,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
+        "locations": [
+            "Burlington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Siemens",
+        "id": "01eff99c-f5e2-4aff-8677-102d318b3d06",
+        "title": "Software Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798214529,
+        "date_posted": 1798214375,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531804",
+        "locations": [
+            "Burlington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
     }
 ]
