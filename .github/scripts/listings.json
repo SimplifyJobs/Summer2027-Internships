@@ -2,30 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Cooper University Health Care",
-        "id": "40c69b1d-dfd2-4211-8e27-e839ba9157c2",
-        "title": "Business Data Analytics Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777471381,
-        "date_posted": 1777471280,
-        "url": "https://careers-cooperhealth.icims.com/jobs/83214/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Philadelphia, PA"
-        ],
-        "company_url": "https://simplify.jobs/c/Cooper-University-Health-Care",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "Mackenzie Investments",
         "id": "45cd0f13-7203-4e2c-b4d0-40c657f12d7f",
         "title": "Intern - Data Engineering Delivery",
