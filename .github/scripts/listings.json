@@ -219725,7 +219725,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -293354,7 +293354,7 @@
         "company_name": "Amazon",
         "id": "f4933265-5ae6-420b-b9b2-7b0c2bb825af",
         "title": "Applied Science Intern - Master's Student Science",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -404756,7 +404756,7 @@
         "company_name": "Genentech",
         "id": "c98b1162-e77b-4cbf-8b5a-7011f5d17a9c",
         "title": "Scientific Reasoning & Agents Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
@@ -432232,6 +432232,146 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kent Worldwide",
+        "id": "06ab921c-1662-4672-aa47-bf1adc41bbeb",
+        "title": "Marketing Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798197661,
+        "date_posted": 1798197597,
+        "url": "https://recruiting2.ultipro.com/KEN1011KENT/JobBoard/9cc00c26-1724-449e-bdd0-990d4bc3ccb5/OpportunityDetail?opportunityId=c0f650d8-6a17-4aa5-b397-95090f5f7c71",
+        "locations": [
+            "Muscatine, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/Kent-Worldwide",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Township of Springwater",
+        "id": "a8cbcefd-b8b3-4300-8de8-cfffbbfec180",
+        "title": "Student \u2013 Information Technology/GIS Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798197566,
+        "date_posted": 1798197469,
+        "url": "https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad",
+        "locations": [
+            "Minesing, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Township-Of-Springwater",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Stanford University",
+        "id": "f3ececea-8566-4fd8-b5bd-20f21c668973",
+        "title": "Cryogenic Electronics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798197516,
+        "date_posted": 1798197388,
+        "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/201974",
+        "locations": [
+            "Menlo Park, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Stanford-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Stanford University",
+        "id": "43963e01-f669-4a39-8109-3d5821e0cebf",
+        "title": "Research in Energy of Computing in AI & Scientific Applications Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798197521,
+        "date_posted": 1798197389,
+        "url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053",
+        "locations": [
+            "Menlo Park, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Stanford-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Co-operators",
+        "id": "0a589856-9fe1-4c54-9987-6bdeffceebe3",
+        "title": "Full-Stack Developer Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798196438,
+        "date_posted": 1798196309,
+        "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e",
+        "locations": [
+            "Kitchener, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Co-Operators",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Metropolitan Family Services",
+        "id": "c8cc6bd8-f9fa-49ed-8329-99ba3685528f",
+        "title": "Business Intelligence Intern - Information Systems Department",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798196413,
+        "date_posted": 1798196223,
+        "url": "https://recruiting.ultipro.com/met1011metrf/JobBoard/15c3e95c-3b21-790a-16f3-df13fbde06e5/OpportunityDetail?opportunityId=c935c3b9-179e-42a6-9e16-b724b4329981",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Metropolitan-Family-Services",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
