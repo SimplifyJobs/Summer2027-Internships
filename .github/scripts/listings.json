@@ -88119,7 +88119,7 @@
         "company_name": "TikTok",
         "id": "8f05dd2f-befa-4ddd-8488-134b03cc716d",
         "title": "Software Engineer Intern - Agentic Creation-Effect Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -88143,7 +88143,7 @@
         "company_name": "TikTok",
         "id": "91782cd8-b605-4363-a260-dc99dd6c6413",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -91276,7 +91276,7 @@
         "company_name": "TikTok",
         "id": "a355430e-bb97-47ee-9229-434cec3e3a6c",
         "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Tiktok-Generalized Arch",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -91700,7 +91700,7 @@
         "company_name": "TikTok",
         "id": "ac3e3883-21b0-4ad1-8011-bf5060c01aab",
         "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -99170,7 +99170,7 @@
         "company_name": "TikTok",
         "id": "b54ab32d-a9c1-471a-8365-6e0bdc0eaeb0",
         "title": "AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -120709,7 +120709,7 @@
         "company_name": "TikTok",
         "id": "9461eef2-85ff-4810-8147-6cf294000c7d",
         "title": "Product Manager Intern - Pgc",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -213761,7 +213761,7 @@
         "company_name": "NERv Technology Inc. D.B.A. FluidAI Medical",
         "id": "73aba348-3766-42da-95f5-af2bf255384f",
         "title": "Data and AI Engineering Associate",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -350357,7 +350357,7 @@
         "company_name": "TikTok",
         "id": "98dc807a-1c66-4aa7-be8a-e92415806904",
         "title": "Research Scientist Intern - Content Ecology - Local Services",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -431473,7 +431473,7 @@
         "company_name": "GSMA",
         "id": "6e22fce7-1aab-443d-bd28-3843b4941234",
         "title": "Research Associate Intern - 6G & AI Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -431950,7 +431950,7 @@
         "company_name": "Dedicated Computing",
         "id": "ab82734f-e201-47a0-b8a1-c4e341c27456",
         "title": "Component Engineering Intern - BOM Change and Lifecycle",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027"
@@ -432205,6 +432205,29 @@
             "Fond du Lac, WI"
         ],
         "company_url": "https://simplify.jobs/c/Grande-Cheese-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Institute of Nuclear Power Operations",
+        "id": "15383c96-9cce-4291-8fc0-1b8b4ff2e046",
+        "title": "Programmer Analyst Co-op - Application Services, Fall 2026",
+        "active": true,
+        "terms": [
+            "Fall 2026"
+        ],
+        "date_updated": 1798193930,
+        "date_posted": 1798193743,
+        "url": "https://recruiting.ultipro.com/INS1016/JobBoard/8f8e9718-eea6-c41c-e0e9-5b8d1caea3e2/OpportunityDetail?opportunityId=be65f145-245a-4ce6-bd36-41e502fe1fa9",
+        "locations": [
+            "Atlanta, GA"
+        ],
+        "company_url": "https://simplify.jobs/c/Institute-Of-Nuclear-Power-Operations",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
