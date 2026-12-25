@@ -436856,5 +436856,51 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Siemens",
+        "id": "e9c4766f-fc38-4d8c-a2b2-592d61be0ae9",
+        "title": "Research Intern - Scientific Machine Learning for Physics and Simulation",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798231141,
+        "date_posted": 1798231009,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530519",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Siemens",
+        "id": "1f7dd77e-9247-4c54-bede-c6594fe61887",
+        "title": "Research Intern - Machine Learning for Electronics Design Automation",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798231141,
+        "date_posted": 1798231005,
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530520",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Siemens",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
     }
 ]
