@@ -219865,7 +219865,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -403560,7 +403560,7 @@
         "company_name": "Galaxy",
         "id": "7ba8ff92-5409-41f6-8b7a-44cd58d1720d",
         "title": "Risk Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -432259,5 +432259,26 @@
         "degrees": [
             "PhD"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "American Trim",
+        "id": "fccdc489-237c-452f-8e3a-9a578237801b",
+        "title": "Artificial Intelligence Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798164468,
+        "date_posted": 1798164248,
+        "url": "https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d",
+        "locations": [
+            "Sidney, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/American-Trim",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
