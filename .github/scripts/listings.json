@@ -436414,5 +436414,447 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Deloitte",
+        "id": "7d6e9110-7cf6-4f30-816b-44dfca432e34",
+        "title": "Analyst Intern - Analytic Insights",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798229522,
+        "date_posted": 1798229477,
+        "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Deloitte",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Deloitte",
+        "id": "f9d6aa67-22b2-4a17-9995-173b4241ced7",
+        "title": "Technology and Transformation Intern - AI and Data, Data Modernization and Migration",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798229570,
+        "date_posted": 1798229481,
+        "url": "https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Deloitte",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Deloitte",
+        "id": "7bbfbd0f-1b2d-42f7-8cd1-dfd818cc4725",
+        "title": "Analyst Intern - Regulatory & Compliance Data & Technology Enablement",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798229522,
+        "date_posted": 1798229472,
+        "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Deloitte",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Deloitte",
+        "id": "5aa0be16-96fd-4d07-908e-b305e5477693",
+        "title": "Praticien en ing\u00e9nierie Intern - Eai&D, Ing\u00e9nierie",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798229581,
+        "date_posted": 1798229482,
+        "url": "https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Deloitte",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Deloitte",
+        "id": "05a1de01-a48f-4506-8909-30692267619a",
+        "title": "Tech & Transformation Co-op/Intern - Engineering",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798229570,
+        "date_posted": 1798229482,
+        "url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors",
+        "locations": [
+            "Montreal, QC, Canada",
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Deloitte",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Deloitte",
+        "id": "03264f91-716d-40b0-9bca-6ea59ec0b35c",
+        "title": "Analyst Intern - Financial Engineering & Modeling",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798229522,
+        "date_posted": 1798229453,
+        "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Deloitte",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Deloitte",
+        "id": "91900dc2-a4eb-4d84-af91-7ad0ba02661d",
+        "title": "Software Engineer Intern - Innovation CoE",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798229553,
+        "date_posted": 1798229438,
+        "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Software-Engineering,-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600/?ats=successfactors",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Deloitte",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Deloitte",
+        "id": "0c34637e-4f68-4077-bf2e-78569e7313fa",
+        "title": "Tech & Transformation Intern - AI & Data-Data Modernization & Migration",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798229570,
+        "date_posted": 1798229482,
+        "url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?ats=successfactors",
+        "locations": [
+            "Montreal, QC, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Deloitte",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IMG Academy",
+        "id": "fa9bee48-0ccc-4a7b-b28d-872a012e7d6f",
+        "title": "Research and Insights Intern - Summer 2027",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798229161,
+        "date_posted": 1796360400,
+        "url": "https://jobs.dayforcehcm.com/en-US/imgacademy/imgacademycorporatecareers/jobs/10799",
+        "locations": [
+            "Bradenton, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/IMG-Academy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SMS group",
+        "id": "4dc33c9f-d92b-4ade-b719-15d5aa325e31",
+        "title": "Software Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798229174,
+        "date_posted": 1798229046,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201077083372_131&requisitionId=9201077083372_131",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SMS group",
+        "id": "60cbe737-a869-4e9f-90ed-2d5d2172da94",
+        "title": "Systems Engineering Co-op Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798229187,
+        "date_posted": 1798229052,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201056207466_58&requisitionId=9201056207466_58",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SMS group",
+        "id": "697332ee-2c4f-4ef5-b343-59a634fa6710",
+        "title": "Engineering Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798229176,
+        "date_posted": 1798229045,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201081151619_184&requisitionId=9201081151619_184",
+        "locations": [
+            "East Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/SMS-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Fossil Group",
+        "id": "4018c996-76c1-412f-94d7-512a33bcce8e",
+        "title": "People Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798229161,
+        "date_posted": 1792062000,
+        "url": "https://jobs.dayforcehcm.com/en-US/fossil/CANDIDATEPORTAL/jobs/7301",
+        "locations": [
+            "Richardson, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Fossil-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Aret\u00e9 Associates",
+        "id": "f2be0bc7-40b4-45d3-a349-cf0cd7a01140",
+        "title": "Scientific Computing Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798229017,
+        "date_posted": 1798228873,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201079646533_1&requisitionId=9201079646533_1",
+        "locations": [
+            "Northridge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Arete-Associates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Aret\u00e9 Associates",
+        "id": "2deecbfc-f298-49b4-a7bc-9bb5b0ec133a",
+        "title": "Science & Software Development Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798229016,
+        "date_posted": 1798228870,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201093101124_368&requisitionId=9201093101124_368",
+        "locations": [
+            "Falls Church, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Arete-Associates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Aret\u00e9 Associates",
+        "id": "1602afb5-9f35-4ecc-b81c-bfb23621b109",
+        "title": "Physics and Scientific Computing Intern - Math",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798229016,
+        "date_posted": 1798228870,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201091522967_126&requisitionId=9201091522967_126",
+        "locations": [
+            "Northridge, LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Arete-Associates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Randa Apparel & Accessories",
+        "id": "8adaf74a-9f96-424d-aeb9-8771f9dd210b",
+        "title": "Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798228931,
+        "date_posted": 1798228768,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1",
+        "locations": [
+            "Farmers Branch, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Randa-Apparel-Accessories",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MS Transverse Insurance Group",
+        "id": "6bd22e7d-4f10-4c18-b965-785cc9d60f38",
+        "title": "Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798228948,
+        "date_posted": 1792108800,
+        "url": "https://msigna.wd5.myworkdayjobs.com/MSTC/job/NY-NYC-Ave-of-Americas/Data-Engineering-Intern_JR-001089",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/MS-Transverse-Insurance-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Randa Apparel & Accessories",
+        "id": "7e9fc0c3-f234-4922-8438-79ac4519b993",
+        "title": "IT Product/Project Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798228934,
+        "date_posted": 1798228768,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1",
+        "locations": [
+            "Rosemont, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Randa-Apparel-Accessories",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
