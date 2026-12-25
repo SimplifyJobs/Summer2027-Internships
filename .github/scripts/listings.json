@@ -408155,7 +408155,7 @@
         "company_name": "Interactive Brokers",
         "id": "6ac6ac76-4b36-4c96-a094-9c4b9a9d9bb7",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408314,7 +408314,7 @@
         "company_name": "Legence",
         "id": "7135478b-7b4d-4917-add7-7092fdbdd059",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408381,7 +408381,7 @@
         "company_name": "ASRC Federal",
         "id": "82085b93-5be2-47e5-9fb1-ca777476850b",
         "title": "Software Development Intern - Data Applications",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408496,7 +408496,7 @@
         "company_name": "Eclipse Automation",
         "id": "62d10a03-c20e-4bc5-b9b2-fcab9cce9fdd",
         "title": "Hardware Design Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -408541,7 +408541,7 @@
         "company_name": "Eclipse Automation",
         "id": "79fd56c3-6f40-461b-bfc7-d5f9ab05c0e0",
         "title": "Automation Service Solutions Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
