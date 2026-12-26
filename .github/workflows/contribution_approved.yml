@@ -10,10 +10,15 @@ jobs:
   run-python-script:
     runs-on: ubuntu-latest
     if: github.event.label.name == 'approved'
+    permissions:
+      contents: write
+      issues: write
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -35,13 +40,17 @@ jobs:
 
       - name: Commit files
         if: success()
+        env:
+          COMMIT_EMAIL: ${{ steps.python_script.outputs.commit_email }}
+          COMMIT_NAME: ${{ steps.python_script.outputs.commit_username }}
+          COMMIT_MSG: ${{ steps.python_script.outputs.commit_message }}
         run: |
-          git config --local user.email ${{ steps.python_script.outputs.commit_email }}
-          git config --local user.name ${{ steps.python_script.outputs.commit_username }}
+          git config --local user.email "$COMMIT_EMAIL"
+          git config --local user.name "$COMMIT_NAME"
           git add .github/scripts/listings.json
           git add README.md
           git add README-Off-Season.md
-          git diff-index --quiet HEAD || (git commit -a -m "${{ steps.python_script.outputs.commit_message }}" --allow-empty)
+          git diff-index --quiet HEAD || (git commit -a -m "$COMMIT_MSG" --allow-empty)
 
       - name: Push changes
         if: success()
@@ -51,24 +60,28 @@ jobs:
           branch: dev
 
       - name: Post Summary and Close Issue (Bulk Mark Inactive)
-        run: |
-          cat << 'EOF' > comment.txt
-          ${{ steps.python_script.outputs.summary_comment }}
-          EOF
-          gh issue comment ${{ github.event.issue.number }} --body-file comment.txt
-          gh issue close --comment "✅ Bulk update complete! The README has been updated and changes have been committed. Auto-closing issue." ${{ github.event.issue.number }}
         if: success() && contains(github.event.issue.labels.*.name, 'bulk_mark_inactive')
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          SUMMARY_COMMENT: ${{ steps.python_script.outputs.summary_comment }}
+        run: |
+          printf '%s\n' "$SUMMARY_COMMENT" > comment.txt
+          gh issue comment "$ISSUE_NUMBER" --body-file comment.txt
+          gh issue close --comment "✅ Bulk update complete! The README has been updated and changes have been committed. Auto-closing issue." "$ISSUE_NUMBER"
 
       - name: Auto Close Issue (Regular Contributions)
-        run: gh issue close --comment "Your contribution was accepted. Auto-closing issue" ${{ github.event.issue.number }}
+        run: gh issue close --comment "Your contribution was accepted. Auto-closing issue" "$ISSUE_NUMBER"
         if: success() && !contains(github.event.issue.labels.*.name, 'bulk_mark_inactive')
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
 
       - name: Problem With Action
-        run: gh issue comment ${{ github.event.issue.number }} --body "There was an error with our github action. Error - ${{ steps.python_script.outputs.error_message }} ${{ steps.python_script_readme.outputs.error_message }}"
+        run: gh issue comment "$ISSUE_NUMBER" --body "There was an error with our github action. Error - $PROCESS_ERROR $README_ERROR"
         if: failure()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          PROCESS_ERROR: ${{ steps.python_script.outputs.error_message }}
+          README_ERROR: ${{ steps.python_script_readme.outputs.error_message }}

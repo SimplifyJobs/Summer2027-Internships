@@ -15,10 +15,14 @@ concurrency:
 jobs:
   run-python-script:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -34,8 +38,10 @@ jobs:
 
       - name: Set commit message (with fallback)
         id: final_commit_message
+        env:
+          COMMIT_MSG: ${{ steps.python_script.outputs.commit_message }}
         run: |
-          msg="${{ steps.python_script.outputs.commit_message }}"
+          msg="$COMMIT_MSG"
           if [ -z "$msg" ]; then
             msg="Auto commit: update README"
           fi
@@ -43,12 +49,14 @@ jobs:
 
       - name: Commit files
         if: success()
+        env:
+          COMMIT_MSG: ${{ steps.final_commit_message.outputs.message }}
         run: |
           git config --local user.email action@github.com
           git config --local user.name 'Github Action'
           git add README.md
           git diff-index --quiet HEAD || \
-            git commit -a -m "${{ steps.final_commit_message.outputs.message }}" --allow-empty
+            git commit -a -m "$COMMIT_MSG" --allow-empty
 
       - name: Push changes
         if: success()
@@ -58,5 +66,7 @@ jobs:
           branch: dev
 
       - name: Problem With Action
-        run: echo "There was an error with the github action. ${{ steps.python_script.outputs.error_message }}"
+        run: echo "There was an error with the github action. $ERROR_MESSAGE"
         if: failure()
+        env:
+          ERROR_MESSAGE: ${{ steps.python_script.outputs.error_message }}
