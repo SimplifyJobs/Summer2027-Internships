@@ -50,6 +50,17 @@ https://jobs.example.test/1
         with self.assertRaises(ValueError):
             _get_contribution_data(body, is_edit=True, username="reporter")
 
+    def test_duplicate_remove_checkbox_is_rejected(self) -> None:
+        body = """### Link to Internship Posting
+https://jobs.example.test/1
+### Permanently remove this internship from the list?
+- [ ] Yes, remove this internship
+### Permanently remove this internship from the list?
+- [x] Yes, remove this internship
+"""
+        with self.assertRaises(ValueError):
+            _get_contribution_data(body, is_edit=True, username="reporter")
+
     def test_normal_edit_checkbox(self) -> None:
         body = """### Link to Internship Posting
 https://jobs.example.test/1
