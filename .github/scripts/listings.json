@@ -216941,7 +216941,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -414129,7 +414129,7 @@
         "company_name": "University of Phoenix",
         "id": "bd869e43-56d8-4d28-8d64-f036b03e469b",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -442722,5 +442722,158 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Central Arizona Project",
+        "id": "1bb6e98f-b06e-44a9-9faa-c377484226e0",
+        "title": "Data Science Intern - Water Resources",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798315071,
+        "date_posted": 1797490800,
+        "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0",
+        "locations": [
+            "Phoenix, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Central-Arizona-Project",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Navitas Semiconductor",
+        "id": "e113f0c4-223d-448d-bedf-7c78ad2d7e88",
+        "title": "Wafer Yield & Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798314841,
+        "date_posted": 1789430400,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/3c27575bd9ba1c74b2dffccac98e3f6d/jobs/357156",
+        "locations": [
+            "Torrance, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Navitas-Semiconductor",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MonoSol",
+        "id": "dadcc7b3-efa4-4997-aaae-42f7520a4071",
+        "title": "Application Development Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798314481,
+        "date_posted": 1798314322,
+        "url": "https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/MonoSol",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "InterMetro Industries",
+        "id": "7da91549-e2ab-4ead-8a23-73eefe5df88a",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798314317,
+        "date_posted": 1797292800,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e1ea9276fe3a682dd15cd3d2402b9e5e/jobs/281173",
+        "locations": [
+            "Wilkes-Barre, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/InterMetro-Industries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Dimensional Innovations",
+        "id": "a1e06936-6701-452e-88ff-7b260b36c3de",
+        "title": "Creative Technology Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798314121,
+        "date_posted": 1790640000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/51fd92324c8b2195d32bd3db9eaccd81/jobs/223288",
+        "locations": [
+            "Overland Park, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Dimensional-Innovations",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "City of Redlands",
+        "id": "3b55f1bf-21a7-4d41-95b7-3058e4116005",
+        "title": "Work Experience Program Intern - Geographic Information Systems, GIS",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798313813,
+        "date_posted": 1796803200,
+        "url": "https://www.governmentjobs.com/careers/redlands/jobs/5529500-0",
+        "locations": [
+            "Redlands, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/City-Of-Redlands",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Fairfax Water",
+        "id": "b7800878-270c-4551-b000-952c8eead6ff",
+        "title": "Technical Services Aide Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798313603,
+        "date_posted": 1795496400,
+        "url": "https://www.governmentjobs.com/careers/fairfaxwater/jobs/5561422-0",
+        "locations": [
+            "Fairfax, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Fairfax-Water",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
