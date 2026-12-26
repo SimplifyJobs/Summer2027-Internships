@@ -435899,5 +435899,28 @@
             "Associate's",
             "Certificate"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Astera Labs",
+        "id": "d3af0300-2077-4790-9f23-7c79574fe393",
+        "title": "Applications Engineer Intern - Custom Silicon",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798243774,
+        "date_posted": 1798229784,
+        "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/AsteraLabs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
