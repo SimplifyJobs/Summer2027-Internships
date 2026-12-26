@@ -23,6 +23,25 @@ NO_ANSWER: set[str] = {"", "no response", "_no response_", "none", "n/a", "na", 
 YES_VALUES: set[str] = {"yes", "y", "true", "open"}
 NO_VALUES: set[str] = {"no", "n", "false", "closed"}
 
+FORM_HEADERS = {
+    "Link to Internship Posting",
+    "Company Name",
+    "Internship Title",
+    "Location",
+    "What term(s) is this internship offered for?",
+    "Does this internship offer sponsorship?",
+    "Is this internship still accepting applications?",
+    "Is this internship currently accepting applications?",
+    "What category does this internship belong to?",
+    "Advanced Degree Requirements",
+    "Email associated with your GitHub account (Optional)",
+    "Permanently remove this internship from the list?",
+    "Job Posting URLs",
+    "Reason for marking as inactive",
+    "Extra Notes (Optional)",
+    "Reason for edit",
+}
+
 type ResultDict = dict[str, dict[str, str]]
 
 
@@ -103,9 +122,31 @@ def _add_https_to_url(url: str) -> str:
     return url
 
 
+def _issue_form_lines(body: str) -> tuple[list[str], list[str | None]]:
+    """Return issue lines and their form headings, rejecting hidden or repeated fields."""
+    if "<!--" in body or "-->" in body:
+        raise ValueError("HTML comments are not allowed in issue forms")
+
+    raw_lines = re.split(r"[\n\r]+", body)
+    lines = [text.strip("# ").strip() for text in raw_lines]
+    headings: list[str | None] = []
+    seen: set[str] = set()
+
+    for raw in raw_lines:
+        match = re.fullmatch(r"###\s+(.+)", raw.strip())
+        heading = match.group(1).strip() if match else None
+        if heading in FORM_HEADERS:
+            if heading in seen:
+                raise ValueError(f"Duplicate issue form field: {heading}")
+            seen.add(heading)
+        headings.append(heading)
+
+    return lines, headings
+
+
 def _get_contribution_data(body: str, is_edit: bool, username: str) -> dict[str, Any]:
     """Extract listing data from an issue body."""
-    lines = [text.strip("# ").strip() for text in re.split(r"[\n\r]+", body)]
+    lines, headings = _issue_form_lines(body)
     data: dict[str, Any] = {"date_updated": int(datetime.now().timestamp())}
 
     # Defaults for NEW only
@@ -120,6 +161,8 @@ def _get_contribution_data(body: str, is_edit: bool, username: str) -> dict[str,
 
     def next_line_value(idx: int) -> str:
         if idx + 1 >= len(lines):
+            return ""
+        if headings[idx + 1] is not None:
             return ""
         next_line = lines[idx + 1].strip()
         if next_line and (next_line.endswith("?") or next_line.endswith(":")):
@@ -144,38 +187,38 @@ def _get_contribution_data(body: str, is_edit: bool, username: str) -> dict[str,
 
     provided_fields: set[str] = set()
 
-    for i, line in enumerate(lines):
-        if "Link to Internship Posting" in line:
+    for i, heading in enumerate(headings):
+        if heading == "Link to Internship Posting":
             v = next_line_value(i)
             if not _is_no_answer(v):
                 data["url"] = _add_https_to_url(v)
                 provided_fields.add("url")
 
-        elif "Company Name" in line:
+        elif heading == "Company Name":
             v = next_line_value(i)
             if not _is_no_answer(v):
                 data["company_name"] = _clean(v)
                 provided_fields.add("company_name")
 
-        elif "Internship Title" in line:
+        elif heading == "Internship Title":
             v = next_line_value(i)
             if not _is_no_answer(v):
                 data["title"] = _clean(v)
                 provided_fields.add("title")
 
-        elif "Location" in line and "Email" not in line:
+        elif heading == "Location":
             v = next_line_value(i)
             if not _is_no_answer(v):
                 data["locations"] = [_clean(loc) for loc in v.split("|") if _clean(loc)]
                 provided_fields.add("locations")
 
-        elif "What term(s) is this internship offered for?" in line:
+        elif heading == "What term(s) is this internship offered for?":
             v = next_line_value(i)
             if not _is_no_answer(v):
                 data["terms"] = [_clean(term) for term in v.split(",") if _clean(term)]
                 provided_fields.add("terms")
 
-        elif "Does this internship offer sponsorship?" in line:
+        elif heading == "Does this internship offer sponsorship?":
             v = next_line_value(i)
             if not _is_no_answer(v):
                 data["sponsorship"] = "Other"
@@ -185,8 +228,9 @@ def _get_contribution_data(body: str, is_edit: bool, username: str) -> dict[str,
                         break
                 provided_fields.add("sponsorship")
 
-        elif ("Is this internship still accepting applications?" in line) or (
-            "Is this internship currently accepting applications?" in line
+        elif heading in (
+            "Is this internship still accepting applications?",
+            "Is this internship currently accepting applications?",
         ):
             v = next_line_value(i)
             ans = _parse_bool(v)
@@ -197,14 +241,14 @@ def _get_contribution_data(body: str, is_edit: bool, username: str) -> dict[str,
                 data["active"] = True
                 provided_fields.add("active")
 
-        elif "What category does this internship belong to?" in line:
+        elif heading == "What category does this internship belong to?":
             v = next_line_value(i)
             cat = _norm_category(v)
             if cat is not None:
                 data["category"] = cat
                 provided_fields.add("category")
 
-        elif "Advanced Degree Requirements" in line:
+        elif heading == "Advanced Degree Requirements":
             checked = False
             provided = False
             if i + 1 < len(lines):
@@ -221,7 +265,7 @@ def _get_contribution_data(body: str, is_edit: bool, username: str) -> dict[str,
                 data["degrees"] = ["Master's"] if checked else ["Bachelor's"]
                 provided_fields.add("degrees")
 
-        elif "Email associated with your GitHub account" in line:
+        elif heading == "Email associated with your GitHub account (Optional)":
             v = next_line_value(i)
             email = v if v else "_no response_"
             if not _is_no_answer(email):
@@ -232,8 +276,8 @@ def _get_contribution_data(body: str, is_edit: bool, username: str) -> dict[str,
                 set_output("commit_username", "GitHub Action")
 
     if is_edit:
-        for i, line in enumerate(lines):
-            if "Permanently remove this internship from the list?" in line:
+        for i, heading in enumerate(headings):
+            if heading == "Permanently remove this internship from the list?":
                 if i + 1 < len(lines):
                     data["is_visible"] = "[x]" not in lines[i + 1].lower()
                     provided_fields.add("is_visible")
@@ -353,17 +397,16 @@ def cmd_contribution_process(event_file: str) -> None:
 def _extract_urls_from_issue_body(body: str) -> list[str]:
     """Extract URLs from the issue body."""
     urls: list[str] = []
-    lines = body.split("\n")
+    lines, headings = _issue_form_lines(body)
     in_urls_section = False
 
-    for line in lines:
-        line = line.strip()
+    for line, heading in zip(lines, headings):
 
-        if "Job Posting URLs" in line:
+        if heading == "Job Posting URLs":
             in_urls_section = True
             continue
 
-        if in_urls_section and line.startswith("###"):
+        if in_urls_section and heading is not None:
             break
 
         if in_urls_section and line and line.startswith("http"):
@@ -386,18 +429,17 @@ def _extract_urls_from_issue_body(body: str) -> list[str]:
 
 def _extract_reason_from_issue_body(body: str) -> str:
     """Extract the reason from the issue body."""
-    lines = body.split("\n")
+    lines, headings = _issue_form_lines(body)
     in_reason_section = False
     reason_lines: list[str] = []
 
-    for line in lines:
-        line_stripped = line.strip()
+    for line_stripped, heading in zip(lines, headings):
 
-        if "Reason for marking as inactive" in line:
+        if heading == "Reason for marking as inactive":
             in_reason_section = True
             continue
 
-        if in_reason_section and line_stripped.startswith("###"):
+        if in_reason_section and heading is not None:
             break
 
         if in_reason_section and line_stripped:
@@ -408,17 +450,16 @@ def _extract_reason_from_issue_body(body: str) -> str:
 
 def _extract_email_from_issue_body(body: str) -> str | None:
     """Extract email from the issue body if provided."""
-    lines = body.split("\n")
+    lines, headings = _issue_form_lines(body)
     in_email_section = False
 
-    for line in lines:
-        line_stripped = line.strip()
+    for line_stripped, heading in zip(lines, headings):
 
-        if "Email associated with your GitHub account" in line:
+        if heading == "Email associated with your GitHub account (Optional)":
             in_email_section = True
             continue
 
-        if in_email_section and line_stripped.startswith("###"):
+        if in_email_section and heading is not None:
             break
 
         if in_email_section and line_stripped and "@" in line_stripped:
