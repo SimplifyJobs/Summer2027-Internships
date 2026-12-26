@@ -435289,5 +435289,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Atlas Oil",
+        "id": "9a10f16a-86cd-427c-8c7e-c0bdbb888024",
+        "title": "AI Projects Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798254187,
+        "date_posted": 1798254038,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d095e5298a0195e9c0bc660000&id=8a78859ea2397f1201a289c610f81934",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Atlas-Oil",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
