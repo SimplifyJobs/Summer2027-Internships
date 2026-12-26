@@ -435853,5 +435853,51 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ATB Technologies",
+        "id": "8a4cd6cc-46d9-4bb9-9c3c-a6148bdc2302",
+        "title": "AI Agent & Data Quality Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798242481,
+        "date_posted": 1789514829,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4504169",
+        "locations": [
+            "Chesterfield, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/ATB-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Municipality of Chatham-Kent",
+        "id": "2fb79678-872e-4c7c-99e1-ab7d681eff2e",
+        "title": "Student Geographic Information Systems Intern - GIS",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798242131,
+        "date_posted": 1798241962,
+        "url": "https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d",
+        "locations": [
+            "Chatham-Kent, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Municipality-Of-Chatham-Kent",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's",
+            "Certificate"
+        ]
     }
 ]
