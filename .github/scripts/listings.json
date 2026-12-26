@@ -441810,5 +441810,624 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Simon-Kucher",
+        "id": "24628a89-896b-44a0-9b5e-9436ffe5e0b0",
+        "title": "Data Science Intern - Elevate",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798301947,
+        "date_posted": 1798301805,
+        "url": "https://simon-kucher.csod.com/ux/ats/careersite/6/requisition/4235/application?c=simon-kucher",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Simon-Kucher",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "e8735cd2-aa81-4479-a6f3-fdb3ad0273bf",
+        "title": "Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798301881,
+        "date_posted": 1798301780,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598",
+        "locations": [
+            "Carmel, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "d2b406d7-c835-4c01-8ae9-738d6decba17",
+        "title": "ASIC Design Verification Intern - Mixed Verification Engineering",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301881,
+        "date_posted": 1798301781,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173661821",
+        "locations": [
+            "Coppell, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "STMicroelectronics",
+        "id": "9c64aebd-a326-4bac-b4e8-820bfc555777",
+        "title": "Robot Arm Pick-and-Place Methodology Development Including Machine Vision / Triangulation Intern - Techno Character., Modeling",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798301911,
+        "date_posted": 1798301775,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820832",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "e1bd6861-bb16-4d5e-aa46-a524d5d93f67",
+        "title": "Hardware and Software Design Intern - Lab Validation & Characterization Engineering",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301881,
+        "date_posted": 1798301779,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723228",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "c21920ac-951f-44e8-a842-27c79e249905",
+        "title": "Summer Intern: TCAD Methodology for Avalanche Photodiode - Model & Simulation Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798301881,
+        "date_posted": 1798301775,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820798",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "6f70bd3a-ee1e-415e-9fd1-68138ae8d963",
+        "title": "Product Validation AI Engineering Intern - Validation & Characterization Engineering",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301881,
+        "date_posted": 1798301776,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820266",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "STMicroelectronics",
+        "id": "60602bb9-4eea-4cf1-9eb1-3da18b539133",
+        "title": "ML&AI for Image Defect search and management Intern - Advanced R&D",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301910,
+        "date_posted": 1798301775,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173843235",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "57af5353-f662-48c4-9a5c-1e55b355d2b5",
+        "title": "Software Algorithm Embedded Intern - Algorithm Development Engineering",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798301881,
+        "date_posted": 1798301779,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723238",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "54714a1d-24e8-47d7-82a7-63b3b5e919b3",
+        "title": "Preamp Validation Engineer Intern - Lab Validation & Characterization Engineering",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301881,
+        "date_posted": 1798301783,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173423968",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "2babbd2f-5e9d-48da-9de4-4b809c957d9b",
+        "title": "Metasurface Spectrometer Proof of Concept Intern - Techno Character. & Modeling",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798301910,
+        "date_posted": 1798301775,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173820470",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "baa920fc-50b6-4acc-9eb7-1e83b7bd730c",
+        "title": "Product Validation Long Distance Ranging Intern - Validation & Characterization Engineering",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301881,
+        "date_posted": 1798301777,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173821376",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "STMicroelectronics",
+        "id": "78267414-ac95-4c78-af8b-ec1f219aa52b",
+        "title": "Intern - Multiple Teams",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301912,
+        "date_posted": 1798301775,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173843234",
+        "locations": [
+            "Edinburgh, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "6ed2545f-62a5-4d65-ad02-dd9d9bb7825f",
+        "title": "Embedded Software Sensor Algorithm Intern - Algorithm Developer Engineer",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301881,
+        "date_posted": 1798301779,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723240",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "4844bf39-2aa3-42eb-b6cd-61e73e3036d8",
+        "title": "Preamp Validation Engineer Intern - Lab Validation & Characterization Engineering",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301881,
+        "date_posted": 1798301784,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173423923",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "1dd95005-bf5a-45d4-b770-ad207b979af6",
+        "title": "Embedded Software Sensor Algorithm Intern - Algorithm Dev Engineer",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301881,
+        "date_posted": 1798301782,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173607734",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "STMicroelectronics",
+        "id": "b4d79311-ed03-454f-a458-da55749ab23d",
+        "title": "Software Algorithm/Embedded Intern - Algorithm Developer Engineer",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798301917,
+        "date_posted": 1798301780,
+        "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723239",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/STMicroelectronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "TetraMem",
+        "id": "e79783b5-19a9-4935-b835-4aef393a7651",
+        "title": "Hardware Analog Intern",
+        "active": true,
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_updated": 1798301769,
+        "date_posted": 1798301661,
+        "url": "https://tetramem.clearcompany.com/careers/jobs/24e6e7ca-480f-1c3f-9155-9be186ad16d1/apply",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TetraMem",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "TetraMem",
+        "id": "82804aca-84da-42dc-86a6-41c0d60e3344",
+        "title": "Digital Hardware Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301759,
+        "date_posted": 1798301659,
+        "url": "https://tetramem.clearcompany.com/careers/jobs/6e0366f9-460f-0ce8-5e12-11e93d13b466/apply",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/TetraMem",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Linde",
+        "id": "2a45e24d-f12b-456a-923f-6f1df0063031",
+        "title": "Generative Artificial Intelligence & Machine Learning Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301578,
+        "date_posted": 1798301520,
+        "url": "https://linde.csod.com/ux/ats/careersite/22/requisition/35599/application?c=linde",
+        "locations": [
+            "Tonawanda, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Linde",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "City of Lawrence, Kansas",
+        "id": "13238274-b311-4d6f-a2d1-a3a3342ee7c6",
+        "title": "Homeless Solutions Data and Performance Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301386,
+        "date_posted": 1796886000,
+        "url": "https://jobs.dayforcehcm.com/en-US/cityoflawrence/CANDIDATEPORTAL/jobs/4865",
+        "locations": [
+            "Lawrence, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/LawrenceKS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "RevSpring",
+        "id": "f3f679da-3ab2-4632-b60f-7abe72949dff",
+        "title": "Software Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301161,
+        "date_posted": 1798301012,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/RevSpring",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Americo Financial Life and Annuity",
+        "id": "43e033bf-59e6-4489-bdee-b67a792d4840",
+        "title": "Software Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798301177,
+        "date_posted": 1798301004,
+        "url": "https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply",
+        "locations": [
+            "Kansas City, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Americo-Financial-Life-And-Annuity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Minnesota Twins",
+        "id": "e3c1f457-3d4f-4019-893a-d6c909f7efd3",
+        "title": "Biomechanics Fellow",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798301009,
+        "date_posted": 1798300939,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08b729b3e018b72dc67f6007f&id=8a78839fa2397dff01a25672f8590a20",
+        "locations": [
+            "Fort Myers, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Minnesota-Twins",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "NorthPoint Development",
+        "id": "a80253a1-b48f-444f-8738-ec15667b4902",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798301004,
+        "date_posted": 1798300905,
+        "url": "https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply",
+        "locations": [
+            "Kansas City, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/NorthPoint-Development",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "City of College Station",
+        "id": "c72e7d54-163c-428f-b09d-4d6867232ed8",
+        "title": "GIS Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798300801,
+        "date_posted": 1796882400,
+        "url": "https://www.governmentjobs.com/careers/cstx/jobs/5576276-0",
+        "locations": [
+            "College Station, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/City-Of-College-Station",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Watlow",
+        "id": "2436a9bc-c87c-47b3-a3e7-79f38d89f206",
+        "title": "Product Development Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798300862,
+        "date_posted": 1794553200,
+        "url": "https://jobs.dayforcehcm.com/en-US/watlow/WATLOWCAREERSITE/jobs/20020",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Watlow",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
