@@ -2,29 +2,6 @@
     {
         "source": "Simplify",
         "category": "AI/ML/Data",
-        "company_name": "Halliburton",
-        "id": "342cbbdf-54ef-4a8a-b2bc-f9cb9d0ab6e5",
-        "title": "Computer Science/Data Science/Artificial Intelligence Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777540079,
-        "date_posted": 1777539787,
-        "url": "https://jobs.halliburton.com/job/Abingdon-Abingdon_Computer-ScienceData-ScienceArtificial-Intelligence-Intern-OXF-OX14-4RW/1386854200/?ats=successfactors",
-        "locations": [
-            "Oxford, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Halliburton",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
         "company_name": "Globalization Partners",
         "id": "717a84ac-0440-4a38-9d40-7fb0e61d327b",
         "title": "AI - Intern",
@@ -38335,7 +38312,7 @@
         "company_name": "Rippling",
         "id": "0271dfee-afcf-4a95-ad39-156710edc8ce",
         "title": "Machine Learning Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -110234,7 +110211,7 @@
         "company_name": "StudyFetch",
         "id": "179e11a1-a541-4256-a6c3-e36544663802",
         "title": "AI Research Assistant - Machine Learning & AI",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -395910,7 +395887,7 @@
         "company_name": "FieldPulse",
         "id": "2a42badc-de5c-481a-993f-c607f45945db",
         "title": "AI Product Manager Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -427051,7 +427028,7 @@
         "company_name": "HCompany",
         "id": "1da11692-f148-4811-84a0-5cc9dae28767",
         "title": "Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
