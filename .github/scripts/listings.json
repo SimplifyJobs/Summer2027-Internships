@@ -353443,7 +353443,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -406403,7 +406403,7 @@
         "company_name": "Investment Company Institute",
         "id": "a8194222-a2eb-4db4-961b-775abbc26e40",
         "title": "Statistical Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -429262,7 +429262,7 @@
         "company_name": "Type One Energy",
         "id": "9783a586-4c07-4968-855a-e85f8446064c",
         "title": "Computational Physicist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -434799,5 +434799,1340 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "d791c6e9-5595-4102-9da3-92ce1e725912",
+        "title": "Summer Research Program Intern - Advanced Undersea Systems and Technology Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280718,
+        "date_posted": 1798280605,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Undersea-Systems-and-Technology-(Group-03-37)-MA-02420/1434253400/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "a117f14e-2788-4d15-8f21-2f9bea8ad3ab",
+        "title": "Human Health and Performance Systems Co-op",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1798280651,
+        "date_posted": 1798280606,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "c8f9b743-ca69-4871-a7d1-ed75967bd6dc",
+        "title": "Summer Research Program Intern - Systems & Architectures, Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280717,
+        "date_posted": 1798280606,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Systems-&-Architectures-(Group-03-31)-MA-02420/1434252800/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "b96c9bd0-227d-49f0-ad46-cabafcef0a23",
+        "title": "Tactical Autonomy Co-op - Group",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798280725,
+        "date_posted": 1798280606,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Tactical-Autonomy-Co-Op-(Spring-2027)-Group-10-03-MA-02420/1452276600/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "98feb6a3-27f6-443a-939a-21b701b9763c",
+        "title": "Student-Applied AI Engineer Co-op - Group",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798280720,
+        "date_posted": 1798280606,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "61e607bb-2ef8-4fea-8945-5f610fc160f9",
+        "title": "Rapid Prototyping Electrical Engineer Co-op - Group",
+        "active": true,
+        "terms": [
+            "Spring 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1798280722,
+        "date_posted": 1798280607,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-Electrical-Engineer-Co-Op-(SpringSummer)-Group-07-77-MA-02420/1451381000/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "45b48a27-dc77-48b1-a20a-a5f1cd56483e",
+        "title": "Summer Research Program Intern - Quantum-Enabled Computation Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280723,
+        "date_posted": 1798280608,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Quantum-Enabled-Computation-(Group-08-89)-MA-02420/1440162000/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "0f458585-3f1b-42a1-ab99-ad2056a22b1b",
+        "title": "Summer Research Program Intern - Advanced Quantum Technologies Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280722,
+        "date_posted": 1798280607,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Quantum-Technologies-(Group-09-98)-MA-02420/1459566700/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "ef100c6f-6e07-4b8c-bd77-188b23a7d46a",
+        "title": "Summer Research Program Intern - Transportation Safety and Resilience Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280722,
+        "date_posted": 1798280608,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "9ac9a7c0-82e6-4d2d-af77-87add7ca483c",
+        "title": "Summer Research Program Intern - Air Traffic Control Systems, Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280722,
+        "date_posted": 1798280608,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "iManage",
+        "id": "6c2634b3-fa8b-4ff1-8f74-1d34b5c9b947",
+        "title": "Applied AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280651,
+        "date_posted": 1797369884,
+        "url": "https://job-boards.greenhouse.io/imanage/jobs/4551811009",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/IManage",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "31348570-90f2-424a-967d-f9c5d84c8721",
+        "title": "Student Technical Assistant Intern - Computational Scientist/Engineer",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798280719,
+        "date_posted": 1798280606,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Student-Technical-Assistant,-Computational-ScientistEngineer-(Supercomputing-Center-Group-05-99)-MA-02420/1449397400/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "0cc45525-3a48-4eea-ac75-195cab97e093",
+        "title": "Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280724,
+        "date_posted": 1798280609,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "96b68bd5-f195-41eb-a28f-b68bfaac31a1",
+        "title": "Biomedical Image Processing & Machine Learning Co-op",
+        "active": true,
+        "terms": [
+            "Winter 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1798280726,
+        "date_posted": 1798280609,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "53222794-9ade-4aff-9641-422bfb28b8e6",
+        "title": "Research Program Microelectronics Intern - Advanced Imager Technology Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280725,
+        "date_posted": 1798280609,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Microelectronics-Intern-2027,-Advanced-Imager-Technology-(Group-08-87)-MA-02420/1434255100/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "3bc9b0e2-14d8-4e68-b7db-6c97a1ce1f77",
+        "title": "Summer Research Program Intern - Tactical Autonomy Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280723,
+        "date_posted": 1798280607,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "3a6d9152-e566-4870-9968-e9736b7d50b7",
+        "title": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280720,
+        "date_posted": 1798280607,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "2ee26eb9-4472-4406-bdb4-cf8f3ac9123a",
+        "title": "Optical Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280716,
+        "date_posted": 1798280605,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Optical-Engineering-Intern-Optical-Specialist-(Summer-2027)-Group-78-MA-02420/1435096800/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "20dbc690-6a46-49d5-8799-e50803538575",
+        "title": "Summer Research Program Intern - Tactical Autonomy Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280723,
+        "date_posted": 1798280607,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1439585400/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "fa350934-7320-4e92-bd8a-77472c0bd695",
+        "title": "Summer Research Program Intern - Homeland Sensors and Analytics Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280721,
+        "date_posted": 1798280608,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Homeland-Sensors-and-Analytics-(Group-45)-MA-02420/1444705100/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "468c9155-9471-48ad-9d7b-1b0fccdd3f41",
+        "title": "Research Program Graduate Intern - Integrated Missile Defense Technology Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280719,
+        "date_posted": 1798280606,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "61ca4c23-3b72-4845-bac6-580c44e9cd6a",
+        "title": "Human Health and Performance Systems Co-op - Group",
+        "active": true,
+        "terms": [
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1798280651,
+        "date_posted": 1798280607,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(June-December-2027)-Group-02-24-MA-02420/1448624200/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "27577b71-4eee-486d-8b03-9e45a4864b4b",
+        "title": "Summer Research Program Intern - Multiple Teams",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280724,
+        "date_posted": 1798280607,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Fabrication-Engineering-Digital-Architecture-(Group-07-72)-MA-02420/1448736300/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "1d09c469-1483-4b4f-9546-ca8585eef420",
+        "title": "Printed Circuit Board Designer Co-op - Group",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798280723,
+        "date_posted": 1798280608,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Printed%C2%A0Circuit%C2%A0Board-Designer-Co-Op-(6-month-term)-Group-07-76-MA-02420/1431440800/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "1497405f-cffa-4aaa-ad69-5be3cb5a3440",
+        "title": "Research Program Intern - Multiple Teams",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280720,
+        "date_posted": 1798280607,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Software-Engineer-(AIML)-Group-04-47-MA-02420/1441840900/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MIT Lincoln Laboratory",
+        "id": "004604c1-6c31-459f-a7c0-03ca55c3a300",
+        "title": "Summer Research Program Intern - Embedded and AI Systems Group",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280718,
+        "date_posted": 1798280606,
+        "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors",
+        "locations": [
+            "Lexington, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/MIT-Lincoln-Laboratory",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Babcock International Group",
+        "id": "cd775f88-4bc0-4b02-8524-6fbd51540727",
+        "title": "Electronic and Communication Engineering Apprentice",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1798280531,
+        "date_posted": 1798280439,
+        "url": "https://jobs.babcockinternational.com/Babcock/job/Bristol-Electronic-and-Communication-Engineering-Degree-Apprentice-BS16-1EJ/1446398133/?ats=successfactors",
+        "locations": [
+            "Bristol, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Babcock-International-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Babcock International Group",
+        "id": "b6b9222c-ef8c-45de-8fd8-edd1f31be191",
+        "title": "AI and Data Science Graduate Apprenticeship - Data Analytics",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1798280524,
+        "date_posted": 1798280418,
+        "url": "https://jobs.babcockinternational.com/Babcock/job/Rosyth,-Dunfermline,-Kirkcaldy-AI-and-Data-Science-Graduate-Apprenticeship-Data-Analytics-KY11-2YD/1443026933/?ats=successfactors",
+        "locations": [
+            "Rosyth, Dunfermline, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Babcock-International-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Purdue University",
+        "id": "998d3f09-b7ce-4be0-998d-96102dd77b50",
+        "title": "Undergraduate Realtime Simulation Programmer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280504,
+        "date_posted": 1798280315,
+        "url": "https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors",
+        "locations": [
+            "West Lafayette, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/Purdue-University",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Babcock International Group",
+        "id": "3dfa8dae-f0c6-444b-8b4f-d1adf49e472c",
+        "title": "Data Analytics Apprentice",
+        "active": true,
+        "terms": [
+            "Fall 2027"
+        ],
+        "date_updated": 1798280519,
+        "date_posted": 1798280415,
+        "url": "https://jobs.babcockinternational.com/Babcock/job/Devonport,-Plymouth-Data-Analytics-Apprenticeship-PL2-2BG/1457295433/?ats=successfactors",
+        "locations": [
+            "Plymouth, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Babcock-International-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Dallas Mavericks",
+        "id": "fc0d4854-2345-439e-9ba8-0eb89b1012ab",
+        "title": "Business Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280282,
+        "date_posted": 1798280210,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Dallas-Mavericks",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lennar",
+        "id": "edeaa233-5803-4817-942d-89df5a28de41",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280322,
+        "date_posted": 1790726400,
+        "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Software-Engineering_R26_0000004291",
+        "locations": [
+            "Miami, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Lennar-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lennar",
+        "id": "f6847fb1-43ae-49c0-8db8-2b2c75bc3b6d",
+        "title": "Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280321,
+        "date_posted": 1794355200,
+        "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248",
+        "locations": [
+            "Miami, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Lennar-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Lennar",
+        "id": "a43e99d7-9814-4912-b494-b1a2f3766666",
+        "title": "Data Engineer Intern - Growth Specialist",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280321,
+        "date_posted": 1795996800,
+        "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516",
+        "locations": [
+            "Miami, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Lennar-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lennar",
+        "id": "70c36841-9126-43cd-b2f1-9fde08037c32",
+        "title": "AI Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280322,
+        "date_posted": 1791417600,
+        "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Irving-TX-Greenway/Intern---AI-Engineering_R26_0000004288",
+        "locations": [
+            "Irving, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Lennar-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "DZYNE Technologies",
+        "id": "0c2fb0ab-357f-4c40-ba9b-287a74b98547",
+        "title": "Electrical Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798280336,
+        "date_posted": 1798280171,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0843a56f5018444553020079d&id=8a7885a8a1f5f45301a20fb07e8f5272",
+        "locations": [
+            "Irvine, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/DZYNE-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Miller Industries, LLC",
+        "id": "f44cac9c-8c0c-433d-86b7-97a155b2649b",
+        "title": "Design Automation Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280174,
+        "date_posted": 1798280088,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12",
+        "locations": [
+            "Fenton, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Miller-Industries-LLC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Yazaki",
+        "id": "895a21e2-9be2-45fc-8f71-08493b21723e",
+        "title": "Software Engineer Intern - EI Software",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280144,
+        "date_posted": 1798279982,
+        "url": "https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/?ats=successfactors",
+        "locations": [
+            "Canton, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Yazaki",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Take Two",
+        "id": "8b6a9fb8-d438-42f6-886d-c7856919801b",
+        "title": "Data Intelligence Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280109,
+        "date_posted": 1797542739,
+        "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494569",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Take-Two",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Midwest BankCentre",
+        "id": "6be285d2-e82a-40dd-83e8-f2d227448732",
+        "title": "Digital Product Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280144,
+        "date_posted": 1796626800,
+        "url": "https://jobs.dayforcehcm.com/en-US/midwestbankcentre/candidateportal/jobs/2465",
+        "locations": [
+            "St. Louis, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Midwest-BankCentre",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Yazaki",
+        "id": "fc15cbb8-db20-4ebb-8f18-d34da49a4faf",
+        "title": "Electric Engineer Intern - Electronic Hardware",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280150,
+        "date_posted": 1798279990,
+        "url": "https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors",
+        "locations": [
+            "Canton, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Yazaki",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Yazaki",
+        "id": "ea810a79-de0d-4463-a2c6-fb34adea1df1",
+        "title": "Software Engineer Intern - EI Software",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280152,
+        "date_posted": 1798279984,
+        "url": "https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379258555/?ats=successfactors",
+        "locations": [
+            "Canton, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Yazaki",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Yazaki",
+        "id": "a95939d1-a64b-490f-a3dc-939da8d7bbc9",
+        "title": "Electrical Engineer Intern - Electronic Hardware",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280151,
+        "date_posted": 1798279991,
+        "url": "https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors",
+        "locations": [
+            "Canton, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Yazaki",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Yazaki",
+        "id": "968b01c0-71b2-4ed4-98db-12edc1e8309a",
+        "title": "Data Management Intern - General Purchasing",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280109,
+        "date_posted": 1798279990,
+        "url": "https://careers.yazaki.com/job/Canton-Data-Management-Intern,-General-Purchasing-MI/1379565655/?ats=successfactors",
+        "locations": [
+            "Canton, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Yazaki",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Take Two",
+        "id": "90f8682a-e265-4828-9e71-91715845fefb",
+        "title": "Player Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280109,
+        "date_posted": 1797542626,
+        "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494557",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Take-Two",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Take Two",
+        "id": "0377d935-bc48-4bbe-9d83-ce6a01d93b71",
+        "title": "Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280109,
+        "date_posted": 1797543061,
+        "url": "https://job-boards.greenhouse.io/t2earlycareers/jobs/8494689",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Take-Two",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SPX Technologies",
+        "id": "d65fc360-2eaa-4c7b-b589-66a70d386fb7",
+        "title": "Procurement Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798279935,
+        "date_posted": 1798279903,
+        "url": "https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors",
+        "locations": [
+            "Elk Grove Village, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/SPX-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SPX Technologies",
+        "id": "84243e5f-a1f6-4a80-9dd0-66bbdc140099",
+        "title": "Business Development Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798279995,
+        "date_posted": 1798279900,
+        "url": "https://careers.spx.com/job/Burr-Ridge-Business-Analytics-Intern-Illi-60527/1448884300/?ats=successfactors",
+        "locations": [
+            "Brentwood, MO",
+            "Burr Ridge, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/SPX-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SPX Technologies",
+        "id": "6d190ac3-0039-40c3-b734-e09581542ce1",
+        "title": "Embedded Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798279998,
+        "date_posted": 1798279901,
+        "url": "https://careers.spx.com/job/Fremont-Intern,-Embedded-Software-Engineer-Cali-94538/1456504000/?ats=successfactors",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SPX-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SPX Technologies",
+        "id": "82d4064c-f4c5-43bd-a12f-a11022cd7e1c",
+        "title": "Software Engineer Generative AI Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798279997,
+        "date_posted": 1798279904,
+        "url": "https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors",
+        "locations": [
+            "Elk Grove Village, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/SPX-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mazda Toyota Manufacturing USA",
+        "id": "fda63ab9-951c-46c3-a960-c56f94244fe8",
+        "title": "Paint Department Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798280000,
+        "date_posted": 1795392000,
+        "url": "https://mtmus.wd5.myworkdayjobs.com/MTM-Internships/job/Huntsville/Intern--Paint-Department_REQ003403",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/Mazda-Toyota-Manufacturing-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SPX Technologies",
+        "id": "47b14091-6179-4b26-acf0-7e4f0c728cc4",
+        "title": "Hardware / Systems Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798279999,
+        "date_posted": 1798279904,
+        "url": "https://careers.spx.com/job/Fremont-Intern,-Hardware-Systems-Engineer-Cali-94538/1455503300/?ats=successfactors",
+        "locations": [
+            "Fremont, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SPX-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ENFOS",
+        "id": "88e3e0c3-1751-4208-892d-b2deab260bc2",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798279935,
+        "date_posted": 1796933123,
+        "url": "https://job-boards.greenhouse.io/enfos/jobs/4547269009",
+        "locations": [
+            "Durham, NC",
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/ENFOS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ENFOS",
+        "id": "1584caf7-0e36-4c29-9218-4cbd7e70216f",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798279935,
+        "date_posted": 1795122529,
+        "url": "https://job-boards.greenhouse.io/enfos/jobs/4469165009",
+        "locations": [
+            "Durham, NC",
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/ENFOS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MiTek",
+        "id": "314a03b6-35be-40da-a2fe-5f3403e5589b",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798279816,
+        "date_posted": 1793577600,
+        "url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/Software-Engineering-Intern--MiTek-Structure-_R06668-1",
+        "locations": [
+            "Greenwood Village, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/MiTek",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MiTek",
+        "id": "bfcaa5b6-6864-465f-8418-f2b35ff79daf",
+        "title": "Data Scientist Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798279741,
+        "date_posted": 1793577600,
+        "url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Earth-City-Missouri-USA/Data-Scientist-Intern_R06666-6",
+        "locations": [
+            "Earth City, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/MiTek",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MiTek",
+        "id": "41764632-8604-4e2d-9abd-24f19215a5bf",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798279816,
+        "date_posted": 1793577600,
+        "url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Chesterfield-MO-USA/Software-Engineering-Intern--MiTek-Production-_R06669-6",
+        "locations": [
+            "Chesterfield, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/MiTek",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MiTek",
+        "id": "c0508594-853a-46db-9a77-04fe8b174973",
+        "title": "AI Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798279741,
+        "date_posted": 1796947200,
+        "url": "https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Greenwood-Village-CO-USA/AI-Intern_R06667-6",
+        "locations": [
+            "Greenwood Village, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/MiTek",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
