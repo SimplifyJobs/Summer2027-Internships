@@ -333694,7 +333694,7 @@
         "company_name": "Moog",
         "id": "141dbf1a-3431-4425-9d88-1a10fb649f64",
         "title": "Electrical Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -353443,7 +353443,7 @@
         "company_name": "APEX Analytix",
         "id": "68916cbe-97cc-414d-8732-d68540a99d35",
         "title": "Product Management Intern - DevOps",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -395887,7 +395887,7 @@
         "company_name": "FieldPulse",
         "id": "2a42badc-de5c-481a-993f-c607f45945db",
         "title": "AI Product Manager Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
