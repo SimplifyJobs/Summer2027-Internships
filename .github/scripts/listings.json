@@ -216941,7 +216941,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -441175,5 +441175,640 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Henkel",
+        "id": "95cf631b-72ea-4db1-b23b-750d4b2c9208",
+        "title": "Business Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798300621,
+        "date_posted": 1798300599,
+        "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel",
+        "locations": [
+            "Culver City, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Henkel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Henkel",
+        "id": "a3dee8ab-1450-4e20-91e2-a1a252159655",
+        "title": "Pricing and Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798300704,
+        "date_posted": 1798300606,
+        "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel",
+        "locations": [
+            "Rocky Hill, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/Henkel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Henkel",
+        "id": "99e0eb62-6ebc-4ab0-b64b-25c8386bcb69",
+        "title": "R&D Consumer Technology & Insights Intern - Summer 2027",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798300621,
+        "date_posted": 1798300600,
+        "url": "https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel",
+        "locations": [
+            "Darien, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/Henkel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Linde",
+        "id": "621c3be6-e6b8-497c-bab6-0eae69a80a6a",
+        "title": "AI/Digital Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798300674,
+        "date_posted": 1798300566,
+        "url": "https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde",
+        "locations": [
+            "Tonawanda, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Linde",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Chartway Credit Union",
+        "id": "e39b65c6-89d7-4783-9f46-13c1a257cdf4",
+        "title": "Data Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798300480,
+        "date_posted": 1798300402,
+        "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway",
+        "locations": [
+            "Virginia Beach, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Chartway-Credit-Union",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Greystar Worldwide",
+        "id": "c31bb72a-184d-48a9-86ad-819027fb943b",
+        "title": "Data Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798300441,
+        "date_posted": 1789344000,
+        "url": "https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240",
+        "locations": [
+            "Michigan"
+        ],
+        "company_url": "https://simplify.jobs/c/Greystar",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "State of Iowa",
+        "id": "98d22a7f-3327-448f-97eb-c8122d194e22",
+        "title": "Data Analytics and Visualization Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798300464,
+        "date_posted": 1796191200,
+        "url": "https://www.governmentjobs.com/careers/iowa/jobs/5567242-0",
+        "locations": [
+            "Des Moines, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-Iowa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Chartway Credit Union",
+        "id": "6c70d32f-af0f-4a1f-8734-89e635d52207",
+        "title": "Core Developer Intern - Core Developer",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798300481,
+        "date_posted": 1798300403,
+        "url": "https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway",
+        "locations": [
+            "Virginia Beach, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Chartway-Credit-Union",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Greystar Worldwide",
+        "id": "bd516886-5b53-42ad-9c59-b4a473b1ab77",
+        "title": "Analytics Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798300486,
+        "date_posted": 1789516800,
+        "url": "https://greystar.wd1.myworkdayjobs.com/Campus/job/Remote-Texas-Remote-Texas-TX/Analytics-Engineering-Intern_R0201258",
+        "locations": [
+            "Texas",
+            "South Carolina",
+            "Georgia",
+            "Michigan"
+        ],
+        "company_url": "https://simplify.jobs/c/Greystar",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "StataCorp",
+        "id": "e4f17f6b-1c8a-49a5-8d86-2431b620e198",
+        "title": "Econometrics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798300309,
+        "date_posted": 1798300215,
+        "url": "https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply",
+        "locations": [
+            "College Station, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/StataCorp",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "University of New Mexico",
+        "id": "75524125-4e1b-4573-9449-8267a80d5230",
+        "title": "Student Research Data Assistant Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798300284,
+        "date_posted": 1798300150,
+        "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38627/application?c=unm",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-New-Mexico",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "StataCorp",
+        "id": "4cdfbe43-88c5-4149-aec4-879f4a1411fe",
+        "title": "Statistics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798300310,
+        "date_posted": 1798300215,
+        "url": "https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply",
+        "locations": [
+            "College Station, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/StataCorp",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "University of New Mexico",
+        "id": "717dcd5f-d8e4-446e-a4e8-3e41a447dcac",
+        "title": "Student Technical Specialist Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798300281,
+        "date_posted": 1798300147,
+        "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38787/application?c=unm",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-New-Mexico",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "University of New Mexico",
+        "id": "1c978b77-f3ba-4e96-ab7b-6b736e437755",
+        "title": "Student GIS Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798300280,
+        "date_posted": 1798300147,
+        "url": "https://unm.csod.com/ux/ats/careersite/18/requisition/38773/application?c=unm",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "company_url": "https://simplify.jobs/c/University-Of-New-Mexico",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Trench Group",
+        "id": "8f6f604c-9c9d-447b-9a3d-1c13756085a8",
+        "title": "AI & ML Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798300081,
+        "date_posted": 1798300005,
+        "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1720/application?c=trench",
+        "locations": [
+            "Scarborough, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Trench-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Trench Group",
+        "id": "53b0de24-04d3-4f12-b174-3672c4168b83",
+        "title": "Artificial Intelligence & Machine Learning Intern - Applied Sciences",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798300113,
+        "date_posted": 1798300002,
+        "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1723/application?c=trench",
+        "locations": [
+            "Scarborough, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Trench-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Allen Institute",
+        "id": "178bbde3-d9d1-45d3-94ad-d23198485a0b",
+        "title": "ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798300115,
+        "date_posted": 1798300063,
+        "url": "https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply",
+        "locations": [
+            "Seattle, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Allen-Institute",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Trench Group",
+        "id": "7df27851-3b1a-4557-b71e-21abbef02c9d",
+        "title": "AI & Robotics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798300081,
+        "date_posted": 1798300003,
+        "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench",
+        "locations": [
+            "Scarborough, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Trench-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Trench Group",
+        "id": "01d78269-a848-4b15-aa87-bc0e688cfe18",
+        "title": "AI & ML Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798300081,
+        "date_posted": 1798300002,
+        "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
+        "locations": [
+            "Scarborough, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Trench-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "FEG Investment Advisors",
+        "id": "05bd61b2-3c68-43d0-a455-4a65e8f56c9a",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798299774,
+        "date_posted": 1798299686,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea",
+        "locations": [
+            "Cincinnati, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/FEG-Investment-Advisors",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Midwest Heritage",
+        "id": "41d94cee-3cf8-4c44-a764-d32cecc67f0d",
+        "title": "Financial Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798299551,
+        "date_posted": 1797984000,
+        "url": "https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755",
+        "locations": [
+            "West Des Moines, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/Midwest-Heritage",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "VSE Aviation",
+        "id": "5bf48af2-54e8-4c91-89ec-461dc8b549b3",
+        "title": "Data Management and Governance Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798299599,
+        "date_posted": 1797811200,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/7fad41e489f0e4db4546880755bb9e49/jobs/104263",
+        "locations": [
+            "Miramar, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/VSE-Aviation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Brim Financial",
+        "id": "77158c7e-6ff1-4623-b43b-2242ef742be6",
+        "title": "Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798299426,
+        "date_posted": 1798299354,
+        "url": "https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply",
+        "locations": [
+            "Remote in Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Brim-Financial",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "MedPro Group",
+        "id": "14697fb3-3b9f-431e-84c8-fca0714cd942",
+        "title": "Application Developer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798299192,
+        "date_posted": 1798299013,
+        "url": "https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou",
+        "locations": [
+            "Fort Wayne, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/MedPro-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Barge Design Solutions",
+        "id": "dc8dfc1c-db1d-47c3-aec9-25529c427c1f",
+        "title": "Digital Data and Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798299001,
+        "date_posted": 1798298916,
+        "url": "https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Barge-Design-Solutions",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Elmington",
+        "id": "3d6e6039-b2fb-4b86-8e86-dcce6efb1324",
+        "title": "Data Analytics Intern - Business Intelligence",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798299030,
+        "date_posted": 1798298945,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/Elmington",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Design Ready Controls",
+        "id": "b38fbf11-ee49-4c82-9378-8580cb7b7989",
+        "title": "Software Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798299001,
+        "date_posted": 1798298919,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715",
+        "locations": [
+            "Brooklyn Park, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Design-Ready-Controls",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Design Ready Controls",
+        "id": "1b9284e4-9f6c-41ef-882e-3ee37b6e468e",
+        "title": "Test and Automation Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798299001,
+        "date_posted": 1798298920,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a28989b879380b",
+        "locations": [
+            "Brooklyn Park, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Design-Ready-Controls",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
