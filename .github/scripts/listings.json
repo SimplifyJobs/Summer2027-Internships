@@ -442384,5 +442384,98 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tampa Bay Water",
+        "id": "8433a31f-8b4f-46fb-a8ac-74f63d67aa4e",
+        "title": "Demand Management Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798326901,
+        "date_posted": 1797310800,
+        "url": "https://www.governmentjobs.com/careers/tampabaywater/jobs/5581153-0",
+        "locations": [
+            "Clearwater, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Tampa-Bay-Water",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Advanced Assembly Products",
+        "id": "500b12c8-fe59-46ee-977d-30dfd503eca2",
+        "title": "AI & Automation Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798326736,
+        "date_posted": 1798326617,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812",
+        "locations": [
+            "Van Buren Twp, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Advanced-Assembly-Products",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Fishbeck",
+        "id": "cf99ce21-0d24-44ad-bd85-406293e20cb7",
+        "title": "Data Science and AI/Machine Learning Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798326599,
+        "date_posted": 1798326512,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421",
+        "locations": [
+            "Grand Rapids, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Fishbeck",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Brewer Science",
+        "id": "b1447d03-7248-46d8-9f14-3ce27ed6b2b3",
+        "title": "Electro-Mechanical Systems Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798326361,
+        "date_posted": 1798326202,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91",
+        "locations": [
+            "Strafford, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Brewer-Science",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
