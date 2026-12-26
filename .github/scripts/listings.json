@@ -442875,5 +442875,134 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "City of Mountain View",
+        "id": "9711cf3c-136f-4cde-9a25-2d435fccecbf",
+        "title": "Information Technology Intern - GIS",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798316281,
+        "date_posted": 1797840000,
+        "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
+        "locations": [
+            "Mountain View, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/City-Of-Mountain-View",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "City of Huntsville",
+        "id": "08f56bc5-cce9-425d-9c29-e94b626be877",
+        "title": "GIS Technical Assistant Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798316167,
+        "date_posted": 1798005600,
+        "url": "https://www.governmentjobs.com/careers/huntsville/jobs/5584640-0",
+        "locations": [
+            "Huntsville, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/City-Of-Huntsville",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "MP+F",
+        "id": "4b118e3b-575d-4569-b425-a790646850ab",
+        "title": "Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798316174,
+        "date_posted": 1789344000,
+        "url": "https://www.paycomonline.net/v4/ats/web.php/portal/36548108bfd6aa9c7bfff39c4536ff4f/jobs/313067",
+        "locations": [
+            "Nashville, TN"
+        ],
+        "company_url": "https://simplify.jobs/c/MP-F",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "City of Panama City Beach",
+        "id": "6b753f93-58cd-4a57-b7f6-30353be6ed3a",
+        "title": "GIS Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798316103,
+        "date_posted": 1789707600,
+        "url": "https://www.governmentjobs.com/careers/pcbgov/jobs/5488272-0",
+        "locations": [
+            "Panama City Beach, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/City-Of-Panama-City-Beach",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "American Society of Anesthesiologists",
+        "id": "613d0532-c5f6-4fa1-af77-73046057821e",
+        "title": "Quality Summer Intern - Product Management",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798315946,
+        "date_posted": 1798315892,
+        "url": "https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf",
+        "locations": [
+            "Schaumburg, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/AmericanSocietyOfAnesthesiologists",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "City of Eagan",
+        "id": "e90c9d91-984f-4942-a5f0-442719db5c43",
+        "title": "Geographic Information Systems Intern - GIS, Utilities",
+        "active": true,
+        "terms": [
+            "Spring 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1798315415,
+        "date_posted": 1796709600,
+        "url": "https://www.governmentjobs.com/careers/cityofeagan/jobs/5573139-0",
+        "locations": [
+            "Eagan, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/City-Of-Eagan",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
