@@ -216253,7 +216253,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -442626,6 +442626,50 @@
             "Frankfort, KY"
         ],
         "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Spotlight",
+        "id": "6ae6fedd-2bf1-4a8e-8194-1a1583ecc04f",
+        "title": "Software Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798339861,
+        "date_posted": 1796226642,
+        "url": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor",
+        "locations": [
+            "Kansas City, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/SpotlightIO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Trackman",
+        "id": "a53e79f0-6c0f-49e2-be18-b2ef76a9ab9a",
+        "title": "Baseball Data Operations Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798339148,
+        "date_posted": 1796219811,
+        "url": "https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1",
+        "locations": [
+            "Stamford, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/Trackman",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
