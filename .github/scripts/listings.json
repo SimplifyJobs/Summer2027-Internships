@@ -1,49 +1,5 @@
 [
     {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "RTX",
-        "id": "cd385d8f-6fdb-4050-a460-6ee6b6f2ecb8",
-        "title": "Data Science Intern - Data Science",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1777616002,
-        "date_posted": 1777615685,
-        "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Stage---Automne-2026---Science-des-donnes---Internship---Fall-2026---Data-Science_01841595",
-        "locations": [
-            "Longueuil, QC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/RTX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "City of Charlotte",
-        "id": "c40f3fd2-137a-49ab-b53c-3c8c87dfbe54",
-        "title": "GIS Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777615763,
-        "date_posted": 1777615587,
-        "url": "https://charlottenc.wd12.myworkdayjobs.com/citgov/job/CLTW-Brookshire/GIS-Intern_JR103779",
-        "locations": [
-            "Charlotte, NC"
-        ],
-        "company_url": "https://simplify.jobs/c/City-Of-Charlotte",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
         "date_updated": 1779698795,
         "sponsorship": "Offers Sponsorship",
         "active": false,
@@ -377244,7 +377200,7 @@
         "company_name": "Bank of Montreal",
         "id": "840df014-b6ce-43ef-8117-21c0c2d793ac",
         "title": "Data Analyst Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -377314,7 +377270,7 @@
         "company_name": "Bank of Montreal",
         "id": "6d7c8aff-38bf-47ae-9a8f-d0e59340c82d",
         "title": "Data Science Analyst Co-op Intern - Audit AI & Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
