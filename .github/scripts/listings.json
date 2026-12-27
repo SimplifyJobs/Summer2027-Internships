@@ -216321,7 +216321,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -442477,5 +442477,49 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Cuyahoga Community College",
+        "id": "3afb9160-cbc1-43f7-9a4c-8c7fa7c8c6ee",
+        "title": "Computer Science Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798329273,
+        "date_posted": 1798329140,
+        "url": "https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c",
+        "locations": [
+            "Parma, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Cuyahoga-Community-College",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ACS Technologies",
+        "id": "571e087e-716f-4487-bf9f-c09142157347",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798328709,
+        "date_posted": 1798328532,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3",
+        "locations": [
+            "Florence, SC",
+            "South Carolina",
+            "Greenville, SC"
+        ],
+        "company_url": "https://simplify.jobs/c/ACS-Technologies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
