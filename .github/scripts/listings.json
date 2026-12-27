@@ -442673,5 +442673,29 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CLEAR",
+        "id": "898fe374-8d7c-439a-a8ae-7f501439fcdd",
+        "title": "Conversational AI & Member Experience Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798340581,
+        "date_posted": 1798337873,
+        "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/CLEAR",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
