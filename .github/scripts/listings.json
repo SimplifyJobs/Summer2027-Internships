@@ -374334,7 +374334,7 @@
         "company_name": "Bank of Montreal",
         "id": "e2826a50-1d95-4c56-9ca3-5e3fe84ffa9d",
         "title": "Business Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -374403,7 +374403,7 @@
         "company_name": "Bank of Montreal",
         "id": "04b4dbd1-b727-40f2-9ac5-7dd5fe47a411",
         "title": "Product Associate Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
