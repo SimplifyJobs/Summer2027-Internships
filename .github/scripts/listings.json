@@ -37276,7 +37276,7 @@
         "company_name": "Rippling",
         "id": "0271dfee-afcf-4a95-ad39-156710edc8ce",
         "title": "Machine Learning Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -425992,7 +425992,7 @@
         "company_name": "HCompany",
         "id": "1da11692-f148-4811-84a0-5cc9dae28767",
         "title": "Research Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -442581,6 +442581,78 @@
         "degrees": [
             "Bachelor's",
             "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ENGIE",
+        "id": "38199247-7e32-464c-855d-a7f04cf83905",
+        "title": "AI Governance & Agent Development Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798364366,
+        "date_posted": 1798280178,
+        "url": "https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "ENGIE",
+        "id": "326ab59d-8d31-46c9-a7ce-64c81a4614e0",
+        "title": "Application Integration Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798364162,
+        "date_posted": 1798280214,
+        "url": "https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ENGIE",
+        "id": "31883465-3766-474b-a6f8-fb111d17d6c1",
+        "title": "Performance Analytics Intern",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798364162,
+        "date_posted": 1798280171,
+        "url": "https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/ENGIE",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
