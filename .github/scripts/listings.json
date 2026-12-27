@@ -442521,5 +442521,181 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Data Device Corporation",
+        "id": "cde765d9-c93d-44d6-90ce-b197ae2c4ab8",
+        "title": "Software Engineer Intern - Software",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798330898,
+        "date_posted": 1798330731,
+        "url": "https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply",
+        "locations": [
+            "Poway, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Data-Device-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Data Device Corporation",
+        "id": "93de17f4-7793-4a49-9295-aa98da2725be",
+        "title": "Electrical Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798330894,
+        "date_posted": 1798330731,
+        "url": "https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply",
+        "locations": [
+            "Poway, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Data-Device-Corporation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Village of Hoffman Estates",
+        "id": "f86a9f2c-dc54-41eb-9308-474ef2c8d441",
+        "title": "Spatial Technology Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798330690,
+        "date_posted": 1797919200,
+        "url": "https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0",
+        "locations": [
+            "Hoffman Estates, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Village-Of-Hoffman-Estates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Southern California Regional Rail Authority",
+        "id": "8878f6cd-e9d0-47f5-8f4f-f56a28afbfa0",
+        "title": "Facilities & Fleet Maintenance Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798330702,
+        "date_posted": 1797580800,
+        "url": "https://www.governmentjobs.com/careers/scrra/jobs/5581819-0",
+        "locations": [
+            "LA"
+        ],
+        "company_url": "https://simplify.jobs/c/Southern-California-Regional-Rail-Authority",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kentucky Personnel Cabinet",
+        "id": "01fe81d8-bbe1-47d8-b431-8707f1690156",
+        "title": "Team Kentucky Internship - Transportation, Department of Highways",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798329666,
+        "date_posted": 1798329600,
+        "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet",
+        "locations": [
+            "Frankfort, KY"
+        ],
+        "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kentucky Personnel Cabinet",
+        "id": "fa0e1d40-ec2e-44f8-9a17-f05110b5bba5",
+        "title": "Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798329601,
+        "date_posted": 1798329599,
+        "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet",
+        "locations": [
+            "Frankfort, KY"
+        ],
+        "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Kentucky Personnel Cabinet",
+        "id": "39064e86-585b-4609-b95c-07514c8b00c6",
+        "title": "Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798329651,
+        "date_posted": 1798329600,
+        "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet",
+        "locations": [
+            "Frankfort, KY"
+        ],
+        "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Kentucky Personnel Cabinet",
+        "id": "0537f8fc-3fb3-4b37-ae38-c582c550dd50",
+        "title": "Team Kentucky Internship Program - Public Protection, Office of Information Technology",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798329601,
+        "date_posted": 1798329599,
+        "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet",
+        "locations": [
+            "Frankfort, KY"
+        ],
+        "company_url": "https://simplify.jobs/c/Kentucky-Personnel-Cabinet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
