@@ -441290,5 +441290,170 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Beech-Nut Nutrition Company",
+        "id": "c2791fe4-86ce-49a0-bf10-22f6b2324d23",
+        "title": "Category and Business Analytics Intern - Sales",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798413887,
+        "date_posted": 1798413726,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1",
+        "locations": [
+            "New Jersey",
+            "Amsterdam, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Beech-Nut-Nutrition-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Beech-Nut Nutrition Company",
+        "id": "3a810549-2123-4c4a-9f29-c86db72555c2",
+        "title": "Engineering Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1798413903,
+        "date_posted": 1798413726,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8",
+        "locations": [
+            "Amsterdam, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Beech-Nut-Nutrition-Company",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "OceanFirst Bank",
+        "id": "edfed8bc-68b4-4981-afb9-29803a3a0e05",
+        "title": "Department Intern - Data and Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798413481,
+        "date_posted": 1798413380,
+        "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700",
+        "locations": [
+            "Red Bank, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/OceanFirst-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "OceanFirst Bank",
+        "id": "3f1d3a06-f8ec-4c2f-b81c-56f6f9d01fda",
+        "title": "Data and Engineering Intern - Data and Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798413507,
+        "date_posted": 1798413379,
+        "url": "https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200",
+        "locations": [
+            "Red Bank, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/OceanFirst-Bank",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Geronimo Power",
+        "id": "0a61ecc5-b5f0-409e-846e-4a54efe5a7ad",
+        "title": "GIS Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798413369,
+        "date_posted": 1798413296,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201700806013_1&requisitionId=9201700806013_1",
+        "locations": [
+            "Bloomington, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Geronimo-Power",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Geronimo Power",
+        "id": "e3ed02a8-1fa4-49c8-a5ef-5a4beeb7eaf3",
+        "title": "Meteorology Performance Analysis Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798413358,
+        "date_posted": 1798413298,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1",
+        "locations": [
+            "Bloomington, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Geronimo-Power",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Plymouth Rock Assurance",
+        "id": "58db9cdc-d8da-4f29-98fa-4a57764dc1fa",
+        "title": "Data Science Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027",
+            "Summer 2027"
+        ],
+        "date_updated": 1798412941,
+        "date_posted": 1798412789,
+        "url": "https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Plymouth-Rock-Assurance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
     }
 ]
