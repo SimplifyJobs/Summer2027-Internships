@@ -367772,7 +367772,7 @@
         "company_name": "State Street",
         "id": "88be1e49-fd4a-47e7-b619-2ae077b5a9b4",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -369817,7 +369817,7 @@
         "company_name": "Baker Hughes",
         "id": "c2c9e307-708a-4d6b-8cdb-7fd2df9f24cb",
         "title": "Modelling and Data Analytics Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -377164,7 +377164,7 @@
         "company_name": "Trimble",
         "id": "f9374a81-c453-4166-bb17-943fd631a662",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -404532,7 +404532,7 @@
         "company_name": "CoServ",
         "id": "b8a54b88-9910-4166-a059-feed9edfad49",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416323,7 +416323,7 @@
         "company_name": "SIDEARM Sports",
         "id": "fbb66c28-510c-4fd7-8b33-73f6d61839ad",
         "title": "Partner Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -442327,5 +442327,77 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KiddeFenwal",
+        "id": "ae9ad977-6a24-4748-bc42-0bcdc92e6acc",
+        "title": "Embedded Software Engineering Co-op Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798472556,
+        "date_posted": 1798472352,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44",
+        "locations": [
+            "Ashland, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/KiddeFenwal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "TerraForm Power",
+        "id": "59297fb1-b3ca-4a56-8c1f-d9a0373fa0aa",
+        "title": "Performance Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798472542,
+        "date_posted": 1798472377,
+        "url": "https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/TerraForm-Power",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Spectral AI",
+        "id": "2df91eea-7567-4b27-ac2a-61cdf8a9a8e0",
+        "title": "Hardware Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798472380,
+        "date_posted": 1798472335,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03f4320e-6e72-4f10-84e0-649e49045824&jobId=9201110025816_6&requisitionId=9201110025816_6",
+        "locations": [
+            "Dallas, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Spectral-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
