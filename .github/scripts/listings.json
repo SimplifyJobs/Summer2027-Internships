@@ -249695,7 +249695,7 @@
         "company_name": "ABB",
         "id": "f8e5913f-abf8-4eed-838d-d784c5b7907b",
         "title": "AI Engineering ERP Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -250087,7 +250087,7 @@
         "company_name": "ABB",
         "id": "fc5e6607-4ac0-4e9c-9d0d-429cb1076eee",
         "title": "AI Engineering Intern - Business Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412933,7 +412933,7 @@
         "company_name": "Bank of Montreal",
         "id": "10d97092-5e54-461c-a8fd-5bb2b7cf3b4d",
         "title": "Data Scientist Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412979,7 +412979,7 @@
         "company_name": "Bank of Montreal",
         "id": "0ce79688-8ef5-4ade-977c-c1f9f962eb71",
         "title": "Junior Mainframe Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413000,7 +413000,7 @@
         "company_name": "Bank of Montreal",
         "id": "0833e02a-b108-45fd-979b-26a8b08ffebb",
         "title": "Junior Software Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -413021,7 +413021,7 @@
         "company_name": "Bank of Montreal",
         "id": "030aed57-0dbd-4ea7-b5b6-8a988f47f20c",
         "title": "Software Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
