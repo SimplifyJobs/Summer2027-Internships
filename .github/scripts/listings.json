@@ -136821,7 +136821,7 @@
         "company_name": "Vanguard",
         "id": "d461ab1f-9694-48b1-ac26-5f67da3841a1",
         "title": "Technical Product Manager Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -175781,7 +175781,7 @@
         "company_name": "Entegris",
         "id": "fec06a2b-5901-4de2-b420-d67dde04d674",
         "title": "IT Digital Operations & Supply Chain Data Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -214269,7 +214269,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -416652,7 +416652,7 @@
         "company_name": "Elevance Health",
         "id": "fcc7fdf1-9e08-456e-b23b-eaf30b709838",
         "title": "Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -418257,7 +418257,7 @@
         "company_name": "Amazon",
         "id": "1d2ffa67-0bf3-4115-8c58-b62557084ab4",
         "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -428189,7 +428189,7 @@
         "company_name": "IBM",
         "id": "26d345e6-f0a5-4665-8f77-a562eea59e94",
         "title": "Quantum Control Systems FPGA Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -428836,7 +428836,7 @@
         "company_name": "IBM",
         "id": "fdea9f81-fb6b-4246-99fd-aefb472ffcf8",
         "title": "Quantum Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -430579,7 +430579,7 @@
         "company_name": "Northrop Grumman Federal Credit Union",
         "id": "1b52a9ce-ac6b-4155-84d0-a68c56231cea",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -444203,5 +444203,217 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Codal",
+        "id": "f80b2255-62b0-4b59-8fd2-2a301b4e6f92",
+        "title": "Full Stack Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798500251,
+        "date_posted": 1798493613,
+        "url": "http://codal.jobs/?gh_jid=5520773008",
+        "locations": [
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Codal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Boston Children's Hospital",
+        "id": "d73c6bee-29fe-40ab-968c-2fea38d5e318",
+        "title": "Research Data Quality Intern - College COACH Program",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798499161,
+        "date_posted": 1798499085,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777765",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Boston Children's Hospital",
+        "id": "b21f6463-ceaf-4556-b729-89471b41e9c3",
+        "title": "Innovation Intern - COACH College Program",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798499161,
+        "date_posted": 1798499085,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "AMETEK",
+        "id": "937d2288-4aac-4f0b-8325-25491bd5d80f",
+        "title": "Integrated Production Services Design Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798499259,
+        "date_posted": 1798499061,
+        "url": "https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1461499500/?ats=successfactors",
+        "locations": [
+            "Pasadena, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/AMETEK",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Boston Children's Hospital",
+        "id": "92244b74-0451-4481-bb25-43a1547e0efd",
+        "title": "Clinical Informatics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798499161,
+        "date_posted": 1798499086,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767860",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Boston Children's Hospital",
+        "id": "7e770186-8504-46c6-9367-f335a57d0572",
+        "title": "People Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798499272,
+        "date_posted": 1798499085,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767841",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Boston Children's Hospital",
+        "id": "5452222a-dc6f-48d3-86bf-61a66337d95d",
+        "title": "AI + Healthcare Intern - COACH College Program",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798499277,
+        "date_posted": 1798499086,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Boston Children's Hospital",
+        "id": "102703bf-9f5d-4b55-b9f0-ebc0623ac0dc",
+        "title": "Machine Learning in Brain Image Analysis Intern - COACH College",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798499275,
+        "date_posted": 1798499086,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Boston Children's Hospital",
+        "id": "9935aa14-83b8-40e3-986a-50d68aed06e6",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798499273,
+        "date_posted": 1798499086,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Boston-Childrens-Hospital",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Mobius Logic",
+        "id": "60c0b1d6-bda5-4811-92ec-728d03e44766",
+        "title": "Computational Research & Autonomous Systems Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798499218,
+        "date_posted": 1798499017,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Mobius-Logic",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
