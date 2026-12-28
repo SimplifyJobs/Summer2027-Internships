@@ -110628,7 +110628,7 @@
         "company_name": "Blackstone",
         "id": "e557afc8-009d-464e-a765-a92b4a72e18a",
         "title": "Data Science Summer Analyst",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -214269,7 +214269,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -402774,7 +402774,7 @@
         "company_name": "Genentech",
         "id": "e23d1598-51e5-494d-8674-91600a5e5ec6",
         "title": "Computational Sciences Intern - Center of Excellence",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -419633,7 +419633,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "e8128063-88d9-4a44-afbe-5df9ecebc8eb",
         "title": "Data Analytics Associate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -437545,7 +437545,7 @@
         "company_name": "Electronic Theatre Controls (ETC)",
         "id": "eb9cd931-69f3-4147-a039-4c1289ac8eb3",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -442238,5 +442238,94 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Opportunity Network",
+        "id": "06f6ab34-4451-4885-8d5e-f5cc6e1cb461",
+        "title": "Graduate Intern - Partnerships Data and Evaluation",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798471283,
+        "date_posted": 1798471110,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Opportunity-Network",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Blackstone",
+        "id": "acdd02f1-7697-4e75-a15a-d7b5f30a4f1a",
+        "title": "Investment Data Science Summer Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2028"
+        ],
+        "date_updated": 1798470953,
+        "date_posted": 1798416000,
+        "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Blackstone",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "San Diego Zoo Wildlife Alliance",
+        "id": "368b8a91-466d-4fd5-a584-97463b771ca3",
+        "title": "Conservation Science Fellow - Population Sustainability, Conservation Technology Lab",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798470778,
+        "date_posted": 1796382000,
+        "url": "https://jobs.dayforcehcm.com/en-US/sdzwa/CANDIDATEPORTAL/jobs/26367",
+        "locations": [
+            "Escondido, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/San-Diego-Zoo-Wildlife-Alliance",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ICM",
+        "id": "b2d4d970-a4cc-4a54-a0e4-24b46286e6ae",
+        "title": "Commercial Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798470609,
+        "date_posted": 1798470493,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5588a3f1-8a58-42f6-bca4-c9f5830f9517&jobId=9201166790729_106&requisitionId=9201166790729_106",
+        "locations": [
+            "Colwich, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/ICM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
