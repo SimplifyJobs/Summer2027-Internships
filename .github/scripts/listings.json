@@ -1,29 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Trane Technologies",
-        "id": "81bdf7c2-436c-4cda-99e3-12b63b16ab1b",
-        "title": "Brainbox AI Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777702367,
-        "date_posted": 1777702022,
-        "url": "https://careers.tranetechnologies.com/global/en/job/JR-3820",
-        "locations": [
-            "Montreal, QC, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Trane-Technologies",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Yai",
         "id": "dd135531-edab-4cc4-8f7e-ec2d1c3133d2",
@@ -412887,7 +412864,7 @@
         "company_name": "Bank of Montreal",
         "id": "2cbcf249-591e-461b-b7e9-8f587dca153f",
         "title": "Cloud Business & Strategy Analytics Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
