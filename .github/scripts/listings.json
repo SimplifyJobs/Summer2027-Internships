@@ -304268,7 +304268,7 @@
         "company_name": "Intuitive Surgical",
         "id": "54ebc350-017d-43b1-a766-7a50553bca1e",
         "title": "Reinforcement Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -409900,7 +409900,7 @@
         "company_name": "Salesforce",
         "id": "4c6b3b34-74f3-4c1a-96db-30b39473699a",
         "title": "Finance Intern - Finance Operations Associate",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -434689,7 +434689,7 @@
         "company_name": "Lam Research",
         "id": "64c4ad22-3083-495b-9193-626aa9fc572c",
         "title": "Computational Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
