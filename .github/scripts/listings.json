@@ -1,27 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Fiserv",
-        "id": "74545956-3994-49de-a78c-00523b0deccd",
-        "title": "Technology Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777731084,
-        "date_posted": 1777730786,
-        "url": "https://fiserv.wd5.myworkdayjobs.com/ext/job/Alpharetta-Georgia/Technology---Summer-Intern_R-10390246",
-        "locations": [
-            "Alpharetta, GA"
-        ],
-        "company_url": "https://simplify.jobs/c/Fiserv",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "Loblaw Companies",
         "id": "d76c72b6-6710-45b1-b06d-610fc60f0552",
@@ -290759,7 +290738,7 @@
         "company_name": "Blue Cross Blue Shield of Michigan",
         "id": "601997d3-10ff-480d-b969-07e2d092725a",
         "title": "Data Analytics Intern - HEDIS",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -396034,7 +396013,7 @@
         "company_name": "Radiance Technologies",
         "id": "78ae16ef-3313-4f1f-b845-b27802098a70",
         "title": "Engineering Technician Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416392,7 +416371,7 @@
         "company_name": "Sompo International Holdings",
         "id": "5c2bad72-fc3a-4540-aa57-7b2708fefd21",
         "title": "Data Governance Intern - Insurance Operations Team",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -416440,7 +416419,7 @@
         "company_name": "Envita Solutions",
         "id": "65a0d4c0-4089-4637-8174-d95fc4813de1",
         "title": "Data Analyst Intern - Operations",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -424328,7 +424307,7 @@
         "company_name": "CACI",
         "id": "7000d1c2-04f0-43d2-937f-4bc88f9e958d",
         "title": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027",
             "Summer 2027"
