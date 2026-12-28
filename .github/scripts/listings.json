@@ -1,27 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Yai",
-        "id": "dd135531-edab-4cc4-8f7e-ec2d1c3133d2",
-        "title": "Tech Fellow",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1777715376,
-        "date_posted": 1777714282,
-        "url": "https://yai.wd5.myworkdayjobs.com/careers/job/Manhattan/Tech-Fellowship_R024506",
-        "locations": [
-            "Union City, NJ"
-        ],
-        "company_url": "https://simplify.jobs/c/Yai",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Software",
         "company_name": "Fiserv",
         "id": "74545956-3994-49de-a78c-00523b0deccd",
