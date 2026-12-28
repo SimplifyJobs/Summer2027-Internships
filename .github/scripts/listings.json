@@ -341200,7 +341200,7 @@
         "company_name": "Meta",
         "id": "cfdccbd3-a69e-4b33-a025-344e263dac2d",
         "title": "Research Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -366263,7 +366263,7 @@
         "company_name": "Microsoft",
         "id": "e473c3fe-63c0-4a4e-be41-a27e89b8f122",
         "title": "Research Intern - Distributed AI systems for agentic workflows",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
