@@ -308075,7 +308075,7 @@
         "company_name": "Two Six Technologies",
         "id": "bfa01257-724c-4c7e-9a32-1bd1a99d9b9e",
         "title": "Systems Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -404555,7 +404555,7 @@
         "company_name": "Genentech",
         "id": "d72ef854-5d8a-4205-a93f-da37847c5782",
         "title": "Machine Learning Scientist Intern - AI for Drug Discovery - AIDD",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -431904,7 +431904,7 @@
         "company_name": "Atlas Oil",
         "id": "9a10f16a-86cd-427c-8c7e-c0bdbb888024",
         "title": "AI Projects Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
