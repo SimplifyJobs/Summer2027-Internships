@@ -269573,7 +269573,7 @@
         "company_name": "Brunswick",
         "id": "5083f980-f378-47f2-9737-61eb9fbeeac0",
         "title": "G3 Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -342906,7 +342906,7 @@
         "company_name": "Motorola Solutions",
         "id": "40f272f0-0fd5-47cf-9442-284ef60ed9c8",
         "title": "Systems Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -390325,7 +390325,7 @@
         "company_name": "Underwriters Laboratories",
         "id": "4086daaa-9c7d-431c-99b0-11b9e21952b8",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -404655,7 +404655,7 @@
         "company_name": "Costco",
         "id": "4d8f9571-33af-425a-ac56-a181f57096b6",
         "title": "Costco Digital Services Intern - Payment Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -416299,7 +416299,7 @@
         "company_name": "Learfield",
         "id": "343de1ba-e106-4e1f-abba-f593e61b4a7e",
         "title": "Partner Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
