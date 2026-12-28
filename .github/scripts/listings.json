@@ -201726,7 +201726,7 @@
         "company_name": "Arizona State University",
         "id": "c96e4129-6c73-4bb7-929f-0a844d1e6f0a",
         "title": "Student Strategic Research Assistant",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -354337,7 +354337,7 @@
         "company_name": "Vertiv",
         "id": "cfa7b300-9e9b-4998-8b65-1c07bef7e8a5",
         "title": "AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -420353,7 +420353,7 @@
         "company_name": "Callaway Golf",
         "id": "e9a17446-8dc1-487d-bbf3-e6be24a3be72",
         "title": "Artificial Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -424421,7 +424421,7 @@
         "company_name": "Viavi Solutions",
         "id": "f6792dea-a439-40a4-aa08-d61abb2e9288",
         "title": "Software Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -428562,7 +428562,7 @@
         "company_name": "IBM",
         "id": "f47728e6-9778-409d-94f1-abf75132e40b",
         "title": "Back End Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
