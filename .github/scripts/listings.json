@@ -442399,5 +442399,48 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CareSource",
+        "id": "95e0e3f8-93d3-459b-8daf-f4b12853909a",
+        "title": "Workforce Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798473830,
+        "date_posted": 1798416000,
+        "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766",
+        "locations": [
+            "Dayton, OH",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Care-Source",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CareSource",
+        "id": "2dd321ff-215f-444e-8318-c743bd542c39",
+        "title": "2027 Summer Internship - IT Encounter modernization and Automation",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798473830,
+        "date_posted": 1798416000,
+        "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Care-Source",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
