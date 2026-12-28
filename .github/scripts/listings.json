@@ -46015,7 +46015,7 @@
         "company_name": "Adaption Labs",
         "id": "9999c788-4faa-43a0-9300-8fef2f45873d",
         "title": "Modelling Resident",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -377232,7 +377232,7 @@
         "company_name": "Trimble",
         "id": "3e046cae-e4a7-4f8c-a987-25789925a7f3",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -441888,5 +441888,28 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Ball",
+        "id": "fcf8c020-5064-42ee-86a2-be3fad6d027a",
+        "title": "Sustainability Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798455454,
+        "date_posted": 1798455289,
+        "url": "https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors",
+        "locations": [
+            "Westminster, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Ball",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
