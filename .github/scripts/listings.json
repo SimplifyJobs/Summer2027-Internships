@@ -153935,7 +153935,7 @@
         "company_name": "Peak Energy",
         "id": "b9029de5-cfd9-4f5e-ad9d-29b2ec9e3c7e",
         "title": "Systems Integration and Test Engineer Intern - Winter 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -192919,7 +192919,7 @@
         "company_name": "Emerson Electric",
         "id": "b3f43ed1-a380-4cbc-8ba5-4c7ea6c7858e",
         "title": "Analytics Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -237360,7 +237360,7 @@
         "company_name": "The Toro Company",
         "id": "a143b6e7-10b8-4742-83e7-01a55242761c",
         "title": "Mechatronics Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2026",
             "Summer 2026"
@@ -342447,7 +342447,7 @@
         "company_name": "Illinois Tool Works",
         "id": "b5b33122-afbb-411d-be18-fa77f02296b5",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -379812,7 +379812,7 @@
         "company_name": "Arch Capital Group",
         "id": "b44be16e-b3b2-479a-9bfe-64543a7474ca",
         "title": "Digital Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421119,7 +421119,7 @@
         "company_name": "AMETEK",
         "id": "af918ecd-69c1-420e-b7dd-9b3086a6000c",
         "title": "Integrated Production Services Design Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -428604,7 +428604,7 @@
         "company_name": "IBM",
         "id": "ba855387-2289-493d-9bfa-1d566cee8051",
         "title": "AI Native Systems Research Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
