@@ -133709,7 +133709,7 @@
         "company_name": "PIMCO",
         "id": "cfcaab3a-1ece-4f3d-80ca-21da950ffc74",
         "title": "Quant Research Analyst Intern - Client Solutions & Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -329603,7 +329603,7 @@
         "company_name": "Waymo",
         "id": "e13a771d-0bef-4eba-8e4c-922902e13085",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -425540,7 +425540,7 @@
         "company_name": "Intuitive Surgical",
         "id": "f5b6cbde-1abe-48fc-8fb5-fdd79f029471",
         "title": "AI Research Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
