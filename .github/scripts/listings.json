@@ -421874,7 +421874,7 @@
         "company_name": "Seagate Technology",
         "id": "bb90d9e5-5803-477d-bbc9-85674e30000a",
         "title": "Research Intern - ML and Security",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -439697,7 +439697,7 @@
         "company_name": "NorthPoint Development",
         "id": "a80253a1-b48f-444f-8738-ec15667b4902",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
