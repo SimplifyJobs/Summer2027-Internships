@@ -374852,7 +374852,7 @@
         "company_name": "Trimble",
         "id": "b3ecba47-0df2-4ed4-9de3-1ced40538176",
         "title": "Firmware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -374944,7 +374944,7 @@
         "company_name": "Trimble",
         "id": "b244da04-58ed-497d-96ed-ffff5f6e430b",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -418513,7 +418513,7 @@
         "company_name": "DensityAI",
         "id": "b23efabf-f150-4c69-9683-c456712a00c0",
         "title": "Technical Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
