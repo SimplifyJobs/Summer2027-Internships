@@ -412328,7 +412328,7 @@
         "company_name": "Bank of Montreal",
         "id": "c4265dc5-cc5b-456e-9afd-cf338941c13b",
         "title": "Data Analyst Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412585,7 +412585,7 @@
         "company_name": "Bank of Montreal",
         "id": "921e1cb2-1427-4a31-b163-872df75c61c8",
         "title": "Software Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
