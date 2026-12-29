@@ -134397,7 +134397,7 @@
         "company_name": "Booz Allen",
         "id": "b8511dba-1f6c-40d2-b3b7-e50e87163026",
         "title": "Systems Engineer Intern - University",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -292578,7 +292578,7 @@
         "company_name": "GlobalFoundries",
         "id": "a24fa92a-b961-4436-95e4-01e762b32a0b",
         "title": "Tapeout Engineer Intern - Tapeout Operations",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -367772,7 +367772,7 @@
         "company_name": "State Street",
         "id": "88be1e49-fd4a-47e7-b619-2ae077b5a9b4",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -407825,7 +407825,7 @@
         "company_name": "Shield AI",
         "id": "808e23f0-18a9-4ffc-9941-a13033c1a2b9",
         "title": "Software Engineer Co-op - Hardware Test",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
