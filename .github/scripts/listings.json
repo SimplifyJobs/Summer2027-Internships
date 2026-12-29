@@ -368498,7 +368498,7 @@
         "company_name": "Great American Insurance Company",
         "id": "881e0fd8-4e57-4368-bf12-8091121232b1",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -409593,7 +409593,7 @@
         "company_name": "CareSource",
         "id": "77e6d126-6390-4314-bfaf-1b5bbba76a0e",
         "title": "AI Healthcare Operations Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -412708,7 +412708,7 @@
         "company_name": "Bank of Montreal",
         "id": "55821df9-e543-488c-bd8c-25cb8a2d01c9",
         "title": "Software Developer Co-op Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421230,7 +421230,7 @@
         "company_name": "Riddell",
         "id": "59c4b898-94cb-4d8f-8ca6-dd9e1052d6e7",
         "title": "AI and Automation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -430671,7 +430671,7 @@
         "company_name": "First Solar",
         "id": "71fcdfc7-af5c-4275-a649-9b39ff1be14c",
         "title": "Data Science Intern - Device Characterization",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
