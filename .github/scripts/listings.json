@@ -408189,7 +408189,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "bd6ec78b-2eac-4b39-9630-8f19dde11f7b",
         "title": "Technical Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408787,7 +408787,7 @@
         "company_name": "Trinzic",
         "id": "c2f11597-8cb3-4f9f-b2b1-8e11abb6e73b",
         "title": "Planetary Sampling Automation Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
