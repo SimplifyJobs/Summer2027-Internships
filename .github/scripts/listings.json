@@ -214269,7 +214269,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -426112,7 +426112,7 @@
         "company_name": "Lansing Board of Water & Light",
         "id": "b114dbb3-8679-4c05-bee4-389317ac1e8b",
         "title": "Geographical Information System Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -431751,7 +431751,7 @@
         "company_name": "Klein Tools",
         "id": "bb3e311b-dcae-4eeb-b622-647a89359ada",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -442541,7 +442541,7 @@
         "company_name": "Port Authority NY NJ",
         "id": "b3aff151-a90d-410d-a496-f52ffed1d4e0",
         "title": "Revenue & Recovery Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -445631,6 +445631,102 @@
             "Toronto, ON, Canada"
         ],
         "company_url": "https://simplify.jobs/c/OMERS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Woven",
+        "id": "7119f020-9012-41a5-b092-03ec352bcda9",
+        "title": "Software Engineer Intern - Embedded",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798559669,
+        "date_posted": 1798559609,
+        "url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02/apply",
+        "locations": [
+            "Palo Alto, CA",
+            "Ann Arbor, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Woven-Planet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Woven",
+        "id": "03967ffc-ce70-443d-8843-811a97dc3320",
+        "title": "Software Engineer Intern - Tooling",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798559668,
+        "date_posted": 1798559608,
+        "url": "https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296/apply",
+        "locations": [
+            "Ann Arbor, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/Woven-Planet",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "GlobalFoundries",
+        "id": "ae393586-ec51-4396-bd7d-27bc404e67d8",
+        "title": "Design Engineer Intern - CPU IP Engineering",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798559281,
+        "date_posted": 1798502400,
+        "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1",
+        "locations": [
+            "Santa Clara, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/GlobalFoundries",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Jack Henry",
+        "id": "bd5b03cb-9c5e-44be-88d9-cb1a8be7d0c7",
+        "title": "AI Platform Support Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798559327,
+        "date_posted": 1798559165,
+        "url": "https://jackhenry.avature.net/careers/JobDetail/17712",
+        "locations": [
+            "Allen, TX",
+            "Springfield, MO"
+        ],
+        "company_url": "https://simplify.jobs/c/Jack-Henry",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
