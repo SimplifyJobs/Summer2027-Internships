@@ -420635,7 +420635,7 @@
         "company_name": "Entergy",
         "id": "b894bcf8-a7d1-498c-8afe-d3e2a576a6df",
         "title": "Student Intern - Data Scientist/Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -445510,7 +445510,7 @@
         "company_name": "Bitdeer",
         "id": "958d922c-dbfb-4ad5-a6ec-26c67edcfcd4",
         "title": "Research Engineer Model Efficiency Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
