@@ -263532,7 +263532,7 @@
         "company_name": "Draper",
         "id": "947e4dcb-1124-4048-a1f3-ae39c39fa2cb",
         "title": "Acoustic and Vibration Technologies Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -439587,7 +439587,7 @@
         "company_name": "Linde",
         "id": "2a45e24d-f12b-456a-923f-6f1df0063031",
         "title": "Generative Artificial Intelligence & Machine Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -444415,5 +444415,1119 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Paylocity",
+        "id": "f8c4f452-f93e-4188-a563-65cf8bb02790",
+        "title": "Machine Learning Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508881,
+        "date_posted": 1796418082,
+        "url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/47853",
+        "locations": [
+            "Rochester, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Paylocity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Redwire",
+        "id": "7ffd9a8c-8f0e-4c49-9696-c24665b274aa",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798509043,
+        "date_posted": 1798508764,
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0766d99fc0176b0cd67871d57&id=8a78879ea2397f4701a25ba4ea0e0f1f",
+        "locations": [
+            "Centennial, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Redwire",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "United States Steel",
+        "id": "a9df2882-aa29-41f4-b6f0-48cfc68eca6f",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798509014,
+        "date_posted": 1798508742,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655",
+        "locations": [
+            "Pittsburgh, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/United-States-Steel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Paylocity",
+        "id": "737cccda-279a-4f05-9259-71b7cf34a550",
+        "title": "Implementation Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798509053,
+        "date_posted": 1797659851,
+        "url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49634",
+        "locations": [
+            "Pittsford, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Paylocity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "United States Steel",
+        "id": "4ec437a5-9923-41b8-828f-77dee3ce23ea",
+        "title": "IT / Software Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798509015,
+        "date_posted": 1798508739,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474",
+        "locations": [
+            "Fairfield, AL"
+        ],
+        "company_url": "https://simplify.jobs/c/United-States-Steel",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Paylocity",
+        "id": "e3dd75cb-9d68-40f0-91ad-fab0af48ff31",
+        "title": "Implementation Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798509052,
+        "date_posted": 1797902474,
+        "url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49510",
+        "locations": [
+            "Schaumburg, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Paylocity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Paylocity",
+        "id": "74cd546f-507d-4b13-8640-9f294ee79557",
+        "title": "Software Engineer Intern - AI Labs",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798509053,
+        "date_posted": 1790971439,
+        "url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121",
+        "locations": [
+            "Pittsford, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/Paylocity",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Progress Rail",
+        "id": "fbc26ae5-ae53-4c4d-be21-8db4fb6f39c8",
+        "title": "Product Management Intern - Student Support",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508977,
+        "date_posted": 1798508708,
+        "url": "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475",
+        "locations": [
+            "La Grange, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Progress-Rail",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Progress Rail",
+        "id": "fc15a121-2ed7-4b37-8f45-2ae5203d2795",
+        "title": "AI Intern 3 - Student Support",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508981,
+        "date_posted": 1798508707,
+        "url": "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252",
+        "locations": [
+            "Southlake, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Progress-Rail",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ALTREN AI",
+        "id": "8aed68d3-df35-435f-9c0e-2cd0ffcbc3d4",
+        "title": "AI Data Science Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508881,
+        "date_posted": 1798508710,
+        "url": "https://apply.workable.com/altrenai/j/1206BF981C/apply",
+        "locations": [
+            "London, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/ALTREN-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "ALTREN AI",
+        "id": "9afdd24d-11ee-4a69-8076-8aafd1ac2843",
+        "title": "AI Data Science Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508881,
+        "date_posted": 1798508709,
+        "url": "https://apply.workable.com/altrenai/j/AC536E5EE2/apply",
+        "locations": [
+            "Santa Monica, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ALTREN-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ALTREN AI",
+        "id": "5864e97a-6530-4180-9e1f-9ba8c6bc8bf9",
+        "title": "AI Data Science Intern - Simulation Optimization and Reinforcement Learning",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508881,
+        "date_posted": 1798508709,
+        "url": "https://apply.workable.com/altrenai/j/263B34D737/apply",
+        "locations": [
+            "Santa Monica, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/ALTREN-AI",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Progress Rail",
+        "id": "5132d220-88a9-471d-aa99-93ad19c95eec",
+        "title": "Software Intern 3 - Student Support",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508978,
+        "date_posted": 1798508708,
+        "url": "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481",
+        "locations": [
+            "Southlake, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Progress-Rail",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Progress Rail",
+        "id": "1a19e3f8-38df-44c6-bd24-dcbf54502d21",
+        "title": "AI Intern 3 - Student Support",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508978,
+        "date_posted": 1798508708,
+        "url": "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478",
+        "locations": [
+            "La Grange, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Progress-Rail",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "ASRC Federal",
+        "id": "01cda175-04ad-4b0b-bcae-1f4292beff84",
+        "title": "Electronics Technician Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508960,
+        "date_posted": 1798434000,
+        "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276",
+        "locations": [
+            "Michigan"
+        ],
+        "company_url": "https://simplify.jobs/c/ASRC-Federal",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Associate's",
+            "Certificate"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Progress Rail",
+        "id": "0085e446-423f-464c-98bb-e6742900924f",
+        "title": "Intern 3 - Student Support",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508981,
+        "date_posted": 1798508706,
+        "url": "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772323",
+        "locations": [
+            "Southlake, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Progress-Rail",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BAE Systems",
+        "id": "ebbb7bff-5a7f-4566-b93f-e55c4145000c",
+        "title": "Technical Intern 3",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508701,
+        "date_posted": 1798508647,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764",
+        "locations": [
+            "Fort Wayne, IN"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "d4be1948-57bf-4eb6-ad7a-148a24ac0c4e",
+        "title": "Technical Intern 1",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798508701,
+        "date_posted": 1798508650,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355",
+        "locations": [
+            "Cedar Rapids, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Associate's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BAE Systems",
+        "id": "bde571b2-19df-41ca-8413-3dba37ed06ad",
+        "title": "Technical Intern 3",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508701,
+        "date_posted": 1798508652,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154",
+        "locations": [
+            "Manchester, NH",
+            "Nashua, NH",
+            "Hudson, NH",
+            "Merrimack, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "6773299b-2907-4ee5-902a-fd0fdf914e71",
+        "title": "Technical Intern 2",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508701,
+        "date_posted": 1798508652,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306222",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BAE Systems",
+        "id": "5270def8-2f52-4440-a53e-7723671ec1b2",
+        "title": "Technical Intern 4",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508701,
+        "date_posted": 1798508652,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043",
+        "locations": [
+            "Manchester, NH",
+            "Nashua, NH",
+            "Hudson, NH",
+            "Merrimack, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BAE Systems",
+        "id": "45514632-c89a-4e28-8154-347319617d0a",
+        "title": "Technical 3 Intern",
+        "active": true,
+        "terms": [
+            "Summer 2026",
+            "Summer 2027"
+        ],
+        "date_updated": 1798508903,
+        "date_posted": 1798508657,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BAE Systems",
+        "id": "5d8ebc14-5ab3-4dd4-a115-cb30db7e48ae",
+        "title": "Software Intern 2",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508898,
+        "date_posted": 1798508652,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042",
+        "locations": [
+            "Manchester, NH",
+            "Nashua, NH",
+            "Hudson, NH",
+            "Merrimack, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "2fb8d755-f570-4bcb-a198-da9169121543",
+        "title": "Software Engineer 2 Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508902,
+        "date_posted": 1798508656,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469",
+        "locations": [
+            "Wayne, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "BAE Systems",
+        "id": "e21d1103-2cb7-4fd2-a113-fb96826044f7",
+        "title": "Technical Intern 1",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508701,
+        "date_posted": 1798508640,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307594",
+        "locations": [
+            "Endicott, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BAE Systems",
+        "id": "a6902848-6efc-43e9-a281-8f3b1476e16f",
+        "title": "Technical Intern 3",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508701,
+        "date_posted": 1798508643,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307049",
+        "locations": [
+            "Durham, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "BAE Systems",
+        "id": "a115f34c-8309-4c8a-98c2-a8112e9a7fcd",
+        "title": "Software Engineer 1 Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508869,
+        "date_posted": 1798508634,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Archer Daniels Midland",
+        "id": "85d37ccf-2b1f-42e2-931a-400070b38922",
+        "title": "Power BI & Database Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508855,
+        "date_posted": 1798508628,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238",
+        "locations": [
+            "Decatur, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Archer-Daniels-Midland",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "iCIMS",
+        "id": "c4066c5b-c293-4a68-9b32-3413dbd3a215",
+        "title": "Product Management Intern - Summer 2027",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508701,
+        "date_posted": 1793975925,
+        "url": "https://icims.pinpointhq.com/en/postings/6b95849e-bb5b-4920-9abd-0cd96da3e24f?ats=pinpointhq",
+        "locations": [
+            "Holmdel, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/ICIMS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "BAE Systems",
+        "id": "aad28f54-48df-4ad0-9737-87a87153e2bf",
+        "title": "Technical Intern 3",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508701,
+        "date_posted": 1798508633,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=304264",
+        "locations": [
+            "Westminster, CO",
+            "Boulder, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/BAE-Systems",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Archer Daniels Midland",
+        "id": "99da993e-9a19-4a60-932c-7e3b5eab4c74",
+        "title": "Audit Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508858,
+        "date_posted": 1798508629,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907",
+        "locations": [
+            "Decatur, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Archer-Daniels-Midland",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Port Authority NY NJ",
+        "id": "2463c414-97be-4c91-9109-ef18ef5dde42",
+        "title": "Summer Intern - E-ZPass Customer Service & Data Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508701,
+        "date_posted": 1798508626,
+        "url": "https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/Port-Authority-NY-NJ",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "iCIMS",
+        "id": "be69d2ed-e53b-498c-808b-1f199e09dfec",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508859,
+        "date_posted": 1793975924,
+        "url": "https://icims.pinpointhq.com/en/postings/e4ed33cf-6838-4be4-89e5-03c32a81f34b?ats=pinpointhq",
+        "locations": [
+            "Holmdel, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/ICIMS",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Atomics",
+        "id": "8cab6370-d111-487a-b893-b35436cb4fcd",
+        "title": "Undergraduate Intern - Technical",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508790,
+        "date_posted": 1798508597,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048",
+        "locations": [
+            "Tyngsborough, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "General Atomics",
+        "id": "87c420b7-508d-4670-aa94-dec329f6aadf",
+        "title": "Undergraduate Intern - Technical",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508787,
+        "date_posted": 1798508596,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238083",
+        "locations": [
+            "Fredericksburg, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Atomics",
+        "id": "d245af64-5fb6-47aa-b54b-78558871c20d",
+        "title": "Undergraduate Intern - Technical",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508772,
+        "date_posted": 1798508589,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938",
+        "locations": [
+            "Charlottesville, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "General Atomics",
+        "id": "64066620-da82-468a-a884-d4be68b39018",
+        "title": "Undergraduate Intern - Technical",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508778,
+        "date_posted": 1798508592,
+        "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234636",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/General-Atomics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "KEB America",
+        "id": "560e8287-cf99-4d61-b195-e6c6c1791b35",
+        "title": "Software Design Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508701,
+        "date_posted": 1789668211,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507357",
+        "locations": [
+            "Shakopee, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/KEB-America",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "SWBC",
+        "id": "99eb3b2c-a675-45c6-9435-4b1d03f9bc47",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508726,
+        "date_posted": 1788825600,
+        "url": "https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Software-Engineering-Intern_R0015482",
+        "locations": [
+            "San Antonio, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SWBC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "S&P Global",
+        "id": "c1f5bd7e-de42-4eab-baf5-088aeb717169",
+        "title": "Upstream Intern - Impact",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508597,
+        "date_posted": 1798416000,
+        "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1",
+        "locations": [
+            "Houston, TX",
+            "Washington, DC",
+            "Gurugram, Haryana, India",
+            "Spain",
+            "United Kingdom",
+            "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia"
+        ],
+        "company_url": "https://simplify.jobs/c/SP-Global",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "S&P Global",
+        "id": "667f689b-baef-4a06-b29c-8f473da7f924",
+        "title": "Etss Intern - Impact",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508597,
+        "date_posted": 1798416000,
+        "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---ETSS--IMPACT-_333569",
+        "locations": [
+            "London, UK",
+            "Houston, TX",
+            "Washington, DC",
+            "Gurugram, Haryana, India",
+            "Spain",
+            "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia"
+        ],
+        "company_url": "https://simplify.jobs/c/SP-Global",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "S&P Global",
+        "id": "fbadf06e-b4d2-4cc7-b751-f6f1281c0e1e",
+        "title": "Fcrs Intern - Impact",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508597,
+        "date_posted": 1798416000,
+        "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---FCRS--IMPACT-_333553",
+        "locations": [
+            "Houston, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/SP-Global",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "S&P Global",
+        "id": "eca4ab2d-31ba-431d-9c6f-921ce59a24d6",
+        "title": "Summer Intern - Gpcs, Impact",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508596,
+        "date_posted": 1798416000,
+        "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333559-1",
+        "locations": [
+            "Washington, DC"
+        ],
+        "company_url": "https://simplify.jobs/c/SP-Global",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "NVIDIA",
+        "id": "b05fd109-2ebb-4337-b498-c16a1b6e6cf2",
+        "title": "Product Management MBA Intern - Gaming, Content Creation, And PC AI",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508521,
+        "date_posted": 1798416000,
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/NVIDIA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Institute of Foundation Models",
+        "id": "a6690877-62a6-43fd-a519-f2fe4edbc083",
+        "title": "AI Research Intern - Product",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508342,
+        "date_posted": 1798508244,
+        "url": "https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8/apply",
+        "locations": [
+            "Sunnyvale, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Institute-Of-Foundation-Models",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Cologix",
+        "id": "6cb3dcc3-1d59-42b8-b436-88c0fdbc8c51",
+        "title": "Business Intelligence & Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508424,
+        "date_posted": 1798508281,
+        "url": "https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply",
+        "locations": [
+            "Ashburn, VA",
+            "Columbus, OH",
+            "Denver, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Cologix",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Cologix",
+        "id": "02bdde47-46bf-4ca8-8ded-5033158d1cd9",
+        "title": "Data Center AI and Software Development Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798508342,
+        "date_posted": 1798508280,
+        "url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply",
+        "locations": [
+            "Columbus, OH"
+        ],
+        "company_url": "https://simplify.jobs/c/Cologix",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bitdeer",
+        "id": "958d922c-dbfb-4ad5-a6ec-26c67edcfcd4",
+        "title": "Research Engineer Model Efficiency Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798508394,
+        "date_posted": 1798508209,
+        "url": "https://bitdeer.breezy.hr/p/c45e44fa50c6/apply",
+        "locations": [
+            "Austin, TX",
+            "Singapore"
+        ],
+        "company_url": "https://simplify.jobs/c/Bitdeer",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
     }
 ]
