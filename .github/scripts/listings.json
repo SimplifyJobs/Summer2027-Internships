@@ -213894,7 +213894,7 @@
         "company_name": "Symbotic",
         "id": "0da41e04-d7cb-426a-87b7-932940f159f8",
         "title": "Bot Controls Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -367552,7 +367552,7 @@
         "company_name": "State Street",
         "id": "f1261251-8510-4ae7-9b97-a5e245799187",
         "title": "Agentic AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -390280,7 +390280,7 @@
         "company_name": "Draper",
         "id": "30560729-bbca-40c3-a3fc-eddd74f595c5",
         "title": "Systems Integration & Test Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -410252,7 +410252,7 @@
         "company_name": "Salesforce",
         "id": "0bcd1553-be4e-462f-af10-239ed6c8ebe9",
         "title": "Finance Intern - Finance Operations Associate",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -421161,7 +421161,7 @@
         "company_name": "AMETEK",
         "id": "2dcad6f3-2e23-4372-b889-614ca06346b7",
         "title": "Artificial Intelligence Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -428353,7 +428353,7 @@
         "company_name": "IBM",
         "id": "2f2931fd-7994-4761-9130-2bd2b5c8d110",
         "title": "Quantum Hardware Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
