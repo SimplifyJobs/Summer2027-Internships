@@ -129353,7 +129353,7 @@
         "company_name": "Arch Capital Group",
         "id": "483a6e7d-49d9-4b1b-823b-1c0e3be6b318",
         "title": "Data and Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -262889,7 +262889,7 @@
         "company_name": "General Dynamics Information Technology",
         "id": "477479e1-4853-4810-823b-f0882a016745",
         "title": "Technical Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -272544,7 +272544,7 @@
         "company_name": "SRC, Inc",
         "id": "29cb69e1-61dd-4a95-a333-e458db367d5e",
         "title": "Engineering Technician Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -280894,7 +280894,7 @@
         "company_name": "National Laboratory of the Rockies",
         "id": "573523df-dacc-49d5-a255-5d60ebce8d2e",
         "title": "Graduate Intern - Marine Hydrokinetic Data Curation",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -285009,7 +285009,7 @@
         "company_name": "FedEx Freight",
         "id": "96fc7fa6-89ca-4a3f-afef-27ed0b8d6355",
         "title": "Data Scientist Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -322531,7 +322531,7 @@
         "company_name": "Parsons",
         "id": "627ccd4d-bfee-4232-9b77-c75320e6631e",
         "title": "AI/ML Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -445861,6 +445861,320 @@
             "NYC"
         ],
         "company_url": "https://simplify.jobs/c/Altis",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "c8656933-62e1-4200-bf2f-604d36c8569c",
+        "title": "Data Analyst Co-op Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798573893,
+        "date_posted": 1798502400,
+        "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "b52453da-5465-4499-9f16-cde95f1b5795",
+        "title": "Data Science Analyst Co-op Intern - Audit AI & Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798573903,
+        "date_posted": 1798502400,
+        "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Parsons",
+        "id": "35f337f5-6a4f-4b02-bee9-181ec7e6cad6",
+        "title": "Electro-Optical Systems / Computer Vision Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798573681,
+        "date_posted": 1798502400,
+        "url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936",
+        "locations": [
+            "Westminster, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/Parsons",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Forj Medical",
+        "id": "9567fee1-cb2b-4cff-91ac-d3ee1c81463d",
+        "title": "Software Engineer Intern - Summer 2027",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798573357,
+        "date_posted": 1798527600,
+        "url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073",
+        "locations": [
+            "Vadnais Heights, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Forj-Medical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Lindy",
+        "id": "acbe39ab-ea76-4493-b73d-7be9af5b75d5",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798573377,
+        "date_posted": 1782952982,
+        "url": "https://careers.lindy.ai/jobs/656963-software-engineer-internship?ats=teamtailor",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Lindy",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Forj Medical",
+        "id": "6e181a01-1756-416e-94be-95dd8b21867a",
+        "title": "Design Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798573357,
+        "date_posted": 1798527600,
+        "url": "https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085",
+        "locations": [
+            "St Paul, MN"
+        ],
+        "company_url": "https://simplify.jobs/c/Forj-Medical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "DCA Design International",
+        "id": "aecaf3ce-5548-4dc8-ad78-d78fb575aa72",
+        "title": "Electronics Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798573188,
+        "date_posted": 1797897600,
+        "url": "https://careers.dca-design.com/jobs/6441278-electronics-student-placement?ats=teamtailor",
+        "locations": [
+            "Warwick, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/DCA-Design-International",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "VSolvit",
+        "id": "db32c7ad-07e0-4c74-9d75-a009fe484199",
+        "title": "Automation Trainee",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798573172,
+        "date_posted": 1798572993,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9207766219014_26&requisitionId=9207766219014_26",
+        "locations": [
+            "Illinois"
+        ],
+        "company_url": "https://simplify.jobs/c/VSolvit",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "DCA Design International",
+        "id": "6e0cac13-1eaf-40ef-82a9-b45826a02db4",
+        "title": "Software Student Placement Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798573199,
+        "date_posted": 1789772400,
+        "url": "https://careers.dca-design.com/jobs/6441352-software-student-placement?ats=teamtailor",
+        "locations": [
+            "Warwick, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/DCA-Design-International",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Nordic Semiconductor",
+        "id": "be9a714e-0c2e-48e5-9ddf-2893365d11ee",
+        "title": "Wi-Fi SoC Software Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798573000,
+        "date_posted": 1796733590,
+        "url": "https://careers.nordicsemi.com/jobs/8854498-summer-internship-2027-wi-fi-soc-software-uk?ats=teamtailor",
+        "locations": [
+            "Bristol, UK"
+        ],
+        "company_url": "https://simplify.jobs/c/Nordic-Semiconductor",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "d691e1ef-5213-40dc-ac6c-daaa5720d44d",
+        "title": "Data Analyst Co-op Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798572803,
+        "date_posted": 1798502400,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-2",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "b89fa3c2-0c93-4be7-8804-f537164516e2",
+        "title": "Data Science Analyst Co-op Intern - Audit AI & Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798572801,
+        "date_posted": 1798502400,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-2",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Bank of Montreal",
+        "id": "5f0171c7-fd55-419b-9edf-648fb828829a",
+        "title": "Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798572816,
+        "date_posted": 1798502400,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-1",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Qualcomm",
+        "id": "3e673fbd-e6e1-461e-9ba1-e1164cb220a0",
+        "title": "Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798572641,
+        "date_posted": 1798572441,
+        "url": "https://qualcomm.eightfold.ai/careers/job/446723037891",
+        "locations": [
+            "Boulder, CO",
+            "San Diego, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualcomm",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
