@@ -214269,7 +214269,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -303080,7 +303080,7 @@
         "company_name": "Certa",
         "id": "f7843e36-e0e4-4531-866f-60aa4149321f",
         "title": "Frontend Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -420444,7 +420444,7 @@
         "company_name": "T-Mobile",
         "id": "810c4f8e-2727-42d9-b1fb-03ab5145bb95",
         "title": "Product Manager Intern - AI Consumer Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
