@@ -134351,7 +134351,7 @@
         "company_name": "Booz Allen",
         "id": "097e5358-9e45-41e0-86bc-5289976e1828",
         "title": "Systems Engineer Intern - Summer Games",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -396340,7 +396340,7 @@
         "company_name": "Southwest Power Pool",
         "id": "d5b80281-eb08-4994-b198-c12799af19d8",
         "title": "IT Corporate Applications Internship - Programmer/Developer",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -441093,7 +441093,7 @@
         "company_name": "OceanFirst Bank",
         "id": "edfed8bc-68b4-4981-afb9-29803a3a0e05",
         "title": "Department Intern - Data and Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
