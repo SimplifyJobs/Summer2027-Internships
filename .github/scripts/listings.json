@@ -195966,7 +195966,7 @@
         "company_name": "Illinois Tool Works",
         "id": "4c81f85e-2b26-4deb-8711-3bf27be310ef",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -214269,7 +214269,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -262314,7 +262314,7 @@
         "company_name": "Schweitzer Engineering Laboratories",
         "id": "50be2257-187c-46a4-aedc-d35d1f37a185",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
