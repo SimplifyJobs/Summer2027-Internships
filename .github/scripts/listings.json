@@ -87151,7 +87151,7 @@
         "company_name": "ByteDance",
         "id": "1077cb58-5992-4ad8-acb0-7980b9360baa",
         "title": "Student Researcher - Compiler - Seed Infra",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -331485,7 +331485,7 @@
         "company_name": "Salesforce",
         "id": "000d33ac-e9e5-467f-bca9-5f233205ca83",
         "title": "Product Management Intern - Product Management",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
