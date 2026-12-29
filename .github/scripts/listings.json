@@ -228986,7 +228986,7 @@
         "company_name": "ICF International",
         "id": "05c9b1e2-1f2b-4278-a44f-e94d1a919981",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -315279,7 +315279,7 @@
         "company_name": "Cambridge Consultants",
         "id": "e3ae1f29-f23a-465d-a951-c9db5cf56cb2",
         "title": "Electronics Systems Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027",
             "Fall 2027"
