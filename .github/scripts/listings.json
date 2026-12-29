@@ -374577,7 +374577,7 @@
         "company_name": "SPLC",
         "id": "e8b66aa6-0da6-4d02-8a3d-7db0358873cb",
         "title": "Development Intern - Systems & Data Integrity",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -380376,7 +380376,7 @@
         "company_name": "Diamond Foundry",
         "id": "e94b5d0c-6f35-4dbb-8421-5c882909a354",
         "title": "Device Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
