@@ -214269,7 +214269,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -320919,7 +320919,7 @@
         "company_name": "CareSource",
         "id": "85296cc2-e177-4e6b-a942-962f6643c9b5",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -446179,6 +446179,116 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "CareSource",
+        "id": "bb4ef25b-c750-4105-b31a-d7fdde364ed7",
+        "title": "2027 Summer Internship - Quality and Performance Outcomes",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798575672,
+        "date_posted": 1798575488,
+        "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Care-Source",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Sharp Electronics",
+        "id": "3aff9e7e-9ff3-4aa0-acfa-72564da20a3d",
+        "title": "AI & Automation Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798575348,
+        "date_posted": 1798570962,
+        "url": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009",
+        "locations": [
+            "Montvale, NJ"
+        ],
+        "company_url": "https://simplify.jobs/c/Sharp-Electronics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SAIC",
+        "id": "7bb7897f-8b6d-4a77-a6e3-8317c8fe9469",
+        "title": "Junior Embedded Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798575303,
+        "date_posted": 1798575160,
+        "url": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620251",
+        "locations": [
+            "Panama City Beach, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/SAIC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Just Born",
+        "id": "64db36c1-1e77-4738-a54d-b5e96ae0cf1a",
+        "title": "Innovation Intern - Summer 2027",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798574960,
+        "date_posted": 1798574813,
+        "url": "https://justborn.csod.com/ux/ats/careersite/1/requisition/373/application?c=justborn",
+        "locations": [
+            "Bethlehem, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Just-Born",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Engineers Gate",
+        "id": "135d6293-d970-4e9e-bb35-ed5aac313396",
+        "title": "Quantitative Researcher Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798574582,
+        "date_posted": 1798564285,
+        "url": "https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+        "locations": [
+            "NYC"
+        ],
+        "company_url": "https://simplify.jobs/c/EngineersGate",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
