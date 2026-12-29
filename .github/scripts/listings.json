@@ -331485,7 +331485,7 @@
         "company_name": "Salesforce",
         "id": "000d33ac-e9e5-467f-bca9-5f233205ca83",
         "title": "Product Management Intern - Product Management",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -445732,5 +445732,72 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "RidgeTech Automation",
+        "id": "0e171132-404c-4a1b-806e-b874af12883d",
+        "title": "Integrated Software Co-op",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798561324,
+        "date_posted": 1798561226,
+        "url": "https://ridgetech.bamboohr.com/careers/112/",
+        "locations": [
+            "Cambridge, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/RidgeTech-Automation",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Quant",
+        "company_name": "Bank of Montreal",
+        "id": "9bd873c4-3de3-42d6-af09-03b44856e20b",
+        "title": "Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798560934,
+        "date_posted": 1798502400,
+        "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Co-operators",
+        "id": "1e993f9f-2a29-4da5-b06d-169d65788686",
+        "title": "Systems Developer Intern - Digital Technology",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798560199,
+        "date_posted": 1798560007,
+        "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb",
+        "locations": [
+            "Guelph, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Co-Operators",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
