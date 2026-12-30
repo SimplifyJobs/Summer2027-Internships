@@ -265216,7 +265216,7 @@
         "company_name": "Schweitzer Engineering Laboratories",
         "id": "39fa3b6e-c238-4958-a741-72035b1798f4",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -360572,7 +360572,7 @@
         "company_name": "Allegion",
         "id": "539948e0-bafe-438b-a2b5-5d84b5717583",
         "title": "Software Systems Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -369632,7 +369632,7 @@
         "company_name": "KLA",
         "id": "512a6ee0-2fae-4ebd-8b39-444b7a2f372b",
         "title": "Computational & Electromagnetics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
