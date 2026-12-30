@@ -263242,7 +263242,7 @@
         "company_name": "Skydio",
         "id": "4cd89228-5cf0-4015-8a13-f56507d88e39",
         "title": "Embedded Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -330069,7 +330069,7 @@
         "company_name": "Moog",
         "id": "141dbf1a-3431-4425-9d88-1a10fb649f64",
         "title": "Electrical Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -446542,6 +446542,100 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Visa",
+        "id": "b98c4726-0cc4-4fc1-bc0e-b5a12ddb2dba",
+        "title": "Staff Research Scientist Intern - Foundational AI",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798661947,
+        "date_posted": 1798588800,
+        "url": "https://visa.wd5.myworkdayjobs.com/Visa_Talent_Portal/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Foundational-AI_REF088579W-3",
+        "locations": [
+            "Foster City, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Visa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Moog",
+        "id": "31cefeaa-484d-41a4-b2bf-e01803e2c9bf",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798661935,
+        "date_posted": 1798588800,
+        "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102",
+        "locations": [
+            "Torrance, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/Moog",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teradyne",
+        "id": "e6df1a31-adcb-4062-82ce-0050eaad9e04",
+        "title": "Design and Verification Engineer Co-op",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798661547,
+        "date_posted": 1798661342,
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461920800/?ats=successfactors",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "867e1e04-9ac5-49ba-ad2f-686b976146a4",
+        "title": "Business Analyst Co-op Intern - Data and Change Management",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798661020,
+        "date_posted": 1798588800,
+        "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
