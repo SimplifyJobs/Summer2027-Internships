@@ -34708,7 +34708,7 @@
         "company_name": "Rippling",
         "id": "0271dfee-afcf-4a95-ad39-156710edc8ce",
         "title": "Machine Learning Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -86953,7 +86953,7 @@
         "company_name": "ByteDance",
         "id": "0391c602-59f2-4230-93cc-3619a0a86272",
         "title": "Student Researcher - Seed Vision - Long-Range Video Generation",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -175672,7 +175672,7 @@
         "company_name": "Dell Technologies",
         "id": "00e239c2-2355-415d-8c8f-8999562bbb6a",
         "title": "IT Undergraduate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -193628,7 +193628,7 @@
         "company_name": "Ekimetrics",
         "id": "f9edd21f-f918-4ee8-a483-6533c49d8901",
         "title": "Data Science & Marketing Effectiveness Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -437609,7 +437609,7 @@
         "company_name": "Farm Bureau Financial Services",
         "id": "06cfcb75-8d84-425d-9396-ab2017e8bebb",
         "title": "Information Technology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -446331,5 +446331,217 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Haemonetics",
+        "id": "da164d6b-0ed9-42d4-8706-fc43682a44ae",
+        "title": "Service Org Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798660442,
+        "date_posted": 1798588800,
+        "url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Haemonetics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Astera Labs",
+        "id": "17d145eb-0b29-4a9b-b60c-8dcc54c260c4",
+        "title": "MRP Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798660478,
+        "date_posted": 1798656021,
+        "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4767506005",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/AsteraLabs",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Haemonetics",
+        "id": "042429df-22ed-4bf4-b86e-05716343d4da",
+        "title": "Software Development Intern - R&D",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798660463,
+        "date_posted": 1798588800,
+        "url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359",
+        "locations": [
+            "Boston, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Haemonetics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SIG SAUER",
+        "id": "8d561455-9827-4344-aba0-2e2eb80b3dbd",
+        "title": "Electrical Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798660117,
+        "date_posted": 1798659939,
+        "url": "https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=a87bc100-66eb-4a87-9d66-888ca67c0ab1",
+        "locations": [
+            "Exeter, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/SIG-SAUER",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SiTime",
+        "id": "9e1e0374-3b8d-4243-8b9c-3909b531b55c",
+        "title": "Applications Engineer Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798659763,
+        "date_posted": 1798656961,
+        "url": "https://job-boards.greenhouse.io/sitimecorporation/jobs/4567390009",
+        "locations": [
+            "Ottawa, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/SiTime",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Analytical Mechanics Associates",
+        "id": "f936c287-0e45-4dd3-83de-cd4ab23fff1a",
+        "title": "Fellow",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798659553,
+        "date_posted": 1798588800,
+        "url": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Hampton-VA/MARVL--NXSS-Fellow_R-100905",
+        "locations": [
+            "Hampton, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Analytical-Mechanics-Associates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Terac",
+        "id": "6f0465f0-0bc4-4bd3-8f02-993c3d0d6c34",
+        "title": "Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798659377,
+        "date_posted": 1798588800,
+        "url": "https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Terac",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "United Airlines",
+        "id": "6a96df0e-b3b0-4c7e-b470-38a718ba4430",
+        "title": "Digital Technology Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798659225,
+        "date_posted": 1798588800,
+        "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602",
+        "locations": [
+            "Houston, TX",
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/United-Airlines",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Muon Space",
+        "id": "499aa45a-63c9-422a-8d51-2bdd6441dc60",
+        "title": "Product Management Intern - Information Systems",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798659064,
+        "date_posted": 1798652524,
+        "url": "https://job-boards.greenhouse.io/muonspace/jobs/5341005007",
+        "locations": [
+            "San Jose, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/MuonSpace",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
     }
 ]
