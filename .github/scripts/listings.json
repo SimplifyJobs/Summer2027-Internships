@@ -82235,7 +82235,7 @@
         "company_name": "TikTok",
         "id": "0311ac29-d2ee-4cf9-ae1e-28a3abdb428c",
         "title": "Research Scientist Intern - Neural Graphics and World Models",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -87604,7 +87604,7 @@
         "company_name": "ByteDance",
         "id": "fe93fbfa-cba0-4f3c-8f20-9cbc4828ef01",
         "title": "Student Researcher Intern - AI Foundation Models Infrastructure - Seed Infra",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -357362,7 +357362,7 @@
         "company_name": "SIG SAUER",
         "id": "037c3293-1211-4287-b8b8-9886583b4674",
         "title": "Electrical/Computer Engineering Intern - Uncrewed Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -446637,6 +446637,52 @@
             "Bachelor's",
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "TSC",
+        "id": "f1c232bc-cfc2-49c5-86cf-8ac7395cdca9",
+        "title": "Computer Engineer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798596923,
+        "date_posted": 1798502400,
+        "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2",
+        "locations": [
+            "Plymouth, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/TSC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "TSC",
+        "id": "427442c6-b703-4e30-9d2a-f846f21c83a6",
+        "title": "Hardware Engineering Spring Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798596908,
+        "date_posted": 1798502400,
+        "url": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2",
+        "locations": [
+            "Plymouth, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/TSC",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
