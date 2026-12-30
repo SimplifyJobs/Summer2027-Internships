@@ -1330,27 +1330,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "Mechanize",
-        "id": "d42b26ee-99ce-44ab-96b5-8554a11325da",
-        "title": "Software Engineer Intern",
-        "active": true,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777933560,
-        "date_posted": 1777928640,
-        "url": "https://www.mechanize.work/apply/software-engineer/?role=intern",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Mechanize",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "General Dynamics Mission Systems",
         "id": "4e3e926b-6a67-46e5-8b7e-2c03fcae7636",
@@ -266139,7 +266118,7 @@
         "company_name": "Rockwell Automation",
         "id": "c04624a0-a7cb-44c1-92eb-ef543a7db13b",
         "title": "Hardware Development Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -446550,7 +446529,7 @@
         "company_name": "Visa",
         "id": "b98c4726-0cc4-4fc1-bc0e-b5a12ddb2dba",
         "title": "Staff Research Scientist Intern - Foundational AI",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
