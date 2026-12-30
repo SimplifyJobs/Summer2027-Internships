@@ -183344,7 +183344,7 @@
         "company_name": "DV Trading",
         "id": "b1d0db5d-2ecc-4ad8-8fdd-ad33cabd3059",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -271779,7 +271779,7 @@
         "company_name": "National Bank of Canada",
         "id": "bbadd5d1-c04e-4ce5-930d-f7c503912aac",
         "title": "Analyst Intern - Credit Risk Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -342417,7 +342417,7 @@
         "company_name": "Robert Bosch Venture Capital",
         "id": "c9cd8a2c-b2a1-4fdc-8da8-ac6280af7873",
         "title": "AI Research Intern - Time Series Foundation Models",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -399941,7 +399941,7 @@
         "company_name": "CarMax",
         "id": "adde9f92-2d26-4bc3-aaa4-c05971d05d30",
         "title": "Software Engineering & AI Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -425616,7 +425616,7 @@
         "company_name": "Kaiser Permanente",
         "id": "b4d9854f-0c40-4282-b0fd-61e56e85b0bc",
         "title": "Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -442379,7 +442379,7 @@
         "company_name": "Boehringer Ingelheim",
         "id": "964d444d-29a7-4571-9799-d60c169ff0ab",
         "title": "IT Advanced Applications Co-op - AI",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
