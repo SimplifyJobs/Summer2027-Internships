@@ -417589,7 +417589,7 @@
         "company_name": "Amazon",
         "id": "daca505e-1cf5-47ca-93a8-4d2e84ff658c",
         "title": "Junior Software Development Engineer Intern - Jr. Developer Program",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -443106,7 +443106,7 @@
         "company_name": "IBM",
         "id": "d63f424a-0033-4f87-8fde-0ff1b96a284f",
         "title": "Hardware Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -446616,5 +446616,26 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Mechanize",
+        "id": "d42b26ee-99ce-44ab-96b5-8554a11325da",
+        "title": "Software Engineering Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1791108904,
+        "date_posted": 1777941865,
+        "url": "https://www.mechanize.work/apply/software-engineer/?role=intern",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/Mechanize",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
