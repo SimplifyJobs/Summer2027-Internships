@@ -212176,7 +212176,7 @@
         "company_name": "Symbotic",
         "id": "5292f2d8-70e9-44a6-a50e-aea6724dfacd",
         "title": "Software Engineer",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -370193,7 +370193,7 @@
         "company_name": "ZOLL Medical",
         "id": "f49fbeee-8f3c-4c12-9e7f-022d133abd73",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
