@@ -213781,7 +213781,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -277176,7 +277176,7 @@
         "company_name": "Meta",
         "id": "f6f20555-4a84-437d-b1a6-7fd9a56e0046",
         "title": "Research Scientist Intern - Smart Glasses in Wearables AI",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -441581,7 +441581,7 @@
         "company_name": "Teledyne",
         "id": "6ecba1a4-9733-44ea-bd64-71dd9da7de91",
         "title": "College Intern - Technical",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
