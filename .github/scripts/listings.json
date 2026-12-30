@@ -183605,7 +183605,7 @@
         "company_name": "DV Trading",
         "id": "4a95ac52-7825-4a68-a0be-ce8dd225c94e",
         "title": "Quantitative Trading Intern - DV Equities",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -282841,7 +282841,7 @@
         "company_name": "The Aerospace Corporation",
         "id": "3c5aa30b-a574-4c60-b5bb-5d75268f2945",
         "title": "Embedded Software Engineer Grad Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -421732,7 +421732,7 @@
         "company_name": "Bosch Home Comfort",
         "id": "6394e734-b8c7-4b0c-a130-8ae9f99b46b1",
         "title": "Software Engineer Intern - Agentic AI Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
