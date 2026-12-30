@@ -87128,7 +87128,7 @@
         "company_name": "ByteDance",
         "id": "f2aef99d-5325-4d85-b025-b5d38d673a4a",
         "title": "Student Researcher - Compiler - Seed Infra",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -214269,7 +214269,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -234951,7 +234951,7 @@
         "company_name": "CoStar Group",
         "id": "f35300a5-06d4-4289-a277-30b4a8d300c8",
         "title": "Associate Product Manager",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -312884,7 +312884,7 @@
         "company_name": "Synopsys",
         "id": "f3ea53ba-e5c9-4206-8d4c-5aa29ea06ebd",
         "title": "Technical Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -370499,7 +370499,7 @@
         "company_name": "KLA",
         "id": "e9dd4853-1f57-4862-bf10-e3ff163f805b",
         "title": "Computational & Electromagnetics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -419290,7 +419290,7 @@
         "company_name": "Metrea",
         "id": "e9a8f513-6327-4416-ae11-b2b31976ce2d",
         "title": "Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -431772,7 +431772,7 @@
         "company_name": "Klein Tools",
         "id": "75effa2f-3268-4071-8003-355fd9f91489",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -446400,6 +446400,148 @@
             "North Reading, MA"
         ],
         "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Salesforce",
+        "id": "f9c3e7e4-d5ba-483b-aeca-9cc660a757a7",
+        "title": "Product Management Intern - Enterprise Security",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798588635,
+        "date_posted": 1798502400,
+        "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
+        "locations": [
+            "Seattle, WA",
+            "SF",
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Salesforce",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Qualitest",
+        "id": "7a96e9a3-bd1e-4fb6-8910-7c6ce34b490a",
+        "title": "Enablement/Center of Excellence Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798588287,
+        "date_posted": 1798588204,
+        "url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(DE-CoE)-CA-95054/62724844/?ats=successfactors",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualitest",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Qualitest",
+        "id": "964271e2-6aac-4348-ad5c-8d07a686ea30",
+        "title": "Enablement Intern - AI Center of Excellence",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798588288,
+        "date_posted": 1798588202,
+        "url": "https://careers.quality-ai.com/job/Santa-Clara-ENABLEMENTCOE-Intern-(AI-CoE)-CA-95054/62724944/?ats=successfactors",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/Qualitest",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Salesforce",
+        "id": "55b28e4b-fd3a-4faa-8726-aa7b3158a910",
+        "title": "Product Management Intern - Enterprise Security",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798588282,
+        "date_posted": 1798502400,
+        "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2",
+        "locations": [
+            "Seattle, WA",
+            "SF",
+            "Bellevue, WA"
+        ],
+        "company_url": "https://simplify.jobs/c/Salesforce",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "FHLBank Topeka",
+        "id": "7306b8b2-c4b8-4f4d-8c15-fba5ba37ee72",
+        "title": "Data Management and Analytics Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798587932,
+        "date_posted": 1798502400,
+        "url": "https://fhlbtopeka.wd1.myworkdayjobs.com/FHLBT/job/Topeka-Kansas/Data-Management-and-Analytics-Intern_JR100410",
+        "locations": [
+            "Topeka, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/FHLBank-Topeka",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "SWD INC",
+        "id": "881e4493-c9fb-44b2-aa7a-d15fd395044e",
+        "title": "Data Analytics/Business Intelligence Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798587364,
+        "date_posted": 1798587186,
+        "url": "https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027",
+        "locations": [
+            "Addison, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/SWD-INC",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
