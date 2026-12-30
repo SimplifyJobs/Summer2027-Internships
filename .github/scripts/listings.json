@@ -183486,7 +183486,7 @@
         "company_name": "DV Trading",
         "id": "6bce32c0-e1f5-4a9e-aa1c-6627186af48b",
         "title": "Quantitative Research Intern - DV Equities",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -375814,7 +375814,7 @@
         "company_name": "W.W. Grainger",
         "id": "6e0c2b7f-c812-48b8-9ccc-a65247a48284",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -399917,7 +399917,7 @@
         "company_name": "CarMax",
         "id": "71507092-066d-4094-8f56-c1fc0c61e782",
         "title": "Software Engineer Intern - Pay Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
