@@ -86884,7 +86884,7 @@
         "company_name": "ByteDance",
         "id": "d9969d97-e4d1-467c-94b9-aeb9a75fda17",
         "title": "Student Researcher - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -86907,7 +86907,7 @@
         "company_name": "ByteDance",
         "id": "ee6577e4-306e-47ad-8c9e-bcbbd0b17ab1",
         "title": "Student Researcher - Multiple Teams",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -108299,7 +108299,7 @@
         "company_name": "Analog Devices",
         "id": "f432a8a9-9285-46de-a3f7-3cc4dc1c5e27",
         "title": "Mixed Signal Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -173781,7 +173781,7 @@
         "company_name": "Barnes & Thornburg",
         "id": "e5307ac6-20bb-4dc4-b8f0-1763ebe0d0b3",
         "title": "Information Technology Data Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -195780,7 +195780,7 @@
         "company_name": "Analog Devices",
         "id": "f0bd2e8e-c29b-4598-a4f6-712a6741f8d6",
         "title": "Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2026"
         ],
@@ -213525,7 +213525,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -219417,7 +219417,7 @@
         "company_name": "Analog Devices",
         "id": "c88eff3d-aa92-400f-81af-bc057b38bc77",
         "title": "Embedded Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -370193,7 +370193,7 @@
         "company_name": "ZOLL Medical",
         "id": "f49fbeee-8f3c-4c12-9e7f-022d133abd73",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -399893,7 +399893,7 @@
         "company_name": "CarMax",
         "id": "c059d7ba-bf10-4673-9e08-f4b6f78afacc",
         "title": "Software Engineer Intern - HR Platform",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -408136,7 +408136,7 @@
         "company_name": "WPS Health Solutions",
         "id": "d560bb66-c86c-4ce5-bf64-31bc2ad10284",
         "title": "Data Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -419609,7 +419609,7 @@
         "company_name": "Callaway Golf",
         "id": "e9a17446-8dc1-487d-bbf3-e6be24a3be72",
         "title": "Artificial Intelligence Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -424034,7 +424034,7 @@
         "company_name": "Booz Allen",
         "id": "f38f8dc7-ad1c-4351-a368-0aa6cb58b03e",
         "title": "Hardware Test Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -446285,5 +446285,51 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Rocket Lab Corporation",
+        "id": "1f76928c-8344-4410-8498-51a5499ebdc8",
+        "title": "Information Systems Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798658677,
+        "date_posted": 1798656926,
+        "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003",
+        "locations": [
+            "Albuquerque, NM"
+        ],
+        "company_url": "https://simplify.jobs/c/Rocket-Lab-USA",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Royal Bank of Canada",
+        "id": "d59955b0-fde2-4ac8-ba48-2597281b5582",
+        "title": "Data Engineer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798658503,
+        "date_posted": 1798588800,
+        "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer--RBC-Amplify-2027_R-0000195458",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
