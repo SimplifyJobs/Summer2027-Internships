@@ -213525,7 +213525,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -329754,7 +329754,7 @@
         "company_name": "Bank of Montreal",
         "id": "d7864299-e227-410a-a6af-4db6bbe02bbe",
         "title": "Quantitative Analyst Co-op Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -329822,7 +329822,7 @@
         "company_name": "Bank of Montreal",
         "id": "c22cb954-f243-469a-9653-9f81c3401497",
         "title": "Quantitative Analyst Co-op Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -343478,7 +343478,7 @@
         "company_name": "Huawei",
         "id": "ff35d928-bda9-4876-80f6-102b8df3d1e4",
         "title": "Engineer Co-op - Compiler",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -355895,7 +355895,7 @@
         "company_name": "First Merchants Bank",
         "id": "3cd3dd8e-6e78-4ad0-9302-7411cc183eac",
         "title": "Treasury Management Product Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -446234,6 +446234,52 @@
             "Washington, DC"
         ],
         "company_url": "https://simplify.jobs/c/DC-Water",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Bank of Montreal",
+        "id": "f67cc59c-d77b-47f2-a7aa-111f07f97956",
+        "title": "Business Analyst Co-op Intern - Data and Change Management",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798647711,
+        "date_posted": 1798588800,
+        "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/BMO",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Green Bay Packaging",
+        "id": "e300dd9c-1434-4007-b322-934f07a02c28",
+        "title": "Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798646989,
+        "date_posted": 1798646887,
+        "url": "https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5",
+        "locations": [
+            "Green Bay, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Green-Bay-Packaging",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
