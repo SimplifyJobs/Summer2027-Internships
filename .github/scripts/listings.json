@@ -290665,7 +290665,7 @@
         "company_name": "TELUS Digital",
         "id": "598f7d86-9ae9-4217-9a5c-b8cdda8d7431",
         "title": "Software Engineering Intern Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -377043,7 +377043,7 @@
         "company_name": "First PREMIER Bank",
         "id": "46f334fc-c4fd-46ce-87c9-867983a2397f",
         "title": "Software Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -445238,6 +445238,27 @@
             "SF"
         ],
         "company_url": "https://simplify.jobs/c/Mechanize",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Pennsylvania State University",
+        "id": "4686a41a-e15f-4233-8277-21cb6d26a8c2",
+        "title": "CSE Part-Time Researcher Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1792758528,
+        "date_posted": 1782956030,
+        "url": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/CSE-Part-Time-Researcher-Narayanan--V_REQ_0000078135-1",
+        "locations": [
+            "State College, PA"
+        ],
+        "company_url": "https://simplify.jobs/c/Pennsylvania-State-University",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
