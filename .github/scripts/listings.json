@@ -213781,7 +213781,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -277176,7 +277176,7 @@
         "company_name": "Meta",
         "id": "f6f20555-4a84-437d-b1a6-7fd9a56e0046",
         "title": "Research Scientist Intern - Smart Glasses in Wearables AI",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -409740,7 +409740,7 @@
         "company_name": "Roche",
         "id": "5ba747ea-ca4e-4461-ad60-fbaf626aabe4",
         "title": "Digital Pathology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -419124,7 +419124,7 @@
         "company_name": "Paccar",
         "id": "f34a4240-bf25-49cf-bcc6-90b373a15d14",
         "title": "Pricing & Sales Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -443452,7 +443452,7 @@
         "company_name": "Oak Ridge National Laboratory",
         "id": "d601f6ab-c940-45f6-88b4-29f292340acc",
         "title": "Postdoctoral Research Associate Intern - AI for Lab Operations",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -445543,7 +445543,7 @@
         "company_name": "VSolvit",
         "id": "db32c7ad-07e0-4c74-9d75-a009fe484199",
         "title": "Automation Trainee",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
