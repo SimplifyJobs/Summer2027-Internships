@@ -84052,7 +84052,7 @@
         "company_name": "Samsara",
         "id": "43a2a7c2-28cb-4d16-9914-b1e324a8c4a5",
         "title": "Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2028"
         ],
@@ -213315,7 +213315,7 @@
         "company_name": "Symbotic",
         "id": "2f8a387d-dfa7-4b6f-8951-1e037c559cae",
         "title": "Data Engineer",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -370193,7 +370193,7 @@
         "company_name": "ZOLL Medical",
         "id": "f49fbeee-8f3c-4c12-9e7f-022d133abd73",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -393026,7 +393026,7 @@
         "company_name": "Booz Allen",
         "id": "5774c34f-d7bb-4224-ad92-641e5da1f0e6",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
