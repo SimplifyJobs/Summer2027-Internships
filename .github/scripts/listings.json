@@ -82340,7 +82340,7 @@
         "company_name": "Samsara",
         "id": "43a2a7c2-28cb-4d16-9914-b1e324a8c4a5",
         "title": "Software Engineering Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2028"
         ],
@@ -106563,7 +106563,7 @@
         "company_name": "Auto-Owners Insurance",
         "id": "52280fbc-05cd-4714-a6fa-72ff9c3d0f9f",
         "title": "Predictive Modeler Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -374341,7 +374341,7 @@
         "company_name": "ASML",
         "id": "56e1dfac-300d-4571-981a-cbd476545e9c",
         "title": "Virtual Training Simulation Engineering Intern - Virtual Training Development",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -446457,6 +446457,29 @@
         "date_updated": 1798712306,
         "date_posted": 1797657053,
         "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293",
+        "locations": [
+            "Valencia, Santa Clarita, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SetPoint-Medical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SetPoint Medical",
+        "id": "ae164eef-6d7f-45ac-add2-2ec2dd6d8d05",
+        "title": "Electrical Engineering Intern/Co-op",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798715555,
+        "date_posted": 1797657017,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746279",
         "locations": [
             "Valencia, Santa Clarita, CA"
         ],
