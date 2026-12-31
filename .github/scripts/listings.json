@@ -377013,7 +377013,7 @@
         "company_name": "Veradigm",
         "id": "924e30ed-5f9a-4dcf-980c-cc3e473e4b12",
         "title": "Client Success Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -428173,7 +428173,7 @@
         "company_name": "Los Angeles Capital",
         "id": "9b9ad98d-6387-472a-9e6f-b73e63b96b18",
         "title": "Global Trading Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
