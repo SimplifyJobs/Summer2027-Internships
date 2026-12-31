@@ -1,29 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Lumentum",
-        "id": "b938f9d1-81bb-4817-b0b5-e1a2b28f3c22",
-        "title": "Chip Design Verification Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777972502,
-        "date_posted": 1777972387,
-        "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/United-Kingdom---Towcester-Northamptonshire/Chip-Design-Verification-Intern_2026572",
-        "locations": [
-            "Daventry, UK"
-        ],
-        "company_url": "https://simplify.jobs/c/Lumentum",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Product",
         "company_name": "Midmark ",
         "id": "5a1ea7e3-a9d3-4b99-9b7f-9cbc5562db04",
@@ -361281,7 +361258,7 @@
         "company_name": "Advanced Energy",
         "id": "13cb67a5-c287-4ef1-a6ec-ff256d6c3e0b",
         "title": "Firmware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -376295,7 +376272,7 @@
         "company_name": "ASML",
         "id": "09883111-1a30-42d3-96e7-8e745b882866",
         "title": "Operational Efficiency Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -405599,7 +405576,7 @@
         "company_name": "Oregon State University",
         "id": "018eea80-b4cc-44da-b961-8afd807ee3a2",
         "title": "EECS Graduate Student Web Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -438495,7 +438472,7 @@
         "company_name": "American Industrial Transport",
         "id": "2b1ac3f8-c8d7-48a9-aa87-c6865a53c957",
         "title": "Data & Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -446417,6 +446394,30 @@
             "Bachelor's",
             "Master's",
             "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Houlihan Lokey",
+        "id": "045944b7-d070-4b73-9852-324ff954196a",
+        "title": "Financial Analyst Intern - Transaction Advisory Services, Digital Value Creation",
+        "active": true,
+        "terms": [
+            "Summer 2028"
+        ],
+        "date_updated": 1798708355,
+        "date_posted": 1796083200,
+        "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Dallas-TX-USA/Summer-2028-Financial-Analyst--Class-of-2029----Transaction-Advisory-Services---Digital-Value-Creation----Multiple-Locations_R3821",
+        "locations": [
+            "Dallas, TX",
+            "Chicago, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/Houlihan-Lokey",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
