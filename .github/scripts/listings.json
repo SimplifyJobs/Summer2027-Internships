@@ -126252,7 +126252,7 @@
         "company_name": "Draper",
         "id": "c2915142-c10f-4cf7-8de6-cfd5d54e9026",
         "title": "Optics-Physics Sensor Engineering Co-op - Spring 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -293393,7 +293393,7 @@
         "company_name": "Highmark Health",
         "id": "c9e31c4f-86b8-46c5-9152-5c9ae49ea875",
         "title": "Enterprise Data Warehouse Systems Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408797,7 +408797,7 @@
         "company_name": "University of Phoenix",
         "id": "bd869e43-56d8-4d28-8d64-f036b03e469b",
         "title": "Data Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -436438,7 +436438,7 @@
         "company_name": "Design Ready Controls",
         "id": "b38fbf11-ee49-4c82-9378-8580cb7b7989",
         "title": "Software Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
