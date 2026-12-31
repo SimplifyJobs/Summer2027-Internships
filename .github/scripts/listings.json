@@ -363123,7 +363123,7 @@
         "company_name": "ICONIQ Capital",
         "id": "f8b9290a-c40c-41ac-8a11-71628a1c4e5e",
         "title": "Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -364092,7 +364092,7 @@
         "company_name": "The Toro Company",
         "id": "ec1965e3-23dc-426a-9f35-ab4422b2d42e",
         "title": "Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
