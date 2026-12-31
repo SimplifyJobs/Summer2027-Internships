@@ -446414,5 +446414,229 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "WCIRB California",
+        "id": "fdd8db7b-78e8-4e15-a158-9da43aab25fc",
+        "title": "Data Research Intern - Data Analytics",
+        "active": true,
+        "terms": [
+            "Winter 2027"
+        ],
+        "date_updated": 1798676480,
+        "date_posted": 1798676322,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb244608-e6f4-40bb-bc83-efdedb8af462&jobId=9201289431485_1&requisitionId=9201289431485_1",
+        "locations": [
+            "SF"
+        ],
+        "company_url": "https://simplify.jobs/c/WCIRB-California",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "WK Kellogg Co",
+        "id": "2f08fa8e-d05b-4b2b-8e40-e46d4718275a",
+        "title": "Sales Planning Analyst Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798676321,
+        "date_posted": 1798676176,
+        "url": "https://jobs.wkkellogg.com/us/en/job/18385",
+        "locations": [
+            "Battle Creek, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/WK-Kellogg-Co",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Midland Scientific",
+        "id": "063db295-6cfc-4baf-8543-225cfb7c7dc8",
+        "title": "Agentic AI Developer Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798675741,
+        "date_posted": 1798514129,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758713",
+        "locations": [
+            "La Vista, NE"
+        ],
+        "company_url": "https://simplify.jobs/c/Midland-Scientific",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tucson Electric Power",
+        "id": "da5b8e51-155a-4040-860e-3af132e5f01f",
+        "title": "Enterprise Data & Analytics Intern - Information Systems",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798675610,
+        "date_posted": 1798588800,
+        "url": "https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---2_JR598",
+        "locations": [
+            "Tucson, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Tucson-Electric-Power",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Tucson Electric Power",
+        "id": "d34de94a-211b-4e54-9f0d-059eada3ae3d",
+        "title": "Student Intern - IS Enterprise Data & Analytics",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798675561,
+        "date_posted": 1798588800,
+        "url": "https://tep.wd1.myworkdayjobs.com/tep/job/Tucson-AZ---Downtown/Student-Intern--IS-Enterprise-Data---Analytics---1_JR597",
+        "locations": [
+            "Tucson, AZ"
+        ],
+        "company_url": "https://simplify.jobs/c/Tucson-Electric-Power",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Dalio Family Office",
+        "id": "ef8e18f8-fd89-45e7-85e9-819c8df026ee",
+        "title": "Knowledge Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798675404,
+        "date_posted": 1798667597,
+        "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307415004",
+        "locations": [
+            "Westport, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/Dalio-Family-Office",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Dalio Family Office",
+        "id": "e0af30c0-eea6-4da4-9d47-44e079f479a0",
+        "title": "IT Data Intern - Summer 2027",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798675403,
+        "date_posted": 1798667513,
+        "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004",
+        "locations": [
+            "Westport, CT"
+        ],
+        "company_url": "https://simplify.jobs/c/Dalio-Family-Office",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Church of Jesus Christ of Latter-day Saints",
+        "id": "f05b6f39-d78a-479e-9c63-350a613c223b",
+        "title": "Data Scientist Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798675397,
+        "date_posted": 1798675230,
+        "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379723",
+        "locations": [
+            "Salt Lake City, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Church-Of-Jesus-Christ-Of-Latter-Day-Saints",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "The Church of Jesus Christ of Latter-day Saints",
+        "id": "5bc49bea-2818-4a06-ad8b-6fa44b0cac7c",
+        "title": "Data Analytics Intern - Meetinghouse Facilities",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798675395,
+        "date_posted": 1798675230,
+        "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379728",
+        "locations": [
+            "Salt Lake City, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Church-Of-Jesus-Christ-Of-Latter-Day-Saints",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "State of Iowa",
+        "id": "073316eb-5b2d-4352-8b6b-8b4f1d5d80a5",
+        "title": "Engineering Data Analytics Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798675201,
+        "date_posted": 1798610400,
+        "url": "https://www.governmentjobs.com/careers/iowa/jobs/5593990-0",
+        "locations": [
+            "Ames, IA"
+        ],
+        "company_url": "https://simplify.jobs/c/State-Of-Iowa",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
