@@ -153601,7 +153601,7 @@
         "company_name": "Goldman Sachs",
         "id": "765bb91e-34d7-4746-8e11-8598e700e845",
         "title": "Quantitative Strategist Intern - Americas - The Core Quantitative Strats",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -398874,7 +398874,7 @@
         "company_name": "Cantor Fitzgerald",
         "id": "6f84c9e5-41a6-406f-b76d-7ffb73c6719c",
         "title": "FPGA Technology Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
