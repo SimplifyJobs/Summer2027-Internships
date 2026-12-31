@@ -248604,7 +248604,7 @@
         "company_name": "Sigma Computing",
         "id": "6173399c-5581-4c15-9b5b-8f08d3e0bfc4",
         "title": "AI/ML PhD Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -288968,7 +288968,7 @@
         "company_name": "Mass General Brigham",
         "id": "250628e8-9e7f-4ed2-a31f-d09775e435cb",
         "title": "Postdoctoral Fellow in Artificial Intelligence/Machine Learning for Maternal and Perioperative Care",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -374317,7 +374317,7 @@
         "company_name": "ASML",
         "id": "1d17aeb3-b139-4c68-9f5b-78b5ba335c82",
         "title": "Firmware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -418133,7 +418133,7 @@
         "company_name": "Baxter International",
         "id": "1446bd51-b2e4-4180-8f37-3b4b4802b3b0",
         "title": "R&D Intern - Electrical Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -438472,7 +438472,7 @@
         "company_name": "American Industrial Transport",
         "id": "2b1ac3f8-c8d7-48a9-aa87-c6865a53c957",
         "title": "Data & Analytics Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -446418,6 +446418,30 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "National Laboratory of the Rockies",
+        "id": "19512e26-1925-4054-b9e1-198b405f70f8",
+        "title": "Graduate Intern - Interfacing the Anderson Impurity Model Benchmark for Correlated Electron Systems",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798710126,
+        "date_posted": 1795478400,
+        "url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Undergaduate-Graduate-Intern---Interfacing-the-Anderson-Impurity-Model-Benchmark-for-Correlated-Electron-Systems_R14630",
+        "locations": [
+            "Golden, CO"
+        ],
+        "company_url": "https://simplify.jobs/c/National-Laboratory-Of-The-Rockies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
         ]
     }
 ]
