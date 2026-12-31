@@ -446594,5 +446594,196 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Boston Dynamics",
+        "id": "157ac158-230c-45d7-9e21-d31bf5d709cb",
+        "title": "Systems Test Engineer Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798748679,
+        "date_posted": 1798675200,
+        "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565",
+        "locations": [
+            "Waltham, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Boston-Dynamics",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Hypertherm Associates",
+        "id": "aff3ad44-03b7-4213-8f56-34c08561c939",
+        "title": "Product Marketing Co-op Intern - Laser Business",
+        "active": true,
+        "terms": [
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1798748481,
+        "date_posted": 1798675200,
+        "url": "https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221",
+        "locations": [
+            "Lebanon, NH",
+            "Hanover, NH"
+        ],
+        "company_url": "https://simplify.jobs/c/Hypertherm-Associates",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "MBA"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Overwatch Imaging",
+        "id": "153b89f0-693d-4f1e-89eb-828dfb0f7f5d",
+        "title": "Computer Vision Intern - Computer Vision/AI",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798748291,
+        "date_posted": 1798748150,
+        "url": "https://overwatchimaging.bamboohr.com/careers/102/",
+        "locations": [
+            "Hood River, OR"
+        ],
+        "company_url": "https://simplify.jobs/c/Overwatch-Imaging",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Loblaw Companies",
+        "id": "f12edd28-7430-4c0d-9db0-ed7461757328",
+        "title": "Master Data Analyst Co-op",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798748118,
+        "date_posted": 1798675200,
+        "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437",
+        "locations": [
+            "Toronto, ON, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/Loblaw-Companies",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Samsung Research America",
+        "id": "1457a02c-1772-4874-861c-89d16e371539",
+        "title": "Information-Theoretic Foundations of On-Device Intelligence Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798747769,
+        "date_posted": 1798731291,
+        "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002",
+        "locations": [
+            "Plano, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Samsung-Research-America",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Samsung Research America",
+        "id": "4ffc06ee-80d7-4698-aec2-949646b0499a",
+        "title": "Summer Intern - AI Wireless Research",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798747767,
+        "date_posted": 1798734438,
+        "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002",
+        "locations": [
+            "Plano, TX"
+        ],
+        "company_url": "https://simplify.jobs/c/Samsung-Research-America",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Microsoft",
+        "id": "0a47b375-9aec-49a6-a569-720296f7b702",
+        "title": "Research Intern - Azure Research, Systems",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798747585,
+        "date_posted": 1798747462,
+        "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+        "locations": [
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/Microsoft",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "Greenheck Group",
+        "id": "93639a2f-fa8a-4b59-bf8f-2a2af24a68d7",
+        "title": "Product Application Engineer Co-op",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798747406,
+        "date_posted": 1796947200,
+        "url": "https://greenheckgroup.myworkdayjobs.com/External/job/Schofield-WI/Product-Application-Engineer-Co-op-Opportunities_JR105141",
+        "locations": [
+            "Schofield, WI"
+        ],
+        "company_url": "https://simplify.jobs/c/Greenheck-Group",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
