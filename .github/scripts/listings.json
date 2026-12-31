@@ -211813,7 +211813,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -345639,7 +345639,7 @@
         "company_name": "Keyrock",
         "id": "f515d91f-94a1-48f5-b594-661d2e768029",
         "title": "DeFi Quant Trader Intern - Credit",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
