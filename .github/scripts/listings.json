@@ -248604,7 +248604,7 @@
         "company_name": "Sigma Computing",
         "id": "6173399c-5581-4c15-9b5b-8f08d3e0bfc4",
         "title": "AI/ML PhD Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -315477,7 +315477,7 @@
         "company_name": "Applied Materials",
         "id": "2f4044bd-36a6-4537-a63e-6dbebb99c1ce",
         "title": "Electrical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -390731,7 +390731,7 @@
         "company_name": "Keyrock",
         "id": "6e44dae0-e538-4afa-beaf-17e7585e2c0c",
         "title": "Innovation Quant Developer Intern - DeFi/Corporate Development",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -446442,6 +446442,29 @@
         "degrees": [
             "Bachelor's",
             "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "SetPoint Medical",
+        "id": "66ff1643-ca2d-40fa-b776-a8e795b3eaee",
+        "title": "Systems Engineering Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798712306,
+        "date_posted": 1797657053,
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293",
+        "locations": [
+            "Valencia, Santa Clarita, CA"
+        ],
+        "company_url": "https://simplify.jobs/c/SetPoint-Medical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
         ]
     }
 ]
