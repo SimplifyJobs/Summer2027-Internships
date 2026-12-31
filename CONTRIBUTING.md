@@ -48,11 +48,13 @@ for _ in range(5):
     with urlopen(url, timeout=15) as response:
         page = json.load(response)
     for job in page["jobs"]:
-        if not re.search(r"\b(intern|internship|co-?op)\b", job["title"], re.I):
+        if not re.search(r"\b(?:intern(?:ship)?|co-?op)s?\b", job["title"], re.I):
             continue
-        link = listing_url(job["url"])
-        if link not in seen:
-            seen.add(link)
+        links = {listing_url(job["url"])}
+        if job.get("apply_url"):
+            links.add(listing_url(job["apply_url"]))
+        if links.isdisjoint(seen):
+            seen.update(links)
             print(job["organization"], job["title"], job["url"], sep=" | ")
     if not page["next_cursor"]:
         break
