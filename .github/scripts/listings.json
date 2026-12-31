@@ -211609,7 +211609,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -318750,7 +318750,7 @@
         "company_name": "HP Inc.",
         "id": "ffd5cac3-f494-4220-994f-4789d4df9e5c",
         "title": "Software Engineer Intern - AIML Platform - HP IQ",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -408612,7 +408612,7 @@
         "company_name": "ASML",
         "id": "ef8f841a-4240-4ebd-8a29-b19e60115b87",
         "title": "Engineering Intern - Data Science & Computer Vision",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -446280,6 +446280,29 @@
             "Valencia, Santa Clarita, CA"
         ],
         "company_url": "https://simplify.jobs/c/SetPoint-Medical",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Shamrock Trading",
+        "id": "ca29ace2-e4a1-40df-b003-db1e3737f374",
+        "title": "Analytics Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798729744,
+        "date_posted": 1798700400,
+        "url": "https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664",
+        "locations": [
+            "Overland Park, KS"
+        ],
+        "company_url": "https://simplify.jobs/c/Shamrock-Trading",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
