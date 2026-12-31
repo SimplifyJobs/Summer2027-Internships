@@ -2,52 +2,6 @@
     {
         "source": "Simplify",
         "category": "Hardware",
-        "company_name": "XPENG Motors",
-        "id": "b1e7848c-2bcb-4141-8a17-fde660e87b84",
-        "title": "VLA Deployment AI Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777961656,
-        "date_posted": 1777961452,
-        "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8535409002",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/XPengMotors",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's",
-            "PhD"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "XPENG Motors",
-        "id": "7953d24e-a1d8-4013-acce-67a2f4a991b0",
-        "title": "AI Scenario Analysis Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777961632,
-        "date_posted": 1777961452,
-        "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8535406002",
-        "locations": [
-            "Santa Clara, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/XPengMotors",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
         "company_name": "Lumentum",
         "id": "b938f9d1-81bb-4817-b0b5-e1a2b28f3c22",
         "title": "Chip Design Verification Intern",
@@ -247662,7 +247616,7 @@
         "company_name": "JP Morgan Chase",
         "id": "390b577f-8b47-4020-9b35-f850536b8fa2",
         "title": "Consumer & Community Banking Internship - Risk Modeling Associate Program",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -365409,7 +365363,7 @@
         "company_name": "State Street",
         "id": "4697bb13-acc9-434d-91d4-4787cc82510c",
         "title": "Full Stack Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -365433,7 +365387,7 @@
         "company_name": "State Street",
         "id": "3e811bdb-1ce3-43d7-a618-e245b46faddf",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -365632,7 +365586,7 @@
         "company_name": "State Street",
         "id": "467d5f13-7617-4683-a767-6f2732f8a20b",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -418149,7 +418103,7 @@
         "company_name": "Baxter International",
         "id": "6559e0f3-600e-4585-90e5-6f9850464012",
         "title": "Research and Development Intern - Embedded Software",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
