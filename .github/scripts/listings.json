@@ -137,29 +137,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "IDEX",
-        "id": "a466822d-ab0a-484f-b845-97dce9a2f87b",
-        "title": "Software Development Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1777989781,
-        "date_posted": 1777989715,
-        "url": "https://idexcorp.wd5.myworkdayjobs.com/idex_careers/job/Longwood-Florida/Software-Development-Intern_R-08950-1",
-        "locations": [
-            "Altamonte Springs, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/IDEX",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Applied Fluid Power",
         "id": "1afcd33e-8c13-4a63-9e06-e7eb8a7ec01d",
@@ -401912,7 +401889,7 @@
         "company_name": "Parsons",
         "id": "7176271b-fd47-4350-8b25-2cf17d5dede4",
         "title": "Computer Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
