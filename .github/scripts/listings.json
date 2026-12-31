@@ -97317,7 +97317,7 @@
         "company_name": "Crowe",
         "id": "9c648fd4-14e8-4044-af8a-cf68219f8195",
         "title": "Machine Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -169579,7 +169579,7 @@
         "company_name": "Navy Federal",
         "id": "827d2b4c-173e-49bf-915b-86f7b399e88d",
         "title": "Business Intelligence Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2017"
         ],
@@ -169817,7 +169817,7 @@
         "company_name": "Navy Federal",
         "id": "7d033b9a-bd88-4dfb-897d-f21892ee951f",
         "title": "Security Workflow Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -221597,7 +221597,7 @@
         "company_name": "onsemi",
         "id": "756c644e-8ae2-4cba-adb6-f26f5d0532ef",
         "title": "Validation Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -284470,7 +284470,7 @@
         "company_name": "CVS Health",
         "id": "986abdef-dc72-4aa6-a4da-fbbcadaadc49",
         "title": "Innovation & Technology Software Engineering: Data & Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -365316,7 +365316,7 @@
         "company_name": "State Street",
         "id": "a91bd85b-9b89-48e4-862e-f62215b42537",
         "title": "Software Engineer Intern - Jan - June 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -365486,7 +365486,7 @@
         "company_name": "State Street",
         "id": "6c7b43f4-b15e-4ae1-8489-6a0258f733c5",
         "title": "Data Engineering & Product Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -365562,7 +365562,7 @@
         "company_name": "State Street",
         "id": "75561522-d04f-4b4c-a0a7-667fef0736ba",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -426450,7 +426450,7 @@
         "company_name": "IBM",
         "id": "831ae0d0-2efb-450d-be02-c7294771f31c",
         "title": "Application Developer Intern - Oracle",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
