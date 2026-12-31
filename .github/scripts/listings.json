@@ -426633,7 +426633,7 @@
         "company_name": "IBM",
         "id": "2a9c09c1-58d5-49a2-8b2b-3525a9930975",
         "title": "Data Engineer Intern - AI & Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -427933,7 +427933,7 @@
         "company_name": "Lockheed Martin",
         "id": "2ad3a6cb-0d1c-41b6-b3ae-bc790525f2ca",
         "title": "Systems Engineer Intern - Integration & Test, RMS Core",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
