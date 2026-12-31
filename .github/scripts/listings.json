@@ -434303,7 +434303,7 @@
         "company_name": "Helm Operations",
         "id": "46632f33-2608-46f0-842c-d3642f35ebac",
         "title": "Software Developer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
