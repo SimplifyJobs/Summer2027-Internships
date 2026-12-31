@@ -210485,7 +210485,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -425792,7 +425792,7 @@
         "company_name": "Siemens",
         "id": "441a9b87-7735-4f5a-b3c7-16ae78cfb445",
         "title": "Research Intern - Machine Learning for Power Systems",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -427923,7 +427923,7 @@
         "company_name": "Siemens",
         "id": "1f7dd77e-9247-4c54-bede-c6594fe61887",
         "title": "Research Intern - Machine Learning for Electronics Design Automation",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
