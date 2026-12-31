@@ -318205,7 +318205,7 @@
         "company_name": "HP Inc.",
         "id": "8389b458-1a55-45d4-a63d-b9cfecb8824d",
         "title": "Software Engineer Intern - Product & Developer Productivity",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -318977,7 +318977,7 @@
         "company_name": "HP Inc.",
         "id": "7d4480fb-523b-4c24-90d8-5b242a7ec976",
         "title": "Software Engineer Intern - Product & Developer Productivity",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -321137,7 +321137,7 @@
         "company_name": "National Laboratory of the Rockies",
         "id": "84be8de0-2299-47e9-bf47-ca06db9e2c13",
         "title": "Graduate Intern - Artificial Learning and Intelligence for Transportation Safety and Operations",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -345639,7 +345639,7 @@
         "company_name": "Keyrock",
         "id": "f515d91f-94a1-48f5-b594-661d2e768029",
         "title": "DeFi Quant Trader Intern - Credit",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027"
         ],
@@ -366181,7 +366181,7 @@
         "company_name": "ASML",
         "id": "762e8fa0-1e10-49c5-8d3a-661cbc0f94e4",
         "title": "Optical Engineering Intern - Non Product Metrology",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
