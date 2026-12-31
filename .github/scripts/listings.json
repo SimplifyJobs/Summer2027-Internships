@@ -97269,7 +97269,7 @@
         "company_name": "Crowe",
         "id": "c03d8dac-ac38-4a3b-a18e-a3d69d6b8232",
         "title": "Data Analytics Developer Intern - Consulting Practice",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2026"
         ],
@@ -295385,7 +295385,7 @@
         "company_name": "JP Morgan Chase",
         "id": "d6943265-b3db-43a3-84ab-48acea19c07d",
         "title": "Quant AI Associate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -365146,7 +365146,7 @@
         "company_name": "State Street",
         "id": "d0993388-3885-4832-906b-e548b1224d09",
         "title": "Software Engineer Intern - Integration Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -365219,7 +365219,7 @@
         "company_name": "State Street",
         "id": "bfe76672-c2b2-4e3b-b67e-2f0fa5d94aa8",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -389576,7 +389576,7 @@
         "company_name": "Booz Allen",
         "id": "b06b44c1-8094-4f23-9c9d-e0e32d771e99",
         "title": "Corporate Growth AI & Data Intelligence Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -420184,7 +420184,7 @@
         "company_name": "Eaton",
         "id": "ae4e610c-7c28-465c-a2c9-138d18c8e2cf",
         "title": "Electronics Hardware Engineer Intern - Research & Development Engineering",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
