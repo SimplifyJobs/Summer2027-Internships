@@ -365259,7 +365259,7 @@
         "company_name": "State Street",
         "id": "6c7b43f4-b15e-4ae1-8489-6a0258f733c5",
         "title": "Data Engineering & Product Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -446303,6 +446303,100 @@
             "Overland Park, KS"
         ],
         "company_url": "https://simplify.jobs/c/Shamrock-Trading",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CNH Industrial",
+        "id": "28c06748-ed00-4c9c-a65b-a5818daff49f",
+        "title": "Firmware Software Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798733881,
+        "date_posted": 1798733867,
+        "url": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors",
+        "locations": [
+            "Oak Brook, IL"
+        ],
+        "company_url": "https://simplify.jobs/c/CNH-Industrial",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "CNH Industrial",
+        "id": "47fca2ab-8b4c-4bff-b7a1-829cc3ba3f26",
+        "title": "Geomatics Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798733881,
+        "date_posted": 1798733858,
+        "url": "https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors",
+        "locations": [
+            "Calgary, AB, Canada"
+        ],
+        "company_url": "https://simplify.jobs/c/CNH-Industrial",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Hardware",
+        "company_name": "Teradyne",
+        "id": "5e934ce8-26e9-4be0-b3d7-79d85a7e898c",
+        "title": "Design Engineer Co-op",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798733001,
+        "date_posted": 1798732878,
+        "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors",
+        "locations": [
+            "North Reading, MA"
+        ],
+        "company_url": "https://simplify.jobs/c/Teradyne",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's",
+            "Master's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "UBS",
+        "id": "89091744-a2ad-4c70-833c-5523ab61774e",
+        "title": "AI & Automation Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798732816,
+        "date_posted": 1798732655,
+        "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773",
+        "locations": [
+            "Birmingham, MI"
+        ],
+        "company_url": "https://simplify.jobs/c/UBS",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
