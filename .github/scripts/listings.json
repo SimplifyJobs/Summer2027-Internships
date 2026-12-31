@@ -211813,7 +211813,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -310473,7 +310473,7 @@
         "company_name": "Molina Healthcare",
         "id": "c379f2bc-bd24-4ec2-80f8-add6ca4684bb",
         "title": "Quality Improvement Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
