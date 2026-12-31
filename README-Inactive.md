@@ -17603,6 +17603,13 @@
 </tr>
 <tr>
 <td>🔥 <strong><a href="https://simplify.jobs/c/IBM?utm_source=GHList&utm_medium=company">IBM</a></strong></td>
+<td>Data Engineer Intern - Data Services</td>
+<td>Baton Rouge, LA</td>
+<td>🔒</td>
+<td>5d</td>
+</tr>
+<tr>
+<td>↳</td>
 <td>Quantum Data Analyst Intern 🎓</td>
 <td>Cambridge, MA<br>San Jose, CA<br>Yorktown Heights, NY</td>
 <td>🔒</td>
@@ -17621,13 +17628,6 @@
 <td>Vancouver, BC, Canada</td>
 <td>🔒</td>
 <td>6d</td>
-</tr>
-<tr>
-<td><strong><a href="https://simplify.jobs/c/Cincinnati-Financial?utm_source=GHList&utm_medium=company">Cincinnati Financial</a></strong></td>
-<td>Data Science Intern</td>
-<td>Fairfield, OH</td>
-<td>🔒</td>
-<td>7d</td>
 </tr>
 <tr>
 <td><strong><a href="https://simplify.jobs/c/Port-Authority-NY-NJ?utm_source=GHList&utm_medium=company">Port Authority NY NJ</a></strong></td>
