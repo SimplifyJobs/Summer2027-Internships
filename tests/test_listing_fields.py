@@ -23,6 +23,10 @@ class ListingFieldsTest(unittest.TestCase):
         self.assertIn("A &amp; B<br>C &lt; D", table)
         self.assertIn("Fall &amp; Winter", table)
         self.assertIn("?q=1&amp;lang=en&amp;utm_source=Simplify&amp;ref=Simplify#apply", table)
+        self.assertIn(
+            '<a href="https://example.org/?a=1&amp;utm_source=GHList&amp;utm_medium=company">R&amp;D [Lab](text)</a>',
+            table,
+        )
         self.assertEqual(table.count("<a href="), 2)
 
     def test_invalid_or_closed_link(self):
