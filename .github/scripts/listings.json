@@ -422901,7 +422901,7 @@
         "company_name": "Cincinnati Financial",
         "id": "a807fb04-0c96-45b9-8b94-b6d1822f81ea",
         "title": "Data Science Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -425315,7 +425315,7 @@
         "company_name": "IBM",
         "id": "e8eee0eb-fa42-491d-97ca-47c81b2ad85b",
         "title": "Data Engineer Intern - Data Services",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
