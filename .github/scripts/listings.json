@@ -210061,7 +210061,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -397281,7 +397281,7 @@
         "company_name": "Goldman Sachs",
         "id": "1caa9391-936f-4dc3-9df5-ce8e4ad58225",
         "title": "Summer Analyst Intern - Multiple Teams",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2028"
         ],
@@ -425749,7 +425749,7 @@
         "company_name": "Lockheed Martin",
         "id": "ebf025b4-6031-4aa7-a036-944573ae9d12",
         "title": "Software Engineer Intern - Space",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -445468,6 +445468,99 @@
             "Turin, Metropolitan City of Turin, Italy"
         ],
         "company_url": "https://simplify.jobs/c/Eutelsat",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Dollar Tree",
+        "id": "ef4dd4d9-f171-483b-9862-772ec24d1da1",
+        "title": "Merchandising Intern Co-op - Advanced Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798803196,
+        "date_posted": 1798761600,
+        "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878",
+        "locations": [
+            "Chesapeake, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Dollar-Tree",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Dollar Tree",
+        "id": "140c9234-34d2-45ab-8b12-2cc3bd848150",
+        "title": "Supply Chain Intern - Engineering & Analytics",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798803181,
+        "date_posted": 1798761600,
+        "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958",
+        "locations": [
+            "Chesapeake, VA"
+        ],
+        "company_url": "https://simplify.jobs/c/Dollar-Tree",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "The Church of Jesus Christ of Latter-day Saints",
+        "id": "7f62580f-d629-49f7-a7c2-6a85edc7291e",
+        "title": "Product Management Technical Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1798803028,
+        "date_posted": 1798802948,
+        "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290",
+        "locations": [
+            "Riverton, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Church-Of-Jesus-Christ-Of-Latter-Day-Saints",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "The Church of Jesus Christ of Latter-day Saints",
+        "id": "29d31f2c-0bd6-4ee9-9614-b0e230a67e1e",
+        "title": "Software Engineer Technical Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027",
+            "Fall 2027"
+        ],
+        "date_updated": 1798803023,
+        "date_posted": 1798802948,
+        "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280",
+        "locations": [
+            "Riverton, UT",
+            "Lehi, UT"
+        ],
+        "company_url": "https://simplify.jobs/c/The-Church-Of-Jesus-Christ-Of-Latter-Day-Saints",
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": [
