@@ -72,100 +72,6 @@
     },
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Tesla",
-        "id": "476c1940-e6f7-4c8b-ac8c-d04259a2bac7",
-        "title": "Software Engineer Intern - Integration Tools",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1778051169,
-        "date_posted": 1778050930,
-        "url": "https://www.tesla.com/careers/search/job/269445",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tesla",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Tesla",
-        "id": "6f90b990-327d-4a8f-9b22-f0d6cc181eaa",
-        "title": "Software Integration Engineer Intern - Software Integration Engineer - Optimus",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1778051024,
-        "date_posted": 1778050847,
-        "url": "https://www.tesla.com/careers/search/job/269809",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tesla",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Tesla",
-        "id": "60a4718f-a0f3-41c8-99e8-7e1535bd4516",
-        "title": "Data Engineer Intern - Multiple Teams",
-        "active": false,
-        "terms": [
-            "Summer 2026",
-            "Fall 2026"
-        ],
-        "date_updated": 1778051046,
-        "date_posted": 1778050864,
-        "url": "https://www.tesla.com/careers/search/job/269828",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tesla",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Tesla",
-        "id": "19efdea7-fa87-4d6a-be78-1660ef45f9a0",
-        "title": "AI Tooling Intern - Fullstack Engineer - AI Tooling",
-        "active": false,
-        "terms": [
-            "Summer 2026",
-            "Fall 2026"
-        ],
-        "date_updated": 1778051047,
-        "date_posted": 1778050798,
-        "url": "https://www.tesla.com/careers/search/job/269810",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tesla",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Royal Bank of Canada",
         "id": "c54f684b-24f9-41ac-b337-076d8195ab67",
@@ -168111,7 +168017,7 @@
         "company_name": "Navy Federal",
         "id": "4a704151-2d2c-4e76-bc7f-ba706ce80c55",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -331065,7 +330971,7 @@
         "company_name": "REGENT",
         "id": "55e6b934-6590-46a7-97c8-0304e24dd3bb",
         "title": "Mission Software Engineering Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -426417,7 +426323,7 @@
         "company_name": "Lockheed Martin",
         "id": "2543bd40-62da-4721-a4d2-d49c9c9e2c27",
         "title": "Software Engineer Intern - Space",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
