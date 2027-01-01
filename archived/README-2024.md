@@ -6,7 +6,7 @@ We're back! Use this repo to share and keep track of software, tech, CS, PM, qua
 
 🧠 For valuable tips on navigating the internship process, be sure to check out our guide [Zero to Offer](https://www.pittcs.wiki/zero-to-offer) 🧠.
 
-🙏 **Contribute by submitting an [issue](https://github.com/SimplifyJobs/Summer2024-Internships/issues/new/choose)! See the contribution guidelines [here](./CONTRIBUTING.md)!** 🙏
+🙏 **Contribute by submitting an [issue](https://github.com/SimplifyJobs/Summer2024-Internships/issues/new/choose)! See the contribution guidelines [here](../CONTRIBUTING.md)!** 🙏
 
 ---
 <div align="center">
@@ -51,7 +51,7 @@ We're back! Use this repo to share and keep track of software, tech, CS, PM, qua
  - 🇺🇸 - Requires U.S. Citizenship
  - 🔒 - Internship application is closed
 
-> For off-season internships, please see the [Off-Season 2024 README](./README-Off-Season.md).
+> For off-season internships, please see the [Off-Season 2024 README](../README-Off-Season.md).
 
 > For new-grad tech jobs, check out [New-Grad-Positions](https://github.com/SimplifyJobs/New-Grad-Positions).
 

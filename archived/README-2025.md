@@ -5,7 +5,7 @@
 
   🧠 For valuable tips on navigating the internship process, be sure to check out our guide: [**Zero to Offer**](https://zerotooffer.com/) 🧠 
 
-  🙏 **Contribute by submitting an [issue](https://github.com/SimplifyJobs/Summer2024-Internships/issues/new/choose)! See the contribution guidelines [here](./CONTRIBUTING.md)!** 🙏
+  🙏 **Contribute by submitting an [issue](https://github.com/SimplifyJobs/Summer2024-Internships/issues/new/choose)! See the contribution guidelines [here](../CONTRIBUTING.md)!** 🙏
 
   ---
 
@@ -55,7 +55,7 @@
 
   > **Looking for something else?**
 
-  > 🌍 For off-season internships please see the [Off-Season 2025 README](./README-Off-Season.md)  
+  > 🌍 For off-season internships please see the [Off-Season 2025 README](../README-Off-Season.md)  
   > 🎓 For new-grad tech jobs, check out [New Grad Repo](https://github.com/SimplifyJobs/New-Grad-Positions)
 
   ---
