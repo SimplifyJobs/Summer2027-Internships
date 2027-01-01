@@ -168469,7 +168469,7 @@
         "company_name": "Navy Federal",
         "id": "df89c940-c5aa-4970-98ef-5b3c19d7b0e7",
         "title": "Business Intelligence Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -433045,7 +433045,7 @@
         "company_name": "New York Power Authority",
         "id": "ce405d1e-9e11-468e-a6d3-858a37793088",
         "title": "AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
