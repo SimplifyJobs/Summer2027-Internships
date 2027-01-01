@@ -395894,7 +395894,7 @@
         "company_name": "Western Governors University",
         "id": "d6f761fd-f4af-47c9-b9aa-8492a11dd742",
         "title": "Software Product Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -431183,7 +431183,7 @@
         "company_name": "Panduit",
         "id": "70b0d747-d73e-4cb4-a3b2-14d2b1ba0cce",
         "title": "Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
