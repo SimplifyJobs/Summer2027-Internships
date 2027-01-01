@@ -354630,7 +354630,7 @@
         "company_name": "EP Wealth Advisors",
         "id": "513802ee-1c64-4abf-bab6-8b1bb6e754ec",
         "title": "Data AI Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -366852,7 +366852,7 @@
         "company_name": "GlobalFoundries",
         "id": "4edf0f90-682a-46d8-b1c3-0b640372e7dd",
         "title": "AI-Enabled Device Modeling Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -427900,7 +427900,7 @@
         "company_name": "Siemens",
         "id": "e9c4766f-fc38-4d8c-a2b2-592d61be0ae9",
         "title": "Research Intern - Scientific Machine Learning for Physics and Simulation",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -445660,6 +445660,31 @@
         "sponsorship": "Other",
         "degrees": [
             "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "IBM",
+        "id": "c117fef7-3e9f-444c-9d03-3a5fe5d87163",
+        "title": "AI Native Hardware & Software Codesign Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798760559,
+        "date_posted": 1798760497,
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488",
+        "locations": [
+            "San Jose, CA",
+            "Yorktown Heights, NY"
+        ],
+        "company_url": "https://simplify.jobs/c/IBM",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Master's",
+            "PhD"
         ]
     }
 ]
