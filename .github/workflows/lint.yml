@@ -5,11 +5,13 @@ on:
     paths:
       - 'main.py'
       - 'list_updater/**'
+      - 'tests/**'
       - 'pyproject.toml'
   pull_request:
     paths:
       - 'main.py'
       - 'list_updater/**'
+      - 'tests/**'
       - 'pyproject.toml'
 
 jobs:
@@ -36,3 +38,6 @@ jobs:
 
       - name: Run mypy
         run: uv run mypy main.py list_updater
+
+      - name: Test issue form parsing
+        run: uv run python -m unittest discover -s tests
