@@ -371633,7 +371633,7 @@
         "company_name": "Robinhood",
         "id": "5e4b67d5-87fe-484c-8db3-279875da5bce",
         "title": "Software Engineer Intern - iOS",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -439428,7 +439428,7 @@
         "company_name": "Gallo",
         "id": "47bd67f8-9b9b-4dba-824e-4db253b33b87",
         "title": "Geospatial Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
