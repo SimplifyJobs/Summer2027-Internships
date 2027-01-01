@@ -2,198 +2,6 @@
     {
         "source": "Simplify",
         "category": "Software",
-        "company_name": "Leidos",
-        "id": "010d4c32-fa2d-4b62-8c40-3d8039798011",
-        "title": "Full Stack Development Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1778030041,
-        "date_posted": 1778029697,
-        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Orlando-FL/Full-Stack-Development-Intern_R-00182542",
-        "locations": [
-            "Orlando, FL"
-        ],
-        "company_url": "https://simplify.jobs/c/Leidos",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Skydio",
-        "id": "2b1522e6-dea2-45f4-ad2e-0ffa0f132863",
-        "title": "Software Engineer Intern",
-        "active": false,
-        "terms": [
-            "Fall 2026",
-            "Winter 2027"
-        ],
-        "date_updated": 1778029931,
-        "date_posted": 1778029702,
-        "url": "https://jobs.ashbyhq.com/skydio/f6320e9b-4eed-408d-8d37-d509fb0406ee/application",
-        "locations": [
-            "San Mateo, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Skydio",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "AAA Club Alliance",
-        "id": "14ac6187-e7a5-44c0-9dc5-8d7447ab5574",
-        "title": "Data Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1778029741,
-        "date_posted": 1778029602,
-        "url": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Data-Engineer-Intern_JR202635736",
-        "locations": [
-            "Newport Beach, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/AAA-Club-Alliance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Leidos",
-        "id": "fd5a8521-4005-4532-8abf-fbe39bd79e6e",
-        "title": "Junior Cyber Electromagnetic Activities Software Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1778029889,
-        "date_posted": 1778029696,
-        "url": "https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Junior-CEMA-Software-Engineer-Intern_R-00182554",
-        "locations": [
-            "Stillwater, OK",
-            "Edmond, OK",
-            "Oklahoma City, OK",
-            "Lawton, OK",
-            "Norman, OK"
-        ],
-        "company_url": "https://simplify.jobs/c/Leidos",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Quant",
-        "company_name": "Royal Bank of Canada",
-        "id": "841512a1-c8d5-4de1-82ab-6d5025bacc53",
-        "title": "Capital Markets Intern - Global Equities - Fall Sales & Trading Analyst",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1778029916,
-        "date_posted": 1778029712,
-        "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2026-Capital-Markets--Global-Equities--Fall-Sales---Trading-Analyst--4-Months-_R-0000171251",
-        "locations": [
-            "Toronto, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Royal-Bank-Of-Canada",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Tubi",
-        "id": "586c78f1-b914-4638-bb73-ad7e0060772e",
-        "title": "Marketing AI Analytics Coordinator Intern",
-        "active": false,
-        "terms": [
-            "N/A"
-        ],
-        "date_updated": 1778030008,
-        "date_posted": 1778029814,
-        "url": "https://job-boards.greenhouse.io/tubitv/jobs/7875720",
-        "locations": [
-            "SF"
-        ],
-        "company_url": "https://simplify.jobs/c/Tubi",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "SK hynix",
-        "id": "66a0eb9c-5ff8-4599-b202-dad5751182ee",
-        "title": "Hardware/Software Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1778030224,
-        "date_posted": 1778029834,
-        "url": "https://job-boards.greenhouse.io/skhynixamerica/jobs/5211162008",
-        "locations": [
-            "San Jose, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/SK-Hynix",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "AI/ML/Data",
-        "company_name": "Mercury Insurance",
-        "id": "66357c67-5998-4524-8bd2-55280de56b1a",
-        "title": "Marketing Data Analyst Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1778029561,
-        "date_posted": 1778029552,
-        "url": "https://careers-mercuryinsurance.icims.com/jobs/6417/job?mobile=true&needsRedirect=false",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/Mercury-Insurance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
         "company_name": "AAA Club Alliance",
         "id": "4ee73191-7ff9-4ce8-8b64-486237017f92",
         "title": "Salesforce Developer Engineer Intern",
@@ -417629,7 +417437,7 @@
         "company_name": "Yunex Traffic",
         "id": "02568fa8-0cbd-43d4-ab63-44cf3c16de73",
         "title": "Software Engineer Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -417694,7 +417502,7 @@
         "company_name": "Yunex Traffic",
         "id": "132a6705-e1c9-45f8-924e-7140f1c9305d",
         "title": "Data Analytics Engineer Apprentice",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
