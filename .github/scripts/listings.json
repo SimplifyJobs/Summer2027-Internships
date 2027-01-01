@@ -189561,7 +189561,7 @@
         "company_name": "HF Sinclair",
         "id": "eaba03ef-757c-4560-a1c4-a278da9a00f3",
         "title": "IT Data Analytics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -249651,7 +249651,7 @@
         "company_name": "Snorkel AI",
         "id": "f82d94de-f52e-4b46-b37a-05ce2c1feeb2",
         "title": "Research Fellow",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -391330,7 +391330,7 @@
         "company_name": "ASML",
         "id": "509a5b70-21c3-4e5a-b201-8d49361382bb",
         "title": "Algorithm/Deep Learning Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -417594,7 +417594,7 @@
         "company_name": "Seagate Technology",
         "id": "e10700ed-07bd-4666-9565-50a5700c7335",
         "title": "AFM Software and Data Analytics Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -434076,7 +434076,7 @@
         "company_name": "SLB",
         "id": "ab1941a7-5cc9-452c-9b0e-0aee75d0eb67",
         "title": "Student Intern - Human Resources",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -445448,5 +445448,30 @@
         "is_visible": true,
         "sponsorship": "Other",
         "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "Eutelsat",
+        "id": "e3350007-dddb-48f5-a4b5-db77fe2edeb1",
+        "title": "Technical Lead Intern",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798801955,
+        "date_posted": 1798042094,
+        "url": "https://careers.eutelsat.com/job/Issy-Les-Moulineaux-Technical-Lead-92130/1355513357/?ats=successfactors",
+        "locations": [
+            "London, UK",
+            "Issy-les-Moulineaux, France",
+            "Turin, Metropolitan City of Turin, Italy"
+        ],
+        "company_url": "https://simplify.jobs/c/Eutelsat",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
