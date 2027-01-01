@@ -308721,7 +308721,7 @@
         "company_name": "Molina Healthcare",
         "id": "c379f2bc-bd24-4ec2-80f8-add6ca4684bb",
         "title": "Quality Improvement Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "N/A"
         ],
@@ -398477,7 +398477,7 @@
         "company_name": "City of Woodstock",
         "id": "de16fa30-e19a-479b-bde7-82f303ea9dd2",
         "title": "GIS Co-op",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -403463,7 +403463,7 @@
         "company_name": "Vantage MedTech",
         "id": "6e705d5e-d9df-4543-bc6e-7a0dce7aa0eb",
         "title": "Medical Device Electrical Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2026"
         ],
@@ -417811,7 +417811,7 @@
         "company_name": "Seagate Technology",
         "id": "ad8e2cc1-6473-452f-8f18-02f30a23eca0",
         "title": "Reader Characterization Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -444173,7 +444173,7 @@
         "company_name": "Idaho National Laboratory",
         "id": "aa6b07b0-1ce8-479c-be11-5e8b9af7ebbb",
         "title": "Automated Spectrum Test System Development Intern - Aspect",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -445332,5 +445332,121 @@
             "Bachelor's",
             "Master's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASTM International",
+        "id": "be584220-517a-40f3-92df-16a573830948",
+        "title": "Additive Manufacturing Data Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798801051,
+        "date_posted": 1798800860,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92",
+        "locations": [
+            "West Conshohocken, PA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/ASTM-International",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASTM International",
+        "id": "9601e6bf-bf1b-4efb-8ec3-006daba7d1ec",
+        "title": "Additive Manufacturing Materials Data Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798801059,
+        "date_posted": 1798800861,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42",
+        "locations": [
+            "West Conshohocken, PA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/ASTM-International",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "Pasco County",
+        "id": "91368a17-5acd-4360-9bbf-de91e15bbe18",
+        "title": "GIS Intern - GIS, Utilities",
+        "active": true,
+        "terms": [
+            "N/A"
+        ],
+        "date_updated": 1798801052,
+        "date_posted": 1798779600,
+        "url": "https://www.governmentjobs.com/careers/pasco/jobs/5593927-0",
+        "locations": [
+            "Land O' Lakes, FL"
+        ],
+        "company_url": "https://simplify.jobs/c/Pasco-County",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "AI/ML/Data",
+        "company_name": "ASTM International",
+        "id": "5e9666e2-df32-4457-8fe6-72e426e1720e",
+        "title": "Publishing Analyst Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798801053,
+        "date_posted": 1798800860,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33",
+        "locations": [
+            "West Conshohocken, PA",
+            "United States"
+        ],
+        "company_url": "https://simplify.jobs/c/ASTM-International",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "ASTM International",
+        "id": "097f23ea-89ef-4910-a4a4-bfaaa9066b42",
+        "title": "Product Management Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798801054,
+        "date_posted": 1798800860,
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1",
+        "locations": [
+            "Remote in USA"
+        ],
+        "company_url": "https://simplify.jobs/c/ASTM-International",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
