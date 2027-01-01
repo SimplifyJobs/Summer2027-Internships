@@ -2,7 +2,9 @@
 
 import re
 from datetime import datetime
+from html import escape
 from typing import Any
+from urllib.parse import quote, urlsplit
 
 from list_updater.constants import FAANG_PLUS, LONG_APPLY_BUTTON, SHORT_APPLY_BUTTON, SQUARE_SIMPLIFY_BUTTON
 
@@ -18,7 +20,7 @@ def get_locations(listing: Listing) -> str:
     Returns:
         HTML-formatted location string.
     """
-    locations = "<br>".join(listing["locations"])
+    locations = "<br>".join(escape(place) for place in listing["locations"])
     if len(listing["locations"]) <= 3:
         return locations
     num = str(len(listing["locations"])) + " locations"
@@ -41,6 +43,21 @@ def get_sponsorship(listing: Listing) -> str:
     return ""
 
 
+def _listing_href(raw: str, tracking: str) -> str:
+    """Add tracking before the fragment and escape the complete HTML attribute."""
+    raw = raw.strip()
+    if re.search(r"""[\s<>"\\]""", raw):
+        return ""
+    try:
+        url = urlsplit(raw)
+        if url.scheme not in {"http", "https"} or not url.hostname or url.username is not None:
+            return ""
+    except ValueError:
+        return ""
+    query = f"{url.query}&{tracking}" if url.query else tracking
+    return escape(url._replace(query=query).geturl())
+
+
 def get_link(listing: Listing) -> str:
     """Generate the application link HTML.
 
@@ -53,18 +70,16 @@ def get_link(listing: Listing) -> str:
     if not listing["active"]:
         return "🔒"
 
-    link = listing["url"]
-    if "?" not in link:
-        link += "?utm_source=Simplify&ref=Simplify"
-    else:
-        link += "&utm_source=Simplify&ref=Simplify"
+    link = _listing_href(listing["url"], "utm_source=Simplify&ref=Simplify")
+    if not link:
+        return "—"
 
     if listing["source"] != "Simplify":
         # Non-Simplify jobs: single button, centered with smaller width to prevent wrapping
         return f'<div align="center"><a href="{link}"><img src="{LONG_APPLY_BUTTON}" width="80" alt="Apply"></a></div>'
 
     # Simplify jobs: two buttons with smaller widths to prevent wrapping
-    simplify_link = f"https://simplify.jobs/p/{listing['id']}?utm_source=GHList"
+    simplify_link = f"https://simplify.jobs/p/{quote(str(listing['id']), safe='')}?utm_source=GHList"
     return (
         f'<div align="center">'
         f'<a href="{link}"><img src="{SHORT_APPLY_BUTTON}" width="50" alt="Apply"></a> '
@@ -145,19 +160,18 @@ def create_md_table(listings: list[Listing], off_season: bool = False) -> str:
         company_name = listing["company_name"]
         is_faang_plus = company_name.lower() in FAANG_PLUS
 
-        raw_url = listing.get("company_url", "").strip()
-        company_url = raw_url + "?utm_source=GHList&utm_medium=company" if raw_url.startswith("http") else ""
-        company_markdown = f"**[{company_name}]({company_url})**" if company_url else f"**{company_name}**"
-
-        # Add fire emoji outside the link for FAANG+ companies
+        company_url = _listing_href(listing.get("company_url", ""), "utm_source=GHList&utm_medium=company")
+        company = escape(company_name)
+        if company_url:
+            company = f'<a href="{company_url}">{company}</a>'
+        company = f"<strong>{company}</strong>"
         if is_faang_plus:
-            company_markdown = f"🔥 {company_markdown}"
+            company = f"🔥 {company}"
 
-        company = convert_markdown_to_html(company_markdown)
         location = get_locations(listing)
 
         # Check for advanced degree requirements and add graduation cap emoji
-        title_with_degree_emoji = listing["title"]
+        title_with_degree_emoji = escape(listing["title"])
 
         # Check degrees field for advanced degree requirements
         degrees = listing.get("degrees", [])
@@ -179,7 +193,7 @@ def create_md_table(listings: list[Listing], off_season: bool = False) -> str:
                 title_with_degree_emoji += " 🎓"
 
         position = title_with_degree_emoji + get_sponsorship(listing)
-        terms = ", ".join(listing["terms"])
+        terms = ", ".join(escape(term) for term in listing["terms"])
         link = get_link(listing)
 
         # Calculate days active
