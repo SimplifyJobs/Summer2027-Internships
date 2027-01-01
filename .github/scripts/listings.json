@@ -168010,7 +168010,7 @@
         "company_name": "Navy Federal",
         "id": "aa9df840-2039-4524-9672-7d4ffd853f89",
         "title": "Summer Associate Intern - Business Intelligence & Data Analytics",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -168203,7 +168203,7 @@
         "company_name": "Navy Federal",
         "id": "a52f9be6-50a2-4946-a09a-dfda0252c072",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -168519,7 +168519,7 @@
         "company_name": "Navy Federal",
         "id": "ae1106ad-2f88-4c54-b438-ae87f9ebdab7",
         "title": "Business Intelligence Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -168543,7 +168543,7 @@
         "company_name": "Navy Federal",
         "id": "bacd78d3-75f9-4a04-bcb0-8af136f91b7d",
         "title": "Data Scientist Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -304978,7 +304978,7 @@
         "company_name": "Carrier Global",
         "id": "aff7fd01-67e4-478b-82b8-3177bd859bcf",
         "title": "Lab Assistant Engineer Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -426277,7 +426277,7 @@
         "company_name": "Lockheed Martin",
         "id": "b5280d63-518a-4482-b34f-885cc0fb72d0",
         "title": "Software Intern - Technical, RMS Sikorsky Core",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -427972,7 +427972,7 @@
         "company_name": "MIT Lincoln Laboratory",
         "id": "a117f14e-2788-4d15-8f21-2f9bea8ad3ab",
         "title": "Human Health and Performance Systems Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -432954,7 +432954,7 @@
         "company_name": "New York Power Authority",
         "id": "aafc5258-1592-4e1b-a6d4-ae3481ec87b7",
         "title": "Product Development Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -441125,7 +441125,7 @@
         "company_name": "BAE Systems",
         "id": "aad28f54-48df-4ad0-9737-87a87153e2bf",
         "title": "Technical Intern 3",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
