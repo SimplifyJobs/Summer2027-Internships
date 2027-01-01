@@ -17,6 +17,55 @@ We ask that the internships that you add meet some requirements. Specifically, y
 - belong to a company using a formal ATS such as Workday, Greenhouse, Ashby, etc.
     - any company using non-ATS platforms such as forms or surveys must be verified/approved on Simplify.
 
+### Optional local check for US internships
+
+From the repository root, run this with Python 3 to look for internship titles
+in the free daily US feed from The [Jobs API](https://thejobsapi.com/).
+It reads up to 500 postings without a key and skips application URLs already
+in the list. It only prints leads for review.
+
+```python
+import json
+import re
+from urllib.parse import parse_qsl, urlencode, urlsplit
+from urllib.request import urlopen
+
+
+def listing_url(url):
+    # Keep query parameters that identify a job, such as Greenhouse gh_jid.
+    parts = urlsplit(url)
+    query = parse_qsl(parts.query, keep_blank_values=True)
+    keys = sorted((k, v) for k, v in query if not k.lower().startswith("utm_"))
+    return parts.netloc.lower(), parts.path, tuple(keys)
+
+
+with open(".github/scripts/listings.json", encoding="utf-8") as file:
+    seen = {listing_url(row["url"]) for row in json.load(file)}
+
+params = {"limit": 100}
+for _ in range(5):
+    url = "https://api.thejobsapi.com/v1/demo/jobs?" + urlencode(params)
+    with urlopen(url, timeout=15) as response:
+        page = json.load(response)
+    for job in page["jobs"]:
+        if not re.search(r"\b(?:intern(?:ship)?|co-?op)s?\b", job["title"], re.I):
+            continue
+        links = {listing_url(job["url"])}
+        if job.get("apply_url"):
+            links.add(listing_url(job["apply_url"]))
+        if links.isdisjoint(seen):
+            seen.update(links)
+            print(job["organization"], job["title"], job["url"], sep=" | ")
+    if not page["next_cursor"]:
+        break
+    params["cursor"] = page["next_cursor"]
+```
+
+Different links can point to the same opening. Search the list by company
+and title too. Confirm the role is still open on the employer’s site and
+check its term, location and category against the requirements above before
+using the New Internship form below.
+
 ## Adding an Internship
 Cool! You're ready to add an internship to the list. Follow these steps:
 
