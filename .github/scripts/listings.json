@@ -1,77 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Tesla",
-        "id": "ab80f06e-e457-499c-94b3-e110aa091365",
-        "title": "Abuse Testing & Engineering Intern - Abuse Testing & Engineering",
-        "active": false,
-        "terms": [
-            "Summer 2026",
-            "Fall 2026"
-        ],
-        "date_updated": 1778051576,
-        "date_posted": 1778051381,
-        "url": "https://www.tesla.com/careers/search/job/269326",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tesla",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Tesla",
-        "id": "a0e95457-348b-495c-b6ca-6c74a2122451",
-        "title": "Embedded Software Engineer Intern - AI Platforms - Embedded Software Engineer",
-        "active": false,
-        "terms": [
-            "Summer 2026",
-            "Fall 2026"
-        ],
-        "date_updated": 1778051468,
-        "date_posted": 1778051165,
-        "url": "https://www.tesla.com/careers/search/job/269819",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tesla",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Tesla",
-        "id": "358798bb-3dee-4d2f-a674-03e9665aead1",
-        "title": "Machine Learning Platform Intern - Multiple Teams",
-        "active": false,
-        "terms": [
-            "Fall 2026"
-        ],
-        "date_updated": 1778051289,
-        "date_posted": 1778050996,
-        "url": "https://www.tesla.com/careers/search/job/269812",
-        "locations": [
-            "Palo Alto, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/Tesla",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "AI/ML/Data",
         "company_name": "Royal Bank of Canada",
         "id": "c54f684b-24f9-41ac-b337-076d8195ab67",
@@ -168089,7 +168018,7 @@
         "company_name": "Navy Federal",
         "id": "84aceb36-b81e-41f2-b127-68507407f1b0",
         "title": "Summer Associate Internship - Fraud Data Governance",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -168139,7 +168068,7 @@
         "company_name": "Navy Federal",
         "id": "6f27a249-c5f8-49c5-917a-9eb5679af824",
         "title": "Product Strategist Intern - Student Loans",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -426604,7 +426533,7 @@
         "company_name": "Glenmede",
         "id": "76b86393-6db4-4830-83c9-d5fcd956acda",
         "title": "Automation and AI Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
