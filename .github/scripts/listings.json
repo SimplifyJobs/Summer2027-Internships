@@ -395997,7 +395997,7 @@
         "company_name": "ASML",
         "id": "e2b1027e-d147-4e35-b00f-a256a1144814",
         "title": "EUV End to End Industrialization Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -429555,7 +429555,7 @@
         "company_name": "Novonesis",
         "id": "ab671250-1457-4537-8d6c-4705856f2666",
         "title": "Student Worker Intern - Data Pipeline Operations",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
