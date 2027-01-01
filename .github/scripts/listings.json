@@ -285361,7 +285361,7 @@
         "company_name": "Navy Federal",
         "id": "3d3e0897-9a1e-49e2-94b4-f838b1be2436",
         "title": "Summer Associate Intern - Digital Payments Strategist",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -376374,7 +376374,7 @@
         "company_name": "Ameren",
         "id": "91e76e3c-b141-4d2f-b55a-18741a8609c2",
         "title": "Application Development Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Fall 2027"
         ],
@@ -379971,7 +379971,7 @@
         "company_name": "Advanced Energy",
         "id": "8b6954b4-b68d-4785-8074-d80492785352",
         "title": "Firmware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
@@ -420032,7 +420032,7 @@
         "company_name": "SPS Commerce",
         "id": "858cc8e0-9d59-420c-83fa-7b2401761216",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -432050,7 +432050,7 @@
         "company_name": "Antunes",
         "id": "231710b2-1c9d-40a6-ba0c-ae1bc25bf4a5",
         "title": "Firmware Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -432968,7 +432968,7 @@
         "company_name": "New York Power Authority",
         "id": "931d9cb0-5f4e-4b5c-bc00-ef8bf78ba514",
         "title": "Data Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -434439,7 +434439,7 @@
         "company_name": "State of Iowa",
         "id": "98d22a7f-3327-448f-97eb-c8122d194e22",
         "title": "Data Analytics and Visualization Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -434619,7 +434619,7 @@
         "company_name": "Trench Group",
         "id": "8f6f604c-9c9d-447b-9a3d-1c13756085a8",
         "title": "AI & ML Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -434642,7 +434642,7 @@
         "company_name": "Trench Group",
         "id": "53b0de24-04d3-4f12-b174-3672c4168b83",
         "title": "Artificial Intelligence & Machine Learning Intern - Applied Sciences",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -434686,7 +434686,7 @@
         "company_name": "Trench Group",
         "id": "7df27851-3b1a-4557-b71e-21abbef02c9d",
         "title": "AI & Robotics Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -435577,7 +435577,7 @@
         "company_name": "Roto",
         "id": "942d59a4-d3cc-440a-abfd-64e521a978c1",
         "title": "Creative Developer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
