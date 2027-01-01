@@ -1,73 +1,6 @@
 [
     {
         "source": "Simplify",
-        "category": "Software",
-        "company_name": "AAA Club Alliance",
-        "id": "4ee73191-7ff9-4ce8-8b64-486237017f92",
-        "title": "Salesforce Developer Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1778047741,
-        "date_posted": 1778047606,
-        "url": "https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Salesforce-Developer-Engineer-Intern_JR202635738",
-        "locations": [
-            "Newport Beach, CA"
-        ],
-        "company_url": "https://simplify.jobs/c/AAA-Club-Alliance",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Varian",
-        "id": "df81dbb9-06f2-4a95-bec3-e67c4418fe44",
-        "title": "Software Developer Co-op",
-        "active": false,
-        "terms": [
-            "Fall 2026",
-            "Winter 2026",
-            "Spring 2027"
-        ],
-        "date_updated": 1778047846,
-        "date_posted": 1778047649,
-        "url": "https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/YWG-BW/Software-Developer-Co-Op_R-28476",
-        "locations": [
-            "Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/670da3c5-bce0-4621-b519-da7ce7d528e6",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": []
-    },
-    {
-        "source": "Simplify",
-        "category": "Hardware",
-        "company_name": "Semtech",
-        "id": "02da0186-8b08-4115-9e97-a07ac6cbec93",
-        "title": "Product Engineer Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1778048174,
-        "date_posted": 1778047642,
-        "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Product-Engineering-Intern_REQ3328",
-        "locations": [
-            "Burlington, ON, Canada"
-        ],
-        "company_url": "https://simplify.jobs/c/Semtech",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's"
-        ]
-    },
-    {
-        "source": "Simplify",
         "category": "Hardware",
         "company_name": "Tesla",
         "id": "ab80f06e-e457-499c-94b3-e110aa091365",
@@ -168445,7 +168378,7 @@
         "company_name": "Navy Federal",
         "id": "f01e3a70-35d6-473f-823e-f919c1052b42",
         "title": "Business Intelligence Analyst Summer Associate Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -168492,7 +168425,7 @@
         "company_name": "Navy Federal",
         "id": "f1272f1c-3343-48fc-bdbb-ae38de6a39ea",
         "title": "Business Intelligence Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -334900,7 +334833,7 @@
         "company_name": "REGENT",
         "id": "fbc336eb-94bb-4ac4-a550-d7e25fea937d",
         "title": "State Estimation Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -334944,7 +334877,7 @@
         "company_name": "REGENT",
         "id": "020a4d56-142f-44b5-856a-c70cccb884e7",
         "title": "Energy Storage System Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -349338,7 +349271,7 @@
         "company_name": "L3Harris Technologies",
         "id": "f015f687-d0c7-457d-b211-12b8b167fe60",
         "title": "Associate Optical Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -373734,7 +373667,7 @@
         "company_name": "S&P Global",
         "id": "0ce78668-9c34-4a29-95da-7b42b730b094",
         "title": "Summer Intern - Index Design",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -434941,7 +434874,7 @@
         "company_name": "Trench Group",
         "id": "01d78269-a848-4b15-aa87-bc0e688cfe18",
         "title": "AI & ML Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027"
         ],
@@ -445359,7 +445292,7 @@
         "company_name": "Loblaw Companies",
         "id": "f12edd28-7430-4c0d-9db0-ed7461757328",
         "title": "Master Data Analyst Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
