@@ -1,29 +1,5 @@
 [
     {
-        "source": "Simplify",
-        "category": "Software",
-        "company_name": "Endpoint Clinical",
-        "id": "13b36132-b9cb-42d8-bc06-e610c7b94edc",
-        "title": "AI Intern",
-        "active": false,
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_updated": 1778144761,
-        "date_posted": 1778144595,
-        "url": "https://jobs.lever.co/endpointclinical/d8e94671-b722-4bd9-94a6-c0f27008acbf/apply",
-        "locations": [
-            "Remote in USA"
-        ],
-        "company_url": "https://simplify.jobs/c/Endpoint-Clinical",
-        "is_visible": true,
-        "sponsorship": "Other",
-        "degrees": [
-            "Bachelor's",
-            "Master's"
-        ]
-    },
-    {
         "date_updated": 1779101186,
         "sponsorship": "Other",
         "active": false,
@@ -76229,7 +76205,7 @@
         "company_name": "TikTok",
         "id": "1fb1e49e-1a9d-40ea-9146-1df231b49971",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
