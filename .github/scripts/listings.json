@@ -76205,7 +76205,7 @@
         "company_name": "TikTok",
         "id": "1fb1e49e-1a9d-40ea-9146-1df231b49971",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -76752,7 +76752,7 @@
         "company_name": "TikTok",
         "id": "53a8204a-f36a-48a4-acc6-87134c891a73",
         "title": "Software Engineer Intern",
-        "active": false,
+        "active": true,
         "terms": [
             "Summer 2027"
         ],
@@ -208264,7 +208264,7 @@
         "company_name": "Tyler Technologies",
         "id": "d6c24595-0dd3-449f-b0ae-d13e256fc740",
         "title": "Software Development Intern - Summer 2027",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -443860,5 +443860,47 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "WoodmenLife",
+        "id": "c2785b3c-760f-4e24-a3bc-e7dc1a90638f",
+        "title": "Software Engineer Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798889595,
+        "date_posted": 1798869600,
+        "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3048",
+        "locations": [
+            "Omaha, NE"
+        ],
+        "company_url": "https://simplify.jobs/c/WoodmenLife",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
+    },
+    {
+        "source": "Simplify",
+        "category": "Product",
+        "company_name": "WoodmenLife",
+        "id": "ba08cf53-e50c-4428-95e0-c01382f86415",
+        "title": "Product Owner Intern",
+        "active": true,
+        "terms": [
+            "Summer 2027"
+        ],
+        "date_updated": 1798889590,
+        "date_posted": 1798869600,
+        "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3050",
+        "locations": [
+            "Omaha, NE"
+        ],
+        "company_url": "https://simplify.jobs/c/WoodmenLife",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": []
     }
 ]
