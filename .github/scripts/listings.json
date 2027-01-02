@@ -43056,7 +43056,7 @@
         "company_name": "Hiverge",
         "id": "2c50d66a-bdb8-46dc-8a47-f505dcf9f116",
         "title": "Research Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2026"
         ],
@@ -76752,7 +76752,7 @@
         "company_name": "TikTok",
         "id": "53a8204a-f36a-48a4-acc6-87134c891a73",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -283791,7 +283791,7 @@
         "company_name": "TikTok",
         "id": "52807e76-e549-4151-acee-65e13a613edf",
         "title": "Client Solutions Manager Intern - GBS-LATAM",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
