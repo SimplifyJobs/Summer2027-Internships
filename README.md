@@ -7,9 +7,9 @@
 
 ---
 
-### Browse 1765 Internship Roles by Category
+### Browse 1764 Internship Roles by Category
 
-💻 **[Software Engineering](https://github.com/SimplifyJobs/Summer2027-Internships/blob/dev/README.md#-software-engineering-internship-roles)** (530)
+💻 **[Software Engineering](https://github.com/SimplifyJobs/Summer2027-Internships/blob/dev/README.md#-software-engineering-internship-roles)** (529)
 
 📱 **[Product Management](https://github.com/SimplifyJobs/Summer2027-Internships/blob/dev/README.md#-product-management-internship-roles)** (120)
 
@@ -718,13 +718,6 @@
 </tr>
 <tr>
 <td><strong><a href="https://simplify.jobs/c/Lockheed-Martin?utm_source=GHList&utm_medium=company">Lockheed Martin</a></strong></td>
-<td>Engineering Intern - RMS Core</td>
-<td>Mt Laurel Township, NJ</td>
-<td><div align="center"><a href="https://lockheedmartin.eightfold.ai/careers/job/996478131488?utm_source=Simplify&ref=Simplify"><img src="https://i.imgur.com/fbjwDvo.png" width="50" alt="Apply"></a> <a href="https://simplify.jobs/p/e2ca2135-6d8b-40f8-bf39-defba60718e1?utm_source=GHList"><img src="https://i.imgur.com/aVnQdox.png" width="26" alt="Simplify"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td>↳</td>
 <td>Cyber Software Engineer Intern - Space</td>
 <td>Herndon, VA</td>
 <td><div align="center"><a href="https://lockheedmartin.eightfold.ai/careers/job/996477642584?utm_source=Simplify&ref=Simplify"><img src="https://i.imgur.com/fbjwDvo.png" width="50" alt="Apply"></a> <a href="https://simplify.jobs/p/1e0634ab-a75b-474d-89e0-0245c66f538a?utm_source=GHList"><img src="https://i.imgur.com/aVnQdox.png" width="26" alt="Simplify"></a></div></td>
@@ -3821,7 +3814,7 @@
 </table>
 
 
-🔒 **[See 2118 more closed roles →](https://github.com/SimplifyJobs/Summer2027-Internships/blob/dev/README-Inactive.md#-software-engineering-internship-roles-inactive)**
+🔒 **[See 2119 more closed roles →](https://github.com/SimplifyJobs/Summer2027-Internships/blob/dev/README-Inactive.md#-software-engineering-internship-roles-inactive)**
 
 
 
@@ -6616,7 +6609,7 @@
 <td>Information Technology Intern - GIS</td>
 <td>Mountain View, CA</td>
 <td><div align="center"><a href="https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0?utm_source=Simplify&ref=Simplify"><img src="https://i.imgur.com/fbjwDvo.png" width="50" alt="Apply"></a> <a href="https://simplify.jobs/p/9711cf3c-136f-4cde-9a25-2d435fccecbf?utm_source=GHList"><img src="https://i.imgur.com/aVnQdox.png" width="26" alt="Simplify"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong><a href="https://simplify.jobs/c/Nsight?utm_source=GHList&utm_medium=company">Nsight</a></strong></td>
