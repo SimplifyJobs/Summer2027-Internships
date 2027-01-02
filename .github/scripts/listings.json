@@ -1,51 +1,5 @@
 [
     {
-        "date_updated": 1779101186,
-        "sponsorship": "Other",
-        "active": false,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://volarisgroup.wd3.myworkdayjobs.com/en-US/volaris/job/United-States---TX/AI-Software-Enablement-Intern_R66797",
-        "company_name": "Volaris Group",
-        "title": "AI Software Enablement Intern",
-        "locations": [
-            "Dallas, TX"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "2319a8e1-d5d6-4141-a974-fe48b736704d",
-        "date_posted": 1778157957,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
-        "date_updated": 1778158094,
-        "sponsorship": "U.S. Citizenship is Required",
-        "active": true,
-        "degrees": [
-            "Bachelor's"
-        ],
-        "url": "https://jobs-cesi.icims.com/jobs/10965/ai-intern/job",
-        "company_name": "Cole Engineering Services",
-        "title": "AI Intern",
-        "locations": [
-            "Hanover, MD"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "category": "Data Science, AI & Machine Learning",
-        "source": "AlmondCroffle",
-        "id": "208b5435-9c9d-4ee0-becd-6a2fb1192865",
-        "date_posted": 1778158094,
-        "company_url": "",
-        "is_visible": true
-    },
-    {
         "date_updated": 1779287317,
         "sponsorship": "Other",
         "active": false,
