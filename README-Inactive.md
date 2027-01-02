@@ -4582,7 +4582,7 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td>↳</td>
+<td><strong><a href="https://simplify.jobs/c/Graphcore?utm_source=GHList&utm_medium=company">Graphcore</a></strong></td>
 <td>Software Engineer Intern - Drivers and Utilities</td>
 <td>Bristol, UK</td>
 <td>🔒</td>
@@ -20441,7 +20441,7 @@
 <td>Quality Projects Intern</td>
 <td>Worcester, UK</td>
 <td>🔒</td>
-<td>1mo</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong><a href="https://simplify.jobs/c/Millennial-Software-Solutions?utm_source=GHList&utm_medium=company">Millennial Software Solutions</a></strong></td>
