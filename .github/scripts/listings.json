@@ -286770,7 +286770,7 @@
         "company_name": "Multiply Labs",
         "id": "2fcb364d-58a6-476c-9c1a-05168f837913",
         "title": "Software Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "N/A"
         ],
@@ -423794,7 +423794,7 @@
         "company_name": "WoodmenLife",
         "id": "14940adb-94de-4cd6-a44e-3c170fdf7deb",
         "title": "Software Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -426328,7 +426328,7 @@
         "company_name": "MIT Lincoln Laboratory",
         "id": "3a6d9152-e566-4870-9968-e9736b7d50b7",
         "title": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -426370,7 +426370,7 @@
         "company_name": "MIT Lincoln Laboratory",
         "id": "20dbc690-6a46-49d5-8799-e50803538575",
         "title": "Summer Research Program Intern - Tactical Autonomy Group",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -440408,7 +440408,7 @@
         "company_name": "Teradyne",
         "id": "3a7d14b9-84c6-4754-a0fc-a27fde38efbe",
         "title": "Software Engineering Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Spring 2027"
         ],
