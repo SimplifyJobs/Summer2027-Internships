@@ -305,6 +305,21 @@ def ensure_categories(listings: list[Listing], verbose: bool = False) -> list[Li
     return categorized_listings
 
 
+def _off_season_tables(active: list[Listing]) -> str:
+    """Group open roles by term without counting multi-term roles more than once."""
+    groups: dict[str, list[Listing]] = {}
+    for listing in active:
+        terms = {term for term in listing["terms"] if re.fullmatch(r"(Winter|Spring|Fall) [0-9]{4}", term)}
+        heading = next(iter(terms)) if len(terms) == 1 else "Multiple terms"
+        groups.setdefault(heading, []).append(listing)
+
+    # Keep the newest role first within each table, as in the category list.
+    return "".join(
+        f"### {term} ({len(roles)})\n\n" + create_md_table(roles, off_season=True) + "\n\n"
+        for term, roles in groups.items()
+    )
+
+
 def create_category_table(
     listings: list[Listing],
     category_name: str,
@@ -399,9 +414,8 @@ def create_category_table(
         else:
             return ""  # No active listings in this category
     else:
-        # Original behavior: active + collapsed inactive
         if active:
-            result += create_md_table(active, off_season) + "\n\n"
+            result += _off_season_tables(active) if off_season else create_md_table(active) + "\n\n"
 
         if inactive:
             result += (
