@@ -405930,7 +405930,7 @@
         "company_name": "University of Phoenix",
         "id": "bd869e43-56d8-4d28-8d64-f036b03e469b",
         "title": "Data Engineer Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
