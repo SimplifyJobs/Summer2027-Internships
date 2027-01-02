@@ -444315,5 +444315,28 @@
         "degrees": [
             "Bachelor's"
         ]
+    },
+    {
+        "source": "Simplify",
+        "category": "Software",
+        "company_name": "WingSwept",
+        "id": "c88207df-b92b-4bd8-b016-d13902b74c27",
+        "title": "Full Stack Web Developer Intern",
+        "active": true,
+        "terms": [
+            "Spring 2027"
+        ],
+        "date_updated": 1798848541,
+        "date_posted": 1798848442,
+        "url": "https://wingswept.bamboohr.com/careers/10/",
+        "locations": [
+            "Garner, NC"
+        ],
+        "company_url": "https://simplify.jobs/c/WingSwept",
+        "is_visible": true,
+        "sponsorship": "Other",
+        "degrees": [
+            "Bachelor's"
+        ]
     }
 ]
