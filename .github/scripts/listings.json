@@ -426708,7 +426708,7 @@
         "company_name": "MIT Lincoln Laboratory",
         "id": "96b68bd5-f195-41eb-a28f-b68bfaac31a1",
         "title": "Biomedical Image Processing & Machine Learning Co-op",
-        "active": true,
+        "active": false,
         "terms": [
             "Winter 2027",
             "Summer 2027"
@@ -439125,7 +439125,7 @@
         "company_name": "ALTREN AI",
         "id": "9afdd24d-11ee-4a69-8076-8aafd1ac2843",
         "title": "AI Data Science Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
