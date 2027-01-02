@@ -392856,7 +392856,7 @@
         "company_name": "Allianz",
         "id": "eea8be04-2efd-449f-a4cf-c568e500fdf4",
         "title": "Performance Analyst Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
@@ -414025,7 +414025,7 @@
         "company_name": "Santander",
         "id": "ec8f1998-d05d-44ab-b189-9a32593a651a",
         "title": "Digital Product Management Intern",
-        "active": true,
+        "active": false,
         "terms": [
             "Summer 2027"
         ],
